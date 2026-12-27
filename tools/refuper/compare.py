@@ -1,7 +1,7 @@
 """Comparison of abstract values (used by the self-checks and by the oracle driver)."""
 import math
 
-from .ir import Sequence, Choice, SequenceOf, SetOf, Real
+from .ir import Sequence, Choice, SequenceOf, SetOf, Real, BitString
 
 
 def norm_real(v):
@@ -34,6 +34,8 @@ def normalize(m, t, v):
     try:
         if isinstance(t, Real):
             return norm_real(v)
+        if isinstance(t, BitString) and t.named and isinstance(v, str):
+            return v.rstrip('0')        # X.680 22.7: with named bits, trailing 0 bits are not significant
         if isinstance(t, Sequence):
             out = {}
             for f in t.all_fields():

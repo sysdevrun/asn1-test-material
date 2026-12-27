@@ -351,7 +351,7 @@
    "detail": "convert: Error: Unresolved type reference: ISO646String"
   }
  },
- "seconds": 47.3,
+ "seconds": 763.1,
  "tool": "asn1-per-ts",
  "vectors": {
   "AnnexA1.PersonnelRecord.000": {

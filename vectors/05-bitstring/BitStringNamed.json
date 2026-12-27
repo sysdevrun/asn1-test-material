@@ -127,7 +127,7 @@
       "canonical": true,
       "clauses": ["16.2", "16.3"],
       "tags": ["bitstring", "named-bits"],
-      "verification": {"agree": ["asn1c", "pycrate", "asn1tools", "rasn"], "disagree": ["erlang"], "issues": ["BitStringNamed"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "bit string value (8 bits)", "clause": "16"}
       ]
@@ -144,7 +144,7 @@
       "canonical": true,
       "clauses": ["16.2", "16.3"],
       "tags": ["bitstring", "named-bits"],
-      "verification": {"agree": ["asn1c", "pycrate", "asn1tools", "rasn"], "disagree": ["erlang"], "issues": ["BitStringNamed"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "10000000", "path": "", "desc": "bit string value (8 bits)", "clause": "16"}
       ]
@@ -194,7 +194,7 @@
       "canonical": true,
       "clauses": ["16.2", "16.3"],
       "tags": ["bitstring", "named-bits"],
-      "verification": {"agree": ["asn1c", "pycrate", "asn1tools", "rasn"], "disagree": ["erlang"], "issues": ["BitStringNamed"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 3, "bits": "000", "path": "", "desc": "length determinant: 4 bits, as 4-4=0 in 3 bits (range 4..8)", "clause": "11.9.4.1"},
         {"offset": 3, "length": 4, "bits": "0000", "path": "", "desc": "bit string value (4 bits)", "clause": "16"},
@@ -213,7 +213,7 @@
       "canonical": true,
       "clauses": ["16.2", "16.3"],
       "tags": ["bitstring", "named-bits"],
-      "verification": {"agree": ["asn1c", "pycrate", "asn1tools", "rasn"], "disagree": ["erlang"], "issues": ["BitStringNamed"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 3, "bits": "000", "path": "", "desc": "length determinant: 4 bits, as 4-4=0 in 3 bits (range 4..8)", "clause": "11.9.4.1"},
         {"offset": 3, "length": 4, "bits": "1000", "path": "", "desc": "bit string value (4 bits)", "clause": "16"},
@@ -232,7 +232,7 @@
       "canonical": true,
       "clauses": ["16.2", "16.3"],
       "tags": ["bitstring", "named-bits"],
-      "verification": {"agree": ["asn1c", "pycrate", "asn1tools", "rasn"], "disagree": ["erlang"], "issues": ["BitStringNamed"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 3, "bits": "000", "path": "", "desc": "length determinant: 4 bits, as 4-4=0 in 3 bits (range 4..8)", "clause": "11.9.4.1"},
         {"offset": 3, "length": 4, "bits": "0010", "path": "", "desc": "bit string value (4 bits)", "clause": "16"},
@@ -323,7 +323,7 @@
       "canonical": true,
       "clauses": ["16.2", "16.3"],
       "tags": ["bitstring", "named-bits"],
-      "verification": {"agree": ["asn1c", "pycrate", "asn1tools", "rasn"], "disagree": ["erlang"], "issues": ["BitStringNamed"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 4 is within the extension root", "clause": "16.6"},
         {"offset": 1, "length": 3, "bits": "000", "path": "", "desc": "length determinant: 4 bits, as 4-4=0 in 3 bits (range 4..8)", "clause": "11.9.4.1"},

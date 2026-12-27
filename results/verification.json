@@ -3975,15 +3975,10 @@
 "BitStringNamed.Perms4To8.000": {
 "agree": [
 "asn1c",
+"erlang",
 "pycrate",
 "asn1tools",
 "rasn"
-],
-"disagree": [
-"erlang"
-],
-"issues": [
-"BitStringNamed"
 ],
 "level": "confirmed",
 "unsupported": [
@@ -3993,15 +3988,10 @@
 "BitStringNamed.Perms4To8.001": {
 "agree": [
 "asn1c",
+"erlang",
 "pycrate",
 "asn1tools",
 "rasn"
-],
-"disagree": [
-"erlang"
-],
-"issues": [
-"BitStringNamed"
 ],
 "level": "confirmed",
 "unsupported": [
@@ -4011,15 +4001,10 @@
 "BitStringNamed.Perms4To8.002": {
 "agree": [
 "asn1c",
+"erlang",
 "pycrate",
 "asn1tools",
 "rasn"
-],
-"disagree": [
-"erlang"
-],
-"issues": [
-"BitStringNamed"
 ],
 "level": "confirmed",
 "unsupported": [
@@ -4042,15 +4027,10 @@
 "BitStringNamed.Perms8.000": {
 "agree": [
 "asn1c",
+"erlang",
 "pycrate",
 "asn1tools",
 "rasn"
-],
-"disagree": [
-"erlang"
-],
-"issues": [
-"BitStringNamed"
 ],
 "level": "confirmed",
 "unsupported": [
@@ -4060,15 +4040,10 @@
 "BitStringNamed.Perms8.001": {
 "agree": [
 "asn1c",
+"erlang",
 "pycrate",
 "asn1tools",
 "rasn"
-],
-"disagree": [
-"erlang"
-],
-"issues": [
-"BitStringNamed"
 ],
 "level": "confirmed",
 "unsupported": [
@@ -4104,15 +4079,10 @@
 "BitStringNamed.PermsExt.000": {
 "agree": [
 "asn1c",
+"erlang",
 "pycrate",
 "asn1tools",
 "rasn"
-],
-"disagree": [
-"erlang"
-],
-"issues": [
-"BitStringNamed"
 ],
 "level": "confirmed",
 "unsupported": [
@@ -42132,7 +42102,6 @@
 "rasn"
 ],
 "disagree": [
-"erlang",
 "asn1tools"
 ],
 "issues": [
@@ -42141,12 +42110,12 @@
 "level": "confirmed",
 "unsupported": [
 "asn1c",
+"erlang",
 "asn1-per-ts"
 ]
 },
 "OpenTypeTable.InvokeExt.004": {
 "agree": [
-"erlang",
 "pycrate",
 "rasn"
 ],
@@ -42159,6 +42128,7 @@
 "level": "confirmed",
 "unsupported": [
 "asn1c",
+"erlang",
 "asn1-per-ts"
 ]
 },
@@ -42168,7 +42138,6 @@
 "rasn"
 ],
 "disagree": [
-"erlang",
 "asn1tools"
 ],
 "issues": [
@@ -42177,6 +42146,7 @@
 "level": "confirmed",
 "unsupported": [
 "asn1c",
+"erlang",
 "asn1-per-ts"
 ]
 },
@@ -42204,7 +42174,6 @@
 "rasn"
 ],
 "disagree": [
-"erlang",
 "asn1tools"
 ],
 "issues": [
@@ -42213,6 +42182,7 @@
 "level": "confirmed",
 "unsupported": [
 "asn1c",
+"erlang",
 "asn1-per-ts"
 ]
 },
@@ -42222,7 +42192,6 @@
 "rasn"
 ],
 "disagree": [
-"erlang",
 "asn1tools"
 ],
 "issues": [
@@ -42231,12 +42200,12 @@
 "level": "confirmed",
 "unsupported": [
 "asn1c",
+"erlang",
 "asn1-per-ts"
 ]
 },
 "OpenTypeTable.InvokeExt.009": {
 "agree": [
-"erlang",
 "pycrate",
 "rasn"
 ],
@@ -42249,6 +42218,7 @@
 "level": "confirmed",
 "unsupported": [
 "asn1c",
+"erlang",
 "asn1-per-ts"
 ]
 },
@@ -42276,7 +42246,6 @@
 "rasn"
 ],
 "disagree": [
-"erlang",
 "asn1tools"
 ],
 "issues": [
@@ -42285,6 +42254,7 @@
 "level": "confirmed",
 "unsupported": [
 "asn1c",
+"erlang",
 "asn1-per-ts"
 ]
 },
@@ -42294,7 +42264,6 @@
 "rasn"
 ],
 "disagree": [
-"erlang",
 "asn1tools"
 ],
 "issues": [
@@ -42303,6 +42272,7 @@
 "level": "confirmed",
 "unsupported": [
 "asn1c",
+"erlang",
 "asn1-per-ts"
 ]
 },
@@ -42312,7 +42282,6 @@
 "rasn"
 ],
 "disagree": [
-"erlang",
 "asn1tools"
 ],
 "issues": [
@@ -42321,6 +42290,7 @@
 "level": "confirmed",
 "unsupported": [
 "asn1c",
+"erlang",
 "asn1-per-ts"
 ]
 },
@@ -42330,7 +42300,6 @@
 "rasn"
 ],
 "disagree": [
-"erlang",
 "asn1tools"
 ],
 "issues": [
@@ -42339,12 +42308,12 @@
 "level": "confirmed",
 "unsupported": [
 "asn1c",
+"erlang",
 "asn1-per-ts"
 ]
 },
 "OpenTypeTable.InvokeExt.015": {
 "agree": [
-"erlang",
 "pycrate",
 "rasn"
 ],
@@ -42357,6 +42326,7 @@
 "level": "confirmed",
 "unsupported": [
 "asn1c",
+"erlang",
 "asn1-per-ts"
 ]
 },
@@ -42366,7 +42336,6 @@
 "rasn"
 ],
 "disagree": [
-"erlang",
 "asn1tools"
 ],
 "issues": [
@@ -42375,16 +42344,17 @@
 "level": "confirmed",
 "unsupported": [
 "asn1c",
+"erlang",
 "asn1-per-ts"
 ]
 },
 "OpenTypeTable.InvokeExt.017": {
 "agree": [
+"erlang",
 "pycrate",
 "rasn"
 ],
 "disagree": [
-"erlang",
 "asn1tools"
 ],
 "issues": [
@@ -46617,15 +46587,10 @@
 "RoadAwareness.Awareness.001": {
 "agree": [
 "asn1c",
+"erlang",
 "pycrate",
 "asn1tools",
 "rasn"
-],
-"disagree": [
-"erlang"
-],
-"issues": [
-"RoadAwareness"
 ],
 "level": "confirmed",
 "unsupported": [
@@ -46765,15 +46730,10 @@
 "RoadAwareness.Awareness.012": {
 "agree": [
 "asn1c",
+"erlang",
 "pycrate",
 "asn1tools",
 "rasn"
-],
-"disagree": [
-"erlang"
-],
-"issues": [
-"RoadAwareness"
 ],
 "level": "confirmed",
 "unsupported": [
@@ -46783,15 +46743,10 @@
 "RoadAwareness.Awareness.013": {
 "agree": [
 "asn1c",
+"erlang",
 "pycrate",
 "asn1tools",
 "rasn"
-],
-"disagree": [
-"erlang"
-],
-"issues": [
-"RoadAwareness"
 ],
 "level": "confirmed",
 "unsupported": [
@@ -46801,15 +46756,10 @@
 "RoadAwareness.Awareness.014": {
 "agree": [
 "asn1c",
+"erlang",
 "pycrate",
 "asn1tools",
 "rasn"
-],
-"disagree": [
-"erlang"
-],
-"issues": [
-"RoadAwareness"
 ],
 "level": "confirmed",
 "unsupported": [
@@ -46884,15 +46834,10 @@
 "RoadAwareness.Awareness.020": {
 "agree": [
 "asn1c",
+"erlang",
 "pycrate",
 "asn1tools",
 "rasn"
-],
-"disagree": [
-"erlang"
-],
-"issues": [
-"RoadAwareness"
 ],
 "level": "confirmed",
 "unsupported": [
@@ -47019,15 +46964,10 @@
 "RoadAwareness.Awareness.030": {
 "agree": [
 "asn1c",
+"erlang",
 "pycrate",
 "asn1tools",
 "rasn"
-],
-"disagree": [
-"erlang"
-],
-"issues": [
-"RoadAwareness"
 ],
 "level": "confirmed",
 "unsupported": [
@@ -47154,15 +47094,10 @@
 "RoadAwareness.Awareness.040": {
 "agree": [
 "asn1c",
+"erlang",
 "pycrate",
 "asn1tools",
 "rasn"
-],
-"disagree": [
-"erlang"
-],
-"issues": [
-"RoadAwareness"
 ],
 "level": "confirmed",
 "unsupported": [
@@ -47211,15 +47146,10 @@
 "RoadAwareness.Awareness.044": {
 "agree": [
 "asn1c",
+"erlang",
 "pycrate",
 "asn1tools",
 "rasn"
-],
-"disagree": [
-"erlang"
-],
-"issues": [
-"RoadAwareness"
 ],
 "level": "confirmed",
 "unsupported": [
@@ -47281,15 +47211,10 @@
 "RoadAwareness.Awareness.049": {
 "agree": [
 "asn1c",
+"erlang",
 "pycrate",
 "asn1tools",
 "rasn"
-],
-"disagree": [
-"erlang"
-],
-"issues": [
-"RoadAwareness"
 ],
 "level": "confirmed",
 "unsupported": [
@@ -47338,15 +47263,10 @@
 "RoadAwareness.Awareness.053": {
 "agree": [
 "asn1c",
+"erlang",
 "pycrate",
 "asn1tools",
 "rasn"
-],
-"disagree": [
-"erlang"
-],
-"issues": [
-"RoadAwareness"
 ],
 "level": "confirmed",
 "unsupported": [

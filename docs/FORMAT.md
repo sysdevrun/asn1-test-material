@@ -121,7 +121,9 @@ Points to know:
 - **OPTIONAL components** that are absent are left out of the object.
 - **BIT STRING** always uses the object form, whether or not its size is fixed. Bit 0 of the
   ASN.1 value is the most significant bit of the first octet. Trailing zero bits of types with
-  named bits are given as they are encoded.
+  named bits are given as they are encoded; they are not significant (X.680 22.7), so a library
+  that returns the names of the bits, or a shorter string, returns the same value. Compare such
+  values after removing trailing zero bits.
 - **REAL** values that a binary64 number does not represent exactly, or whose encoding depends
   on the base, are written as `{"base2Value": {"mantissa": m, "exponent": e}}` (m × 2^e) or
   `{"base10Value": {"mantissa": m, "exponent": e}}` (m × 10^e). A JSON number stands for a

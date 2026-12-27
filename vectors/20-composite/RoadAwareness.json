@@ -60,7 +60,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "named-bits", "sequence-of"],
-      "verification": {"agree": ["asn1c", "pycrate", "asn1tools", "rasn"], "disagree": ["erlang"], "issues": ["RoadAwareness"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "1", "path": "", "desc": "preamble: presence of pathHistory", "clause": "19.2"},
@@ -515,7 +515,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "named-bits", "sequence-of", "random"],
-      "verification": {"agree": ["asn1c", "pycrate", "asn1tools", "rasn"], "disagree": ["erlang"], "issues": ["RoadAwareness"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "1", "path": "", "desc": "preamble: presence of pathHistory", "clause": "19.2"},
@@ -568,7 +568,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "named-bits", "sequence-of", "random"],
-      "verification": {"agree": ["asn1c", "pycrate", "asn1tools", "rasn"], "disagree": ["erlang"], "issues": ["RoadAwareness"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "1", "path": "", "desc": "preamble: presence of pathHistory", "clause": "19.2"},
@@ -619,7 +619,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "named-bits", "sequence-of", "random"],
-      "verification": {"agree": ["asn1c", "pycrate", "asn1tools", "rasn"], "disagree": ["erlang"], "issues": ["RoadAwareness"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "0", "path": "", "desc": "preamble: presence of pathHistory", "clause": "19.2"},
@@ -879,7 +879,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "named-bits", "sequence-of", "random"],
-      "verification": {"agree": ["asn1c", "pycrate", "asn1tools", "rasn"], "disagree": ["erlang"], "issues": ["RoadAwareness"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "1", "path": "", "desc": "preamble: presence of pathHistory", "clause": "19.2"},
@@ -1328,7 +1328,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "named-bits", "sequence-of", "random"],
-      "verification": {"agree": ["asn1c", "pycrate", "asn1tools", "rasn"], "disagree": ["erlang"], "issues": ["RoadAwareness"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "1", "path": "", "desc": "preamble: presence of pathHistory", "clause": "19.2"},
@@ -1755,7 +1755,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "named-bits", "sequence-of", "random"],
-      "verification": {"agree": ["asn1c", "pycrate", "asn1tools", "rasn"], "disagree": ["erlang"], "issues": ["RoadAwareness"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "1", "path": "", "desc": "preamble: presence of pathHistory", "clause": "19.2"},
@@ -1936,7 +1936,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "named-bits", "sequence-of", "random"],
-      "verification": {"agree": ["asn1c", "pycrate", "asn1tools", "rasn"], "disagree": ["erlang"], "issues": ["RoadAwareness"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "1", "path": "", "desc": "preamble: presence of pathHistory", "clause": "19.2"},
@@ -2145,7 +2145,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "named-bits", "sequence-of", "random"],
-      "verification": {"agree": ["asn1c", "pycrate", "asn1tools", "rasn"], "disagree": ["erlang"], "issues": ["RoadAwareness"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "1", "path": "", "desc": "preamble: presence of pathHistory", "clause": "19.2"},
@@ -2319,7 +2319,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "named-bits", "sequence-of", "random"],
-      "verification": {"agree": ["asn1c", "pycrate", "asn1tools", "rasn"], "disagree": ["erlang"], "issues": ["RoadAwareness"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "1", "path": "", "desc": "preamble: presence of pathHistory", "clause": "19.2"},

@@ -62,6 +62,47 @@ m.add('InvokeExt', Sequence([F('code', Integer(0, 255, asn1='OPERATION.&code ({O
        V({'code': 3, 'argument': inner(m, 'Point', {'x': 1, 'y': 2}), 'trailer': inner(m, 'Level', 1)},
          'an open type as extension addition: an open type (the addition) holding an open type (the field)',
          tags=['extensible'])])
+
+
+def _invoke_ext_values(count=15):
+    """Pseudo-random InvokeExt values that respect the object set: the argument has the type that
+    Operations gives for the code (a generic generator would not know the table)."""
+    import random
+    rnd = random.Random('OpenTypeTable.InvokeExt')
+
+    def argument(code):
+        if code == 1:
+            return b'\x00'                                        # NULL: one zero octet
+        if code == 2:
+            return inner(m, 'Level', rnd.randrange(8))
+        if code == 3:
+            p = {'x': rnd.randrange(-128, 128), 'y': rnd.randrange(-128, 128)}
+            if rnd.random() < 0.5:
+                p['label'] = ''.join(rnd.choice('abcXYZ019') for _ in range(rnd.randrange(1, 9)))
+            return inner(m, 'Point', p)
+        if code == 4:
+            return inner(m, 'Text', ''.join(rnd.choice('log entry 0123456789') for _ in range(rnd.randrange(0, 40))))
+        return b'\x80' if rnd.random() < 0.5 else b'\x00'        # BOOLEAN
+
+    out, seen = [], set()
+    while len(out) < count:
+        code = rnd.randrange(1, 6)
+        v = {'code': code}
+        if rnd.random() < 0.8:
+            v['argument'] = argument(code)
+        if rnd.random() < 0.5:
+            v['urgent'] = rnd.random() < 0.5
+        if rnd.random() < 0.4:
+            v['trailer'] = argument(rnd.randrange(1, 6))
+        if repr(v) not in seen:
+            seen.add(repr(v))
+            out.append(v)
+    return out
+
+
+for _v in _invoke_ext_values():
+    m.vec('InvokeExt', _v, note='pseudo-random value', tags=['random'])
+
 m.add('Batch', SequenceOf(INVOKE, 0, 4, asn1='SEQUENCE (SIZE (0..4)) OF Invoke'),
       [V([], 'empty batch'),
        V([{'invokeId': 1, 'code': 1, 'argument': b'\x00'}, {'invokeId': 2, 'code': 2, 'argument': inner(m, 'Level', 3)},

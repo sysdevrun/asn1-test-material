@@ -301,7 +301,7 @@
    "detail": "VisibleStringBasic:6: 'ISO646String' is referenced, but is not defined | {error,[{structured_error,{'VisibleStringBasic',6},asn1ct_check,{undefined,'ISO646String'}}]}"
   }
  },
- "seconds": 47.8,
+ "seconds": 48.1,
  "tool": "erlang",
  "vectors": {
   "AnnexA1.PersonnelRecord.000": {
@@ -2566,8 +2566,7 @@
   },
   "BitStringNamed.Perms4To8.000": {
    "decode": {
-    "got": "''",
-    "status": "mismatch"
+    "status": "ok"
    },
    "encode": {
     "status": "ok"
@@ -2575,8 +2574,7 @@
   },
   "BitStringNamed.Perms4To8.001": {
    "decode": {
-    "got": "'1'",
-    "status": "mismatch"
+    "status": "ok"
    },
    "encode": {
     "status": "ok"
@@ -2584,8 +2582,7 @@
   },
   "BitStringNamed.Perms4To8.002": {
    "decode": {
-    "got": "'001'",
-    "status": "mismatch"
+    "status": "ok"
    },
    "encode": {
     "status": "ok"
@@ -2601,8 +2598,7 @@
   },
   "BitStringNamed.Perms8.000": {
    "decode": {
-    "got": "''",
-    "status": "mismatch"
+    "status": "ok"
    },
    "encode": {
     "status": "ok"
@@ -2610,8 +2606,7 @@
   },
   "BitStringNamed.Perms8.001": {
    "decode": {
-    "got": "'1'",
-    "status": "mismatch"
+    "status": "ok"
    },
    "encode": {
     "status": "ok"
@@ -2635,8 +2630,7 @@
   },
   "BitStringNamed.PermsExt.000": {
    "decode": {
-    "got": "'1'",
-    "status": "mismatch"
+    "status": "ok"
    },
    "encode": {
     "status": "ok"
@@ -26650,8 +26644,8 @@
   },
   "OpenTypeTable.InvokeExt.003": {
    "decode": {
-    "detail": "{'Type not compatible with table constraint',{{component,'Argument'},{value,<<174,231,133>>},{unique_name_and_value,code,244}}} in {'OpenTypeTable',dec_os_Argument3,2}",
-    "status": "error"
+    "detail": "adapter: cannot map the decoded term: open type with a component relation constraint: the asn1ct API exchanges the value of the actual type, not its encoding; term ('InvokeExt', 4, [57, 48, 48, 52, 121, 32, 108, 50, 50, 50, 103, 55, 121, 121, 49, 57, 103, 108, 111, 111, 48, 52, 55, 103, 55, 56, 32, ...",
+    "status": "skip"
    },
    "encode": {
     "detail": "open type with a component relation constraint: the asn1ct API exchanges the value of the actual type, not its encoding",
@@ -26660,16 +26654,18 @@
   },
   "OpenTypeTable.InvokeExt.004": {
    "decode": {
-    "status": "ok"
+    "detail": "adapter: cannot map the decoded term: open type with a component relation constraint: the asn1ct API exchanges the value of the actual type, not its encoding; term ('InvokeExt', 1, 'NULL', 'false', b' ')",
+    "status": "skip"
    },
    "encode": {
-    "status": "ok"
+    "detail": "open type with a component relation constraint: the asn1ct API exchanges the value of the actual type, not its encoding",
+    "status": "skip"
    }
   },
   "OpenTypeTable.InvokeExt.005": {
    "decode": {
-    "detail": "{'Type not compatible with table constraint',{{component,'Argument'},{value,<<\"\\t\">>},{unique_name_and_value,code,37}}} in {'OpenTypeTable',dec_os_Argument3,2}",
-    "status": "error"
+    "detail": "adapter: cannot map the decoded term: open type with a component relation constraint: the asn1ct API exchanges the value of the actual type, not its encoding; term ('InvokeExt', 1, 'NULL', 'false', b'\\x80')",
+    "status": "skip"
    },
    "encode": {
     "detail": "open type with a component relation constraint: the asn1ct API exchanges the value of the actual type, not its encoding",
@@ -26686,8 +26682,8 @@
   },
   "OpenTypeTable.InvokeExt.007": {
    "decode": {
-    "detail": "{'Type not compatible with table constraint',{{component,'Argument'},{value,<<\"\u00e0z\">>},{unique_name_and_value,code,230}}} in {'OpenTypeTable',dec_os_Argument3,2}",
-    "status": "error"
+    "detail": "adapter: cannot map the decoded term: open type with a component relation constraint: the asn1ct API exchanges the value of the actual type, not its encoding; term ('InvokeExt', 2, 4, 'false', 'asn1_NOVALUE')",
+    "status": "skip"
    },
    "encode": {
     "detail": "open type with a component relation constraint: the asn1ct API exchanges the value of the actual type, not its encoding",
@@ -26696,8 +26692,8 @@
   },
   "OpenTypeTable.InvokeExt.008": {
    "decode": {
-    "detail": "{'Type not compatible with table constraint',{{component,'Argument'},{value,<<\"\u00cf\u00c2am\">>},{unique_name_and_value,code,0}}} in {'OpenTypeTable',dec_os_Argument3,2}",
-    "status": "error"
+    "detail": "adapter: cannot map the decoded term: open type with a component relation constraint: the asn1ct API exchanges the value of the actual type, not its encoding; term ('InvokeExt', 4, [51, 49, 116, 57, 50, 116, 32, 50, 55, 53, 51, 121, 121, 108, 48, 49, 108, 55, 108, 50, 51, 57, 51, 51, 110, 32, 32, 57...",
+    "status": "skip"
    },
    "encode": {
     "detail": "open type with a component relation constraint: the asn1ct API exchanges the value of the actual type, not its encoding",
@@ -26706,10 +26702,12 @@
   },
   "OpenTypeTable.InvokeExt.009": {
    "decode": {
-    "status": "ok"
+    "detail": "adapter: cannot map the decoded term: open type with a component relation constraint: the asn1ct API exchanges the value of the actual type, not its encoding; term ('InvokeExt', 2, 4, 'true', b'\\x15b\\x83;\\x96\\xec2\\xeff\\xcf{D\\x0cP \\xca\\xd1\\x9b=\\xe0')",
+    "status": "skip"
    },
    "encode": {
-    "status": "ok"
+    "detail": "open type with a component relation constraint: the asn1ct API exchanges the value of the actual type, not its encoding",
+    "status": "skip"
    }
   },
   "OpenTypeTable.InvokeExt.010": {
@@ -26722,8 +26720,8 @@
   },
   "OpenTypeTable.InvokeExt.011": {
    "decode": {
-    "detail": "{'Type not compatible with table constraint',{{component,'Argument'},{value,<<\"\\f\u00a4\u00b5\">>},{unique_name_and_value,code,205}}} in {'OpenTypeTable',dec_os_Argument3,2}",
-    "status": "error"
+    "detail": "adapter: cannot map the decoded term: open type with a component relation constraint: the asn1ct API exchanges the value of the actual type, not its encoding; term ('InvokeExt', 5, 'false', 'false', 'asn1_NOVALUE')",
+    "status": "skip"
    },
    "encode": {
     "detail": "open type with a component relation constraint: the asn1ct API exchanges the value of the actual type, not its encoding",
@@ -26732,8 +26730,8 @@
   },
   "OpenTypeTable.InvokeExt.012": {
    "decode": {
-    "detail": "{'Type not compatible with table constraint',{{component,'Argument'},{value,<<221,213,81,149,58,228>>},{unique_name_and_value,code,210}}} in {'OpenTypeTable',dec_os_Argument3,2}",
-    "status": "error"
+    "detail": "adapter: cannot map the decoded term: open type with a component relation constraint: the asn1ct API exchanges the value of the actual type, not its encoding; term ('InvokeExt', 3, ('Point', -107, -89, [98, 49, 98]), 'false', 'asn1_NOVALUE')",
+    "status": "skip"
    },
    "encode": {
     "detail": "open type with a component relation constraint: the asn1ct API exchanges the value of the actual type, not its encoding",
@@ -26742,8 +26740,8 @@
   },
   "OpenTypeTable.InvokeExt.013": {
    "decode": {
-    "detail": "{'Type not compatible with table constraint',{{component,'Argument'},{value,<<98,157>>},{unique_name_and_value,code,20}}} in {'OpenTypeTable',dec_os_Argument3,2}",
-    "status": "error"
+    "detail": "adapter: cannot map the decoded term: open type with a component relation constraint: the asn1ct API exchanges the value of the actual type, not its encoding; term ('InvokeExt', 4, [49, 55], 'false', b'\\x00')",
+    "status": "skip"
    },
    "encode": {
     "detail": "open type with a component relation constraint: the asn1ct API exchanges the value of the actual type, not its encoding",
@@ -26752,8 +26750,8 @@
   },
   "OpenTypeTable.InvokeExt.014": {
    "decode": {
-    "detail": "{'Type not compatible with table constraint',{{component,'Argument'},{value,<<176,52,37,164,66,25>>},{unique_name_and_value,code,21}}} in {'OpenTypeTable',dec_os_Argument3,2}",
-    "status": "error"
+    "detail": "adapter: cannot map the decoded term: open type with a component relation constraint: the asn1ct API exchanges the value of the actual type, not its encoding; term ('InvokeExt', 3, ('Point', -92, 85, 'asn1_NOVALUE'), 'false', 'asn1_NOVALUE')",
+    "status": "skip"
    },
    "encode": {
     "detail": "open type with a component relation constraint: the asn1ct API exchanges the value of the actual type, not its encoding",
@@ -26762,16 +26760,18 @@
   },
   "OpenTypeTable.InvokeExt.015": {
    "decode": {
-    "status": "ok"
+    "detail": "adapter: cannot map the decoded term: open type with a component relation constraint: the asn1ct API exchanges the value of the actual type, not its encoding; term ('InvokeExt', 5, 'false', 'false', b'\\x00')",
+    "status": "skip"
    },
    "encode": {
-    "status": "ok"
+    "detail": "open type with a component relation constraint: the asn1ct API exchanges the value of the actual type, not its encoding",
+    "status": "skip"
    }
   },
   "OpenTypeTable.InvokeExt.016": {
    "decode": {
-    "detail": "{'Type not compatible with table constraint',{{component,'Argument'},{value,<<\">:\u00ee6\">>},{unique_name_and_value,code,255}}} in {'OpenTypeTable',dec_os_Argument3,2}",
-    "status": "error"
+    "detail": "adapter: cannot map the decoded term: open type with a component relation constraint: the asn1ct API exchanges the value of the actual type, not its encoding; term ('InvokeExt', 3, ('Point', 13, 107, [88, 88, 97, 49]), 'true', 'asn1_NOVALUE')",
+    "status": "skip"
    },
    "encode": {
     "detail": "open type with a component relation constraint: the asn1ct API exchanges the value of the actual type, not its encoding",
@@ -26780,12 +26780,10 @@
   },
   "OpenTypeTable.InvokeExt.017": {
    "decode": {
-    "detail": "{'Type not compatible with table constraint',{{component,'Argument'},{value,<<\"\u00a2$\u00d5\">>},{unique_name_and_value,code,35}}} in {'OpenTypeTable',dec_os_Argument3,2}",
-    "status": "error"
+    "status": "ok"
    },
    "encode": {
-    "detail": "open type with a component relation constraint: the asn1ct API exchanges the value of the actual type, not its encoding",
-    "status": "skip"
+    "status": "ok"
    }
   },
   "PermittedAlphabet.Alnum62.000": {
@@ -29157,8 +29155,7 @@
   },
   "RoadAwareness.Awareness.001": {
    "decode": {
-    "got": "{'header': {'protocolVersion': 2, 'messageId': 2, 'stationId': 1}, 'generationDeltaTime': 65535, 'stationType': 5, 'position': {'latitude': 488566140, 'longitude': 23522219, 'confidence': {'semiMajor'...",
-    "status": "mismatch"
+    "status": "ok"
    },
    "encode": {
     "status": "ok"
@@ -29246,8 +29243,7 @@
   },
   "RoadAwareness.Awareness.012": {
    "decode": {
-    "got": "{'header': {'protocolVersion': 0, 'messageId': 169, 'stationId': 4294967295}, 'generationDeltaTime': 12681, 'stationType': 255, 'position': {'latitude': 900000001, 'longitude': -1800000000, 'confidenc...",
-    "status": "mismatch"
+    "status": "ok"
    },
    "encode": {
     "status": "ok"
@@ -29255,8 +29251,7 @@
   },
   "RoadAwareness.Awareness.013": {
    "decode": {
-    "got": "{'header': {'protocolVersion': 81, 'messageId': 0, 'stationId': 4294967295}, 'generationDeltaTime': 38027, 'stationType': 89, 'position': {'latitude': 900000001, 'longitude': 803121840, 'confidence': ...",
-    "status": "mismatch"
+    "status": "ok"
    },
    "encode": {
     "status": "ok"
@@ -29264,8 +29259,7 @@
   },
   "RoadAwareness.Awareness.014": {
    "decode": {
-    "got": "{'header': {'protocolVersion': 0, 'messageId': 255, 'stationId': 4294967295}, 'generationDeltaTime': 37512, 'stationType': 255, 'position': {'latitude': 900000001, 'longitude': 710714378, 'confidence'...",
-    "status": "mismatch"
+    "status": "ok"
    },
    "encode": {
     "status": "ok"
@@ -29313,8 +29307,7 @@
   },
   "RoadAwareness.Awareness.020": {
    "decode": {
-    "got": "{'header': {'protocolVersion': 5, 'messageId': 243, 'stationId': 0}, 'generationDeltaTime': 0, 'stationType': 112, 'position': {'latitude': -900000000, 'longitude': 1800000001, 'confidence': {'semiMaj...",
-    "status": "mismatch"
+    "status": "ok"
    },
    "encode": {
     "status": "ok"
@@ -29394,8 +29387,7 @@
   },
   "RoadAwareness.Awareness.030": {
    "decode": {
-    "got": "{'header': {'protocolVersion': 117, 'messageId': 47, 'stationId': 4089102649}, 'generationDeltaTime': 518, 'stationType': 173, 'position': {'latitude': -900000000, 'longitude': -1800000000, 'confidenc...",
-    "status": "mismatch"
+    "status": "ok"
    },
    "encode": {
     "status": "ok"
@@ -29475,8 +29467,7 @@
   },
   "RoadAwareness.Awareness.040": {
    "decode": {
-    "got": "{'header': {'protocolVersion': 0, 'messageId': 180, 'stationId': 4294967295}, 'generationDeltaTime': 0, 'stationType': 255, 'position': {'latitude': -616427846, 'longitude': -817729268, 'confidence': ...",
-    "status": "mismatch"
+    "status": "ok"
    },
    "encode": {
     "status": "ok"
@@ -29508,8 +29499,7 @@
   },
   "RoadAwareness.Awareness.044": {
    "decode": {
-    "got": "{'header': {'protocolVersion': 20, 'messageId': 255, 'stationId': 4294967295}, 'generationDeltaTime': 65535, 'stationType': 239, 'position': {'latitude': -79157476, 'longitude': 746335709, 'confidence...",
-    "status": "mismatch"
+    "status": "ok"
    },
    "encode": {
     "status": "ok"
@@ -29549,8 +29539,7 @@
   },
   "RoadAwareness.Awareness.049": {
    "decode": {
-    "got": "{'header': {'protocolVersion': 0, 'messageId': 74, 'stationId': 4294967295}, 'generationDeltaTime': 0, 'stationType': 68, 'position': {'latitude': 520878125, 'longitude': 1234235461, 'confidence': {'s...",
-    "status": "mismatch"
+    "status": "ok"
    },
    "encode": {
     "status": "ok"
@@ -29582,8 +29571,7 @@
   },
   "RoadAwareness.Awareness.053": {
    "decode": {
-    "got": "{'header': {'protocolVersion': 195, 'messageId': 255, 'stationId': 0}, 'generationDeltaTime': 0, 'stationType': 221, 'position': {'latitude': 900000001, 'longitude': 758971847, 'confidence': {'semiMaj...",
-    "status": "mismatch"
+    "status": "ok"
    },
    "encode": {
     "status": "ok"

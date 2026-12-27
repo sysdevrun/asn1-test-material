@@ -10,7 +10,7 @@ from refuper.gen import Gen
 PLAN = [('AnnexA1', 'PersonnelRecord', 25), ('AnnexA2', 'PersonnelRecord', 25), ('AnnexA3', 'PersonnelRecord', 25),
         ('AnnexA4', 'Ax', 40), ('TransitTicket', 'Ticket', 60), ('SensorTelemetry', 'Report', 60),
         ('RadioControl', 'Message', 80), ('RoadAwareness', 'Awareness', 50), ('DirectoryEntry', 'Entry', 50),
-        ('OpenTypeTable', 'InvokeExt', 15), ('SequenceExtensionGroups', None, 12), ('SequenceExtensible', None, 6),
+        ('SequenceExtensionGroups', None, 12), ('SequenceExtensible', None, 6),
         ('ChoiceExtensible', None, 6), ('SetExplicitTags', None, 6), ('SetExtensible', None, 10),
         ('SequenceOfStructured', None, 8), ('SequenceDefault', None, 8), ('SequenceOptional', None, 4)]
 

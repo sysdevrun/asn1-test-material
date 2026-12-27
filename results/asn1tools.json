@@ -305,7 +305,7 @@
    "detail": "CompileError: Type 'ISO646String' not found in module 'VisibleStringBasic'."
   }
  },
- "seconds": 6.7,
+ "seconds": 6.2,
  "tool": "asn1tools",
  "vectors": {
   "AnnexA1.PersonnelRecord.000": {
@@ -26910,141 +26910,141 @@
   },
   "OpenTypeTable.InvokeExt.003": {
    "decode": {
-    "detail": "DecodeError: InvokeExt.code: Bad length determinant fragmentation value 0xf4.",
+    "detail": "OutOfDataError: InvokeExt.argument: out of data (At bit offset: 59)",
     "status": "error"
    },
    "encode": {
-    "got": "60401E8075DCF0B0",
+    "got": "C0208383CE583069E506C64C99676FE7CB1739F66FDEC1A37CEDDC206FB3780020402000",
     "status": "mismatch"
    }
   },
   "OpenTypeTable.InvokeExt.004": {
    "decode": {
-    "detail": "OutOfDataError: InvokeExt.code: out of data (At bit offset: 11)",
-    "status": "error"
+    "got": "{'code': 1, 'argument': b'', 'urgent': False, 'trailer': b' '}",
+    "status": "mismatch"
    },
    "encode": {
-    "got": "00401860",
+    "got": "C02020200020402400",
     "status": "mismatch"
    }
   },
   "OpenTypeTable.InvokeExt.005": {
    "decode": {
-    "detail": "OutOfDataError: InvokeExt.code: out of data (At bit offset: 11)",
-    "status": "error"
+    "got": "{'code': 1, 'argument': b'', 'urgent': False, 'trailer': b'\\x80'}",
+    "status": "mismatch"
    },
    "encode": {
-    "got": "C024A02120208064164CE0",
+    "got": "C02020200020403000",
     "status": "mismatch"
    }
   },
   "OpenTypeTable.InvokeExt.006": {
    "decode": {
-    "detail": "OutOfDataError: InvokeExt.code: out of data (At bit offset: 11)",
+    "detail": "DecodeError: InvokeExt: Bad length determinant fragmentation value 0xe4.",
     "status": "error"
    },
    "encode": {
-    "got": "A026F01060502093F77270",
+    "got": "A020301201F22E4D5AF4CAC5B30DCC1B6EDEC99B264E7A746595BA0CADD9F260C5065F2CC0",
     "status": "mismatch"
    }
   },
   "OpenTypeTable.InvokeExt.007": {
    "decode": {
-    "detail": "DecodeError: InvokeExt.code: Bad length determinant fragmentation value 0xe6.",
+    "detail": "OutOfDataError: InvokeExt.argument: out of data (At bit offset: 27)",
     "status": "error"
    },
    "encode": {
-    "got": "C0401CC05C0F4020A08D69B6F580",
+    "got": "4020403000",
     "status": "mismatch"
    }
   },
   "OpenTypeTable.InvokeExt.008": {
    "decode": {
-    "detail": "ValueError: negative shift count",
+    "detail": "OutOfDataError: InvokeExt.argument: out of data (At bit offset: 59)",
     "status": "error"
    },
    "encode": {
-    "got": "C0200099F84C2DA020C0B3291A6E34E0",
+    "got": "60208444ACD8F472CBA2064DDAB3F3E763063B1BEC64CDCB367B902072D1067DDBBA38DEDC10",
     "status": "mismatch"
    }
   },
   "OpenTypeTable.InvokeExt.009": {
    "decode": {
-    "detail": "OutOfDataError: InvokeExt.code: out of data (At bit offset: 11)",
+    "detail": "OutOfDataError: InvokeExt.argument: out of data (At bit offset: 43)",
     "status": "error"
    },
    "encode": {
-    "got": "00401680",
+    "got": "E020403010115141562833B96EC32EF66CF7B440C5020CAD19B3DE00",
     "status": "mismatch"
    }
   },
   "OpenTypeTable.InvokeExt.010": {
    "decode": {
-    "detail": "DecodeError: InvokeExt.code: Bad length determinant fragmentation value 0xef.",
+    "detail": "OutOfDataError: InvokeExt.code: out of data (At bit offset: 11)",
     "status": "error"
    },
    "encode": {
-    "got": "80401DE0206059AC00",
+    "got": "002040",
     "status": "mismatch"
    }
   },
   "OpenTypeTable.InvokeExt.011": {
    "decode": {
-    "detail": "DecodeError: InvokeExt.code: Bad length determinant fragmentation value 0xcd.",
+    "detail": "OutOfDataError: InvokeExt.code: out of data (At bit offset: 11)",
     "status": "error"
    },
    "encode": {
-    "got": "404019A0619496A0",
+    "got": "4020A02000",
     "status": "mismatch"
    }
   },
   "OpenTypeTable.InvokeExt.012": {
    "decode": {
-    "detail": "DecodeError: InvokeExt.code: Bad length determinant fragmentation value 0xd2.",
+    "detail": "OutOfDataError: InvokeExt.argument: out of data (At bit offset: 51)",
     "status": "error"
    },
    "encode": {
-    "got": "60401A40DBBAAA32A75C90",
+    "got": "402060D15275898E2000",
     "status": "mismatch"
    }
   },
   "OpenTypeTable.InvokeExt.013": {
    "decode": {
-    "detail": "OutOfDataError: InvokeExt.code: out of data (At bit offset: 11)",
+    "detail": "OutOfDataError: InvokeExt.trailer: out of data (At bit offset: 75)",
     "status": "error"
    },
    "encode": {
-    "got": "4022804C53A0",
+    "got": "C02080604C5B8020402000",
     "status": "mismatch"
    }
   },
   "OpenTypeTable.InvokeExt.014": {
    "decode": {
-    "detail": "OutOfDataError: InvokeExt.code: out of data (At bit offset: 11)",
+    "detail": "OutOfDataError: InvokeExt.argument: out of data (At bit offset: 43)",
     "status": "error"
    },
    "encode": {
-    "got": "E022A0D60684B48843301050494B83D9C0",
+    "got": "402060624D5000",
     "status": "mismatch"
    }
   },
   "OpenTypeTable.InvokeExt.015": {
    "decode": {
-    "detail": "DecodeError: InvokeExt.code: Bad length determinant fragmentation value 0xe8.",
+    "detail": "OutOfDataError: InvokeExt: out of data (At bit offset: 60)",
     "status": "error"
    },
    "encode": {
-    "got": "80401D0020C0AF26E23015A0",
+    "got": "C020A0200020402000",
     "status": "mismatch"
    }
   },
   "OpenTypeTable.InvokeExt.016": {
    "decode": {
-    "detail": "DecodeError: InvokeExt.code: Bad length determinant fragmentation value 0xff.",
+    "detail": "OutOfDataError: InvokeExt.argument: out of data (At bit offset: 51)",
     "status": "error"
    },
    "encode": {
-    "got": "60401FE087C75DC6D0",
+    "got": "602060D8DEB762C61630",
     "status": "mismatch"
    }
   },
@@ -27054,7 +27054,7 @@
     "status": "error"
    },
    "encode": {
-    "got": "C0246074449AA020C0A38F94EBD580",
+    "got": "2020B0",
     "status": "mismatch"
    }
   },

@@ -16,7 +16,7 @@ Legend:
 | Tool | Version | Passed | Failed | Not testable | Modules compiled whole |
 |---|---|---:|---:|---:|---:|
 | asn1c | mouse07410/asn1c vlm_master 2483a0168f2c (2483a01-2026-12-17) | 4203 (92.1%) | 201 (4.4%) | 160 (3.5%) | 84 / 97 |
-| Erlang/OTP | OTP 25.3.2.8 (erts 13.2.2.5), asn1 5.0.21.1 | 4251 (93.1%) | 269 (5.9%) | 44 (1.0%) | 88 / 97 |
+| Erlang/OTP | OTP 25.3.2.8 (erts 13.2.2.5), asn1 5.0.21.1 | 4265 (93.4%) | 243 (5.3%) | 56 (1.2%) | 88 / 97 |
 | pycrate | 0.8.1 | 4300 (94.2%) | 204 (4.5%) | 60 (1.3%) | 88 / 97 |
 | asn1tools | 0.169.0 | 3916 (85.8%) | 501 (11.0%) | 147 (3.2%) | 84 / 97 |
 | rasn | rasn 0.30.0 / rasn-compiler 0.16.0 | 3905 (85.6%) | 185 (4.1%) | 474 (10.4%) | 73 / 97 |
@@ -72,7 +72,7 @@ Each vector belongs to exactly one row. Rows with a failure link to the details 
 | BIT STRING with a contents constraint | 11.1.3.2, 16.11 | 4 | ✅ 4 | ✅ 4 | ✅ 4 | ✅ 4 | ✅ 4 | ➖ 3 / 4 |
 | [BIT STRING with an extensible size constraint](#bitstringextensible) | 16.6 | 17 | ✅ 17 | ✅ 17 | ✅ 17 | ❌ 10 / 17 | ✅ 17 | ➖ 5 / 17 |
 | BIT STRING of fixed size | 16.9, 16.10 | 110 | ✅ 110 | ✅ 110 | ✅ 110 | ✅ 110 | ✅ 110 | ✅ 110 |
-| [BIT STRING with named bits](#bitstringnamed) | 16.2, 16.3 | 19 | ✅ 19 | ❌ 6 / 19 | ✅ 19 | ✅ 19 | ✅ 19 | ➖ |
+| BIT STRING with named bits | 16.2, 16.3 | 19 | ✅ 19 | ✅ 19 | ✅ 19 | ✅ 19 | ✅ 19 | ➖ |
 | BIT STRING of variable size | 16.11, 11.9.4.1, 11.9.3.6 | 44 | ✅ 44 | ✅ 44 | ✅ 44 | ✅ 44 | ✅ 44 | ✅ 44 |
 
 ### 06-octetstring
@@ -212,7 +212,7 @@ Each vector belongs to exactly one row. Rows with a failure link to the details 
 | Feature | X.691 | Vectors | asn1c | Erlang/OTP | pycrate | asn1tools | rasn | asn1-per-ts |
 |---|---|---:|---|---|---|---|---|---|
 | [TYPE-IDENTIFIER, ABSTRACT-SYNTAX and INSTANCE OF](#opentypebuiltinclasses) | 11.2, 24 | 7 | ➖ 2 / 7 | ➖ 1 / 7 | ➖ 1 / 7 | ➖ | ❌ 3 ➖ 2 / 7 | ➖ |
-| [Open types constrained by an information object set](#opentypetable) | 11.2, 11.1, 10.3.3 | 30 | ➖ 28 / 30 | ❌ 10 ➖ 11 / 30 | ✅ 30 | ❌ 27 / 30 | ✅ 30 | ➖ |
+| [Open types constrained by an information object set](#opentypetable) | 11.2, 11.1, 10.3.3 | 30 | ➖ 28 / 30 | ➖ 23 / 30 | ✅ 30 | ❌ 27 / 30 | ✅ 30 | ➖ |
 
 ### 19-fragmentation
 
@@ -235,7 +235,7 @@ Each vector belongs to exactly one row. Rows with a failure link to the details 
 | [X.691 A.4: record with extension addition groups](#annexa4) | A.4 | 44 | ❌ 44 / 44 | ✅ 44 | ❌ 44 / 44 | ✅ 44 | ➖ | ➖ |
 | [A directory entry (original schema, EXPLICIT TAGS)](#directoryentry) |  | 53 | ❌ 8 / 53 | ❌ 47 / 53 | ❌ 47 / 53 | ➖ | ➖ | ➖ |
 | A layer-3 signalling message set (original schema) |  | 90 | ✅ 90 | ✅ 90 | ✅ 90 | ✅ 90 | ✅ 90 | ➖ |
-| [A cooperative awareness message (original schema)](#roadawareness) |  | 54 | ✅ 54 | ❌ 10 / 54 | ✅ 54 | ✅ 54 | ✅ 54 | ➖ |
+| A cooperative awareness message (original schema) |  | 54 | ✅ 54 | ✅ 54 | ✅ 54 | ✅ 54 | ✅ 54 | ➖ |
 | [A sensor telemetry report (original schema)](#sensortelemetry) |  | 64 | ✅ 64 | ❌ 3 / 64 | ✅ 64 | ❌ 9 / 64 | ➖ | ➖ |
 | [A public-transport ticket (original schema)](#transitticket) |  | 65 | ➖ | ❌ 51 / 65 | ✅ 65 | ❌ 16 / 65 | ➖ | ➖ |
 
@@ -275,7 +275,7 @@ the compiler does not accept makes every vector of that type untestable.
 | The components of a SET are sorted by tag, then encoded as a SEQUENCE; the bits for OPTIONAL and DEFAULT components are in sorted order too. | 21 | Erlang/OTP and pycrate (sorted components, bits in text order) | asn1c, asn1tools |
 | An extension addition with a DEFAULT, set to its default value, is not encoded. | 19.5 | Erlang/OTP, pycrate, asn1tools, asn1-per-ts | asn1c |
 | Components after the second `...` belong to the root. | 19.9 NOTE 2 | asn1c, pycrate (both treat them as additions) | Erlang/OTP, asn1tools, asn1-per-ts |
-| A value of zero bits is sent as one zero octet. | 11.1.3.1 | asn1tools (sends nothing) | all others |
+| A value of zero bits is sent as one zero octet. | 11.1.3.1 | asn1tools (sends nothing) | the other five |
 | The number of extension additions is a normally small length: above 64 it takes the general form. | 11.9.3.4 | pycrate, asn1tools | asn1c, Erlang/OTP, rasn, asn1-per-ts |
 | A constraint applied after an extensible one removes the extensibility; an extensible permitted alphabet is ignored. | 10.3.20, 10.3.11 | each tool on some combination, see area 14 | asn1c passes all but one row of area 14 |
 | A decoder refuses encodings that no encoder can produce (wrong padding, non-minimal lengths, values outside the type). | 11.1.2, 11.9.3 | all six accept some of them | |
@@ -299,12 +299,43 @@ refuses every value outside the root of an extensible constraint (`ASN1C_CHECK=1
 - The generated C does not compile for `SET { }` and for an object set that contains NULL.
 - Not accepted by the compiler: `[[ 2: ... ]]` with a version number, a CHOICE value as DEFAULT,
   `0<..<10`, `''B`, quadruples, INSTANCE OF.
+- The codec alone validates little: 40 invalid encodings are decoded and 5 values outside their
+  type are encoded.
 - Always sorts SET OF components and always encodes a composite DEFAULT value. Both are allowed.
 - API limits: OID arcs are 32 bits, REAL values must fit a C double.
 
 ### Erlang/OTP asn1
 
-@ERLANG@
+The adapter uses the record mapping (`[uper]`). The `maps` option adds compiler errors of its own
+in OTP 25 (`ERLANG_ASN1_MODE=maps` selects it).
+
+- CHOICE index in text order.
+- SET: the components are sorted, but the bits for OPTIONAL and DEFAULT components stay in text
+  order. A SET with a `[[ ]]` group counts the group as two additions.
+- SEQUENCE: when a `[[ ]]` group of two or more components is followed by another addition, the
+  generated encoder reads the wrong fields of the record. It then fails or drops the later
+  addition. Decoding is right.
+- An extension addition with its DEFAULT value is encoded.
+- A constraint applied to a type reference is ignored: with `Byte ::= INTEGER (0..255)`,
+  `Byte (0..15)` still takes 8 bits. The same for SIZE on a referenced SEQUENCE OF.
+- A constraint applied after an extensible one keeps the extension bit (10.3.20). EXCEPT and
+  INCLUDES make the type unconstrained; an intersection keeps its first operand; a union of sizes
+  becomes unconstrained.
+- `OCTET STRING (SIZE (2..MAX, ...))` gets no extension bit.
+- `UTCTime (SIZE (13))`: the size is applied, although constraints on the time types are not
+  PER-visible. The length octet is missing.
+- REAL: zero, PLUS-INFINITY and MINUS-INFINITY can be neither encoded nor decoded; NaN, minus zero
+  and exponents of four octets fail on decode.
+- A fragmented UTF8String loses everything after the first fragment on decode, without an error.
+- A permitted alphabet of one character generates Erlang code that does not compile.
+- OBJECT IDENTIFIER arcs are limited to 16 octets on decode.
+- The decoder does not validate: ranges, sizes, alphabets, UTF-8, minimal forms and padding are
+  not checked. All 58 invalid encodings that are not truncated are accepted. The encoder accepts
+  characters outside IA5String, PrintableString and VisibleString.
+- Internal compiler errors on `(0..10 | 100..MAX)`, `SIZE (MIN..5)`, `SIZE (1..8 EXCEPT 3)`,
+  `FROM ("ABCD", ...)`, quadruples, and a `''B` default in an object class. ISO646String is unknown.
+- Not tested: open types with a component relation constraint (`{Operations}{@code}`). Erlang
+  takes the value of the actual type there, the corpus has its encoding.
 
 ### pycrate
 
@@ -576,15 +607,6 @@ X.691 11.1.3.1: "If the result of encoding the outermost value is an empty bit s
 - **asn1tools**: 10 of 17 vectors fail.
   - refuses to encode (10): `BitStringExtensible.Fixed4Ext.001`, expected `81D0`, got `NotImplementedError: BIT STRING extension is not yet implemented.`
   - refuses to decode (10): `BitStringExtensible.Fixed4Ext.001`, expected `81D0`, got `NotImplementedError: BIT STRING extension is not yet implemented.`
-
-<a id="bitstringnamed"></a>
-
-### BIT STRING with named bits
-
-`BitStringNamed` · X.691 16.2, 16.3 · 19 vectors
-
-- **Erlang/OTP**: 6 of 19 vectors fail.
-  - decodes to another value (6): `BitStringNamed.Perms8.000`, expected `00`, got `''`
 
 <a id="octetstringextensible"></a>
 
@@ -1344,12 +1366,10 @@ The types AnnexB and AnnexB235 are the examples of X.691 B.2.1.10 and B.2.3.5, w
 
 `OpenTypeTable` · X.691 11.2, 11.1, 10.3.3 · 30 vectors
 
-- **Erlang/OTP**: 10 of 30 vectors fail.
-  - refuses to decode (10): `OpenTypeTable.InvokeExt.003`, expected `7E8075DCF0B0`, got `{'Type not compatible with table constraint',{{component,'Argument'},{value,<<174,231,133>>},{unique…`
 - **asn1tools**: 27 of 30 vectors fail.
   - encodes to other bytes (27): `OpenTypeTable.Invoke.000`, expected `0001010100`, got `000101010100`
-  - refuses to decode (8): `OpenTypeTable.InvokeExt.000`, expected `0020`, got `OutOfDataError: InvokeExt.code: out of data (At bit offset: 11)`
-  - refuses to decode (7): `OpenTypeTable.InvokeExt.003`, expected `7E8075DCF0B0`, got `DecodeError: InvokeExt.code: Bad length determinant fragmentation value 0xf4.`
+  - refuses to decode (8): `OpenTypeTable.InvokeExt.001`, expected `60403C10`, got `OutOfDataError: InvokeExt.argument: out of data (At bit offset: 27)`
+  - decodes to another value (5): `OpenTypeTable.Invoke.000`, expected `0001010100`, got `{'invokeId': 1, 'code': 1, 'argument': b''}`
 
 <a id="fragmentationbitstring"></a>
 
@@ -1494,15 +1514,6 @@ A SET with tags of three classes and with optional and default components, so th
   - encodes to other bytes (38): `DirectoryEntry.Entry.002`, expected `240D54181C3C7FFFF87B260E5CB164CD8B266D5CB5736AEA…`, got `140D54181C3C7FFFF87B260E5CB164CD8B266D5CB5736AEAAAAAAAAAAAAAA80000`
   - refuses to decode (22): `DirectoryEntry.Entry.004`, expected `9008A80EB356C9629C3F1863CAE61EC5CB96AC1AB166C1BB…`, got `CharpyErr: bitlen overflow: 7, max 4`
   - refuses to decode (11): `DirectoryEntry.Entry.002`, expected `240D54181C3C7FFFF87B260E5CB164CD8B266D5CB5736AEA…`, got `ASN1PERDecodeErr: invalid undef count value, 63`
-
-<a id="roadawareness"></a>
-
-### A cooperative awareness message (original schema)
-
-`RoadAwareness` · 54 vectors
-
-- **Erlang/OTP**: 10 of 54 vectors fail.
-  - decodes to another value (10): `RoadAwareness.Awareness.001`, expected `4080800000007FFFC16961EB3E36585ED583C0281C20CA26…`, got `{'header': {'protocolVersion': 2, 'messageId': 2, 'stationId': 1}, 'generationDeltaTime': 65535, 'st…`
 
 <a id="sensortelemetry"></a>
 

@@ -171,7 +171,7 @@ the compiler does not accept makes every vector of that type untestable.
 | The components of a SET are sorted by tag, then encoded as a SEQUENCE; the bits for OPTIONAL and DEFAULT components are in sorted order too. | 21 | Erlang/OTP and pycrate (sorted components, bits in text order) | asn1c, asn1tools |
 | An extension addition with a DEFAULT, set to its default value, is not encoded. | 19.5 | Erlang/OTP, pycrate, asn1tools, asn1-per-ts | asn1c |
 | Components after the second `...` belong to the root. | 19.9 NOTE 2 | asn1c, pycrate (both treat them as additions) | Erlang/OTP, asn1tools, asn1-per-ts |
-| A value of zero bits is sent as one zero octet. | 11.1.3.1 | asn1tools (sends nothing) | all others |
+| A value of zero bits is sent as one zero octet. | 11.1.3.1 | asn1tools (sends nothing) | the other five |
 | The number of extension additions is a normally small length: above 64 it takes the general form. | 11.9.3.4 | pycrate, asn1tools | asn1c, Erlang/OTP, rasn, asn1-per-ts |
 | A constraint applied after an extensible one removes the extensibility; an extensible permitted alphabet is ignored. | 10.3.20, 10.3.11 | each tool on some combination, see area 14 | asn1c passes all but one row of area 14 |
 | A decoder refuses encodings that no encoder can produce (wrong padding, non-minimal lengths, values outside the type). | 11.1.2, 11.9.3 | all six accept some of them | |
@@ -195,12 +195,43 @@ refuses every value outside the root of an extensible constraint (`ASN1C_CHECK=1
 - The generated C does not compile for `SET { }` and for an object set that contains NULL.
 - Not accepted by the compiler: `[[ 2: ... ]]` with a version number, a CHOICE value as DEFAULT,
   `0<..<10`, `''B`, quadruples, INSTANCE OF.
+- The codec alone validates little: 40 invalid encodings are decoded and 5 values outside their
+  type are encoded.
 - Always sorts SET OF components and always encodes a composite DEFAULT value. Both are allowed.
 - API limits: OID arcs are 32 bits, REAL values must fit a C double.
 
 ### Erlang/OTP asn1
 
-@ERLANG@
+The adapter uses the record mapping (`[uper]`). The `maps` option adds compiler errors of its own
+in OTP 25 (`ERLANG_ASN1_MODE=maps` selects it).
+
+- CHOICE index in text order.
+- SET: the components are sorted, but the bits for OPTIONAL and DEFAULT components stay in text
+  order. A SET with a `[[ ]]` group counts the group as two additions.
+- SEQUENCE: when a `[[ ]]` group of two or more components is followed by another addition, the
+  generated encoder reads the wrong fields of the record. It then fails or drops the later
+  addition. Decoding is right.
+- An extension addition with its DEFAULT value is encoded.
+- A constraint applied to a type reference is ignored: with `Byte ::= INTEGER (0..255)`,
+  `Byte (0..15)` still takes 8 bits. The same for SIZE on a referenced SEQUENCE OF.
+- A constraint applied after an extensible one keeps the extension bit (10.3.20). EXCEPT and
+  INCLUDES make the type unconstrained; an intersection keeps its first operand; a union of sizes
+  becomes unconstrained.
+- `OCTET STRING (SIZE (2..MAX, ...))` gets no extension bit.
+- `UTCTime (SIZE (13))`: the size is applied, although constraints on the time types are not
+  PER-visible. The length octet is missing.
+- REAL: zero, PLUS-INFINITY and MINUS-INFINITY can be neither encoded nor decoded; NaN, minus zero
+  and exponents of four octets fail on decode.
+- A fragmented UTF8String loses everything after the first fragment on decode, without an error.
+- A permitted alphabet of one character generates Erlang code that does not compile.
+- OBJECT IDENTIFIER arcs are limited to 16 octets on decode.
+- The decoder does not validate: ranges, sizes, alphabets, UTF-8, minimal forms and padding are
+  not checked. All 58 invalid encodings that are not truncated are accepted. The encoder accepts
+  characters outside IA5String, PrintableString and VisibleString.
+- Internal compiler errors on `(0..10 | 100..MAX)`, `SIZE (MIN..5)`, `SIZE (1..8 EXCEPT 3)`,
+  `FROM ("ABCD", ...)`, quadruples, and a `''B` default in an object class. ISO646String is unknown.
+- Not tested: open types with a component relation constraint (`{Operations}{@code}`). Erlang
+  takes the value of the actual type there, the corpus has its encoding.
 
 ### pycrate
 
