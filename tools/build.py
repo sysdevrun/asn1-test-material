@@ -52,6 +52,10 @@ def vector_entry(m, r, v, verification=None):
             e['canonical'] = v.canonical
     if v.kind == 'decode-only' and v.canonical_data is not None:
         e['canonicalHex'] = v.canonical_data.hex().upper()
+    if v.reject_reason:
+        e['reason'] = v.reject_reason
+    if v.lenient_reasons:
+        e['strictObjections'] = v.lenient_reasons
     e['clauses'] = v.clauses
     e['tags'] = v.tags
     if verification and v.id in verification:

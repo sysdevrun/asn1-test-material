@@ -4,6 +4,8 @@ import pkgutil
 
 from .ir import Module, Ref
 from .encoder import Encoder, EncodeError
+from .decoder import Decoder, DecodeError
+from .compare import same
 from .asn1text import Renderer
 
 REGISTRY = []
@@ -24,6 +26,8 @@ class Vector:
         self.tags = []
         self.canonical_data = None   # for decode-only vectors: what an encoder produces
         self.canonical = False       # is `data` also the CANONICAL-PER encoding?
+        self.reject_reason = None    # for reject vectors: why the reference decoder refuses
+        self.lenient_reasons = None  # for decode-only vectors: what a strict decoder objects to
         self.__dict__.update(kw)
 
     @property
@@ -73,7 +77,24 @@ class CaseModule(Module):
         enc = Encoder(self)
         vec.data, vec.bits, vec.notes = enc.encode(type_name, value)
         vec.canonical = enc.canonical
+        self._check_decode(vec, strict=True)
         return vec
+
+    def _check_decode(self, vec, strict):
+        """Self-check: the reference decoder must give the value back."""
+        t = self.types[vec.type_name]
+        try:
+            got = Decoder(self, strict=True).decode(vec.type_name, vec.data)
+        except DecodeError as e:
+            if strict:
+                raise AssertionError('%s: reference decoder refuses its own encoding: %s' % (vec.id, e))
+            dec = Decoder(self, strict=False)
+            got = dec.decode(vec.type_name, vec.data)
+            vec.lenient_reasons = dec.warnings
+            if 'lenient' not in vec.tags:
+                vec.tags.append('lenient')
+        assert same(self, t, got, vec.expected), \
+            '%s: reference decoder returns %r, expected %r' % (vec.id, got, vec.expected)
 
     def decode_only(self, type_name, value, note, hex=None, bits=None, via=None, via_value=None,
                     encode_defaults=False, clauses=(), tags=()):
@@ -96,6 +117,9 @@ class CaseModule(Module):
             vec.canonical_data = Encoder(self).encode(type_name, value)[0]
         except EncodeError:
             vec.canonical_data = None
+        assert vec.canonical_data != vec.data or vec.bits != len(vec.data) * 8 or via is not None, \
+            '%s: decode-only vector is identical to the canonical encoding' % vec.id
+        self._check_decode(vec, strict=False)
         return vec
 
     def reject(self, type_name, hex, note, clauses=(), tags=()):
@@ -103,6 +127,20 @@ class CaseModule(Module):
         vec = self._new(type_name, 'reject', note, clauses, tags)
         vec.data = bytes.fromhex(hex.replace(' ', ''))
         vec.bits = len(vec.data) * 8
+        try:
+            got = Decoder(self, strict=True).decode(type_name, vec.data)
+        except DecodeError as e:
+            vec.reject_reason = str(e)
+        else:
+            raise AssertionError('%s: reference decoder accepts a reject vector as %r' % (vec.id, got))
+        # an encoding refused only by the strict rules is one that lenient decoders may accept
+        try:
+            Decoder(self, strict=False).decode(type_name, vec.data)
+            if 'lenient-accept' not in vec.tags:
+                vec.tags.append('lenient-accept')
+        except DecodeError:
+            if 'invalid' not in vec.tags:
+                vec.tags.append('invalid')
         return vec
 
     def encode_reject(self, type_name, value, note, clauses=(), tags=()):

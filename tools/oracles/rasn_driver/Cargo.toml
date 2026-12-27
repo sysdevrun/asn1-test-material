@@ -1,0 +1,15 @@
+# Workspace of the rasn oracle adapter (see ../rasn_oracle.py and ../setup_rasn.sh).
+#
+#   gen  runs rasn-compiler (as a library) over ASN.1 modules and writes the Rust bindings
+#   rt   runtime linked into the per-module test binaries: work-file driver and the value codec
+#
+# The per-module binaries themselves are compiled with rustc directly by rasn_oracle.py,
+# against the rlibs built here.
+[workspace]
+resolver = "2"
+members = ["gen", "rt"]
+
+[profile.release]
+opt-level = 2
+debug = false
+incremental = false

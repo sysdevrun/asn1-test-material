@@ -1,0 +1,579 @@
+{
+  "format": "asn1-test-material/1",
+  "encodingRules": "BASIC-PER UNALIGNED",
+  "module": "InvalidValues",
+  "schema": "schemas/22-invalid/InvalidValues.asn",
+  "title": "Field values that do not exist in the type",
+  "vectors": [
+    {
+      "id": "InvalidValues.UpTo5.000",
+      "type": "UpTo5",
+      "kind": "roundtrip",
+      "value": 5,
+      "asn1": "5",
+      "hex": "A0",
+      "bits": 3,
+      "canonical": true,
+      "clauses": ["11.5"],
+      "tags": ["negative", "out-of-range"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "101", "path": "", "desc": "constrained whole number 5, as 5-(0)=5 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 3, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "InvalidValues.UpTo5.001",
+      "type": "UpTo5",
+      "kind": "reject",
+      "note": "three-bit field holding 6 for INTEGER (0..5)",
+      "hex": "C0",
+      "bits": 8,
+      "reason": "value 6 above the upper bound 5",
+      "clauses": ["11.5"],
+      "tags": ["negative", "out-of-range", "invalid"]
+    },
+    {
+      "id": "InvalidValues.UpTo5.002",
+      "type": "UpTo5",
+      "kind": "reject",
+      "note": "three-bit field holding 7 for INTEGER (0..5)",
+      "hex": "E0",
+      "bits": 8,
+      "reason": "value 7 above the upper bound 5",
+      "clauses": ["11.5"],
+      "tags": ["negative", "out-of-range", "invalid"]
+    },
+    {
+      "id": "InvalidValues.From10To12.000",
+      "type": "From10To12",
+      "kind": "roundtrip",
+      "value": 12,
+      "asn1": "12",
+      "hex": "80",
+      "bits": 2,
+      "canonical": true,
+      "clauses": [],
+      "tags": ["negative", "out-of-range"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "10", "path": "", "desc": "constrained whole number 12, as 12-(10)=2 in 2 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 2, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "InvalidValues.From10To12.001",
+      "type": "From10To12",
+      "kind": "reject",
+      "note": "two-bit field holding 3: the value would be 13",
+      "hex": "C0",
+      "bits": 8,
+      "reason": "value 13 above the upper bound 12",
+      "clauses": [],
+      "tags": ["negative", "out-of-range", "invalid"]
+    },
+    {
+      "id": "InvalidValues.Wide.000",
+      "type": "Wide",
+      "kind": "roundtrip",
+      "value": 1000,
+      "asn1": "1000",
+      "hex": "FA00",
+      "bits": 10,
+      "canonical": true,
+      "clauses": [],
+      "tags": ["negative", "out-of-range"],
+      "breakdown": [
+        {"offset": 0, "length": 10, "bits": "1111101000", "path": "", "desc": "constrained whole number 1000, as 1000-(0)=1000 in 10 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 10, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "InvalidValues.Wide.001",
+      "type": "Wide",
+      "kind": "reject",
+      "note": "ten-bit field holding 1001",
+      "hex": "FA40",
+      "bits": 16,
+      "reason": "value 1001 above the upper bound 1000",
+      "clauses": [],
+      "tags": ["negative", "out-of-range", "invalid"]
+    },
+    {
+      "id": "InvalidValues.Wide.002",
+      "type": "Wide",
+      "kind": "reject",
+      "note": "ten-bit field holding 1023",
+      "hex": "FFC0",
+      "bits": 16,
+      "reason": "value 1023 above the upper bound 1000",
+      "clauses": [],
+      "tags": ["negative", "out-of-range", "invalid"]
+    },
+    {
+      "id": "InvalidValues.ExtRange.000",
+      "type": "ExtRange",
+      "kind": "roundtrip",
+      "value": 5,
+      "asn1": "5",
+      "hex": "50",
+      "bits": 4,
+      "canonical": true,
+      "clauses": [],
+      "tags": ["negative", "out-of-range"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: 5 is within the extension root", "clause": "13.1"},
+        {"offset": 1, "length": 3, "bits": "101", "path": "", "desc": "constrained whole number 5, as 5-(0)=5 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "InvalidValues.ExtRange.001",
+      "type": "ExtRange",
+      "kind": "roundtrip",
+      "value": 6,
+      "asn1": "6",
+      "hex": "808300",
+      "bits": 17,
+      "canonical": true,
+      "clauses": [],
+      "tags": ["negative", "out-of-range"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: 6 is outside the extension root", "clause": "13.1"},
+        {"offset": 1, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 9, "length": 8, "bits": "00000110", "path": "", "desc": "unconstrained whole number 6, 2's complement", "clause": "11.8.3"},
+        {"offset": 17, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "InvalidValues.ExtRange.002",
+      "type": "ExtRange",
+      "kind": "reject",
+      "note": "extension bit 0, then 7 in the three-bit root field",
+      "hex": "70",
+      "bits": 8,
+      "reason": "value 7 above the upper bound 5",
+      "clauses": [],
+      "tags": ["negative", "out-of-range", "extensible", "invalid"]
+    },
+    {
+      "id": "InvalidValues.Color.000",
+      "type": "Color",
+      "kind": "roundtrip",
+      "value": "blue",
+      "asn1": "blue",
+      "hex": "80",
+      "bits": 2,
+      "canonical": true,
+      "clauses": ["14.2"],
+      "tags": ["negative", "out-of-range"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "10", "path": "", "desc": "enumeration index of blue = 2 in 2 bits (3 root enumerations)", "clause": "14.2"},
+        {"offset": 2, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "InvalidValues.Color.001",
+      "type": "Color",
+      "kind": "reject",
+      "note": "enumeration index 3 of 3",
+      "hex": "C0",
+      "bits": 8,
+      "reason": "enumeration index 3 out of range (3 enumerations)",
+      "clauses": ["14.2"],
+      "tags": ["negative", "out-of-range", "invalid"]
+    },
+    {
+      "id": "InvalidValues.ExtColor.000",
+      "type": "ExtColor",
+      "kind": "roundtrip",
+      "value": "black",
+      "asn1": "black",
+      "hex": "80",
+      "bits": 8,
+      "canonical": true,
+      "clauses": [],
+      "tags": ["negative", "out-of-range"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: black is not in the extension root", "clause": "14.3"},
+        {"offset": 1, "length": 7, "bits": "0000000", "path": "", "desc": "index of extension addition black = 0 as a normally small non-negative whole number", "clause": "11.6.1"}
+      ]
+    },
+    {
+      "id": "InvalidValues.ExtColor.001",
+      "type": "ExtColor",
+      "kind": "reject",
+      "note": "root enumeration index 3 of 3",
+      "hex": "60",
+      "bits": 8,
+      "reason": "enumeration index 3 out of range (3 enumerations)",
+      "clauses": [],
+      "tags": ["negative", "out-of-range", "extensible", "invalid"]
+    },
+    {
+      "id": "InvalidValues.Pick.000",
+      "type": "Pick",
+      "kind": "roundtrip",
+      "value": {"c": null},
+      "asn1": "c : NULL",
+      "hex": "80",
+      "bits": 2,
+      "canonical": true,
+      "clauses": ["23.6"],
+      "tags": ["negative", "out-of-range"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "10", "path": "", "desc": "choice index of c = 2 in 2 bits (3 root alternatives)", "clause": "23.6"},
+        {"offset": 2, "length": 0, "bits": "", "path": "c", "desc": "NULL: no bits", "clause": "18"},
+        {"offset": 2, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "InvalidValues.Pick.001",
+      "type": "Pick",
+      "kind": "reject",
+      "note": "choice index 3 of 3",
+      "hex": "C0",
+      "bits": 8,
+      "reason": "choice index 3 out of range (3 alternatives)",
+      "clauses": ["23.6"],
+      "tags": ["negative", "out-of-range", "invalid"]
+    },
+    {
+      "id": "InvalidValues.Five.000",
+      "type": "Five",
+      "kind": "roundtrip",
+      "value": {"e": true},
+      "asn1": "e : TRUE",
+      "hex": "48",
+      "bits": 5,
+      "canonical": true,
+      "clauses": [],
+      "tags": ["negative", "out-of-range"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: alternative e is in the extension root", "clause": "23.5"},
+        {"offset": 1, "length": 3, "bits": "100", "path": "", "desc": "choice index of e = 4 in 3 bits (5 root alternatives)", "clause": "23.6"},
+        {"offset": 4, "length": 1, "bits": "1", "path": "e", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 5, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "InvalidValues.Five.001",
+      "type": "Five",
+      "kind": "reject",
+      "note": "choice index 5 of 5",
+      "hex": "58",
+      "bits": 8,
+      "reason": "choice index 5 out of range (5 alternatives)",
+      "clauses": [],
+      "tags": ["negative", "out-of-range", "extensible", "invalid"]
+    },
+    {
+      "id": "InvalidValues.Five.002",
+      "type": "Five",
+      "kind": "reject",
+      "note": "choice index 7 of 5",
+      "hex": "78",
+      "bits": 8,
+      "reason": "choice index 7 out of range (5 alternatives)",
+      "clauses": [],
+      "tags": ["negative", "out-of-range", "extensible", "invalid"]
+    },
+    {
+      "id": "InvalidValues.Sized.000",
+      "type": "Sized",
+      "kind": "roundtrip",
+      "value": "010203",
+      "asn1": "'010203'H",
+      "hex": "804080C0",
+      "bits": 26,
+      "canonical": true,
+      "clauses": ["11.9.4.1"],
+      "tags": ["negative", "out-of-range"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "10", "path": "", "desc": "length determinant: 3 octets, as 3-1=2 in 2 bits (range 1..3)", "clause": "11.9.4.1"},
+        {"offset": 2, "length": 24, "bits": "000000010000001000000011", "path": "", "desc": "octet string value (3 octets)", "clause": "17"},
+        {"offset": 26, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "InvalidValues.Sized.001",
+      "type": "Sized",
+      "kind": "reject",
+      "note": "length field 3: size 4 for SIZE (1..3), and no data",
+      "hex": "C0",
+      "bits": 8,
+      "reason": "length 4 above the upper bound 3",
+      "clauses": ["11.9.4.1"],
+      "tags": ["negative", "out-of-range", "size", "invalid"]
+    },
+    {
+      "id": "InvalidValues.Sized.002",
+      "type": "Sized",
+      "kind": "reject",
+      "note": "length field 3: size 4 for SIZE (1..3), with four octets",
+      "hex": "C04080C100",
+      "bits": 40,
+      "reason": "length 4 above the upper bound 3",
+      "clauses": ["11.9.4.1"],
+      "tags": ["negative", "out-of-range", "size", "invalid"]
+    },
+    {
+      "id": "InvalidValues.Max5.000",
+      "type": "Max5",
+      "kind": "roundtrip",
+      "value": [true, true, true, true, true],
+      "asn1": "{ TRUE, TRUE, TRUE, TRUE, TRUE }",
+      "hex": "BF",
+      "bits": 8,
+      "canonical": true,
+      "clauses": [],
+      "tags": ["negative", "out-of-range"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "101", "path": "", "desc": "length determinant: 5 components, as 5-0=5 in 3 bits (range 0..5)", "clause": "11.9.4.1"},
+        {"offset": 3, "length": 1, "bits": "1", "path": "[0]", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 4, "length": 1, "bits": "1", "path": "[1]", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 5, "length": 1, "bits": "1", "path": "[2]", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 6, "length": 1, "bits": "1", "path": "[3]", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 7, "length": 1, "bits": "1", "path": "[4]", "desc": "BOOLEAN TRUE", "clause": "12.2"}
+      ]
+    },
+    {
+      "id": "InvalidValues.Max5.001",
+      "type": "Max5",
+      "kind": "reject",
+      "note": "six components for SIZE (0..5)",
+      "hex": "DF80",
+      "bits": 16,
+      "reason": "length 6 above the upper bound 5",
+      "clauses": [],
+      "tags": ["negative", "out-of-range", "size", "invalid"]
+    },
+    {
+      "id": "InvalidValues.Max5.002",
+      "type": "Max5",
+      "kind": "reject",
+      "note": "seven components for SIZE (0..5)",
+      "hex": "FFC0",
+      "bits": 16,
+      "reason": "length 7 above the upper bound 5",
+      "clauses": [],
+      "tags": ["negative", "out-of-range", "size", "invalid"]
+    },
+    {
+      "id": "InvalidValues.ExtSized.000",
+      "type": "ExtSized",
+      "kind": "roundtrip",
+      "value": "01",
+      "asn1": "'01'H",
+      "hex": "0020",
+      "bits": 11,
+      "canonical": true,
+      "clauses": [],
+      "tags": ["negative", "out-of-range"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 1 is within the extension root", "clause": "17.3"},
+        {"offset": 1, "length": 2, "bits": "00", "path": "", "desc": "length determinant: 1 octets, as 1-1=0 in 2 bits (range 1..3)", "clause": "11.9.4.1"},
+        {"offset": 3, "length": 8, "bits": "00000001", "path": "", "desc": "octet string value (1 octets)", "clause": "17"},
+        {"offset": 11, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "InvalidValues.ExtSized.001",
+      "type": "ExtSized",
+      "kind": "roundtrip",
+      "value": "01020304",
+      "asn1": "'01020304'H",
+      "hex": "820081018200",
+      "bits": 41,
+      "canonical": true,
+      "clauses": [],
+      "tags": ["negative", "out-of-range"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: size 4 is outside the extension root", "clause": "17.3"},
+        {"offset": 1, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
+        {"offset": 9, "length": 32, "bits": "00000001000000100000001100000100", "path": "", "desc": "octet string value (4 octets)", "clause": "17"},
+        {"offset": 41, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "InvalidValues.ExtSized.002",
+      "type": "ExtSized",
+      "kind": "reject",
+      "note": "root length field 3: size 4 for SIZE (1..3, ...)",
+      "hex": "6020406080",
+      "bits": 40,
+      "reason": "length 4 above the upper bound 3",
+      "clauses": [],
+      "tags": ["negative", "out-of-range", "size", "extensible", "invalid"]
+    },
+    {
+      "id": "InvalidValues.Abc.000",
+      "type": "Abc",
+      "kind": "roundtrip",
+      "value": "C",
+      "asn1": "\"C\"",
+      "hex": "80",
+      "bits": 2,
+      "canonical": true,
+      "clauses": ["30.5.4"],
+      "tags": ["negative", "out-of-range"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "10", "path": "", "desc": "1 characters x 2 bits; N=3 characters, b=2, characters re-indexed in canonical order (30.5.4 b)", "clause": "30.5"},
+        {"offset": 2, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "InvalidValues.Abc.001",
+      "type": "Abc",
+      "kind": "reject",
+      "note": "character index 3 in an alphabet of three characters",
+      "hex": "C0",
+      "bits": 8,
+      "reason": "character index 3 out of range (3 characters)",
+      "clauses": ["30.5.4"],
+      "tags": ["negative", "out-of-range", "permitted-alphabet", "invalid"]
+    },
+    {
+      "id": "InvalidValues.Digits.000",
+      "type": "Digits",
+      "kind": "roundtrip",
+      "value": "0 9",
+      "asn1": "\"0 9\"",
+      "hex": "0310A0",
+      "bits": 20,
+      "canonical": true,
+      "clauses": [],
+      "tags": ["negative", "out-of-range"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 12, "bits": "000100001010", "path": "", "desc": "3 characters x 4 bits; N=11 characters, b=4, characters re-indexed in canonical order (30.5.4 b)", "clause": "30.5"},
+        {"offset": 20, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "InvalidValues.Digits.001",
+      "type": "Digits",
+      "kind": "reject",
+      "note": "character index 11 in the NumericString alphabet of 11 characters",
+      "hex": "01B0",
+      "bits": 16,
+      "reason": "character index 11 out of range (11 characters)",
+      "clauses": [],
+      "tags": ["negative", "out-of-range", "numericstring", "invalid"]
+    },
+    {
+      "id": "InvalidValues.Digits.002",
+      "type": "Digits",
+      "kind": "reject",
+      "note": "character index 15",
+      "hex": "021F",
+      "bits": 16,
+      "reason": "character index 15 out of range (11 characters)",
+      "clauses": [],
+      "tags": ["negative", "out-of-range", "numericstring", "invalid"]
+    },
+    {
+      "id": "InvalidValues.Visible.000",
+      "type": "Visible",
+      "kind": "roundtrip",
+      "value": "~",
+      "asn1": "\"~\"",
+      "hex": "01FC",
+      "bits": 15,
+      "canonical": true,
+      "clauses": [],
+      "tags": ["negative", "out-of-range"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 7, "bits": "1111110", "path": "", "desc": "1 characters x 7 bits; N=95 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 15, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "InvalidValues.Visible.001",
+      "type": "Visible",
+      "kind": "reject",
+      "note": "character 7 (BEL) is not a VisibleString character",
+      "hex": "010E",
+      "bits": 16,
+      "reason": "character value 7 not in the permitted alphabet",
+      "clauses": [],
+      "tags": ["negative", "out-of-range", "visiblestring", "invalid"]
+    },
+    {
+      "id": "InvalidValues.Visible.002",
+      "type": "Visible",
+      "kind": "reject",
+      "note": "character 127 (DEL) is not a VisibleString character",
+      "hex": "01FE",
+      "bits": 16,
+      "reason": "character value 127 not in the permitted alphabet",
+      "clauses": [],
+      "tags": ["negative", "out-of-range", "visiblestring", "invalid"]
+    },
+    {
+      "id": "InvalidValues.Printable.000",
+      "type": "Printable",
+      "kind": "roundtrip",
+      "value": "a",
+      "asn1": "\"a\"",
+      "hex": "01C2",
+      "bits": 15,
+      "canonical": true,
+      "clauses": [],
+      "tags": ["negative", "out-of-range"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 7, "bits": "1100001", "path": "", "desc": "1 characters x 7 bits; N=74 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 15, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "InvalidValues.Printable.001",
+      "type": "Printable",
+      "kind": "reject",
+      "note": "character \"@\" is not a PrintableString character",
+      "hex": "0180",
+      "bits": 16,
+      "reason": "character value 64 not in the permitted alphabet",
+      "clauses": [],
+      "tags": ["negative", "out-of-range", "printablestring", "invalid"]
+    },
+    {
+      "id": "InvalidValues.Universal.000",
+      "type": "Universal",
+      "kind": "roundtrip",
+      "value": "a",
+      "asn1": "\"a\"",
+      "hex": "0100000061",
+      "bits": 40,
+      "canonical": true,
+      "clauses": [],
+      "tags": ["negative", "out-of-range"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 32, "bits": "00000000000000000000000001100001", "path": "", "desc": "1 characters x 32 bits; N=4294967296 characters, b=32, character values used directly (30.5.4 a)", "clause": "30.5"}
+      ]
+    },
+    {
+      "id": "InvalidValues.Universal.001",
+      "type": "Universal",
+      "kind": "reject",
+      "note": "character value 0x110000 is above the last Unicode code point",
+      "hex": "0100110000",
+      "bits": 40,
+      "reason": "character value 1114112 is not a Unicode code point",
+      "clauses": [],
+      "tags": ["negative", "out-of-range", "universalstring", "invalid"]
+    },
+    {
+      "id": "InvalidValues.Universal.002",
+      "type": "Universal",
+      "kind": "reject",
+      "note": "character value 0xFFFFFFFF",
+      "hex": "01FFFFFFFF",
+      "bits": 40,
+      "reason": "character value 4294967295 is not a Unicode code point",
+      "clauses": [],
+      "tags": ["negative", "out-of-range", "universalstring", "invalid"]
+    }
+  ]
+}

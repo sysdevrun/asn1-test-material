@@ -1,0 +1,15 @@
+[package]
+name = "rasn-oracle-rt"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[lib]
+name = "rasn_oracle_rt"
+path = "src/lib.rs"
+
+[dependencies]
+rasn = "=0.30.0"
+serde_json = "1"
+num-bigint = "0.4"
+chrono = { version = "0.4", default-features = false }

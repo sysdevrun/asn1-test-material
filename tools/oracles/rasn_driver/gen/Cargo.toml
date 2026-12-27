@@ -1,0 +1,8 @@
+[package]
+name = "rasn-oracle-gen"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+rasn-compiler = "=0.16.0"

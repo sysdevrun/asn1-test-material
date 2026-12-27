@@ -214,6 +214,941 @@
         {"offset": 5, "length": 4, "bits": "0001", "path": "k", "desc": "constrained whole number 1, as 1-(0)=1 in 4 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
       ]
+    },
+    {
+      "id": "SetExplicitTags.ContextShuffled.001",
+      "type": "ContextShuffled",
+      "kind": "roundtrip",
+      "note": "pseudo-random value",
+      "value": {"c": 97, "a": 123, "b": 83},
+      "asn1": "{ c 97, a 123, b 83 }",
+      "hex": "7B5361",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "tag-order", "random"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "01111011", "path": "a", "desc": "constrained whole number 123, as 123-(0)=123 in 8 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 8, "length": 8, "bits": "01010011", "path": "b", "desc": "constrained whole number 83, as 83-(0)=83 in 8 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 16, "length": 8, "bits": "01100001", "path": "c", "desc": "constrained whole number 97, as 97-(0)=97 in 8 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "SetExplicitTags.ContextShuffled.002",
+      "type": "ContextShuffled",
+      "kind": "roundtrip",
+      "note": "pseudo-random value",
+      "value": {"c": 185, "a": 182, "b": 72},
+      "asn1": "{ c 185, a 182, b 72 }",
+      "hex": "B648B9",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "tag-order", "random"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "10110110", "path": "a", "desc": "constrained whole number 182, as 182-(0)=182 in 8 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 8, "length": 8, "bits": "01001000", "path": "b", "desc": "constrained whole number 72, as 72-(0)=72 in 8 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 16, "length": 8, "bits": "10111001", "path": "c", "desc": "constrained whole number 185, as 185-(0)=185 in 8 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "SetExplicitTags.ContextShuffled.003",
+      "type": "ContextShuffled",
+      "kind": "roundtrip",
+      "note": "pseudo-random value",
+      "value": {"c": 89, "a": 128, "b": 255},
+      "asn1": "{ c 89, a 128, b 255 }",
+      "hex": "80FF59",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "tag-order", "random"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "10000000", "path": "a", "desc": "constrained whole number 128, as 128-(0)=128 in 8 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 8, "length": 8, "bits": "11111111", "path": "b", "desc": "constrained whole number 255, as 255-(0)=255 in 8 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 16, "length": 8, "bits": "01011001", "path": "c", "desc": "constrained whole number 89, as 89-(0)=89 in 8 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "SetExplicitTags.ContextShuffled.004",
+      "type": "ContextShuffled",
+      "kind": "roundtrip",
+      "note": "pseudo-random value",
+      "value": {"c": 255, "a": 143, "b": 31},
+      "asn1": "{ c 255, a 143, b 31 }",
+      "hex": "8F1FFF",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "tag-order", "random"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "10001111", "path": "a", "desc": "constrained whole number 143, as 143-(0)=143 in 8 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 8, "length": 8, "bits": "00011111", "path": "b", "desc": "constrained whole number 31, as 31-(0)=31 in 8 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 16, "length": 8, "bits": "11111111", "path": "c", "desc": "constrained whole number 255, as 255-(0)=255 in 8 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "SetExplicitTags.ContextShuffled.005",
+      "type": "ContextShuffled",
+      "kind": "roundtrip",
+      "note": "pseudo-random value",
+      "value": {"c": 0, "a": 255, "b": 66},
+      "asn1": "{ c 0, a 255, b 66 }",
+      "hex": "FF4200",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "tag-order", "random"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "11111111", "path": "a", "desc": "constrained whole number 255, as 255-(0)=255 in 8 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 8, "length": 8, "bits": "01000010", "path": "b", "desc": "constrained whole number 66, as 66-(0)=66 in 8 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 16, "length": 8, "bits": "00000000", "path": "c", "desc": "constrained whole number 0, as 0-(0)=0 in 8 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "SetExplicitTags.ContextShuffled.006",
+      "type": "ContextShuffled",
+      "kind": "roundtrip",
+      "note": "pseudo-random value",
+      "value": {"c": 255, "a": 150, "b": 0},
+      "asn1": "{ c 255, a 150, b 0 }",
+      "hex": "9600FF",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "tag-order", "random"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "10010110", "path": "a", "desc": "constrained whole number 150, as 150-(0)=150 in 8 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 8, "length": 8, "bits": "00000000", "path": "b", "desc": "constrained whole number 0, as 0-(0)=0 in 8 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 16, "length": 8, "bits": "11111111", "path": "c", "desc": "constrained whole number 255, as 255-(0)=255 in 8 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "SetExplicitTags.UniversalOrder.001",
+      "type": "UniversalOrder",
+      "kind": "roundtrip",
+      "note": "pseudo-random value",
+      "value": {"s": "0bg", "o": "94", "i": 0, "b": false},
+      "asn1": "{ s \"0bg\", o '94'H, i 0, b FALSE }",
+      "hex": "004A4C3167",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "tag-order", "random"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "b", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 1, "length": 8, "bits": "00000000", "path": "i", "desc": "constrained whole number 0, as 0-(0)=0 in 8 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 9, "length": 8, "bits": "10010100", "path": "o", "desc": "octet string value (1 octets)", "clause": "17"},
+        {"offset": 17, "length": 2, "bits": "10", "path": "s", "desc": "length determinant: 3 characters, as 3-1=2 in 2 bits (range 1..4)", "clause": "11.9.4.1"},
+        {"offset": 19, "length": 21, "bits": "011000011000101100111", "path": "s", "desc": "3 characters x 7 bits; N=128 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"}
+      ]
+    },
+    {
+      "id": "SetExplicitTags.UniversalOrder.002",
+      "type": "UniversalOrder",
+      "kind": "roundtrip",
+      "note": "pseudo-random value",
+      "value": {"s": "yZ", "o": "53", "i": 45, "b": false},
+      "asn1": "{ s \"yZ\", o '53'H, i 45, b FALSE }",
+      "hex": "16A9BE6D00",
+      "bits": 33,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "tag-order", "random"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "b", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 1, "length": 8, "bits": "00101101", "path": "i", "desc": "constrained whole number 45, as 45-(0)=45 in 8 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 9, "length": 8, "bits": "01010011", "path": "o", "desc": "octet string value (1 octets)", "clause": "17"},
+        {"offset": 17, "length": 2, "bits": "01", "path": "s", "desc": "length determinant: 2 characters, as 2-1=1 in 2 bits (range 1..4)", "clause": "11.9.4.1"},
+        {"offset": 19, "length": 14, "bits": "11110011011010", "path": "s", "desc": "2 characters x 7 bits; N=128 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 33, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SetExplicitTags.UniversalOrder.003",
+      "type": "UniversalOrder",
+      "kind": "roundtrip",
+      "note": "pseudo-random value",
+      "value": {"s": "5EX#", "o": "32", "i": 166, "b": false},
+      "asn1": "{ s \"5EX#\", o '32'H, i 166, b FALSE }",
+      "hex": "53196D62D846",
+      "bits": 47,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "tag-order", "random"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "b", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 1, "length": 8, "bits": "10100110", "path": "i", "desc": "constrained whole number 166, as 166-(0)=166 in 8 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 9, "length": 8, "bits": "00110010", "path": "o", "desc": "octet string value (1 octets)", "clause": "17"},
+        {"offset": 17, "length": 2, "bits": "11", "path": "s", "desc": "length determinant: 4 characters, as 4-1=3 in 2 bits (range 1..4)", "clause": "11.9.4.1"},
+        {"offset": 19, "length": 28, "bits": "0110101100010110110000100011", "path": "s", "desc": "4 characters x 7 bits; N=128 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 47, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SetExplicitTags.UniversalOrder.004",
+      "type": "UniversalOrder",
+      "kind": "roundtrip",
+      "note": "pseudo-random value",
+      "value": {"s": "s9", "o": "87", "i": 0, "b": false},
+      "asn1": "{ s \"s9\", o '87'H, i 0, b FALSE }",
+      "hex": "0043BCDC80",
+      "bits": 33,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "tag-order", "random"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "b", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 1, "length": 8, "bits": "00000000", "path": "i", "desc": "constrained whole number 0, as 0-(0)=0 in 8 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 9, "length": 8, "bits": "10000111", "path": "o", "desc": "octet string value (1 octets)", "clause": "17"},
+        {"offset": 17, "length": 2, "bits": "01", "path": "s", "desc": "length determinant: 2 characters, as 2-1=1 in 2 bits (range 1..4)", "clause": "11.9.4.1"},
+        {"offset": 19, "length": 14, "bits": "11100110111001", "path": "s", "desc": "2 characters x 7 bits; N=128 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 33, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SetExplicitTags.UniversalOrder.005",
+      "type": "UniversalOrder",
+      "kind": "roundtrip",
+      "note": "pseudo-random value",
+      "value": {"s": "NS+_", "o": "44", "i": 0, "b": false},
+      "asn1": "{ s \"NS+_\", o '44'H, i 0, b FALSE }",
+      "hex": "002273A9ABBE",
+      "bits": 47,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "tag-order", "random"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "b", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 1, "length": 8, "bits": "00000000", "path": "i", "desc": "constrained whole number 0, as 0-(0)=0 in 8 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 9, "length": 8, "bits": "01000100", "path": "o", "desc": "octet string value (1 octets)", "clause": "17"},
+        {"offset": 17, "length": 2, "bits": "11", "path": "s", "desc": "length determinant: 4 characters, as 4-1=3 in 2 bits (range 1..4)", "clause": "11.9.4.1"},
+        {"offset": 19, "length": 28, "bits": "1001110101001101010111011111", "path": "s", "desc": "4 characters x 7 bits; N=128 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 47, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SetExplicitTags.UniversalOrder.006",
+      "type": "UniversalOrder",
+      "kind": "roundtrip",
+      "note": "pseudo-random value",
+      "value": {"s": "Z", "o": "9C", "i": 0, "b": true},
+      "asn1": "{ s \"Z\", o '9C'H, i 0, b TRUE }",
+      "hex": "804E1680",
+      "bits": 26,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "tag-order", "random"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "b", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 1, "length": 8, "bits": "00000000", "path": "i", "desc": "constrained whole number 0, as 0-(0)=0 in 8 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 9, "length": 8, "bits": "10011100", "path": "o", "desc": "octet string value (1 octets)", "clause": "17"},
+        {"offset": 17, "length": 2, "bits": "00", "path": "s", "desc": "length determinant: 1 characters, as 1-1=0 in 2 bits (range 1..4)", "clause": "11.9.4.1"},
+        {"offset": 19, "length": 7, "bits": "1011010", "path": "s", "desc": "1 characters x 7 bits; N=128 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 26, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SetExplicitTags.UniversalMany.001",
+      "type": "UniversalMany",
+      "kind": "roundtrip",
+      "note": "pseudo-random value",
+      "value": {"u": "u\u03b1\u00e9\u017cb", "e": "x", "n": null, "bs": {"value": "D0", "length": 4}, "seq": {"v": true}, "r": "t", "ok": true},
+      "asn1": "{ u { \"u\", {0, 0, 3, 177}, {0, 0, 0, 233}, {0, 0, 1, 124}, \"b\" }, e x, n NULL, bs '1101'B, seq { v TRUE }, r \"t\", ok TRUE }",
+      "hex": "E821D73AC70EA716F18BD0",
+      "bits": 86,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "tag-order", "random"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "ok", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 1, "length": 4, "bits": "1101", "path": "bs", "desc": "bit string value (4 bits)", "clause": "16"},
+        {"offset": 5, "length": 0, "bits": "", "path": "n", "desc": "NULL: no bits", "clause": "18"},
+        {"offset": 5, "length": 1, "bits": "0", "path": "e", "desc": "enumeration index of x = 0 in 1 bits (2 root enumerations)", "clause": "14.2"},
+        {"offset": 6, "length": 8, "bits": "00001000", "path": "u", "desc": "length determinant: 8 octets", "clause": "11.9.3.6"},
+        {"offset": 14, "length": 64, "bits": "0111010111001110101100011100001110101001110001011011110001100010", "path": "u", "desc": "UTF8String contents octets", "clause": "30.6"},
+        {"offset": 78, "length": 1, "bits": "1", "path": "seq.v", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 79, "length": 7, "bits": "1110100", "path": "r", "desc": "1 characters x 7 bits; N=74 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 86, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SetExplicitTags.UniversalMany.002",
+      "type": "UniversalMany",
+      "kind": "roundtrip",
+      "note": "pseudo-random value",
+      "value": {"u": " r1  ", "e": "y", "n": null, "bs": {"value": "20", "length": 4}, "seq": {"v": false}, "r": "-", "ok": false},
+      "asn1": "{ u \" r1  \", e y, n NULL, bs '0010'B, seq { v FALSE }, r \"-\", ok FALSE }",
+      "hex": "141481C8C48080B4",
+      "bits": 62,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "tag-order", "random"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "ok", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 1, "length": 4, "bits": "0010", "path": "bs", "desc": "bit string value (4 bits)", "clause": "16"},
+        {"offset": 5, "length": 0, "bits": "", "path": "n", "desc": "NULL: no bits", "clause": "18"},
+        {"offset": 5, "length": 1, "bits": "1", "path": "e", "desc": "enumeration index of y = 1 in 1 bits (2 root enumerations)", "clause": "14.2"},
+        {"offset": 6, "length": 8, "bits": "00000101", "path": "u", "desc": "length determinant: 5 octets", "clause": "11.9.3.6"},
+        {"offset": 14, "length": 40, "bits": "0010000001110010001100010010000000100000", "path": "u", "desc": "UTF8String contents octets", "clause": "30.6"},
+        {"offset": 54, "length": 1, "bits": "0", "path": "seq.v", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 55, "length": 7, "bits": "0101101", "path": "r", "desc": "1 characters x 7 bits; N=74 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 62, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SetExplicitTags.UniversalMany.003",
+      "type": "UniversalMany",
+      "kind": "roundtrip",
+      "note": "pseudo-random value",
+      "value": {"u": "a\u03b1 oq", "e": "y", "n": null, "bs": {"value": "E0", "length": 4}, "seq": {"v": true}, "r": "0", "ok": false},
+      "asn1": "{ u { \"a\", {0, 0, 3, 177}, \" oq\" }, e y, n NULL, bs '1110'B, seq { v TRUE }, r \"0\", ok FALSE }",
+      "hex": "7419873AC481BDC6C0",
+      "bits": 70,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "tag-order", "random"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "ok", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 1, "length": 4, "bits": "1110", "path": "bs", "desc": "bit string value (4 bits)", "clause": "16"},
+        {"offset": 5, "length": 0, "bits": "", "path": "n", "desc": "NULL: no bits", "clause": "18"},
+        {"offset": 5, "length": 1, "bits": "1", "path": "e", "desc": "enumeration index of y = 1 in 1 bits (2 root enumerations)", "clause": "14.2"},
+        {"offset": 6, "length": 8, "bits": "00000110", "path": "u", "desc": "length determinant: 6 octets", "clause": "11.9.3.6"},
+        {"offset": 14, "length": 48, "bits": "011000011100111010110001001000000110111101110001", "path": "u", "desc": "UTF8String contents octets", "clause": "30.6"},
+        {"offset": 62, "length": 1, "bits": "1", "path": "seq.v", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 63, "length": 7, "bits": "0110000", "path": "r", "desc": "1 characters x 7 bits; N=74 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 70, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SetExplicitTags.UniversalMany.004",
+      "type": "UniversalMany",
+      "kind": "roundtrip",
+      "note": "pseudo-random value",
+      "value": {"u": "b\u00f1i", "e": "x", "n": null, "bs": {"value": "C0", "length": 4}, "seq": {"v": true}, "r": "R", "ok": true},
+      "asn1": "{ u { \"b\", {0, 0, 0, 241}, \"i\" }, e x, n NULL, bs '1100'B, seq { v TRUE }, r \"R\", ok TRUE }",
+      "hex": "E0118B0EC5A748",
+      "bits": 54,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "tag-order", "random"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "ok", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 1, "length": 4, "bits": "1100", "path": "bs", "desc": "bit string value (4 bits)", "clause": "16"},
+        {"offset": 5, "length": 0, "bits": "", "path": "n", "desc": "NULL: no bits", "clause": "18"},
+        {"offset": 5, "length": 1, "bits": "0", "path": "e", "desc": "enumeration index of x = 0 in 1 bits (2 root enumerations)", "clause": "14.2"},
+        {"offset": 6, "length": 8, "bits": "00000100", "path": "u", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
+        {"offset": 14, "length": 32, "bits": "01100010110000111011000101101001", "path": "u", "desc": "UTF8String contents octets", "clause": "30.6"},
+        {"offset": 46, "length": 1, "bits": "1", "path": "seq.v", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 47, "length": 7, "bits": "1010010", "path": "r", "desc": "1 characters x 7 bits; N=74 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 54, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SetExplicitTags.UniversalMany.005",
+      "type": "UniversalMany",
+      "kind": "roundtrip",
+      "note": "pseudo-random value",
+      "value": {"u": "", "e": "y", "n": null, "bs": {"value": "10", "length": 4}, "seq": {"v": true}, "r": "V", "ok": false},
+      "asn1": "{ u \"\", e y, n NULL, bs '0001'B, seq { v TRUE }, r \"V\", ok FALSE }",
+      "hex": "0C0358",
+      "bits": 22,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "tag-order", "random"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "ok", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 1, "length": 4, "bits": "0001", "path": "bs", "desc": "bit string value (4 bits)", "clause": "16"},
+        {"offset": 5, "length": 0, "bits": "", "path": "n", "desc": "NULL: no bits", "clause": "18"},
+        {"offset": 5, "length": 1, "bits": "1", "path": "e", "desc": "enumeration index of y = 1 in 1 bits (2 root enumerations)", "clause": "14.2"},
+        {"offset": 6, "length": 8, "bits": "00000000", "path": "u", "desc": "length determinant: 0 octets", "clause": "11.9.3.6"},
+        {"offset": 14, "length": 1, "bits": "1", "path": "seq.v", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 15, "length": 7, "bits": "1010110", "path": "r", "desc": "1 characters x 7 bits; N=74 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 22, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SetExplicitTags.UniversalMany.006",
+      "type": "UniversalMany",
+      "kind": "roundtrip",
+      "note": "pseudo-random value",
+      "value": {"u": "r0\u4e2dss", "e": "x", "n": null, "bs": {"value": "E0", "length": 4}, "seq": {"v": false}, "r": "x", "ok": false},
+      "asn1": "{ u { \"r0\", {0, 0, 78, 45}, \"ss\" }, e x, n NULL, bs '1110'B, seq { v FALSE }, r \"x\", ok FALSE }",
+      "hex": "701DC8C392E2B5CDCDE0",
+      "bits": 78,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "tag-order", "random"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "ok", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 1, "length": 4, "bits": "1110", "path": "bs", "desc": "bit string value (4 bits)", "clause": "16"},
+        {"offset": 5, "length": 0, "bits": "", "path": "n", "desc": "NULL: no bits", "clause": "18"},
+        {"offset": 5, "length": 1, "bits": "0", "path": "e", "desc": "enumeration index of x = 0 in 1 bits (2 root enumerations)", "clause": "14.2"},
+        {"offset": 6, "length": 8, "bits": "00000111", "path": "u", "desc": "length determinant: 7 octets", "clause": "11.9.3.6"},
+        {"offset": 14, "length": 56, "bits": "01110010001100001110010010111000101011010111001101110011", "path": "u", "desc": "UTF8String contents octets", "clause": "30.6"},
+        {"offset": 70, "length": 1, "bits": "0", "path": "seq.v", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 71, "length": 7, "bits": "1111000", "path": "r", "desc": "1 characters x 7 bits; N=74 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 78, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SetExplicitTags.ClassOrder.001",
+      "type": "ClassOrder",
+      "kind": "roundtrip",
+      "note": "pseudo-random value",
+      "value": {"p": 0, "c": 15, "a": 14, "u": 15},
+      "asn1": "{ p 0, c 15, a 14, u 15 }",
+      "hex": "FEF0",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "tag-order", "random"],
+      "breakdown": [
+        {"offset": 0, "length": 4, "bits": "1111", "path": "u", "desc": "constrained whole number 15, as 15-(0)=15 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 4, "length": 4, "bits": "1110", "path": "a", "desc": "constrained whole number 14, as 14-(0)=14 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 8, "length": 4, "bits": "1111", "path": "c", "desc": "constrained whole number 15, as 15-(0)=15 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 12, "length": 4, "bits": "0000", "path": "p", "desc": "constrained whole number 0, as 0-(0)=0 in 4 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "SetExplicitTags.ClassOrder.002",
+      "type": "ClassOrder",
+      "kind": "roundtrip",
+      "note": "pseudo-random value",
+      "value": {"p": 15, "c": 15, "a": 15, "u": 5},
+      "asn1": "{ p 15, c 15, a 15, u 5 }",
+      "hex": "5FFF",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "tag-order", "random"],
+      "breakdown": [
+        {"offset": 0, "length": 4, "bits": "0101", "path": "u", "desc": "constrained whole number 5, as 5-(0)=5 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 4, "length": 4, "bits": "1111", "path": "a", "desc": "constrained whole number 15, as 15-(0)=15 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 8, "length": 4, "bits": "1111", "path": "c", "desc": "constrained whole number 15, as 15-(0)=15 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 12, "length": 4, "bits": "1111", "path": "p", "desc": "constrained whole number 15, as 15-(0)=15 in 4 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "SetExplicitTags.ClassOrder.003",
+      "type": "ClassOrder",
+      "kind": "roundtrip",
+      "note": "pseudo-random value",
+      "value": {"p": 11, "c": 2, "a": 12, "u": 6},
+      "asn1": "{ p 11, c 2, a 12, u 6 }",
+      "hex": "6C2B",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "tag-order", "random"],
+      "breakdown": [
+        {"offset": 0, "length": 4, "bits": "0110", "path": "u", "desc": "constrained whole number 6, as 6-(0)=6 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 4, "length": 4, "bits": "1100", "path": "a", "desc": "constrained whole number 12, as 12-(0)=12 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 8, "length": 4, "bits": "0010", "path": "c", "desc": "constrained whole number 2, as 2-(0)=2 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 12, "length": 4, "bits": "1011", "path": "p", "desc": "constrained whole number 11, as 11-(0)=11 in 4 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "SetExplicitTags.ClassOrder.004",
+      "type": "ClassOrder",
+      "kind": "roundtrip",
+      "note": "pseudo-random value",
+      "value": {"p": 2, "c": 15, "a": 2, "u": 1},
+      "asn1": "{ p 2, c 15, a 2, u 1 }",
+      "hex": "12F2",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "tag-order", "random"],
+      "breakdown": [
+        {"offset": 0, "length": 4, "bits": "0001", "path": "u", "desc": "constrained whole number 1, as 1-(0)=1 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 4, "length": 4, "bits": "0010", "path": "a", "desc": "constrained whole number 2, as 2-(0)=2 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 8, "length": 4, "bits": "1111", "path": "c", "desc": "constrained whole number 15, as 15-(0)=15 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 12, "length": 4, "bits": "0010", "path": "p", "desc": "constrained whole number 2, as 2-(0)=2 in 4 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "SetExplicitTags.ClassOrder.005",
+      "type": "ClassOrder",
+      "kind": "roundtrip",
+      "note": "pseudo-random value",
+      "value": {"p": 15, "c": 11, "a": 0, "u": 10},
+      "asn1": "{ p 15, c 11, a 0, u 10 }",
+      "hex": "A0BF",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "tag-order", "random"],
+      "breakdown": [
+        {"offset": 0, "length": 4, "bits": "1010", "path": "u", "desc": "constrained whole number 10, as 10-(0)=10 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 4, "length": 4, "bits": "0000", "path": "a", "desc": "constrained whole number 0, as 0-(0)=0 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 8, "length": 4, "bits": "1011", "path": "c", "desc": "constrained whole number 11, as 11-(0)=11 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 12, "length": 4, "bits": "1111", "path": "p", "desc": "constrained whole number 15, as 15-(0)=15 in 4 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "SetExplicitTags.ClassOrder.006",
+      "type": "ClassOrder",
+      "kind": "roundtrip",
+      "note": "pseudo-random value",
+      "value": {"p": 6, "c": 0, "a": 4, "u": 1},
+      "asn1": "{ p 6, c 0, a 4, u 1 }",
+      "hex": "1406",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "tag-order", "random"],
+      "breakdown": [
+        {"offset": 0, "length": 4, "bits": "0001", "path": "u", "desc": "constrained whole number 1, as 1-(0)=1 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 4, "length": 4, "bits": "0100", "path": "a", "desc": "constrained whole number 4, as 4-(0)=4 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 8, "length": 4, "bits": "0000", "path": "c", "desc": "constrained whole number 0, as 0-(0)=0 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 12, "length": 4, "bits": "0110", "path": "p", "desc": "constrained whole number 6, as 6-(0)=6 in 4 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "SetExplicitTags.NumbersNotDense.001",
+      "type": "NumbersNotDense",
+      "kind": "roundtrip",
+      "note": "pseudo-random value",
+      "value": {"x": 3, "y": 5, "z": 15, "w": 0},
+      "asn1": "{ x 3, y 5, z 15, w 0 }",
+      "hex": "530F",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "tag-order", "random"],
+      "breakdown": [
+        {"offset": 0, "length": 4, "bits": "0101", "path": "y", "desc": "constrained whole number 5, as 5-(0)=5 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 4, "length": 4, "bits": "0011", "path": "x", "desc": "constrained whole number 3, as 3-(0)=3 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 8, "length": 4, "bits": "0000", "path": "w", "desc": "constrained whole number 0, as 0-(0)=0 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 12, "length": 4, "bits": "1111", "path": "z", "desc": "constrained whole number 15, as 15-(0)=15 in 4 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "SetExplicitTags.NumbersNotDense.002",
+      "type": "NumbersNotDense",
+      "kind": "roundtrip",
+      "note": "pseudo-random value",
+      "value": {"x": 3, "y": 9, "z": 14, "w": 15},
+      "asn1": "{ x 3, y 9, z 14, w 15 }",
+      "hex": "93FE",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "tag-order", "random"],
+      "breakdown": [
+        {"offset": 0, "length": 4, "bits": "1001", "path": "y", "desc": "constrained whole number 9, as 9-(0)=9 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 4, "length": 4, "bits": "0011", "path": "x", "desc": "constrained whole number 3, as 3-(0)=3 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 8, "length": 4, "bits": "1111", "path": "w", "desc": "constrained whole number 15, as 15-(0)=15 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 12, "length": 4, "bits": "1110", "path": "z", "desc": "constrained whole number 14, as 14-(0)=14 in 4 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "SetExplicitTags.NumbersNotDense.003",
+      "type": "NumbersNotDense",
+      "kind": "roundtrip",
+      "note": "pseudo-random value",
+      "value": {"x": 3, "y": 0, "z": 0, "w": 2},
+      "asn1": "{ x 3, y 0, z 0, w 2 }",
+      "hex": "0320",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "tag-order", "random"],
+      "breakdown": [
+        {"offset": 0, "length": 4, "bits": "0000", "path": "y", "desc": "constrained whole number 0, as 0-(0)=0 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 4, "length": 4, "bits": "0011", "path": "x", "desc": "constrained whole number 3, as 3-(0)=3 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 8, "length": 4, "bits": "0010", "path": "w", "desc": "constrained whole number 2, as 2-(0)=2 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 12, "length": 4, "bits": "0000", "path": "z", "desc": "constrained whole number 0, as 0-(0)=0 in 4 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "SetExplicitTags.NumbersNotDense.004",
+      "type": "NumbersNotDense",
+      "kind": "roundtrip",
+      "note": "pseudo-random value",
+      "value": {"x": 13, "y": 3, "z": 1, "w": 15},
+      "asn1": "{ x 13, y 3, z 1, w 15 }",
+      "hex": "3DF1",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "tag-order", "random"],
+      "breakdown": [
+        {"offset": 0, "length": 4, "bits": "0011", "path": "y", "desc": "constrained whole number 3, as 3-(0)=3 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 4, "length": 4, "bits": "1101", "path": "x", "desc": "constrained whole number 13, as 13-(0)=13 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 8, "length": 4, "bits": "1111", "path": "w", "desc": "constrained whole number 15, as 15-(0)=15 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 12, "length": 4, "bits": "0001", "path": "z", "desc": "constrained whole number 1, as 1-(0)=1 in 4 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "SetExplicitTags.NumbersNotDense.005",
+      "type": "NumbersNotDense",
+      "kind": "roundtrip",
+      "note": "pseudo-random value",
+      "value": {"x": 6, "y": 0, "z": 0, "w": 15},
+      "asn1": "{ x 6, y 0, z 0, w 15 }",
+      "hex": "06F0",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "tag-order", "random"],
+      "breakdown": [
+        {"offset": 0, "length": 4, "bits": "0000", "path": "y", "desc": "constrained whole number 0, as 0-(0)=0 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 4, "length": 4, "bits": "0110", "path": "x", "desc": "constrained whole number 6, as 6-(0)=6 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 8, "length": 4, "bits": "1111", "path": "w", "desc": "constrained whole number 15, as 15-(0)=15 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 12, "length": 4, "bits": "0000", "path": "z", "desc": "constrained whole number 0, as 0-(0)=0 in 4 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "SetExplicitTags.NumbersNotDense.006",
+      "type": "NumbersNotDense",
+      "kind": "roundtrip",
+      "note": "pseudo-random value",
+      "value": {"x": 2, "y": 2, "z": 8, "w": 2},
+      "asn1": "{ x 2, y 2, z 8, w 2 }",
+      "hex": "2228",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "tag-order", "random"],
+      "breakdown": [
+        {"offset": 0, "length": 4, "bits": "0010", "path": "y", "desc": "constrained whole number 2, as 2-(0)=2 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 4, "length": 4, "bits": "0010", "path": "x", "desc": "constrained whole number 2, as 2-(0)=2 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 8, "length": 4, "bits": "0010", "path": "w", "desc": "constrained whole number 2, as 2-(0)=2 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 12, "length": 4, "bits": "1000", "path": "z", "desc": "constrained whole number 8, as 8-(0)=8 in 4 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "SetExplicitTags.OptionalShuffled.004",
+      "type": "OptionalShuffled",
+      "kind": "roundtrip",
+      "note": "pseudo-random value",
+      "value": {"c": 0, "a": 0, "b": 15},
+      "asn1": "{ c 0, a 0, b 15 }",
+      "hex": "C3C0",
+      "bits": 14,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "tag-order", "random"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "11", "path": "", "desc": "preamble: presence of b, c", "clause": "19.2"},
+        {"offset": 2, "length": 4, "bits": "0000", "path": "a", "desc": "constrained whole number 0, as 0-(0)=0 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 6, "length": 4, "bits": "1111", "path": "b", "desc": "constrained whole number 15, as 15-(0)=15 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 10, "length": 4, "bits": "0000", "path": "c", "desc": "constrained whole number 0, as 0-(0)=0 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 14, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SetExplicitTags.OptionalShuffled.005",
+      "type": "OptionalShuffled",
+      "kind": "roundtrip",
+      "note": "pseudo-random value",
+      "value": {"a": 14, "b": 15},
+      "asn1": "{ a 14, b 15 }",
+      "hex": "BBC0",
+      "bits": 10,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "tag-order", "random"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "10", "path": "", "desc": "preamble: presence of b, c", "clause": "19.2"},
+        {"offset": 2, "length": 4, "bits": "1110", "path": "a", "desc": "constrained whole number 14, as 14-(0)=14 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 6, "length": 4, "bits": "1111", "path": "b", "desc": "constrained whole number 15, as 15-(0)=15 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 10, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SetExplicitTags.OptionalShuffled.006",
+      "type": "OptionalShuffled",
+      "kind": "roundtrip",
+      "note": "pseudo-random value",
+      "value": {"c": 10, "a": 15},
+      "asn1": "{ c 10, a 15 }",
+      "hex": "7E80",
+      "bits": 10,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "tag-order", "random"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "01", "path": "", "desc": "preamble: presence of b, c", "clause": "19.2"},
+        {"offset": 2, "length": 4, "bits": "1111", "path": "a", "desc": "constrained whole number 15, as 15-(0)=15 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 6, "length": 4, "bits": "1010", "path": "c", "desc": "constrained whole number 10, as 10-(0)=10 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 10, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SetExplicitTags.OptionalShuffled.007",
+      "type": "OptionalShuffled",
+      "kind": "roundtrip",
+      "note": "pseudo-random value",
+      "value": {"c": 1, "a": 0},
+      "asn1": "{ c 1, a 0 }",
+      "hex": "4040",
+      "bits": 10,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "tag-order", "random"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "01", "path": "", "desc": "preamble: presence of b, c", "clause": "19.2"},
+        {"offset": 2, "length": 4, "bits": "0000", "path": "a", "desc": "constrained whole number 0, as 0-(0)=0 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 6, "length": 4, "bits": "0001", "path": "c", "desc": "constrained whole number 1, as 1-(0)=1 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 10, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SetExplicitTags.OptionalShuffled.008",
+      "type": "OptionalShuffled",
+      "kind": "roundtrip",
+      "note": "pseudo-random value",
+      "value": {"a": 0},
+      "asn1": "{ a 0 }",
+      "hex": "00",
+      "bits": 6,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "tag-order", "random"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "00", "path": "", "desc": "preamble: presence of b, c", "clause": "19.2"},
+        {"offset": 2, "length": 4, "bits": "0000", "path": "a", "desc": "constrained whole number 0, as 0-(0)=0 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 6, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SetExplicitTags.OptionalShuffled.009",
+      "type": "OptionalShuffled",
+      "kind": "roundtrip",
+      "note": "pseudo-random value",
+      "value": {"c": 0, "a": 10, "b": 13},
+      "asn1": "{ c 0, a 10, b 13 }",
+      "hex": "EB40",
+      "bits": 14,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "tag-order", "random"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "11", "path": "", "desc": "preamble: presence of b, c", "clause": "19.2"},
+        {"offset": 2, "length": 4, "bits": "1010", "path": "a", "desc": "constrained whole number 10, as 10-(0)=10 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 6, "length": 4, "bits": "1101", "path": "b", "desc": "constrained whole number 13, as 13-(0)=13 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 10, "length": 4, "bits": "0000", "path": "c", "desc": "constrained whole number 0, as 0-(0)=0 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 14, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SetExplicitTags.Tagged.001",
+      "type": "Tagged",
+      "kind": "roundtrip",
+      "note": "pseudo-random value",
+      "value": 15,
+      "asn1": "15",
+      "hex": "F0",
+      "bits": 4,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "tag-order", "random"],
+      "breakdown": [
+        {"offset": 0, "length": 4, "bits": "1111", "path": "", "desc": "constrained whole number 15, as 15-(0)=15 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SetExplicitTags.Tagged.002",
+      "type": "Tagged",
+      "kind": "roundtrip",
+      "note": "pseudo-random value",
+      "value": 6,
+      "asn1": "6",
+      "hex": "60",
+      "bits": 4,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "tag-order", "random"],
+      "breakdown": [
+        {"offset": 0, "length": 4, "bits": "0110", "path": "", "desc": "constrained whole number 6, as 6-(0)=6 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SetExplicitTags.Tagged.003",
+      "type": "Tagged",
+      "kind": "roundtrip",
+      "note": "pseudo-random value",
+      "value": 0,
+      "asn1": "0",
+      "hex": "00",
+      "bits": 4,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "tag-order", "random"],
+      "breakdown": [
+        {"offset": 0, "length": 4, "bits": "0000", "path": "", "desc": "constrained whole number 0, as 0-(0)=0 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SetExplicitTags.Tagged.004",
+      "type": "Tagged",
+      "kind": "roundtrip",
+      "note": "pseudo-random value",
+      "value": 8,
+      "asn1": "8",
+      "hex": "80",
+      "bits": 4,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "tag-order", "random"],
+      "breakdown": [
+        {"offset": 0, "length": 4, "bits": "1000", "path": "", "desc": "constrained whole number 8, as 8-(0)=8 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SetExplicitTags.Tagged.005",
+      "type": "Tagged",
+      "kind": "roundtrip",
+      "note": "pseudo-random value",
+      "value": 2,
+      "asn1": "2",
+      "hex": "20",
+      "bits": 4,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "tag-order", "random"],
+      "breakdown": [
+        {"offset": 0, "length": 4, "bits": "0010", "path": "", "desc": "constrained whole number 2, as 2-(0)=2 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SetExplicitTags.Tagged.006",
+      "type": "Tagged",
+      "kind": "roundtrip",
+      "note": "pseudo-random value",
+      "value": 7,
+      "asn1": "7",
+      "hex": "70",
+      "bits": 4,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "tag-order", "random"],
+      "breakdown": [
+        {"offset": 0, "length": 4, "bits": "0111", "path": "", "desc": "constrained whole number 7, as 7-(0)=7 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SetExplicitTags.ViaReferences.001",
+      "type": "ViaReferences",
+      "kind": "roundtrip",
+      "note": "pseudo-random value",
+      "value": {"k": 15, "t": 15, "b": true},
+      "asn1": "{ k 15, t 15, b TRUE }",
+      "hex": "FF80",
+      "bits": 9,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "tag-order", "random"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "b", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 1, "length": 4, "bits": "1111", "path": "t", "desc": "constrained whole number 15, as 15-(0)=15 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 5, "length": 4, "bits": "1111", "path": "k", "desc": "constrained whole number 15, as 15-(0)=15 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SetExplicitTags.ViaReferences.002",
+      "type": "ViaReferences",
+      "kind": "roundtrip",
+      "note": "pseudo-random value",
+      "value": {"k": 15, "t": 9, "b": true},
+      "asn1": "{ k 15, t 9, b TRUE }",
+      "hex": "CF80",
+      "bits": 9,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "tag-order", "random"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "b", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 1, "length": 4, "bits": "1001", "path": "t", "desc": "constrained whole number 9, as 9-(0)=9 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 5, "length": 4, "bits": "1111", "path": "k", "desc": "constrained whole number 15, as 15-(0)=15 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SetExplicitTags.ViaReferences.003",
+      "type": "ViaReferences",
+      "kind": "roundtrip",
+      "note": "pseudo-random value",
+      "value": {"k": 15, "t": 0, "b": true},
+      "asn1": "{ k 15, t 0, b TRUE }",
+      "hex": "8780",
+      "bits": 9,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "tag-order", "random"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "b", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 1, "length": 4, "bits": "0000", "path": "t", "desc": "constrained whole number 0, as 0-(0)=0 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 5, "length": 4, "bits": "1111", "path": "k", "desc": "constrained whole number 15, as 15-(0)=15 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SetExplicitTags.ViaReferences.004",
+      "type": "ViaReferences",
+      "kind": "roundtrip",
+      "note": "pseudo-random value",
+      "value": {"k": 3, "t": 0, "b": true},
+      "asn1": "{ k 3, t 0, b TRUE }",
+      "hex": "8180",
+      "bits": 9,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "tag-order", "random"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "b", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 1, "length": 4, "bits": "0000", "path": "t", "desc": "constrained whole number 0, as 0-(0)=0 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 5, "length": 4, "bits": "0011", "path": "k", "desc": "constrained whole number 3, as 3-(0)=3 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SetExplicitTags.ViaReferences.005",
+      "type": "ViaReferences",
+      "kind": "roundtrip",
+      "note": "pseudo-random value",
+      "value": {"k": 5, "t": 15, "b": true},
+      "asn1": "{ k 5, t 15, b TRUE }",
+      "hex": "FA80",
+      "bits": 9,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "tag-order", "random"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "b", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 1, "length": 4, "bits": "1111", "path": "t", "desc": "constrained whole number 15, as 15-(0)=15 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 5, "length": 4, "bits": "0101", "path": "k", "desc": "constrained whole number 5, as 5-(0)=5 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SetExplicitTags.ViaReferences.006",
+      "type": "ViaReferences",
+      "kind": "roundtrip",
+      "note": "pseudo-random value",
+      "value": {"k": 15, "t": 0, "b": false},
+      "asn1": "{ k 15, t 0, b FALSE }",
+      "hex": "0780",
+      "bits": 9,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "tag-order", "random"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "b", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 1, "length": 4, "bits": "0000", "path": "t", "desc": "constrained whole number 0, as 0-(0)=0 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 5, "length": 4, "bits": "1111", "path": "k", "desc": "constrained whole number 15, as 15-(0)=15 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
     }
   ]
 }

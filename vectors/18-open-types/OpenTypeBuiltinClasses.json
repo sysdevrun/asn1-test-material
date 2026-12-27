@@ -1,0 +1,144 @@
+{
+  "format": "asn1-test-material/1",
+  "encodingRules": "BASIC-PER UNALIGNED",
+  "module": "OpenTypeBuiltinClasses",
+  "schema": "schemas/18-open-types/OpenTypeBuiltinClasses.asn",
+  "title": "TYPE-IDENTIFIER, ABSTRACT-SYNTAX and INSTANCE OF",
+  "vectors": [
+    {
+      "id": "OpenTypeBuiltinClasses.Typed.000",
+      "type": "Typed",
+      "kind": "roundtrip",
+      "note": "value Number : 1000",
+      "value": {"id": "1.3.6.1.4.1.99999.1", "value": "FA00"},
+      "asn1": "{ id { 1 3 6 1 4 1 99999 1 }, value 'FA00'H }",
+      "hex": "092B06010401868D1F0102FA00",
+      "bits": 104,
+      "canonical": true,
+      "clauses": ["11.2", "24"],
+      "tags": ["open-type", "information-object-class", "object-identifier"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00001001", "path": "id", "desc": "length determinant: 9 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 72, "path": "id", "desc": "BER contents octets of 1.3.6.1.4.1.99999.1", "clause": "24"},
+        {"offset": 80, "length": 8, "bits": "00000010", "path": "value", "desc": "length determinant: 2 octets of open type", "clause": "11.9.3.6"},
+        {"offset": 88, "length": 16, "bits": "1111101000000000", "path": "value", "desc": "open type contents (a complete encoding)", "clause": "11.2"}
+      ]
+    },
+    {
+      "id": "OpenTypeBuiltinClasses.Typed.001",
+      "type": "Typed",
+      "kind": "roundtrip",
+      "note": "value NULL",
+      "value": {"id": "2.999.1", "value": "00"},
+      "asn1": "{ id { 2 999 1 }, value '00'H }",
+      "hex": "038837010100",
+      "bits": 48,
+      "canonical": true,
+      "clauses": ["11.2", "24"],
+      "tags": ["open-type", "information-object-class", "object-identifier"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "id", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 24, "bits": "100010000011011100000001", "path": "id", "desc": "BER contents octets of 2.999.1", "clause": "24"},
+        {"offset": 32, "length": 8, "bits": "00000001", "path": "value", "desc": "length determinant: 1 octets of open type", "clause": "11.9.3.6"},
+        {"offset": 40, "length": 8, "bits": "00000000", "path": "value", "desc": "open type contents (a complete encoding)", "clause": "11.2"}
+      ]
+    },
+    {
+      "id": "OpenTypeBuiltinClasses.Typed.002",
+      "type": "Typed",
+      "kind": "roundtrip",
+      "note": "any 129 octets: two-octet length",
+      "value": {"id": "2.999.2", "value": "0102030405060708090A0B0C0D0E0F101112131415161718191A1B1C1D1E1F202122232425262728292A2B2C2D2E2F303132333435363738393A3B3C3D3E3F404142434445464748494A4B4C4D4E4F505152535455565758595A5B5C5D5E5F606162636465666768696A6B6C6D6E6F707172737475767778797A7B7C7D7E7F8081"},
+      "asn1": "{ id { 2 999 2 }, value '0102030405060708090A0B0C0D0E0F101112131415161718191A1B1C1D1E1F202122232425262728292A2B2C2D2E2F303132333435363738393A3B3C3D3E3F404142434445464748494A4B4C4D4E4F505152535455565758595A5B5C5D5E5F606162636465666768696A6B6C6D6E6F707172737475767778797A7B7C7D7E7F8081'H }",
+      "hex": "0388370280810102030405060708090A0B0C0D0E0F101112131415161718191A1B1C1D1E1F202122232425262728292A2B2C2D2E2F303132333435363738393A3B3C3D3E3F404142434445464748494A4B4C4D4E4F505152535455565758595A5B5C5D5E5F606162636465666768696A6B6C6D6E6F707172737475767778797A7B7C7D7E7F8081",
+      "bits": 1080,
+      "canonical": true,
+      "clauses": ["11.2", "24"],
+      "tags": ["open-type", "information-object-class", "object-identifier", "length-determinant"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "id", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 24, "bits": "100010000011011100000010", "path": "id", "desc": "BER contents octets of 2.999.2", "clause": "24"},
+        {"offset": 32, "length": 16, "bits": "1000000010000001", "path": "value", "desc": "length determinant: 129 octets of open type", "clause": "11.9.3.7"},
+        {"offset": 48, "length": 1032, "path": "value", "desc": "open type contents (a complete encoding)", "clause": "11.2"}
+      ]
+    },
+    {
+      "id": "OpenTypeBuiltinClasses.Bare.000",
+      "type": "Bare",
+      "kind": "roundtrip",
+      "note": "a top-level open type: length 1, one zero octet",
+      "value": "00",
+      "asn1": "'00'H",
+      "hex": "0100",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["11.2", "24"],
+      "tags": ["open-type", "information-object-class", "object-identifier"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets of open type", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "00000000", "path": "", "desc": "open type contents (a complete encoding)", "clause": "11.2"}
+      ]
+    },
+    {
+      "id": "OpenTypeBuiltinClasses.Bare.001",
+      "type": "Bare",
+      "kind": "roundtrip",
+      "note": "Number : 513",
+      "value": "8040",
+      "asn1": "'8040'H",
+      "hex": "028040",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["11.2", "24"],
+      "tags": ["open-type", "information-object-class", "object-identifier"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets of open type", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 16, "bits": "1000000001000000", "path": "", "desc": "open type contents (a complete encoding)", "clause": "11.2"}
+      ]
+    },
+    {
+      "id": "OpenTypeBuiltinClasses.Instance.000",
+      "type": "Instance",
+      "kind": "roundtrip",
+      "note": "value Number : 7",
+      "value": {"type-id": "2.999.3", "value": "01C0"},
+      "asn1": "{ type-id { 2 999 3 }, value '01C0'H }",
+      "hex": "038837030201C0",
+      "bits": 56,
+      "canonical": true,
+      "clauses": ["11.2", "24"],
+      "tags": ["open-type", "information-object-class", "object-identifier", "instance-of"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "type-id", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 24, "bits": "100010000011011100000011", "path": "type-id", "desc": "BER contents octets of 2.999.3", "clause": "24"},
+        {"offset": 32, "length": 8, "bits": "00000010", "path": "value", "desc": "length determinant: 2 octets of open type", "clause": "11.9.3.6"},
+        {"offset": 40, "length": 16, "bits": "0000000111000000", "path": "value", "desc": "open type contents (a complete encoding)", "clause": "11.2"}
+      ]
+    },
+    {
+      "id": "OpenTypeBuiltinClasses.Syntaxes.000",
+      "type": "Syntaxes",
+      "kind": "roundtrip",
+      "note": "two abstract syntax identifications",
+      "value": [{"id": "2.999.4", "property": {"value": "", "length": 0}}, {"id": "2.999.5", "property": {"value": "80", "length": 1}}],
+      "asn1": "{ { id { 2 999 4 }, property ''B }, { id { 2 999 5 }, property '1'B } }",
+      "hex": "0201C41B8240E20DC14060",
+      "bits": 83,
+      "canonical": true,
+      "clauses": ["11.2", "24"],
+      "tags": ["open-type", "information-object-class", "object-identifier", "named-bits"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 components", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 1, "bits": "0", "path": "[0]", "desc": "preamble: presence of property", "clause": "19.2"},
+        {"offset": 9, "length": 8, "bits": "00000011", "path": "[0].id", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 17, "length": 24, "bits": "100010000011011100000100", "path": "[0].id", "desc": "BER contents octets of 2.999.4", "clause": "24"},
+        {"offset": 41, "length": 1, "bits": "1", "path": "[1]", "desc": "preamble: presence of property", "clause": "19.2"},
+        {"offset": 42, "length": 8, "bits": "00000011", "path": "[1].id", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 50, "length": 24, "bits": "100010000011011100000101", "path": "[1].id", "desc": "BER contents octets of 2.999.5", "clause": "24"},
+        {"offset": 74, "length": 8, "bits": "00000001", "path": "[1].property", "desc": "length determinant: 1 bits", "clause": "11.9.3.6"},
+        {"offset": 82, "length": 1, "bits": "1", "path": "[1].property", "desc": "bit string value (1 bits)", "clause": "16"},
+        {"offset": 83, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    }
+  ]
+}

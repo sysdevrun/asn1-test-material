@@ -413,8 +413,9 @@
       "note": "empty input: a BOOLEAN needs one bit",
       "hex": "",
       "bits": 0,
+      "reason": "empty input: a complete encoding has at least one octet (11.1.3.1)",
       "clauses": ["12", "18", "12.2"],
-      "tags": ["boolean", "null", "truncated"]
+      "tags": ["boolean", "null", "truncated", "invalid"]
     },
     {
       "id": "BooleanNull.NineFlags.005",
@@ -423,8 +424,9 @@
       "note": "only eight of the nine bits are available",
       "hex": "FF",
       "bits": 8,
+      "reason": "truncated: need 1 bits at offset 8, 0 available",
       "clauses": ["12", "18"],
-      "tags": ["boolean", "null", "truncated"]
+      "tags": ["boolean", "null", "truncated", "invalid"]
     }
   ]
 }
