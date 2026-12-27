@@ -16,4 +16,6 @@ From1To4Ext ::= BMPString (SIZE (1..4, ...))
 
 Ascii ::= BMPString
 
+ByteOrderMark ::= BMPString
+
 END

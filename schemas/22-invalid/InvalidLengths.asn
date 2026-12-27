@@ -28,6 +28,8 @@ PickExt ::= CHOICE {
     b NULL
 }
 
+ExtInt ::= INTEGER (0..7, ...)
+
 Utf8 ::= UTF8String
 
 Num ::= REAL

@@ -46,4 +46,9 @@ StructDefault ::= SEQUENCE {
     } DEFAULT n : 0
 }
 
+DefaultAboveBinary64 ::= SEQUENCE {
+    a INTEGER (0..18446744073709551615) DEFAULT 9007199254740993,
+    b BOOLEAN
+}
+
 END

@@ -144,6 +144,18 @@ NOTES = {
         binary integer in the fewest octets, after a length. For INTEGER (0..MAX) the value 128 is 01 80 and
         255 is 01 FF; a 2's-complement encoding (02 00 80) is the unconstrained form of 11.8 and is wrong
         here.""",
+    'IntegerExtensibleUnbounded': """
+        B.3 gives the type A ::= INTEGER (MIN .. MAX, ..., 1..10) and states: "A is extensible, but the root is
+        unconstrained and the extensibility bit is always set to zero". 13.1 adds the bit because an extension
+        marker is present; the missing bounds do not matter. The value 5 is therefore 0, then 01 05.""",
+    'ConstraintsSizeExtensibleUnbounded': """
+        The same rule for sizes. B.3 describes its type A15 as having "an extensible effective size
+        constraint, but from MIN to MAX, with all values in the root, encoding with an extensibility bit
+        always set to zero".""",
+    'ConstraintsMinMaxOfParent': """
+        A serial constraint selects values of its parent type. B.3, type A4, INTEGER (1..32) (MIN .. 63):
+        "MIN is 1, and 63 is illegal". X.691 has no such example for sizes; the types with an open size range
+        are tagged `interpretation`, and are encoded with the sizes the parent also permits.""",
     'REJECT-TRAILING-DATA': """
         These encodings decode to a value but carry non-zero padding bits or octets after the value. Whether
         a decoder reports this depends on its interface (some return the number of bits consumed and leave
@@ -156,7 +168,7 @@ TOOL_NOTES = {}
 # Markdown text of the "Findings" section.
 FINDINGS = """
 Every disagreement between the tools and the reference was checked against the text of X.691. In
-each case the text supports the reference, and at least one other tool agrees with it. The lists
+each case the text supports the reference, and nearly always at least one tool agrees with it. The lists
 below give the cause of the failures, tool by tool; the [details](#details-of-the-failures) give
 an example vector for each.
 
@@ -173,7 +185,8 @@ the compiler does not accept makes every vector of that type untestable.
 | Components after the second `...` belong to the root. | 19.9 NOTE 2 | asn1c, pycrate (both treat them as additions) | Erlang/OTP, asn1tools, asn1-per-ts |
 | A value of zero bits is sent as one zero octet. | 11.1.3.1 | asn1tools (sends nothing) | the other five |
 | The number of extension additions is a normally small length: above 64 it takes the general form. | 11.9.3.4 | pycrate, asn1tools | asn1c, Erlang/OTP, rasn, asn1-per-ts |
-| A constraint applied after an extensible one removes the extensibility; an extensible permitted alphabet is ignored. | 10.3.20, 10.3.11 | each tool on some combination, see area 14 | asn1c passes all but one row of area 14 |
+| An extensible constraint without any bound, `INTEGER (MIN..MAX, ...)`, still gives an extension bit. | 13.1, B.3 | asn1c, Erlang/OTP, rasn, asn1-per-ts | pycrate; asn1tools decodes it but cannot encode it |
+| A constraint applied after an extensible one removes the extensibility; an extensible permitted alphabet is ignored. | 10.3.20, 10.3.11 | each tool on some combination, see area 14 | asn1c passes all but two rows of area 14 |
 | A decoder refuses encodings that no encoder can produce (wrong padding, non-minimal lengths, values outside the type). | 11.1.2, 11.9.3 | all six accept some of them | |
 
 ### asn1c (mouse07410 fork)
@@ -185,7 +198,9 @@ refuses every value outside the root of an extensible constraint (`ASN1C_CHECK=1
   the X.691 A.4 example itself.
 - `NumericString (FROM ("0".."7"))` and similar: the field width is right but the characters keep
   the index they have in the full NumericString alphabet (30.5.4).
-- `INTEGER (MIN..0, ...)` gets no extension bit.
+- `INTEGER (MIN..0, ...)` and `INTEGER (MIN..MAX, ...)` get no extension bit.
+- SEQUENCE OF and SET OF with `SIZE (0..MAX, ...)`: the extension bit is 1 for a list that is not
+  empty, although every size is in the root.
 - A bound of 2^64 or more is dropped without a message and the type is encoded as unconstrained.
   Ranges that need 64 bits fail at run time; bounds of 128 bits and more do not compile.
 - The decoder refuses SEQUENCE OF values of more than 200 small elements (`INTEGER (0..1)`, NULL,
@@ -213,11 +228,13 @@ in OTP 25 (`ERLANG_ASN1_MODE=maps` selects it).
   addition. Decoding is right.
 - An extension addition with its DEFAULT value is encoded.
 - A constraint applied to a type reference is ignored: with `Byte ::= INTEGER (0..255)`,
-  `Byte (0..15)` still takes 8 bits. The same for SIZE on a referenced SEQUENCE OF.
+  `Byte (0..15)` still takes 8 bits. The same for SIZE on a referenced SEQUENCE OF. With MIN the
+  parent's bounds are lost too: with `Base ::= INTEGER (10..100)`, `Base (MIN..50)` is unconstrained.
 - A constraint applied after an extensible one keeps the extension bit (10.3.20). EXCEPT and
   INCLUDES make the type unconstrained; an intersection keeps its first operand; a union of sizes
   becomes unconstrained.
-- `OCTET STRING (SIZE (2..MAX, ...))` gets no extension bit.
+- `OCTET STRING (SIZE (2..MAX, ...))` gets no extension bit; the same for `INTEGER (MIN..MAX, ...)`
+  and for `SIZE (0..MAX, ...)` on every type.
 - `UTCTime (SIZE (13))`: the size is applied, although constraints on the time types are not
   PER-visible. The length octet is missing.
 - REAL: zero, PLUS-INFINITY and MINUS-INFINITY can be neither encoded nor decoded; NaN, minus zero
@@ -228,7 +245,8 @@ in OTP 25 (`ERLANG_ASN1_MODE=maps` selects it).
 - The decoder does not validate: ranges, sizes, alphabets, UTF-8, minimal forms and padding are
   not checked. All 58 invalid encodings that are not truncated are accepted. The encoder accepts
   characters outside IA5String, PrintableString and VisibleString.
-- Internal compiler errors on `(0..10 | 100..MAX)`, `SIZE (MIN..5)`, `SIZE (1..8 EXCEPT 3)`,
+- Internal compiler errors on `(0..10 | 100..MAX)`, a range that is open at
+  one end applied to a type whose range is open at the other end (`Positive (MIN..10)` with `Positive ::= INTEGER (1..MAX)`), `SIZE (MIN..5)`, `SIZE (1..8 EXCEPT 3)`,
   `FROM ("ABCD", ...)`, quadruples, and a `''B` default in an object class. ISO646String is unknown.
 - Not tested: open types with a component relation constraint (`{Operations}{@code}`). Erlang
   takes the value of the actual type there, the corpus has its encoding.
@@ -245,9 +263,11 @@ in OTP 25 (`ERLANG_ASN1_MODE=maps` selects it).
 - REAL: PLUS-INFINITY, MINUS-INFINITY and NOT-A-NUMBER cannot be encoded; base 10 values get a
   wrong NR3 form; an exponent of four octets or more gets a wrong length.
 - IA5String refuses DEL (0x7F).
+- The extension marker of a constraint on a constrained type is lost: with
+  `Base ::= INTEGER (10..100)`, `Base (MIN..50, ...)` gets no extension bit.
 - Fragmented BIT STRING: the fragments are counted in octets instead of bits. Fragmented UTF8String
   and one-character strings fail on decode.
-- The decoder checks very little: 39 invalid encodings are accepted.
+- The decoder checks very little: 40 invalid encodings are accepted.
 - Not accepted by the compiler: `^`, `|` and EXCEPT inside FROM or SIZE, INCLUDES, some
   parenthesised unions.
 
@@ -262,7 +282,9 @@ in OTP 25 (`ERLANG_ASN1_MODE=maps` selects it).
 - CHOICE index in text order.
 - An extensible SIZE on BIT STRING, OCTET STRING and character strings is "not yet implemented"
   for sizes outside the root; this is why 15 of the X.691 A.3 vectors fail. An extensible INTEGER
-  with one bound is treated as not extensible.
+  or SIZE with an open end (MIN or MAX) is decoded with its extension bit, but encoding it raises a
+  TypeError (except on character strings). With only a lower bound, the offset from that bound is
+  missing in an extensible INTEGER too.
 - Unions, intersections and serial constraints: only part of the constraint is used.
 - Permitted alphabet on NumericString and PrintableString: the 30.5.4 rule that decides whether
   characters are re-indexed is not applied. FROM on BMPString and UniversalString is ignored, and
@@ -291,6 +313,7 @@ construct is dropped.
   X.691 A.1 and A.2 values.
 - A mandatory extension addition is a mandatory field in Rust, so an encoding of the previous
   version cannot be decoded.
+- `INTEGER (MIN..MAX, ...)` and `SIZE (MIN..MAX, ...)` get no extension bit; `SIZE (0..MAX, ...)` does.
 - Union of ranges: only the first is used. Contained subtypes and named-number bounds are ignored.
   The extension marker of the last constraint of a series is lost; the extension bit stays after
   CONSTRAINED BY.
@@ -302,20 +325,23 @@ construct is dropped.
 
 ### asn1-per-ts
 
-The codec itself passes almost everything it can be given. The schema parser is the limit: 1334
+The codec itself passes almost everything it can be given. The schema parser is the limit: 1363
 vectors are in types it does not parse.
 
-Errors (reported as [issues 52 to 58](https://github.com/sysdevrun/asn1-per-ts/issues) of asn1-per-ts):
+Errors of version 2.2.0 (most of them reported as [issues 52 to 58](https://github.com/sysdevrun/asn1-per-ts/issues)
+of asn1-per-ts):
 
 - CHOICE index in text order when the module does not use AUTOMATIC TAGS.
 - A constraint on a type reference replaces the constraint of the referenced type instead of
   intersecting with it: with `Base ::= INTEGER (0..100)`, `Base (MIN..50)` loses its lower bound.
 - A bound beyond 2^53 is rounded while parsing: `INTEGER (-9007199254740993..MAX)` encodes 0 as
   `0720000000000000` instead of `0720000000000001`.
+- Numbers beyond 2^53 are rounded in ENUMERATED too, so two enumerations can get the same index.
+- A constraint that is extensible but has no bound, `INTEGER (MIN..MAX, ...)`, gets no extension bit.
 - An extension addition with a DEFAULT is encoded when it has the default value, and is not filled
   in on decode when absent.
 - Invalid UTF-8 is replaced by U+FFFD without an error, and a leading U+FEFF is dropped.
-- The decoder does not check that the input is used up. It accepts 31 invalid or non-minimal
+- The decoder does not check that the input is used up. It accepts 32 invalid or non-minimal
   encodings, among them a zero-octet INTEGER and a zero-octet open type.
 
 Limits:

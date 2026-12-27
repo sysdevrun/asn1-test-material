@@ -27,6 +27,10 @@ m.add('MixedAuto', Enumerated([('a', 5), 'b', ('c', 0), 'd']),
       note='identifiers without number take the smallest values not used explicitly (X.680 20.3)')
 m.add('BigGaps', Enumerated([('x', 2147483647), ('y', -2147483648), ('z', 0)]), ['y', 'z', 'x'])
 
+m.add('AboveBinary64', Enumerated([('c', 2 ** 53 + 2), ('b', 2 ** 53 + 1), ('a', 2 ** 53)]),
+      [V('a', 'value 2^53 -> index 0'), V('b', 'value 2^53 + 1 -> index 1'), V('c', 'value 2^53 + 2 -> index 2')],
+      note='2^53 + 1 is not a binary64 number: rounding it makes two enumerations equal', tags=['big-integer'])
+
 m = module('EnumeratedExtensible', '03-enumerated', 'ENUMERATED with extension marker',
            doc='''One extension bit, then either the root index (constrained) or the index among the
            extension additions as a normally small non-negative whole number (14.3, 11.6).''',

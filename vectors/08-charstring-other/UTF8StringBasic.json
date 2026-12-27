@@ -288,6 +288,60 @@
         {"offset": 25, "length": 3, "bits": "111", "path": "n", "desc": "constrained whole number 7, as 7-(0)=7 in 3 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 28, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
       ]
+    },
+    {
+      "id": "UTF8StringBasic.Text.013",
+      "type": "Text",
+      "kind": "roundtrip",
+      "note": "U+FEFF at the start is a character of the value, not a byte order mark to drop",
+      "value": "\ufeffA",
+      "asn1": "{ {0, 0, 254, 255}, \"A\" }",
+      "hex": "04EFBBBF41",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["30.6"],
+      "tags": ["charstring", "utf8string", "non-ascii", "byte-order-mark"],
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1-per-ts"], "issues": ["UTF8StringBasic"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 32, "bits": "11101111101110111011111101000001", "path": "", "desc": "UTF8String contents octets", "clause": "30.6"}
+      ]
+    },
+    {
+      "id": "UTF8StringBasic.Text.014",
+      "type": "Text",
+      "kind": "roundtrip",
+      "note": "U+FEFF alone",
+      "value": "\ufeff",
+      "asn1": "{0, 0, 254, 255}",
+      "hex": "03EFBBBF",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["30.6"],
+      "tags": ["charstring", "utf8string", "non-ascii", "byte-order-mark"],
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1-per-ts"], "issues": ["UTF8StringBasic"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 24, "bits": "111011111011101110111111", "path": "", "desc": "UTF8String contents octets", "clause": "30.6"}
+      ]
+    },
+    {
+      "id": "UTF8StringBasic.Text.015",
+      "type": "Text",
+      "kind": "roundtrip",
+      "note": "U+FEFF inside the text",
+      "value": "A\ufeffB",
+      "asn1": "{ \"A\", {0, 0, 254, 255}, \"B\" }",
+      "hex": "0541EFBBBF42",
+      "bits": 48,
+      "canonical": true,
+      "clauses": ["30.6"],
+      "tags": ["charstring", "utf8string", "non-ascii", "byte-order-mark"],
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000101", "path": "", "desc": "length determinant: 5 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 40, "bits": "0100000111101111101110111011111101000010", "path": "", "desc": "UTF8String contents octets", "clause": "30.6"}
+      ]
     }
   ]
 }

@@ -1,0 +1,1130 @@
+{
+  "format": "asn1-test-material/1",
+  "encodingRules": "BASIC-PER UNALIGNED",
+  "module": "ConstraintsMinMaxOfParent",
+  "schema": "schemas/14-constraints/ConstraintsMinMaxOfParent.asn",
+  "title": "MIN and MAX in a constraint on a constrained type",
+  "vectors": [
+    {
+      "id": "ConstraintsMinMaxOfParent.Base.000",
+      "type": "Base",
+      "kind": "roundtrip",
+      "value": 10,
+      "asn1": "10",
+      "hex": "00",
+      "bits": 7,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent"],
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 7, "bits": "0000000", "path": "", "desc": "constrained whole number 10, as 10-(10)=0 in 7 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.Base.001",
+      "type": "Base",
+      "kind": "roundtrip",
+      "value": 100,
+      "asn1": "100",
+      "hex": "B4",
+      "bits": 7,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent"],
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 7, "bits": "1011010", "path": "", "desc": "constrained whole number 100, as 100-(10)=90 in 7 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.BaseMinToMax.000",
+      "type": "BaseMinToMax",
+      "kind": "roundtrip",
+      "value": 10,
+      "asn1": "10",
+      "hex": "00",
+      "bits": 7,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent"],
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 7, "bits": "0000000", "path": "", "desc": "constrained whole number 10, as 10-(10)=0 in 7 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.BaseMinToMax.001",
+      "type": "BaseMinToMax",
+      "kind": "roundtrip",
+      "value": 55,
+      "asn1": "55",
+      "hex": "5A",
+      "bits": 7,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent"],
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 7, "bits": "0101101", "path": "", "desc": "constrained whole number 55, as 55-(10)=45 in 7 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.BaseMinToMax.002",
+      "type": "BaseMinToMax",
+      "kind": "roundtrip",
+      "value": 100,
+      "asn1": "100",
+      "hex": "B4",
+      "bits": 7,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent"],
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 7, "bits": "1011010", "path": "", "desc": "constrained whole number 100, as 100-(10)=90 in 7 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.BaseMinTo50.000",
+      "type": "BaseMinTo50",
+      "kind": "roundtrip",
+      "value": 10,
+      "asn1": "10",
+      "hex": "00",
+      "bits": 6,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent"],
+      "verification": {"agree": ["asn1c", "pycrate", "asn1tools", "rasn"], "disagree": ["erlang", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 6, "bits": "000000", "path": "", "desc": "constrained whole number 10, as 10-(10)=0 in 6 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 6, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.BaseMinTo50.001",
+      "type": "BaseMinTo50",
+      "kind": "roundtrip",
+      "value": 50,
+      "asn1": "50",
+      "hex": "A0",
+      "bits": 6,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent"],
+      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["erlang", "asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 6, "bits": "101000", "path": "", "desc": "constrained whole number 50, as 50-(10)=40 in 6 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 6, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.BaseTwice.000",
+      "type": "BaseTwice",
+      "kind": "roundtrip",
+      "value": 20,
+      "asn1": "20",
+      "hex": "00",
+      "bits": 5,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent"],
+      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed", "unsupported": ["erlang"]},
+      "breakdown": [
+        {"offset": 0, "length": 5, "bits": "00000", "path": "", "desc": "constrained whole number 20, as 20-(20)=0 in 5 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 5, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.BaseTwice.001",
+      "type": "BaseTwice",
+      "kind": "roundtrip",
+      "value": 50,
+      "asn1": "50",
+      "hex": "F0",
+      "bits": 5,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent"],
+      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed", "unsupported": ["erlang"]},
+      "breakdown": [
+        {"offset": 0, "length": 5, "bits": "11110", "path": "", "desc": "constrained whole number 50, as 50-(20)=30 in 5 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 5, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.BaseMinTo50Ext.000",
+      "type": "BaseMinTo50Ext",
+      "kind": "roundtrip",
+      "value": 10,
+      "asn1": "10",
+      "hex": "00",
+      "bits": 7,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent", "extensible"],
+      "verification": {"agree": ["asn1c", "pycrate", "asn1tools", "rasn"], "disagree": ["erlang", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: 10 is within the extension root", "clause": "13.1"},
+        {"offset": 1, "length": 6, "bits": "000000", "path": "", "desc": "constrained whole number 10, as 10-(10)=0 in 6 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.BaseMinTo50Ext.001",
+      "type": "BaseMinTo50Ext",
+      "kind": "roundtrip",
+      "value": 50,
+      "asn1": "50",
+      "hex": "50",
+      "bits": 7,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent", "extensible"],
+      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "single"},
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: 50 is within the extension root", "clause": "13.1"},
+        {"offset": 1, "length": 6, "bits": "101000", "path": "", "desc": "constrained whole number 50, as 50-(10)=40 in 6 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.Inline.000",
+      "type": "Inline",
+      "kind": "roundtrip",
+      "value": 1,
+      "asn1": "1",
+      "hex": "00",
+      "bits": 5,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent"],
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
+      "breakdown": [
+        {"offset": 0, "length": 5, "bits": "00000", "path": "", "desc": "constrained whole number 1, as 1-(1)=0 in 5 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 5, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.Inline.001",
+      "type": "Inline",
+      "kind": "roundtrip",
+      "value": 20,
+      "asn1": "20",
+      "hex": "98",
+      "bits": 5,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent"],
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
+      "breakdown": [
+        {"offset": 0, "length": 5, "bits": "10011", "path": "", "desc": "constrained whole number 20, as 20-(1)=19 in 5 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 5, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.Positive.000",
+      "type": "Positive",
+      "kind": "roundtrip",
+      "value": 1,
+      "asn1": "1",
+      "hex": "0100",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent"],
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "00000000", "path": "", "desc": "semi-constrained whole number 1, as 1-(1)=0", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.Positive.001",
+      "type": "Positive",
+      "kind": "roundtrip",
+      "value": 256,
+      "asn1": "256",
+      "hex": "01FF",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent"],
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "11111111", "path": "", "desc": "semi-constrained whole number 256, as 256-(1)=255", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.PositiveTo10.000",
+      "type": "PositiveTo10",
+      "kind": "roundtrip",
+      "value": 1,
+      "asn1": "1",
+      "hex": "00",
+      "bits": 4,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent"],
+      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed", "unsupported": ["erlang"]},
+      "breakdown": [
+        {"offset": 0, "length": 4, "bits": "0000", "path": "", "desc": "constrained whole number 1, as 1-(1)=0 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.PositiveTo10.001",
+      "type": "PositiveTo10",
+      "kind": "roundtrip",
+      "value": 10,
+      "asn1": "10",
+      "hex": "90",
+      "bits": 4,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent"],
+      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed", "unsupported": ["erlang"]},
+      "breakdown": [
+        {"offset": 0, "length": 4, "bits": "1001", "path": "", "desc": "constrained whole number 10, as 10-(1)=9 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.PositiveFrom5.000",
+      "type": "PositiveFrom5",
+      "kind": "roundtrip",
+      "value": 5,
+      "asn1": "5",
+      "hex": "0100",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent"],
+      "verification": {"agree": ["asn1c", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["erlang", "asn1tools"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "00000000", "path": "", "desc": "semi-constrained whole number 5, as 5-(5)=0", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.PositiveFrom5.001",
+      "type": "PositiveFrom5",
+      "kind": "roundtrip",
+      "value": 260,
+      "asn1": "260",
+      "hex": "01FF",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent"],
+      "verification": {"agree": ["asn1c", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["erlang", "asn1tools"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "11111111", "path": "", "desc": "semi-constrained whole number 260, as 260-(5)=255", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.ExtBase.000",
+      "type": "ExtBase",
+      "kind": "roundtrip",
+      "value": 10,
+      "asn1": "10",
+      "hex": "00",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent", "extensible"],
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: 10 is within the extension root", "clause": "13.1"},
+        {"offset": 1, "length": 7, "bits": "0000000", "path": "", "desc": "constrained whole number 10, as 10-(10)=0 in 7 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.ExtBase.001",
+      "type": "ExtBase",
+      "kind": "roundtrip",
+      "value": 100,
+      "asn1": "100",
+      "hex": "5A",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent", "extensible"],
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: 100 is within the extension root", "clause": "13.1"},
+        {"offset": 1, "length": 7, "bits": "1011010", "path": "", "desc": "constrained whole number 100, as 100-(10)=90 in 7 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.ExtBase.002",
+      "type": "ExtBase",
+      "kind": "roundtrip",
+      "value": 101,
+      "asn1": "101",
+      "hex": "80B280",
+      "bits": 17,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent", "extensible"],
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: 101 is outside the extension root", "clause": "13.1"},
+        {"offset": 1, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 9, "length": 8, "bits": "01100101", "path": "", "desc": "unconstrained whole number 101, 2's complement", "clause": "11.8.3"},
+        {"offset": 17, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.ExtBaseTo50.000",
+      "type": "ExtBaseTo50",
+      "kind": "roundtrip",
+      "value": 10,
+      "asn1": "10",
+      "hex": "00",
+      "bits": 6,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent"],
+      "verification": {"agree": ["asn1c", "pycrate", "asn1tools", "rasn"], "disagree": ["erlang", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 6, "bits": "000000", "path": "", "desc": "constrained whole number 10, as 10-(10)=0 in 6 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 6, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.ExtBaseTo50.001",
+      "type": "ExtBaseTo50",
+      "kind": "roundtrip",
+      "value": 50,
+      "asn1": "50",
+      "hex": "A0",
+      "bits": 6,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent"],
+      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["erlang", "asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 6, "bits": "101000", "path": "", "desc": "constrained whole number 50, as 50-(10)=40 in 6 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 6, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.ExtBaseFrom50.000",
+      "type": "ExtBaseFrom50",
+      "kind": "roundtrip",
+      "value": 50,
+      "asn1": "50",
+      "hex": "00",
+      "bits": 6,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent"],
+      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["erlang", "asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 6, "bits": "000000", "path": "", "desc": "constrained whole number 50, as 50-(50)=0 in 6 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 6, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.ExtBaseFrom50.001",
+      "type": "ExtBaseFrom50",
+      "kind": "roundtrip",
+      "value": 100,
+      "asn1": "100",
+      "hex": "C8",
+      "bits": 6,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent"],
+      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["erlang", "asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 6, "bits": "110010", "path": "", "desc": "constrained whole number 100, as 100-(50)=50 in 6 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 6, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.Octets.000",
+      "type": "Octets",
+      "kind": "roundtrip",
+      "value": "0000",
+      "asn1": "'0000'H",
+      "hex": "000000",
+      "bits": 19,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3", "10.3.10"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size"],
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "000", "path": "", "desc": "length determinant: 2 octets, as 2-2=0 in 3 bits (range 2..8)", "clause": "11.9.4.1"},
+        {"offset": 3, "length": 16, "bits": "0000000000000000", "path": "", "desc": "octet string value (2 octets)", "clause": "17"},
+        {"offset": 19, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.Octets.001",
+      "type": "Octets",
+      "kind": "roundtrip",
+      "value": "0000000000000000",
+      "asn1": "'0000000000000000'H",
+      "hex": "C00000000000000000",
+      "bits": 67,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3", "10.3.10"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size"],
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "110", "path": "", "desc": "length determinant: 8 octets, as 8-2=6 in 3 bits (range 2..8)", "clause": "11.9.4.1"},
+        {"offset": 3, "length": 64, "bits": "0000000000000000000000000000000000000000000000000000000000000000", "path": "", "desc": "octet string value (8 octets)", "clause": "17"},
+        {"offset": 67, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.OctetsFrom4.000",
+      "type": "OctetsFrom4",
+      "kind": "roundtrip",
+      "value": "00000000",
+      "asn1": "'00000000'H",
+      "hex": "0000000000",
+      "bits": 35,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3", "10.3.10"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size", "interpretation"],
+      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["erlang", "asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "000", "path": "", "desc": "length determinant: 4 octets, as 4-4=0 in 3 bits (range 4..8)", "clause": "11.9.4.1"},
+        {"offset": 3, "length": 32, "bits": "00000000000000000000000000000000", "path": "", "desc": "octet string value (4 octets)", "clause": "17"},
+        {"offset": 35, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.OctetsFrom4.001",
+      "type": "OctetsFrom4",
+      "kind": "roundtrip",
+      "value": "0000000000000000",
+      "asn1": "'0000000000000000'H",
+      "hex": "800000000000000000",
+      "bits": 67,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3", "10.3.10"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size", "interpretation"],
+      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["erlang", "asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "100", "path": "", "desc": "length determinant: 8 octets, as 8-4=4 in 3 bits (range 4..8)", "clause": "11.9.4.1"},
+        {"offset": 3, "length": 64, "bits": "0000000000000000000000000000000000000000000000000000000000000000", "path": "", "desc": "octet string value (8 octets)", "clause": "17"},
+        {"offset": 67, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.OctetsTo5.000",
+      "type": "OctetsTo5",
+      "kind": "roundtrip",
+      "value": "0000",
+      "asn1": "'0000'H",
+      "hex": "000000",
+      "bits": 18,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3", "10.3.10"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size", "interpretation"],
+      "verification": {"agree": ["asn1c", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed", "unsupported": ["erlang"]},
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "00", "path": "", "desc": "length determinant: 2 octets, as 2-2=0 in 2 bits (range 2..5)", "clause": "11.9.4.1"},
+        {"offset": 2, "length": 16, "bits": "0000000000000000", "path": "", "desc": "octet string value (2 octets)", "clause": "17"},
+        {"offset": 18, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.OctetsTo5.001",
+      "type": "OctetsTo5",
+      "kind": "roundtrip",
+      "value": "0000000000",
+      "asn1": "'0000000000'H",
+      "hex": "C00000000000",
+      "bits": 42,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3", "10.3.10"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size", "interpretation"],
+      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed", "unsupported": ["erlang"]},
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "11", "path": "", "desc": "length determinant: 5 octets, as 5-2=3 in 2 bits (range 2..5)", "clause": "11.9.4.1"},
+        {"offset": 2, "length": 40, "bits": "0000000000000000000000000000000000000000", "path": "", "desc": "octet string value (5 octets)", "clause": "17"},
+        {"offset": 42, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.OctetsInline.000",
+      "type": "OctetsInline",
+      "kind": "roundtrip",
+      "value": "00000000",
+      "asn1": "'00000000'H",
+      "hex": "0000000000",
+      "bits": 35,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3", "10.3.10"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size", "interpretation"],
+      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["erlang", "asn1tools"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "000", "path": "", "desc": "length determinant: 4 octets, as 4-4=0 in 3 bits (range 4..8)", "clause": "11.9.4.1"},
+        {"offset": 3, "length": 32, "bits": "00000000000000000000000000000000", "path": "", "desc": "octet string value (4 octets)", "clause": "17"},
+        {"offset": 35, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.OctetsInline.001",
+      "type": "OctetsInline",
+      "kind": "roundtrip",
+      "value": "0000000000000000",
+      "asn1": "'0000000000000000'H",
+      "hex": "800000000000000000",
+      "bits": 67,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3", "10.3.10"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size", "interpretation"],
+      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["erlang", "asn1tools"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "100", "path": "", "desc": "length determinant: 8 octets, as 8-4=4 in 3 bits (range 4..8)", "clause": "11.9.4.1"},
+        {"offset": 3, "length": 64, "bits": "0000000000000000000000000000000000000000000000000000000000000000", "path": "", "desc": "octet string value (8 octets)", "clause": "17"},
+        {"offset": 67, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.ExtOctets.000",
+      "type": "ExtOctets",
+      "kind": "roundtrip",
+      "value": "0000",
+      "asn1": "'0000'H",
+      "hex": "000000",
+      "bits": 20,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3", "10.3.10"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size", "extensible"],
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 2 is within the extension root", "clause": "17.3"},
+        {"offset": 1, "length": 3, "bits": "000", "path": "", "desc": "length determinant: 2 octets, as 2-2=0 in 3 bits (range 2..8)", "clause": "11.9.4.1"},
+        {"offset": 4, "length": 16, "bits": "0000000000000000", "path": "", "desc": "octet string value (2 octets)", "clause": "17"},
+        {"offset": 20, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.ExtOctets.001",
+      "type": "ExtOctets",
+      "kind": "roundtrip",
+      "value": "000000000000000000",
+      "asn1": "'000000000000000000'H",
+      "hex": "8480000000000000000000",
+      "bits": 81,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3", "10.3.10"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size", "extensible"],
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: size 9 is outside the extension root", "clause": "17.3"},
+        {"offset": 1, "length": 8, "bits": "00001001", "path": "", "desc": "length determinant: 9 octets", "clause": "11.9.3.6"},
+        {"offset": 9, "length": 72, "path": "", "desc": "octet string value (9 octets)", "clause": "17"},
+        {"offset": 81, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.ExtOctetsFrom4.000",
+      "type": "ExtOctetsFrom4",
+      "kind": "roundtrip",
+      "value": "00000000",
+      "asn1": "'00000000'H",
+      "hex": "0000000000",
+      "bits": 35,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3", "10.3.10"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size", "interpretation"],
+      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["erlang", "asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "000", "path": "", "desc": "length determinant: 4 octets, as 4-4=0 in 3 bits (range 4..8)", "clause": "11.9.4.1"},
+        {"offset": 3, "length": 32, "bits": "00000000000000000000000000000000", "path": "", "desc": "octet string value (4 octets)", "clause": "17"},
+        {"offset": 35, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.ExtOctetsFrom4.001",
+      "type": "ExtOctetsFrom4",
+      "kind": "roundtrip",
+      "value": "0000000000000000",
+      "asn1": "'0000000000000000'H",
+      "hex": "800000000000000000",
+      "bits": 67,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3", "10.3.10"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size", "interpretation"],
+      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["erlang", "asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "100", "path": "", "desc": "length determinant: 8 octets, as 8-4=4 in 3 bits (range 4..8)", "clause": "11.9.4.1"},
+        {"offset": 3, "length": 64, "bits": "0000000000000000000000000000000000000000000000000000000000000000", "path": "", "desc": "octet string value (8 octets)", "clause": "17"},
+        {"offset": 67, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.Bits.000",
+      "type": "Bits",
+      "kind": "roundtrip",
+      "value": {"value": "80", "length": 2},
+      "asn1": "'10'B",
+      "hex": "10",
+      "bits": 5,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3", "10.3.10"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size"],
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "000", "path": "", "desc": "length determinant: 2 bits, as 2-2=0 in 3 bits (range 2..8)", "clause": "11.9.4.1"},
+        {"offset": 3, "length": 2, "bits": "10", "path": "", "desc": "bit string value (2 bits)", "clause": "16"},
+        {"offset": 5, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.Bits.001",
+      "type": "Bits",
+      "kind": "roundtrip",
+      "value": {"value": "AA", "length": 8},
+      "asn1": "'10101010'B",
+      "hex": "D540",
+      "bits": 11,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3", "10.3.10"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size"],
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "110", "path": "", "desc": "length determinant: 8 bits, as 8-2=6 in 3 bits (range 2..8)", "clause": "11.9.4.1"},
+        {"offset": 3, "length": 8, "bits": "10101010", "path": "", "desc": "bit string value (8 bits)", "clause": "16"},
+        {"offset": 11, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.BitsFrom4.000",
+      "type": "BitsFrom4",
+      "kind": "roundtrip",
+      "value": {"value": "A0", "length": 4},
+      "asn1": "'1010'B",
+      "hex": "14",
+      "bits": 7,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3", "10.3.10"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size", "interpretation"],
+      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["erlang", "asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "000", "path": "", "desc": "length determinant: 4 bits, as 4-4=0 in 3 bits (range 4..8)", "clause": "11.9.4.1"},
+        {"offset": 3, "length": 4, "bits": "1010", "path": "", "desc": "bit string value (4 bits)", "clause": "16"},
+        {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.BitsFrom4.001",
+      "type": "BitsFrom4",
+      "kind": "roundtrip",
+      "value": {"value": "AA", "length": 8},
+      "asn1": "'10101010'B",
+      "hex": "9540",
+      "bits": 11,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3", "10.3.10"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size", "interpretation"],
+      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["erlang", "asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "100", "path": "", "desc": "length determinant: 8 bits, as 8-4=4 in 3 bits (range 4..8)", "clause": "11.9.4.1"},
+        {"offset": 3, "length": 8, "bits": "10101010", "path": "", "desc": "bit string value (8 bits)", "clause": "16"},
+        {"offset": 11, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.Text.000",
+      "type": "Text",
+      "kind": "roundtrip",
+      "value": "ab",
+      "asn1": "\"ab\"",
+      "hex": "187100",
+      "bits": 17,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3", "10.3.10"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size"],
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "000", "path": "", "desc": "length determinant: 2 characters, as 2-2=0 in 3 bits (range 2..8)", "clause": "11.9.4.1"},
+        {"offset": 3, "length": 14, "bits": "11000011100010", "path": "", "desc": "2 characters x 7 bits; N=128 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 17, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.Text.001",
+      "type": "Text",
+      "kind": "roundtrip",
+      "value": "abcdefgh",
+      "asn1": "\"abcdefgh\"",
+      "hex": "D87163C997367D00",
+      "bits": 59,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3", "10.3.10"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size"],
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "110", "path": "", "desc": "length determinant: 8 characters, as 8-2=6 in 3 bits (range 2..8)", "clause": "11.9.4.1"},
+        {"offset": 3, "length": 56, "bits": "11000011100010110001111001001100101110011011001111101000", "path": "", "desc": "8 characters x 7 bits; N=128 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 59, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.TextFrom4.000",
+      "type": "TextFrom4",
+      "kind": "roundtrip",
+      "value": "abcd",
+      "asn1": "\"abcd\"",
+      "hex": "187163C8",
+      "bits": 31,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3", "10.3.10"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size", "interpretation"],
+      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["erlang", "asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "000", "path": "", "desc": "length determinant: 4 characters, as 4-4=0 in 3 bits (range 4..8)", "clause": "11.9.4.1"},
+        {"offset": 3, "length": 28, "bits": "1100001110001011000111100100", "path": "", "desc": "4 characters x 7 bits; N=128 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 31, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.TextFrom4.001",
+      "type": "TextFrom4",
+      "kind": "roundtrip",
+      "value": "abcdefgh",
+      "asn1": "\"abcdefgh\"",
+      "hex": "987163C997367D00",
+      "bits": 59,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3", "10.3.10"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size", "interpretation"],
+      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["erlang", "asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "100", "path": "", "desc": "length determinant: 8 characters, as 8-4=4 in 3 bits (range 4..8)", "clause": "11.9.4.1"},
+        {"offset": 3, "length": 56, "bits": "11000011100010110001111001001100101110011011001111101000", "path": "", "desc": "8 characters x 7 bits; N=128 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 59, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.TextTo5.000",
+      "type": "TextTo5",
+      "kind": "roundtrip",
+      "value": "ab",
+      "asn1": "\"ab\"",
+      "hex": "30E2",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3", "10.3.10"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size", "interpretation"],
+      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed", "unsupported": ["erlang"]},
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "00", "path": "", "desc": "length determinant: 2 characters, as 2-2=0 in 2 bits (range 2..5)", "clause": "11.9.4.1"},
+        {"offset": 2, "length": 14, "bits": "11000011100010", "path": "", "desc": "2 characters x 7 bits; N=128 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.TextTo5.001",
+      "type": "TextTo5",
+      "kind": "roundtrip",
+      "value": "abcde",
+      "asn1": "\"abcde\"",
+      "hex": "F0E2C79328",
+      "bits": 37,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3", "10.3.10"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size", "interpretation"],
+      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed", "unsupported": ["erlang"]},
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "11", "path": "", "desc": "length determinant: 5 characters, as 5-2=3 in 2 bits (range 2..5)", "clause": "11.9.4.1"},
+        {"offset": 2, "length": 35, "bits": "11000011100010110001111001001100101", "path": "", "desc": "5 characters x 7 bits; N=128 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 37, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.List.000",
+      "type": "List",
+      "kind": "roundtrip",
+      "value": [1, 2],
+      "asn1": "{ 1, 2 }",
+      "hex": "0500",
+      "bits": 9,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3", "10.3.10"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size"],
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "000", "path": "", "desc": "length determinant: 2 components, as 2-2=0 in 3 bits (range 2..8)", "clause": "11.9.4.1"},
+        {"offset": 3, "length": 3, "bits": "001", "path": "[0]", "desc": "constrained whole number 1, as 1-(0)=1 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 6, "length": 3, "bits": "010", "path": "[1]", "desc": "constrained whole number 2, as 2-(0)=2 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.List.001",
+      "type": "List",
+      "kind": "roundtrip",
+      "value": [0, 1, 2, 3, 4, 5, 6, 7],
+      "asn1": "{ 0, 1, 2, 3, 4, 5, 6, 7 }",
+      "hex": "C0A72EE0",
+      "bits": 27,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3", "10.3.10"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size"],
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "110", "path": "", "desc": "length determinant: 8 components, as 8-2=6 in 3 bits (range 2..8)", "clause": "11.9.4.1"},
+        {"offset": 3, "length": 3, "bits": "000", "path": "[0]", "desc": "constrained whole number 0, as 0-(0)=0 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 6, "length": 3, "bits": "001", "path": "[1]", "desc": "constrained whole number 1, as 1-(0)=1 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 9, "length": 3, "bits": "010", "path": "[2]", "desc": "constrained whole number 2, as 2-(0)=2 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 12, "length": 3, "bits": "011", "path": "[3]", "desc": "constrained whole number 3, as 3-(0)=3 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 15, "length": 3, "bits": "100", "path": "[4]", "desc": "constrained whole number 4, as 4-(0)=4 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 18, "length": 3, "bits": "101", "path": "[5]", "desc": "constrained whole number 5, as 5-(0)=5 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 21, "length": 3, "bits": "110", "path": "[6]", "desc": "constrained whole number 6, as 6-(0)=6 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 24, "length": 3, "bits": "111", "path": "[7]", "desc": "constrained whole number 7, as 7-(0)=7 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 27, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.ListFrom4.000",
+      "type": "ListFrom4",
+      "kind": "roundtrip",
+      "value": [1, 2, 3, 4],
+      "asn1": "{ 1, 2, 3, 4 }",
+      "hex": "0538",
+      "bits": 15,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3", "10.3.10"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size", "interpretation"],
+      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["erlang", "asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "000", "path": "", "desc": "length determinant: 4 components, as 4-4=0 in 3 bits (range 4..8)", "clause": "11.9.4.1"},
+        {"offset": 3, "length": 3, "bits": "001", "path": "[0]", "desc": "constrained whole number 1, as 1-(0)=1 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 6, "length": 3, "bits": "010", "path": "[1]", "desc": "constrained whole number 2, as 2-(0)=2 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 9, "length": 3, "bits": "011", "path": "[2]", "desc": "constrained whole number 3, as 3-(0)=3 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 12, "length": 3, "bits": "100", "path": "[3]", "desc": "constrained whole number 4, as 4-(0)=4 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 15, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.ListFrom4.001",
+      "type": "ListFrom4",
+      "kind": "roundtrip",
+      "value": [0, 1, 2, 3, 4, 5, 6, 7],
+      "asn1": "{ 0, 1, 2, 3, 4, 5, 6, 7 }",
+      "hex": "80A72EE0",
+      "bits": 27,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3", "10.3.10"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size", "interpretation"],
+      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["erlang", "asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "100", "path": "", "desc": "length determinant: 8 components, as 8-4=4 in 3 bits (range 4..8)", "clause": "11.9.4.1"},
+        {"offset": 3, "length": 3, "bits": "000", "path": "[0]", "desc": "constrained whole number 0, as 0-(0)=0 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 6, "length": 3, "bits": "001", "path": "[1]", "desc": "constrained whole number 1, as 1-(0)=1 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 9, "length": 3, "bits": "010", "path": "[2]", "desc": "constrained whole number 2, as 2-(0)=2 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 12, "length": 3, "bits": "011", "path": "[3]", "desc": "constrained whole number 3, as 3-(0)=3 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 15, "length": 3, "bits": "100", "path": "[4]", "desc": "constrained whole number 4, as 4-(0)=4 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 18, "length": 3, "bits": "101", "path": "[5]", "desc": "constrained whole number 5, as 5-(0)=5 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 21, "length": 3, "bits": "110", "path": "[6]", "desc": "constrained whole number 6, as 6-(0)=6 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 24, "length": 3, "bits": "111", "path": "[7]", "desc": "constrained whole number 7, as 7-(0)=7 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 27, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.ListTo5.000",
+      "type": "ListTo5",
+      "kind": "roundtrip",
+      "value": [1, 2],
+      "asn1": "{ 1, 2 }",
+      "hex": "0A",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3", "10.3.10"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size", "interpretation"],
+      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed", "unsupported": ["erlang"]},
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "00", "path": "", "desc": "length determinant: 2 components, as 2-2=0 in 2 bits (range 2..5)", "clause": "11.9.4.1"},
+        {"offset": 2, "length": 3, "bits": "001", "path": "[0]", "desc": "constrained whole number 1, as 1-(0)=1 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 5, "length": 3, "bits": "010", "path": "[1]", "desc": "constrained whole number 2, as 2-(0)=2 in 3 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.ListTo5.001",
+      "type": "ListTo5",
+      "kind": "roundtrip",
+      "value": [1, 2, 3, 4, 5],
+      "asn1": "{ 1, 2, 3, 4, 5 }",
+      "hex": "CA7280",
+      "bits": 17,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3", "10.3.10"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size", "interpretation"],
+      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed", "unsupported": ["erlang"]},
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "11", "path": "", "desc": "length determinant: 5 components, as 5-2=3 in 2 bits (range 2..5)", "clause": "11.9.4.1"},
+        {"offset": 2, "length": 3, "bits": "001", "path": "[0]", "desc": "constrained whole number 1, as 1-(0)=1 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 5, "length": 3, "bits": "010", "path": "[1]", "desc": "constrained whole number 2, as 2-(0)=2 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 8, "length": 3, "bits": "011", "path": "[2]", "desc": "constrained whole number 3, as 3-(0)=3 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 11, "length": 3, "bits": "100", "path": "[3]", "desc": "constrained whole number 4, as 4-(0)=4 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 14, "length": 3, "bits": "101", "path": "[4]", "desc": "constrained whole number 5, as 5-(0)=5 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 17, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.BaseMinTo50.002",
+      "type": "BaseMinTo50",
+      "kind": "encode-reject",
+      "note": "below the lower bound of the parent type",
+      "value": 9,
+      "asn1": "9",
+      "clauses": ["10.3.20", "B.3"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent"],
+      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["erlang", "asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"}
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.BaseTwice.002",
+      "type": "BaseTwice",
+      "kind": "encode-reject",
+      "note": "above the upper bound of the parent type",
+      "value": 51,
+      "asn1": "51",
+      "clauses": ["10.3.20", "B.3"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent"],
+      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed", "unsupported": ["erlang"]}
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.OctetsFrom4.002",
+      "type": "OctetsFrom4",
+      "kind": "encode-reject",
+      "note": "longer than the parent type permits",
+      "value": "000000000000000000",
+      "asn1": "'000000000000000000'H",
+      "clauses": ["10.3.20", "B.3", "10.3.10"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size", "interpretation"],
+      "verification": {"agree": ["asn1c", "pycrate", "asn1tools", "rasn"], "disagree": ["erlang", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"}
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.OctetsTo5.002",
+      "type": "OctetsTo5",
+      "kind": "encode-reject",
+      "note": "shorter than the parent type permits",
+      "value": "00",
+      "asn1": "'00'H",
+      "clauses": ["10.3.20", "B.3", "10.3.10"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size", "interpretation"],
+      "verification": {"agree": ["asn1c", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed", "unsupported": ["erlang"]}
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.BaseLast.000",
+      "type": "BaseLast",
+      "kind": "roundtrip",
+      "value": 100,
+      "asn1": "100",
+      "hex": "00",
+      "bits": 0,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent", "zero-bits"],
+      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["erlang", "asn1tools", "asn1-per-ts"], "issues": ["EMPTY-ENCODING"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 0, "bits": "", "path": "", "desc": "single value 100: no bits", "clause": "13.2.1"},
+        {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "empty encoding replaced by a single zero octet", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.OctetsLast.000",
+      "type": "OctetsLast",
+      "kind": "roundtrip",
+      "value": "0001020304050607",
+      "asn1": "'0001020304050607'H",
+      "hex": "0001020304050607",
+      "bits": 64,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3", "10.3.10"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size", "interpretation"],
+      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["erlang", "asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 64, "bits": "0000000000000001000000100000001100000100000001010000011000000111", "path": "", "desc": "octet string value (8 octets)", "clause": "17"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.OctetsFrom4Ext.000",
+      "type": "OctetsFrom4Ext",
+      "kind": "roundtrip",
+      "value": "00000000",
+      "asn1": "'00000000'H",
+      "hex": "0000000000",
+      "bits": 36,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3", "10.3.10"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size", "interpretation", "extensible"],
+      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["erlang", "asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 4 is within the extension root", "clause": "17.3"},
+        {"offset": 1, "length": 3, "bits": "000", "path": "", "desc": "length determinant: 4 octets, as 4-4=0 in 3 bits (range 4..8)", "clause": "11.9.4.1"},
+        {"offset": 4, "length": 32, "bits": "00000000000000000000000000000000", "path": "", "desc": "octet string value (4 octets)", "clause": "17"},
+        {"offset": 36, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.OctetsFrom4Ext.001",
+      "type": "OctetsFrom4Ext",
+      "kind": "roundtrip",
+      "value": "0000000000000000",
+      "asn1": "'0000000000000000'H",
+      "hex": "400000000000000000",
+      "bits": 68,
+      "canonical": true,
+      "clauses": ["10.3.20", "B.3", "10.3.10"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size", "interpretation", "extensible"],
+      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "single"},
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 8 is within the extension root", "clause": "17.3"},
+        {"offset": 1, "length": 3, "bits": "100", "path": "", "desc": "length determinant: 8 octets, as 8-4=4 in 3 bits (range 4..8)", "clause": "11.9.4.1"},
+        {"offset": 4, "length": 64, "bits": "0000000000000000000000000000000000000000000000000000000000000000", "path": "", "desc": "octet string value (8 octets)", "clause": "17"},
+        {"offset": 68, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.ExtBaseTo50.002",
+      "type": "ExtBaseTo50",
+      "kind": "encode-reject",
+      "note": "in the root of the parent type, above the new upper bound",
+      "value": 60,
+      "asn1": "60",
+      "clauses": ["10.3.20", "B.3"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent"],
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"}
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.ExtBaseFrom50.002",
+      "type": "ExtBaseFrom50",
+      "kind": "encode-reject",
+      "note": "an extension value of the parent type: the constraint drops the extensibility",
+      "value": 101,
+      "asn1": "101",
+      "clauses": ["10.3.20", "B.3"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent"],
+      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["erlang", "asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"}
+    },
+    {
+      "id": "ConstraintsMinMaxOfParent.ExtOctetsFrom4.002",
+      "type": "ExtOctetsFrom4",
+      "kind": "encode-reject",
+      "note": "an extension size of the parent type: the constraint drops the extensibility",
+      "value": "000000000000000000",
+      "asn1": "'000000000000000000'H",
+      "clauses": ["10.3.20", "B.3", "10.3.10"],
+      "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size", "interpretation"],
+      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["erlang", "asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"}
+    }
+  ]
+}

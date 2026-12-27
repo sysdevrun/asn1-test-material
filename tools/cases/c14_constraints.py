@@ -81,6 +81,67 @@ m.add('ParentMin', Integer(0, 50, asn1='BaseRange (MIN..50)'), [0, 50],
 m.add('ParentMax', Integer(50, 100, asn1='BaseRange (50..MAX)'), [50, 100],
       note='MAX refers to the highest value of the parent type: 50..100', tags=['min-max-of-parent'])
 
+m = module('ConstraintsMinMaxOfParent', '14-constraints', 'MIN and MAX in a constraint on a constrained type',
+           doc='''A serial constraint selects from the values of its parent type, so an open end never widens
+           the parent: MIN and MAX in a value range stand for the bounds of the parent (B.3, type A4: "MIN is
+           1").  An open size range keeps the size bounds of the parent; no example of X.691 shows that
+           case, and the encoding follows from 10.3.10 (a size is permitted if some value of the constrained
+           type has it), so those types are tagged `interpretation`.''',
+           clauses=['10.3.20', 'B.3'], tags=['constraints', 'serial-constraints', 'min-max-of-parent'])
+m.add('Base', Integer(10, 100), [10, 100])
+m.add('BaseMinToMax', Integer(10, 100, asn1='Base (MIN..MAX)'), [10, 55, 100], note='unchanged: 10..100')
+m.add('BaseMinTo50', Integer(10, 50, asn1='Base (MIN..50)'), [10, 50], note='10..50: six bits')
+m.add('BaseTwice', Integer(20, 50, asn1='BaseMinTo50 (20..MAX)'), [20, 50], note='20..50: five bits')
+m.add('BaseMinTo50Ext', Integer(10, 50, ext=True, asn1='Base (MIN..50, ...)'), [10, 50],
+      note='extensible root 10..50: extension bit, then six bits', tags=['extensible'])
+m.add('Inline', Integer(1, 20, asn1='INTEGER (1..32) (MIN..20)'), [1, 20], note='1..20: five bits')
+m.add('Positive', Integer(1, None), [1, 256])
+m.add('PositiveTo10', Integer(1, 10, asn1='Positive (MIN..10)'), [1, 10],
+      note='one bound from the parent, one from the constraint: 1..10')
+m.add('PositiveFrom5', Integer(5, None, asn1='Positive (5..MAX)'), [5, 260],
+      note='the parent has no upper bound: semi-constrained from 5')
+m.add('ExtBase', Integer(10, 100, ext=True), [10, 100, 101], tags=['extensible'])
+m.add('ExtBaseTo50', Integer(10, 50, asn1='ExtBase (MIN..50)'), [10, 50],
+      note='only the root of the parent counts, and the result is not extensible: 10..50, no extension bit')
+m.add('ExtBaseFrom50', Integer(50, 100, asn1='ExtBase (50..MAX)'), [50, 100],
+      note='only the root of the parent counts, and the result is not extensible: 50..100, no extension bit')
+size_tags = ['size']
+open_size = ['size', 'interpretation']
+size_clauses = ['10.3.10']
+m.add('Octets', OctetString(2, 8), [bytes(2), bytes(8)], clauses=size_clauses, tags=size_tags)
+m.add('OctetsFrom4', OctetString(4, 8, asn1='Octets (SIZE (4..MAX))'), [bytes(4), bytes(8)],
+      note='sizes 4..8: three bits of length', clauses=size_clauses, tags=open_size)
+m.add('OctetsTo5', OctetString(2, 5, asn1='Octets (SIZE (MIN..5))'), [bytes(2), bytes(5)],
+      note='sizes 2..5: two bits of length', clauses=size_clauses, tags=open_size)
+m.add('OctetsInline', OctetString(4, 8, asn1='OCTET STRING (SIZE (2..8)) (SIZE (4..MAX))'), [bytes(4), bytes(8)],
+      clauses=size_clauses, tags=open_size)
+m.add('ExtOctets', OctetString(2, 8, ext=True), [bytes(2), bytes(9)], clauses=size_clauses, tags=size_tags + ['extensible'])
+m.add('ExtOctetsFrom4', OctetString(4, 8, asn1='ExtOctets (SIZE (4..MAX))'), [bytes(4), bytes(8)],
+      note='sizes 4..8, not extensible', clauses=size_clauses, tags=open_size)
+m.add('Bits', BitString(2, 8), ['10', '10101010'], clauses=size_clauses, tags=size_tags)
+m.add('BitsFrom4', BitString(4, 8, asn1='Bits (SIZE (4..MAX))'), ['1010', '10101010'], clauses=size_clauses, tags=open_size)
+m.add('Text', CharString('IA5String', 2, 8), ['ab', 'abcdefgh'], clauses=size_clauses, tags=size_tags)
+m.add('TextFrom4', CharString('IA5String', 4, 8, asn1='Text (SIZE (4..MAX))'), ['abcd', 'abcdefgh'], clauses=size_clauses, tags=open_size)
+m.add('TextTo5', CharString('IA5String', 2, 5, asn1='Text (SIZE (MIN..5))'), ['ab', 'abcde'], clauses=size_clauses, tags=open_size)
+m.add('List', SequenceOf(Integer(0, 7), 2, 8), [[1, 2], [0, 1, 2, 3, 4, 5, 6, 7]], clauses=size_clauses, tags=size_tags)
+m.add('ListFrom4', SequenceOf(Integer(0, 7), 4, 8, asn1='List (SIZE (4..MAX))'),
+      [[1, 2, 3, 4], [0, 1, 2, 3, 4, 5, 6, 7]], clauses=size_clauses, tags=open_size)
+m.add('ListTo5', SequenceOf(Integer(0, 7), 2, 5, asn1='List (SIZE (MIN..5))'), [[1, 2], [1, 2, 3, 4, 5]], clauses=size_clauses, tags=open_size)
+m.encode_reject('BaseMinTo50', 9, 'below the lower bound of the parent type')
+m.encode_reject('BaseTwice', 51, 'above the upper bound of the parent type')
+m.encode_reject('OctetsFrom4', bytes(9), 'longer than the parent type permits', clauses=size_clauses, tags=open_size)
+m.encode_reject('OctetsTo5', bytes(1), 'shorter than the parent type permits', clauses=size_clauses, tags=open_size)
+m.add('BaseLast', Integer(100, 100, asn1='Base (100..MAX)'), [100], note='one value is left: no bits', tags=['zero-bits'])
+m.add('OctetsLast', OctetString(8, 8, asn1='Octets (SIZE (8..MAX))'), [bytes(range(8))],
+      note='one size is left: no length field', clauses=size_clauses, tags=open_size)
+m.add('OctetsFrom4Ext', OctetString(4, 8, ext=True, asn1='Octets (SIZE (4..MAX, ...))'), [bytes(4), bytes(8)],
+      note='extensible root 4..8: extension bit, then three bits of length', clauses=size_clauses,
+      tags=open_size + ['extensible'])
+m.encode_reject('ExtBaseTo50', 60, 'in the root of the parent type, above the new upper bound')
+m.encode_reject('ExtBaseFrom50', 101, 'an extension value of the parent type: the constraint drops the extensibility')
+m.encode_reject('ExtOctetsFrom4', bytes(9), 'an extension size of the parent type: the constraint drops the extensibility',
+                clauses=size_clauses, tags=open_size)
+
 m = module('ConstraintsIntegerExtensible', '14-constraints', 'INTEGER: extensible constraints in combination',
            clauses=['13.1', '10.3.20', '10.4.3'], tags=['constraints', 'integer', 'extensible'])
 m.add('RootUnion', Integer(1, 20, ext=True, asn1='INTEGER (1..5 | 10..20, ...)'), [1, 20, 0, 21, V(7, 'between the root parts')],
@@ -160,6 +221,27 @@ m.add('ListSizeBare', SequenceOf(Integer(0, 7), 1, 3, asn1='SEQUENCE SIZE (1..3)
 m.add('ListSizeUnion', SequenceOf(Boolean(), 2, 6, asn1='SEQUENCE (SIZE (2 | 4 | 6)) OF BOOLEAN'),
       [[True, True], [True] * 4, [False] * 6])
 m.extra = 'maxLen INTEGER ::= 16\n'
+
+m = module('ConstraintsSizeExtensibleUnbounded', '14-constraints', 'Extensible size constraints that have no bound',
+           doc='''The size constraint is extensible, so there is an extension bit, although every size is in
+           the root: "encoding with an extensibility bit always set to zero" (B.3, type A15).  The length
+           follows as a semi-constrained whole number.''',
+           clauses=['B.3', '11.9.4.2'], tags=['constraints', 'size', 'extensible'])
+m.add('Octets', OctetString(0, None, ext=True), [b'', b'\x01', bytes(128)], clauses=['17.3'])
+m.add('OctetsMin', OctetString(0, None, ext=True, asn1='OCTET STRING (SIZE (MIN..MAX, ...))'), [b'', b'\x01'],
+      clauses=['17.3'], note='MIN of a size is 0')
+m.add('Bits', BitString(0, None, ext=True), ['', '101', '10' * 64], clauses=['16.6'])
+m.add('Text', CharString('IA5String', 0, None, ext=True), ['', 'a', 'hello'], clauses=['30.4'])
+m.add('List', SequenceOf(Integer(0, 7), 0, None, ext=True), [[], [5], [1, 2, 3]], clauses=['20.4'])
+m.add('Bag', SetOf(Integer(0, 7), 0, None, ext=True), [[], [5]], clauses=['22.2', '20.4'])
+m.add('AnnexB', CharString('IA5String', 0, None, ext=True,
+                           asn1='IA5String (SIZE (1..10, ...) | FROM ("A".."D"), ...)'),
+      [V('A', 'one extension bit, then a length octet'), 'xyz', V('ABCDABCDABCD', 'twelve characters are in the root'), ''],
+      note='type A15 of X.691 B.3: extensible effective size from MIN to MAX, whole IA5 alphabet. '
+           'The informative Annex B states the result, the normative text only implies it',
+      clauses=['30.4'], tags=['annex-b', 'interpretation'])
+m.add('InSequence', Sequence([F('a', OctetString(0, None, ext=True)), F('b', Integer(0, 7))]),
+      [{'a': b'\x01\x02', 'b': 5}, {'a': b'', 'b': 5}], clauses=['17.3'])
 
 # ----------------------------------------------------------- character strings
 m = module('ConstraintsAlphabet', '14-constraints', 'Permitted alphabets in combination',

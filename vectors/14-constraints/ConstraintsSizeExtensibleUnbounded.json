@@ -1,0 +1,423 @@
+{
+  "format": "asn1-test-material/1",
+  "encodingRules": "BASIC-PER UNALIGNED",
+  "module": "ConstraintsSizeExtensibleUnbounded",
+  "schema": "schemas/14-constraints/ConstraintsSizeExtensibleUnbounded.asn",
+  "title": "Extensible size constraints that have no bound",
+  "vectors": [
+    {
+      "id": "ConstraintsSizeExtensibleUnbounded.Octets.000",
+      "type": "Octets",
+      "kind": "roundtrip",
+      "value": "",
+      "asn1": "''H",
+      "hex": "0000",
+      "bits": 9,
+      "canonical": true,
+      "clauses": ["B.3", "11.9.4.2", "17.3"],
+      "tags": ["constraints", "size", "extensible"],
+      "verification": {"agree": ["asn1c", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["erlang", "asn1tools"], "issues": ["ConstraintsSizeExtensibleUnbounded"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 0 is within the extension root", "clause": "17.3"},
+        {"offset": 1, "length": 8, "bits": "00000000", "path": "", "desc": "length determinant: 0 octets", "clause": "11.9.3.6"},
+        {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsSizeExtensibleUnbounded.Octets.001",
+      "type": "Octets",
+      "kind": "roundtrip",
+      "value": "01",
+      "asn1": "'01'H",
+      "hex": "008080",
+      "bits": 17,
+      "canonical": true,
+      "clauses": ["B.3", "11.9.4.2", "17.3"],
+      "tags": ["constraints", "size", "extensible"],
+      "verification": {"agree": ["asn1c", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["erlang", "asn1tools"], "issues": ["ConstraintsSizeExtensibleUnbounded"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 1 is within the extension root", "clause": "17.3"},
+        {"offset": 1, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 9, "length": 8, "bits": "00000001", "path": "", "desc": "octet string value (1 octets)", "clause": "17"},
+        {"offset": 17, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsSizeExtensibleUnbounded.Octets.002",
+      "type": "Octets",
+      "kind": "roundtrip",
+      "value": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "asn1": "'0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000'H",
+      "hex": "4040000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "bits": 1041,
+      "canonical": true,
+      "clauses": ["B.3", "11.9.4.2", "17.3"],
+      "tags": ["constraints", "size", "extensible"],
+      "verification": {"agree": ["asn1c", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["erlang", "asn1tools"], "issues": ["ConstraintsSizeExtensibleUnbounded"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 128 is within the extension root", "clause": "17.3"},
+        {"offset": 1, "length": 16, "bits": "1000000010000000", "path": "", "desc": "length determinant: 128 octets", "clause": "11.9.3.7"},
+        {"offset": 17, "length": 1024, "path": "", "desc": "octet string value (128 octets)", "clause": "17"},
+        {"offset": 1041, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsSizeExtensibleUnbounded.OctetsMin.000",
+      "type": "OctetsMin",
+      "kind": "roundtrip",
+      "value": "",
+      "asn1": "''H",
+      "hex": "0000",
+      "bits": 9,
+      "canonical": true,
+      "clauses": ["B.3", "11.9.4.2", "17.3"],
+      "tags": ["constraints", "size", "extensible"],
+      "verification": {"agree": ["asn1c", "pycrate"], "disagree": ["erlang", "asn1tools", "rasn", "asn1-per-ts"], "issues": ["ConstraintsSizeExtensibleUnbounded"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 0 is within the extension root", "clause": "17.3"},
+        {"offset": 1, "length": 8, "bits": "00000000", "path": "", "desc": "length determinant: 0 octets", "clause": "11.9.3.6"},
+        {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsSizeExtensibleUnbounded.OctetsMin.001",
+      "type": "OctetsMin",
+      "kind": "roundtrip",
+      "value": "01",
+      "asn1": "'01'H",
+      "hex": "008080",
+      "bits": 17,
+      "canonical": true,
+      "clauses": ["B.3", "11.9.4.2", "17.3"],
+      "tags": ["constraints", "size", "extensible"],
+      "verification": {"agree": ["asn1c", "pycrate"], "disagree": ["erlang", "asn1tools", "rasn", "asn1-per-ts"], "issues": ["ConstraintsSizeExtensibleUnbounded"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 1 is within the extension root", "clause": "17.3"},
+        {"offset": 1, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 9, "length": 8, "bits": "00000001", "path": "", "desc": "octet string value (1 octets)", "clause": "17"},
+        {"offset": 17, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsSizeExtensibleUnbounded.Bits.000",
+      "type": "Bits",
+      "kind": "roundtrip",
+      "value": {"value": "", "length": 0},
+      "asn1": "''B",
+      "hex": "0000",
+      "bits": 9,
+      "canonical": true,
+      "clauses": ["B.3", "11.9.4.2", "16.6"],
+      "tags": ["constraints", "size", "extensible"],
+      "verification": {"agree": ["asn1c", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["erlang", "asn1tools"], "issues": ["ConstraintsSizeExtensibleUnbounded"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 0 is within the extension root", "clause": "16.6"},
+        {"offset": 1, "length": 8, "bits": "00000000", "path": "", "desc": "length determinant: 0 bits", "clause": "11.9.3.6"},
+        {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsSizeExtensibleUnbounded.Bits.001",
+      "type": "Bits",
+      "kind": "roundtrip",
+      "value": {"value": "A0", "length": 3},
+      "asn1": "'101'B",
+      "hex": "01D0",
+      "bits": 12,
+      "canonical": true,
+      "clauses": ["B.3", "11.9.4.2", "16.6"],
+      "tags": ["constraints", "size", "extensible"],
+      "verification": {"agree": ["asn1c", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["erlang", "asn1tools"], "issues": ["ConstraintsSizeExtensibleUnbounded"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 3 is within the extension root", "clause": "16.6"},
+        {"offset": 1, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 bits", "clause": "11.9.3.6"},
+        {"offset": 9, "length": 3, "bits": "101", "path": "", "desc": "bit string value (3 bits)", "clause": "16"},
+        {"offset": 12, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsSizeExtensibleUnbounded.Bits.002",
+      "type": "Bits",
+      "kind": "roundtrip",
+      "value": {"value": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA", "length": 128},
+      "asn1": "'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'H",
+      "hex": "40405555555555555555555555555555555500",
+      "bits": 145,
+      "canonical": true,
+      "clauses": ["B.3", "11.9.4.2", "16.6"],
+      "tags": ["constraints", "size", "extensible"],
+      "verification": {"agree": ["asn1c", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["erlang", "asn1tools"], "issues": ["ConstraintsSizeExtensibleUnbounded"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 128 is within the extension root", "clause": "16.6"},
+        {"offset": 1, "length": 16, "bits": "1000000010000000", "path": "", "desc": "length determinant: 128 bits", "clause": "11.9.3.7"},
+        {"offset": 17, "length": 128, "path": "", "desc": "bit string value (128 bits)", "clause": "16"},
+        {"offset": 145, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsSizeExtensibleUnbounded.Text.000",
+      "type": "Text",
+      "kind": "roundtrip",
+      "value": "",
+      "asn1": "\"\"",
+      "hex": "0000",
+      "bits": 9,
+      "canonical": true,
+      "clauses": ["B.3", "11.9.4.2", "30.4"],
+      "tags": ["constraints", "size", "extensible"],
+      "verification": {"agree": ["asn1c", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "disagree": ["erlang"], "issues": ["ConstraintsSizeExtensibleUnbounded"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 0 is within the extension root", "clause": "30.4"},
+        {"offset": 1, "length": 8, "bits": "00000000", "path": "", "desc": "length determinant: 0 characters", "clause": "11.9.3.6"},
+        {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsSizeExtensibleUnbounded.Text.001",
+      "type": "Text",
+      "kind": "roundtrip",
+      "value": "a",
+      "asn1": "\"a\"",
+      "hex": "00E1",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["B.3", "11.9.4.2", "30.4"],
+      "tags": ["constraints", "size", "extensible"],
+      "verification": {"agree": ["asn1c", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "disagree": ["erlang"], "issues": ["ConstraintsSizeExtensibleUnbounded"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 1 is within the extension root", "clause": "30.4"},
+        {"offset": 1, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 characters", "clause": "11.9.3.6"},
+        {"offset": 9, "length": 7, "bits": "1100001", "path": "", "desc": "1 characters x 7 bits; N=128 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"}
+      ]
+    },
+    {
+      "id": "ConstraintsSizeExtensibleUnbounded.Text.002",
+      "type": "Text",
+      "kind": "roundtrip",
+      "value": "hello",
+      "asn1": "\"hello\"",
+      "hex": "02E8CBB366F0",
+      "bits": 44,
+      "canonical": true,
+      "clauses": ["B.3", "11.9.4.2", "30.4"],
+      "tags": ["constraints", "size", "extensible"],
+      "verification": {"agree": ["asn1c", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "disagree": ["erlang"], "issues": ["ConstraintsSizeExtensibleUnbounded"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 5 is within the extension root", "clause": "30.4"},
+        {"offset": 1, "length": 8, "bits": "00000101", "path": "", "desc": "length determinant: 5 characters", "clause": "11.9.3.6"},
+        {"offset": 9, "length": 35, "bits": "11010001100101110110011011001101111", "path": "", "desc": "5 characters x 7 bits; N=128 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 44, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsSizeExtensibleUnbounded.List.000",
+      "type": "List",
+      "kind": "roundtrip",
+      "value": [],
+      "asn1": "{ }",
+      "hex": "0000",
+      "bits": 9,
+      "canonical": true,
+      "clauses": ["B.3", "11.9.4.2", "20.4"],
+      "tags": ["constraints", "size", "extensible"],
+      "verification": {"agree": ["asn1c", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["erlang", "asn1tools"], "issues": ["ConstraintsSizeExtensibleUnbounded"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 0 is within the extension root", "clause": "20.4"},
+        {"offset": 1, "length": 8, "bits": "00000000", "path": "", "desc": "length determinant: 0 components", "clause": "11.9.3.6"},
+        {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsSizeExtensibleUnbounded.List.001",
+      "type": "List",
+      "kind": "roundtrip",
+      "value": [5],
+      "asn1": "{ 5 }",
+      "hex": "00D0",
+      "bits": 12,
+      "canonical": true,
+      "clauses": ["B.3", "11.9.4.2", "20.4"],
+      "tags": ["constraints", "size", "extensible"],
+      "verification": {"agree": ["pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1c", "erlang", "asn1tools"], "issues": ["ConstraintsSizeExtensibleUnbounded"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 1 is within the extension root", "clause": "20.4"},
+        {"offset": 1, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 components", "clause": "11.9.3.6"},
+        {"offset": 9, "length": 3, "bits": "101", "path": "[0]", "desc": "constrained whole number 5, as 5-(0)=5 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 12, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsSizeExtensibleUnbounded.List.002",
+      "type": "List",
+      "kind": "roundtrip",
+      "value": [1, 2, 3],
+      "asn1": "{ 1, 2, 3 }",
+      "hex": "0194C0",
+      "bits": 18,
+      "canonical": true,
+      "clauses": ["B.3", "11.9.4.2", "20.4"],
+      "tags": ["constraints", "size", "extensible"],
+      "verification": {"agree": ["pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1c", "erlang", "asn1tools"], "issues": ["ConstraintsSizeExtensibleUnbounded"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 3 is within the extension root", "clause": "20.4"},
+        {"offset": 1, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 components", "clause": "11.9.3.6"},
+        {"offset": 9, "length": 3, "bits": "001", "path": "[0]", "desc": "constrained whole number 1, as 1-(0)=1 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 12, "length": 3, "bits": "010", "path": "[1]", "desc": "constrained whole number 2, as 2-(0)=2 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 15, "length": 3, "bits": "011", "path": "[2]", "desc": "constrained whole number 3, as 3-(0)=3 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 18, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsSizeExtensibleUnbounded.Bag.000",
+      "type": "Bag",
+      "kind": "roundtrip",
+      "value": [],
+      "asn1": "{ }",
+      "hex": "0000",
+      "bits": 9,
+      "canonical": true,
+      "clauses": ["B.3", "11.9.4.2", "22.2", "20.4"],
+      "tags": ["constraints", "size", "extensible"],
+      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["erlang", "asn1tools"], "issues": ["ConstraintsSizeExtensibleUnbounded"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 0 is within the extension root", "clause": "20.4"},
+        {"offset": 1, "length": 8, "bits": "00000000", "path": "", "desc": "length determinant: 0 components", "clause": "11.9.3.6"},
+        {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsSizeExtensibleUnbounded.Bag.001",
+      "type": "Bag",
+      "kind": "roundtrip",
+      "value": [5],
+      "asn1": "{ 5 }",
+      "hex": "00D0",
+      "bits": 12,
+      "canonical": true,
+      "clauses": ["B.3", "11.9.4.2", "22.2", "20.4"],
+      "tags": ["constraints", "size", "extensible"],
+      "verification": {"agree": ["pycrate", "rasn"], "disagree": ["asn1c", "erlang", "asn1tools"], "issues": ["ConstraintsSizeExtensibleUnbounded"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 1 is within the extension root", "clause": "20.4"},
+        {"offset": 1, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 components", "clause": "11.9.3.6"},
+        {"offset": 9, "length": 3, "bits": "101", "path": "[0]", "desc": "constrained whole number 5, as 5-(0)=5 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 12, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsSizeExtensibleUnbounded.AnnexB.000",
+      "type": "AnnexB",
+      "kind": "roundtrip",
+      "note": "one extension bit, then a length octet",
+      "value": "A",
+      "asn1": "\"A\"",
+      "hex": "00C1",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["B.3", "11.9.4.2", "30.4"],
+      "tags": ["constraints", "size", "extensible", "annex-b", "interpretation"],
+      "verification": {"agree": [], "disagree": ["asn1c", "erlang", "asn1tools", "rasn"], "issues": ["ConstraintsSizeExtensibleUnbounded"], "level": "reference-only", "unsupported": ["pycrate", "asn1-per-ts"]},
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 1 is within the extension root", "clause": "30.4"},
+        {"offset": 1, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 characters", "clause": "11.9.3.6"},
+        {"offset": 9, "length": 7, "bits": "1000001", "path": "", "desc": "1 characters x 7 bits; N=128 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"}
+      ]
+    },
+    {
+      "id": "ConstraintsSizeExtensibleUnbounded.AnnexB.001",
+      "type": "AnnexB",
+      "kind": "roundtrip",
+      "value": "xyz",
+      "asn1": "\"xyz\"",
+      "hex": "01F8F3E8",
+      "bits": 30,
+      "canonical": true,
+      "clauses": ["B.3", "11.9.4.2", "30.4"],
+      "tags": ["constraints", "size", "extensible", "annex-b", "interpretation"],
+      "verification": {"agree": [], "disagree": ["asn1c", "erlang", "asn1tools", "rasn"], "issues": ["ConstraintsSizeExtensibleUnbounded"], "level": "reference-only", "unsupported": ["pycrate", "asn1-per-ts"]},
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 3 is within the extension root", "clause": "30.4"},
+        {"offset": 1, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 characters", "clause": "11.9.3.6"},
+        {"offset": 9, "length": 21, "bits": "111100011110011111010", "path": "", "desc": "3 characters x 7 bits; N=128 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 30, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsSizeExtensibleUnbounded.AnnexB.002",
+      "type": "AnnexB",
+      "kind": "roundtrip",
+      "note": "twelve characters are in the root",
+      "value": "ABCDABCDABCD",
+      "asn1": "\"ABCDABCDABCD\"",
+      "hex": "0641850E241850E241850E20",
+      "bits": 93,
+      "canonical": true,
+      "clauses": ["B.3", "11.9.4.2", "30.4"],
+      "tags": ["constraints", "size", "extensible", "annex-b", "interpretation"],
+      "verification": {"agree": [], "disagree": ["asn1c", "erlang", "asn1tools", "rasn"], "issues": ["ConstraintsSizeExtensibleUnbounded"], "level": "reference-only", "unsupported": ["pycrate", "asn1-per-ts"]},
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 12 is within the extension root", "clause": "30.4"},
+        {"offset": 1, "length": 8, "bits": "00001100", "path": "", "desc": "length determinant: 12 characters", "clause": "11.9.3.6"},
+        {"offset": 9, "length": 84, "path": "", "desc": "12 characters x 7 bits; N=128 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 93, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsSizeExtensibleUnbounded.AnnexB.003",
+      "type": "AnnexB",
+      "kind": "roundtrip",
+      "value": "",
+      "asn1": "\"\"",
+      "hex": "0000",
+      "bits": 9,
+      "canonical": true,
+      "clauses": ["B.3", "11.9.4.2", "30.4"],
+      "tags": ["constraints", "size", "extensible", "annex-b", "interpretation"],
+      "verification": {"agree": [], "disagree": ["asn1c", "erlang", "asn1tools", "rasn"], "issues": ["ConstraintsSizeExtensibleUnbounded"], "level": "reference-only", "unsupported": ["pycrate", "asn1-per-ts"]},
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 0 is within the extension root", "clause": "30.4"},
+        {"offset": 1, "length": 8, "bits": "00000000", "path": "", "desc": "length determinant: 0 characters", "clause": "11.9.3.6"},
+        {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsSizeExtensibleUnbounded.InSequence.000",
+      "type": "InSequence",
+      "kind": "roundtrip",
+      "value": {"a": "0102", "b": 5},
+      "asn1": "{ a '0102'H, b 5 }",
+      "hex": "01008150",
+      "bits": 28,
+      "canonical": true,
+      "clauses": ["B.3", "11.9.4.2", "17.3"],
+      "tags": ["constraints", "size", "extensible"],
+      "verification": {"agree": ["asn1c", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["erlang", "asn1tools"], "issues": ["ConstraintsSizeExtensibleUnbounded"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "a", "desc": "extension bit: size 2 is within the extension root", "clause": "17.3"},
+        {"offset": 1, "length": 8, "bits": "00000010", "path": "a", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 9, "length": 16, "bits": "0000000100000010", "path": "a", "desc": "octet string value (2 octets)", "clause": "17"},
+        {"offset": 25, "length": 3, "bits": "101", "path": "b", "desc": "constrained whole number 5, as 5-(0)=5 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 28, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ConstraintsSizeExtensibleUnbounded.InSequence.001",
+      "type": "InSequence",
+      "kind": "roundtrip",
+      "value": {"a": "", "b": 5},
+      "asn1": "{ a ''H, b 5 }",
+      "hex": "0050",
+      "bits": 12,
+      "canonical": true,
+      "clauses": ["B.3", "11.9.4.2", "17.3"],
+      "tags": ["constraints", "size", "extensible"],
+      "verification": {"agree": ["asn1c", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["erlang", "asn1tools"], "issues": ["ConstraintsSizeExtensibleUnbounded"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "a", "desc": "extension bit: size 0 is within the extension root", "clause": "17.3"},
+        {"offset": 1, "length": 8, "bits": "00000000", "path": "a", "desc": "length determinant: 0 octets", "clause": "11.9.3.6"},
+        {"offset": 9, "length": 3, "bits": "101", "path": "b", "desc": "constrained whole number 5, as 5-(0)=5 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 12, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    }
+  ]
+}

@@ -70,12 +70,19 @@
    "compile": "error",
    "detail": "ASN1ProcTextErr: UnionKeyword: remaining textual set definition, UNION 10..20"
   },
+  "ConstraintsMinMaxOfParent": {
+   "compile": "ok"
+  },
   "ConstraintsNotVisible": {
    "compile": "ok"
   },
   "ConstraintsSize": {
    "compile": "error",
    "detail": "ASN1ProcTextErr: SizeUnionOuter: remaining text for SIZE constraint, | SIZE (8)"
+  },
+  "ConstraintsSizeExtensibleUnbounded": {
+   "compile": "error",
+   "detail": "ASN1ProcTextErr: AnnexB: remaining text for SIZE constraint, | FROM (\"A\"..\"D\"), ..."
   },
   "DirectoryEntry": {
    "compile": "ok"
@@ -126,6 +133,9 @@
    "compile": "ok"
   },
   "IntegerExtensible": {
+   "compile": "ok"
+  },
+  "IntegerExtensibleUnbounded": {
    "compile": "ok"
   },
   "IntegerNamedNumbers": {
@@ -301,7 +311,7 @@
    "compile": "ok"
   }
  },
- "seconds": 1.8,
+ "seconds": 2.6,
  "tool": "pycrate",
  "vectors": {
   "AnnexA1.PersonnelRecord.000": {
@@ -1408,6 +1418,22 @@
    }
   },
   "BMPStringBasic.Ascii.002": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "BMPStringBasic.ByteOrderMark.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "BMPStringBasic.ByteOrderMark.001": {
    "decode": {
     "status": "ok"
    },
@@ -4351,6 +4377,110 @@
     "status": "mismatch"
    }
   },
+  "ChoiceTagOrder.NestedExtensible.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ChoiceTagOrder.NestedExtensible.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ChoiceTagOrder.NestedExtensible.002": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ChoiceTagOrder.NestedTwice.000": {
+   "decode": {
+    "got": "{'x': 0}",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "E2",
+    "status": "mismatch"
+   }
+  },
+  "ChoiceTagOrder.NestedTwice.001": {
+   "decode": {
+    "got": "{'x': 4}",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "C4",
+    "status": "mismatch"
+   }
+  },
+  "ChoiceTagOrder.NestedTwice.002": {
+   "decode": {
+    "got": "{'x': 9}",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "8C",
+    "status": "mismatch"
+   }
+  },
+  "ChoiceTagOrder.NestedTwice.003": {
+   "decode": {
+    "got": "{'outer': {'y': 8}}",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "20",
+    "status": "mismatch"
+   }
+  },
+  "ChoiceTagOrder.NestedUniversal.000": {
+   "decode": {
+    "detail": "CharpyErr: bitlen overflow: 7, max 4",
+    "status": "error"
+   },
+   "encode": {
+    "got": "70",
+    "status": "mismatch"
+   }
+  },
+  "ChoiceTagOrder.NestedUniversal.001": {
+   "decode": {
+    "detail": "CharpyErr: bitlen overflow: 7, max 5",
+    "status": "error"
+   },
+   "encode": {
+    "got": "4AA0",
+    "status": "mismatch"
+   }
+  },
+  "ChoiceTagOrder.NestedUniversal.002": {
+   "decode": {
+    "got": "{'sub': {'o': b'\\x0e'}}",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "81C0",
+    "status": "mismatch"
+   }
+  },
+  "ChoiceTagOrder.NestedUniversal.003": {
+   "decode": {
+    "got": "{'num': 112}",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "1C3880",
+    "status": "mismatch"
+   }
+  },
   "ChoiceTagOrder.NestedUntagged.000": {
    "decode": {
     "got": "{'x': 0}",
@@ -4389,6 +4519,42 @@
    "encode": {
     "got": "10",
     "status": "mismatch"
+   }
+  },
+  "ChoiceTagOrder.ShuffledExtensible.000": {
+   "decode": {
+    "got": "{'b': 1}",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "44",
+    "status": "mismatch"
+   }
+  },
+  "ChoiceTagOrder.ShuffledExtensible.001": {
+   "decode": {
+    "got": "{'a': 2}",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "08",
+    "status": "mismatch"
+   }
+  },
+  "ChoiceTagOrder.ShuffledExtensible.002": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ChoiceTagOrder.ShuffledExtensible.003": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
    }
   },
   "ChoiceTagOrder.UniversalOrder.000": {
@@ -5923,6 +6089,516 @@
     "status": "ok"
    }
   },
+  "ConstraintsMinMaxOfParent.Base.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.Base.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.BaseLast.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.BaseMinTo50.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.BaseMinTo50.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.BaseMinTo50.002": {
+   "encode": {
+    "detail": "ASN1ObjErr: BaseMinTo50: INTEGER value out of constraint, 9",
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.BaseMinTo50Ext.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.BaseMinTo50Ext.001": {
+   "decode": {
+    "got": "30",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "A0",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.BaseMinToMax.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.BaseMinToMax.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.BaseMinToMax.002": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.BaseTwice.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.BaseTwice.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.BaseTwice.002": {
+   "encode": {
+    "detail": "ASN1ObjErr: BaseTwice: INTEGER value out of constraint, 51",
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.Bits.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.Bits.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.BitsFrom4.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.BitsFrom4.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ExtBase.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ExtBase.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ExtBase.002": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ExtBaseFrom50.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ExtBaseFrom50.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ExtBaseFrom50.002": {
+   "encode": {
+    "detail": "ASN1ObjErr: ExtBaseFrom50: INTEGER value out of constraint, 101",
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ExtBaseTo50.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ExtBaseTo50.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ExtBaseTo50.002": {
+   "encode": {
+    "detail": "ASN1ObjErr: ExtBaseTo50: INTEGER value out of constraint, 60",
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ExtOctets.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ExtOctets.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ExtOctetsFrom4.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ExtOctetsFrom4.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ExtOctetsFrom4.002": {
+   "encode": {
+    "detail": "ASN1ObjErr: ExtOctetsFrom4: value out of size constraint, b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.Inline.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.Inline.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.List.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.List.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ListFrom4.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ListFrom4.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ListTo5.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ListTo5.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.Octets.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.Octets.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.OctetsFrom4.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.OctetsFrom4.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.OctetsFrom4.002": {
+   "encode": {
+    "detail": "ASN1ObjErr: OctetsFrom4: value out of size constraint, b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.OctetsFrom4Ext.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.OctetsFrom4Ext.001": {
+   "decode": {
+    "got": "b'\\x00\\x00\\x00\\x00\\x00\\x00'",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "800000000000000000",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.OctetsInline.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.OctetsInline.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.OctetsLast.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.OctetsTo5.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.OctetsTo5.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.OctetsTo5.002": {
+   "encode": {
+    "detail": "ASN1ObjErr: OctetsTo5: value out of size constraint, b'\\x00'",
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.Positive.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.Positive.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.PositiveFrom5.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.PositiveFrom5.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.PositiveTo10.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.PositiveTo10.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.Text.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.Text.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.TextFrom4.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.TextFrom4.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.TextTo5.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.TextTo5.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
   "ConstraintsNotVisible.BooleanTrue.000": {
    "decode": {
     "status": "ok"
@@ -6410,6 +7086,174 @@
    }
   },
   "ConstraintsSize.StrNarrowed.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.AnnexB.000": {
+   "compile": {
+    "detail": "ASN1ProcTextErr: AnnexB: remaining text for SIZE constraint, | FROM (\"A\"..\"D\"), ...",
+    "status": "error"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.AnnexB.001": {
+   "compile": {
+    "detail": "ASN1ProcTextErr: AnnexB: remaining text for SIZE constraint, | FROM (\"A\"..\"D\"), ...",
+    "status": "error"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.AnnexB.002": {
+   "compile": {
+    "detail": "ASN1ProcTextErr: AnnexB: remaining text for SIZE constraint, | FROM (\"A\"..\"D\"), ...",
+    "status": "error"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.AnnexB.003": {
+   "compile": {
+    "detail": "ASN1ProcTextErr: AnnexB: remaining text for SIZE constraint, | FROM (\"A\"..\"D\"), ...",
+    "status": "error"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.Bag.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.Bag.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.Bits.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.Bits.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.Bits.002": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.InSequence.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.InSequence.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.List.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.List.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.List.002": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.Octets.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.Octets.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.Octets.002": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.OctetsMin.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.OctetsMin.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.Text.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.Text.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.Text.002": {
    "decode": {
     "status": "ok"
    },
@@ -7805,6 +8649,30 @@
    }
   },
   "EnumeratedExtensible.OneRootOneExt.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "EnumeratedNumbered.AboveBinary64.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "EnumeratedNumbered.AboveBinary64.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "EnumeratedNumbered.AboveBinary64.002": {
    "decode": {
     "status": "ok"
    },
@@ -17759,6 +18627,134 @@
     "status": "ok"
    }
   },
+  "IntegerExtensibleUnbounded.AnnexB.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "IntegerExtensibleUnbounded.AnnexB.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "IntegerExtensibleUnbounded.AnnexB.002": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "IntegerExtensibleUnbounded.AnnexB.003": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "IntegerExtensibleUnbounded.InSequence.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "IntegerExtensibleUnbounded.InSequence.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "IntegerExtensibleUnbounded.MinMaxExt.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "IntegerExtensibleUnbounded.MinMaxExt.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "IntegerExtensibleUnbounded.MinMaxExt.002": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "IntegerExtensibleUnbounded.MinMaxExt.003": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "IntegerExtensibleUnbounded.MinMaxExt.004": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "IntegerExtensibleUnbounded.MinMaxExt.005": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "IntegerExtensibleUnbounded.MinMaxExt.006": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "IntegerExtensibleUnbounded.MinMaxExt.007": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "IntegerExtensibleUnbounded.MinMaxExt.008": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "IntegerExtensibleUnbounded.MinMaxExt.009": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
   "IntegerNamedNumbers.Level.000": {
    "decode": {
     "status": "ok"
@@ -23575,6 +24571,20 @@
    "decode": {
     "detail": "CharpyErr: bitlen overflow: 8, max 0",
     "status": "ok"
+   }
+  },
+  "InvalidLengths.ExtInt.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "InvalidLengths.ExtInt.001": {
+   "decode": {
+    "got": "0",
+    "status": "accepted"
    }
   },
   "InvalidLengths.Id.000": {
@@ -30259,6 +31269,94 @@
     "status": "mismatch"
    }
   },
+  "SequenceDefault.DefaultAboveBinary64.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "SequenceDefault.DefaultAboveBinary64.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "SequenceDefault.DefaultAboveBinary64.002": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "SequenceDefault.DefaultAboveBinary64.003": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "SequenceDefault.DefaultAboveBinary64.004": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "SequenceDefault.DefaultAboveBinary64.005": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "SequenceDefault.DefaultAboveBinary64.006": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "SequenceDefault.DefaultAboveBinary64.007": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "SequenceDefault.DefaultAboveBinary64.008": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "SequenceDefault.DefaultAboveBinary64.009": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "SequenceDefault.DefaultAboveBinary64.010": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
   "SequenceDefault.Defaults.000": {
    "decode": {
     "status": "ok"
@@ -34569,6 +35667,45 @@
     "status": "ok"
    }
   },
+  "SequenceVersions.D1.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "SequenceVersions.D2.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "SequenceVersions.D3.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "SequenceVersions.D3.001": {
+   "decode": {
+    "status": "ok"
+   }
+  },
+  "SequenceVersions.D3.002": {
+   "decode": {
+    "status": "ok"
+   }
+  },
+  "SequenceVersions.D3.003": {
+   "decode": {
+    "status": "ok"
+   }
+  },
   "SequenceVersions.V1.000": {
    "decode": {
     "status": "ok"
@@ -36325,6 +37462,30 @@
     "status": "ok"
    }
   },
+  "UTF8StringBasic.Text.013": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "UTF8StringBasic.Text.014": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "UTF8StringBasic.Text.015": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
   "UTF8StringConstrained.Alphabet.000": {
    "compile": {
     "detail": "ASN1ProcTextErr: _alpha_Alphabet: remaining textual set definition, ..\"Z\"",
@@ -36416,6 +37577,22 @@
    }
   },
   "UniversalStringBasic.Ascii.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "UniversalStringBasic.ByteOrderMark.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "UniversalStringBasic.ByteOrderMark.001": {
    "decode": {
     "status": "ok"
    },

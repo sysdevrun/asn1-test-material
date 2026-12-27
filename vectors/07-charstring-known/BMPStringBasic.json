@@ -371,6 +371,41 @@
         {"offset": 0, "length": 8, "bits": "00001010", "path": "", "desc": "length determinant: 10 characters", "clause": "11.9.3.6"},
         {"offset": 8, "length": 160, "path": "", "desc": "10 characters x 16 bits; N=65536 characters, b=16, character values used directly (30.5.4 a)", "clause": "30.5"}
       ]
+    },
+    {
+      "id": "BMPStringBasic.ByteOrderMark.000",
+      "type": "ByteOrderMark",
+      "kind": "roundtrip",
+      "note": "U+FEFF at the start is a character of the value, not a byte order mark to drop",
+      "value": "\ufeffA",
+      "asn1": "{ {0, 0, 254, 255}, \"A\" }",
+      "hex": "02FEFF0041",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.3"],
+      "tags": ["charstring", "bmpstring", "non-ascii", "byte-order-mark"],
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 32, "bits": "11111110111111110000000001000001", "path": "", "desc": "2 characters x 16 bits; N=65536 characters, b=16, character values used directly (30.5.4 a)", "clause": "30.5"}
+      ]
+    },
+    {
+      "id": "BMPStringBasic.ByteOrderMark.001",
+      "type": "ByteOrderMark",
+      "kind": "roundtrip",
+      "value": "A\ufeff",
+      "asn1": "{ \"A\", {0, 0, 254, 255} }",
+      "hex": "020041FEFF",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.3"],
+      "tags": ["charstring", "bmpstring", "non-ascii", "byte-order-mark"],
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 32, "bits": "00000000010000011111111011111111", "path": "", "desc": "2 characters x 16 bits; N=65536 characters, b=16, character values used directly (30.5.4 a)", "clause": "30.5"}
+      ]
     }
   ]
 }

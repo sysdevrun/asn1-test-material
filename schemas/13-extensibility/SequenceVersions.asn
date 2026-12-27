@@ -35,4 +35,22 @@ V3 ::= SEQUENCE {
     blob OCTET STRING OPTIONAL
 }
 
+D1 ::= SEQUENCE {
+    id INTEGER (0..255),
+    ...
+}
+
+D2 ::= SEQUENCE {
+    id INTEGER (0..255),
+    ...,
+    note IA5String OPTIONAL
+}
+
+D3 ::= SEQUENCE {
+    id INTEGER (0..255),
+    ...,
+    note IA5String OPTIONAL,
+    level INTEGER (0..255) DEFAULT 9
+}
+
 END

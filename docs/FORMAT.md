@@ -62,7 +62,7 @@ All encodings are BASIC-PER, UNALIGNED variant, of ITU-T X.691 (02/2021).
 | `reject` | none | decoding `hex` fails |
 | `encode-reject` | encoding `value` fails | none |
 
-`decode-only` vectors are valid encodings that a canonical encoder does not produce: values
+`decode-only` vectors are valid encodings that did not come from encoding `value` as `type`: values
 written by a newer or older version of an extensible type, DEFAULT values that were encoded, a SET OF
 in another order, and encodings that follow a different reading of an ambiguous rule.
 

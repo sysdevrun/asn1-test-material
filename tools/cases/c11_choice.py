@@ -48,6 +48,35 @@ m.add('Named', Choice([F('first', Ref('TaggedB')), F('second', Ref('TaggedA'))])
       [V({'second': 1}, '[APPLICATION 1]: index 0'), V({'first': 2}, '[APPLICATION 2]: index 1')],
       note='tags taken from the referenced type definitions')
 
+m.add('NestedUniversal', Choice([F('text', CharString('IA5String', 1, 4)),
+                                 F('sub', Choice([F('o', OctetString(1, 1)), F('b', Boolean())])),
+                                 F('num', Integer(0, 255))]),
+      [V({'sub': {'b': True}}, 'sub sorts as BOOLEAN (1): index 0; inside, b is index 0'),
+       V({'sub': {'o': b'\x55'}}, 'outer index 0, inner index 1'), V({'num': 7}, 'INTEGER (2): index 1'),
+       V({'text': 'ab'}, 'IA5String (22): index 2')],
+      note='no tag is written anywhere: the universal tags decide', clauses=['23.3'], tags=['untagged-choice'])
+m.add('NestedExtensible', Choice([F('y', Integer(0, 15), tag='[2]'),
+                                  F('sub', Choice([F('m', Integer(0, 15), tag='[3]')],
+                                                  ext=[F('n', Integer(0, 15), tag='[1]')]))]),
+      [V({'y': 1}, '[2]: index 0'), V({'sub': {'m': 2}}, 'sub sorts as [3], its smallest root tag: index 1'),
+       V({'sub': {'n': 3}}, 'the tag [1] of the addition does not count for the order: index 1')],
+      note='only the tags in the extension root of an untagged CHOICE count (23.3)', clauses=['23.3', '23.8'],
+      tags=['untagged-choice', 'extensible'])
+
+m.add('NestedTwice', Choice([F('x', Integer(0, 15), tag='[2]'),
+                             F('outer', Choice([F('y', Integer(0, 15), tag='[4]'),
+                                                F('inner', Choice([F('z', Integer(0, 15), tag='[3]'),
+                                                                   F('w', Integer(0, 15), tag='[1]')]))]))]),
+      [V({'outer': {'inner': {'w': 1}}}, 'outer sorts as [1], found two levels down: index 0; inside, inner is index 0'),
+       {'outer': {'inner': {'z': 2}}}, V({'outer': {'y': 3}}, 'outer index 0, then [4]: index 1'),
+       V({'x': 4}, '[2]: index 1')],
+      clauses=['23.3'], tags=['untagged-choice'])
+m.add('ShuffledExtensible', Choice([F('b', Integer(0, 15), tag='[1]'), F('a', Integer(0, 15), tag='[0]')],
+                                   ext=[F('c', Integer(0, 15), tag='[2]'), F('d', Integer(0, 15), tag='[3]')]),
+      [V({'a': 1}, '[0]: root index 0'), V({'b': 2}, '[1]: root index 1'), V({'c': 3}, 'addition index 0'),
+       V({'d': 4}, 'addition index 1')],
+      note='only the root alternatives are sorted', clauses=['23.7', '23.8'], tags=['extensible'])
+
 m = module('ChoiceExtensible', '11-choice', 'CHOICE with extension marker',
            doc='''One extension bit.  Root alternatives: constrained index.  Extension alternatives: index
            among the additions as a normally small non-negative whole number, then the value as an

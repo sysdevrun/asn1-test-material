@@ -108,7 +108,7 @@ class CaseModule(Module):
 
     def decode_only(self, type_name, value, note, hex=None, bits=None, via=None, via_value=None,
                     encode_defaults=False, clauses=(), tags=()):
-        """A valid encoding that a canonical encoder would not produce.
+        """A valid encoding that a canonical encoder would not produce, or one sent by another version.
 
         The encoding is either given (hex/bits), produced with DEFAULT values
         encoded explicitly, or produced by encoding ``via_value`` as type ``via``
@@ -127,6 +127,11 @@ class CaseModule(Module):
             vec.canonical_data = Encoder(self).encode(type_name, value)[0]
         except EncodeError:
             vec.canonical_data = None
+        # an encoding sent by another version can be the one that this version would produce
+        if vec.canonical_data == vec.data:
+            enc = Encoder(self)
+            enc.encode(type_name, value)
+            vec.canonical = enc.canonical
         assert vec.canonical_data != vec.data or vec.bits != len(vec.data) * 8 or via is not None, \
             '%s: decode-only vector is identical to the canonical encoding' % vec.id
         self._check_decode(vec, strict=False)

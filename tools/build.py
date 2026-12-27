@@ -155,7 +155,7 @@ def update_readme(mods, verification):
     kinds = {}
     for m, v in vectors:
         kinds[v.kind] = kinds.get(v.kind, 0) + 1
-    names = [('roundtrip', 'round trips'), ('decode-only', 'decode-only (valid, not canonical)'),
+    names = [('roundtrip', 'round trips'), ('decode-only', 'decode-only (valid, from another version or sender)'),
              ('reject', 'encodings to refuse'), ('encode-reject', 'values to refuse')]
     rows += ['', 'Vectors by kind: %s.' % ', '.join('%d %s' % (kinds.get(k, 0), n) for k, n in names)]
     text = replace_block(text, 'areas', '\n'.join(rows))

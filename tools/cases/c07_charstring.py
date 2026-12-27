@@ -86,6 +86,9 @@ m.add('Max10', CharString('BMPString', 0, 10), ['', 'abc', '\u0416' * 10], tags=
 m.add('From1To4Ext', CharString('BMPString', 1, 4, ext=True), ['a', 'abcd', '', 'abcde'], tags=['extensible'])
 m.add('Ascii', CharString('BMPString'), ['', 'plain ASCII text', '0123456789'],
       note='ASCII-only values for implementations with partial Unicode support')
+m.add('ByteOrderMark', CharString('BMPString'),
+      [V('\ufeffA', 'U+FEFF at the start is a character of the value, not a byte order mark to drop'), 'A\ufeff'],
+      tags=['non-ascii', 'byte-order-mark'])
 
 m = module('UniversalStringBasic', '07-charstring-known', 'UniversalString',
            doc='2^32 characters: 32 bits per character.',
@@ -99,6 +102,9 @@ m.add('Fixed1', CharString('UniversalString', 1, 1), ['A', V('\U0001F600', tags=
 m.add('Max5', CharString('UniversalString', 0, 5), ['', 'abcde'])
 m.add('Ascii', CharString('UniversalString'), ['', 'plain ASCII text'],
       note='ASCII-only values for implementations with partial Unicode support')
+m.add('ByteOrderMark', CharString('UniversalString'),
+      [V('\ufeffA', 'U+FEFF at the start is a character of the value, not a byte order mark to drop'), 'A\ufeff'],
+      tags=['non-ascii', 'byte-order-mark'])
 
 # -------------------------------------------------------- permitted alphabets
 m = module('PermittedAlphabet', '07-charstring-known', 'Permitted-alphabet constraints on IA5String',
