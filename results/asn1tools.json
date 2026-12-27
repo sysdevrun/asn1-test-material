@@ -69,6 +69,9 @@
    "compile": "error",
    "detail": "ParseError: Invalid ASN.1 syntax at line 16, column 27: 'Except ::= INTEGER (0..10 >!<EXCEPT 5)': Expected ')'."
   },
+  "ConstraintsMinMaxOfParent": {
+   "compile": "ok"
+  },
   "ConstraintsNotVisible": {
    "compile": "error",
    "detail": "CompileError: Value 'red' not found in module 'ConstraintsNotVisible'."
@@ -76,6 +79,9 @@
   "ConstraintsSize": {
    "compile": "error",
    "detail": "ParseError: Invalid ASN.1 syntax at line 16, column 41: 'SizeExcept ::= OCTET STRING (SIZE (1..8 >!<EXCEPT 3))': Expected ')'."
+  },
+  "ConstraintsSizeExtensibleUnbounded": {
+   "compile": "ok"
   },
   "DirectoryEntry": {
    "compile": "error",
@@ -127,6 +133,9 @@
    "compile": "ok"
   },
   "IntegerExtensible": {
+   "compile": "ok"
+  },
+  "IntegerExtensibleUnbounded": {
    "compile": "ok"
   },
   "IntegerNamedNumbers": {
@@ -305,7 +314,7 @@
    "detail": "CompileError: Type 'ISO646String' not found in module 'VisibleStringBasic'."
   }
  },
- "seconds": 6.2,
+ "seconds": 5.5,
  "tool": "asn1tools",
  "vectors": {
   "AnnexA1.PersonnelRecord.000": {
@@ -4325,6 +4334,70 @@
     "status": "mismatch"
    }
   },
+  "ChoiceTagOrder.NestedExtensible.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ChoiceTagOrder.NestedExtensible.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ChoiceTagOrder.NestedExtensible.002": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ChoiceTagOrder.NestedUniversal.000": {
+   "decode": {
+    "detail": "OutOfDataError: NestedUniversal.text: out of data (At bit offset: 4)",
+    "status": "error"
+   },
+   "encode": {
+    "got": "70",
+    "status": "mismatch"
+   }
+  },
+  "ChoiceTagOrder.NestedUniversal.001": {
+   "decode": {
+    "detail": "OutOfDataError: NestedUniversal.text: out of data (At bit offset: 11)",
+    "status": "error"
+   },
+   "encode": {
+    "got": "4AA0",
+    "status": "mismatch"
+   }
+  },
+  "ChoiceTagOrder.NestedUniversal.002": {
+   "decode": {
+    "got": "{'sub': {'o': b'\\x0e'}}",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "81C0",
+    "status": "mismatch"
+   }
+  },
+  "ChoiceTagOrder.NestedUniversal.003": {
+   "decode": {
+    "got": "{'num': 112}",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "1C3880",
+    "status": "mismatch"
+   }
+  },
   "ChoiceTagOrder.NestedUntagged.000": {
    "decode": {
     "got": "{'x': 0}",
@@ -6021,6 +6094,522 @@
     "status": "error"
    }
   },
+  "ConstraintsMinMaxOfParent.Base.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.Base.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.BaseMinTo50.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.BaseMinTo50.001": {
+   "decode": {
+    "detail": "ConstraintsError: BaseMinTo50: Expected an integer between MIN and 50, but got 90.",
+    "status": "error"
+   },
+   "encode": {
+    "got": "50",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.BaseMinTo50.002": {
+   "encode": {
+    "got": "",
+    "status": "accepted"
+   }
+  },
+  "ConstraintsMinMaxOfParent.BaseMinTo50Ext.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.BaseMinTo50Ext.001": {
+   "decode": {
+    "got": "90",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "28",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.BaseMinToMax.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.BaseMinToMax.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.BaseMinToMax.002": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.BaseTwice.000": {
+   "decode": {
+    "detail": "ConstraintsError: BaseTwice: Expected an integer between 20 and MAX, but got 10.",
+    "status": "error"
+   },
+   "encode": {
+    "got": "14",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.BaseTwice.001": {
+   "decode": {
+    "got": "130",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "50",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.BaseTwice.002": {
+   "encode": {
+    "got": "52",
+    "status": "accepted"
+   }
+  },
+  "ConstraintsMinMaxOfParent.Bits.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.Bits.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.BitsFrom4.000": {
+   "decode": {
+    "got": "'10'",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "54",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.BitsFrom4.001": {
+   "decode": {
+    "got": "'101010'",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "D540",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ExtBase.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ExtBase.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ExtBase.002": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ExtBaseFrom50.000": {
+   "decode": {
+    "detail": "ConstraintsError: ExtBaseFrom50: Expected an integer between 50 and MAX, but got 10.",
+    "status": "error"
+   },
+   "encode": {
+    "got": "50",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ExtBaseFrom50.001": {
+   "decode": {
+    "got": "110",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "B4",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ExtBaseTo50.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ExtBaseTo50.001": {
+   "decode": {
+    "detail": "ConstraintsError: ExtBaseTo50: Expected an integer between MIN and 50, but got 90.",
+    "status": "error"
+   },
+   "encode": {
+    "got": "50",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ExtOctets.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ExtOctets.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ExtOctetsFrom4.000": {
+   "decode": {
+    "got": "b'\\x00\\x00'",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "2000000000",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ExtOctetsFrom4.001": {
+   "decode": {
+    "got": "b''",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "600000000000000000",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.Inline.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.Inline.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.List.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.List.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ListFrom4.000": {
+   "decode": {
+    "got": "[1, 2]",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "4538",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ListFrom4.001": {
+   "decode": {
+    "got": "[0, 1, 2, 3, 4, 5]",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "C0A72EE0",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ListTo5.000": {
+   "decode": {
+    "detail": "OutOfDataError: ListTo5: out of data (At bit offset: 6)",
+    "status": "error"
+   },
+   "encode": {
+    "got": "0500",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ListTo5.001": {
+   "decode": {
+    "detail": "OutOfDataError: ListTo5: out of data (At bit offset: 24)",
+    "status": "error"
+   },
+   "encode": {
+    "got": "653940",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.Octets.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.Octets.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.OctetsFrom4.000": {
+   "decode": {
+    "got": "b'\\x00\\x00'",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "4000000000",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.OctetsFrom4.001": {
+   "decode": {
+    "got": "b'\\x00\\x00\\x00\\x00\\x00\\x00'",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "C00000000000000000",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.OctetsFrom4.002": {
+   "encode": {
+    "detail": "ConstraintsError: OctetsFrom4: Expected between 2 and 8 bytes, but got 9.",
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.OctetsInline.000": {
+   "decode": {
+    "got": "b'\\x00\\x00'",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "4000000000",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.OctetsInline.001": {
+   "decode": {
+    "got": "b'\\x00\\x00\\x00\\x00\\x00\\x00'",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "C00000000000000000",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.OctetsTo5.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.OctetsTo5.001": {
+   "decode": {
+    "detail": "OutOfDataError: OctetsTo5: out of data (At bit offset: 3)",
+    "status": "error"
+   },
+   "encode": {
+    "got": "600000000000",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.OctetsTo5.002": {
+   "encode": {
+    "detail": "ConstraintsError: OctetsTo5: Expected between 2 and 8 bytes, but got 1.",
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.Positive.000": {
+   "decode": {
+    "detail": "ConstraintsError: Positive: Expected an integer between 1 and MAX, but got 0.",
+    "status": "error"
+   },
+   "encode": {
+    "got": "0101",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.Positive.001": {
+   "decode": {
+    "detail": "ConstraintsError: Positive: Expected an integer between 1 and MAX, but got -1.",
+    "status": "error"
+   },
+   "encode": {
+    "got": "020100",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.PositiveFrom5.000": {
+   "decode": {
+    "detail": "ConstraintsError: PositiveFrom5: Expected an integer between 5 and MAX, but got 0.",
+    "status": "error"
+   },
+   "encode": {
+    "got": "0105",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.PositiveFrom5.001": {
+   "decode": {
+    "detail": "ConstraintsError: PositiveFrom5: Expected an integer between 5 and MAX, but got -1.",
+    "status": "error"
+   },
+   "encode": {
+    "got": "020104",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.PositiveTo10.000": {
+   "decode": {
+    "detail": "ValueError: negative shift count",
+    "status": "error"
+   },
+   "encode": {
+    "got": "0101",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.PositiveTo10.001": {
+   "decode": {
+    "detail": "OutOfDataError: PositiveTo10: out of data (At bit offset: 8)",
+    "status": "error"
+   },
+   "encode": {
+    "got": "010A",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.Text.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.Text.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.TextFrom4.000": {
+   "decode": {
+    "got": "'ab'",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "587163C8",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.TextFrom4.001": {
+   "decode": {
+    "got": "'abcdef'",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "D87163C997367D00",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.TextTo5.000": {
+   "decode": {
+    "detail": "OutOfDataError: TextTo5: out of data (At bit offset: 10)",
+    "status": "error"
+   },
+   "encode": {
+    "got": "187100",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.TextTo5.001": {
+   "decode": {
+    "detail": "OutOfDataError: TextTo5: out of data (At bit offset: 38)",
+    "status": "error"
+   },
+   "encode": {
+    "got": "787163C994",
+    "status": "mismatch"
+   }
+  },
   "ConstraintsNotVisible.BooleanTrue.000": {
    "decode": {
     "status": "ok"
@@ -6554,6 +7143,204 @@
    "encode": {
     "got": "6000000000",
     "status": "mismatch"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.AnnexB.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "got": "00",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.AnnexB.001": {
+   "decode": {
+    "got": "'A'",
+    "status": "mismatch"
+   },
+   "encode": {
+    "detail": "ConstraintsError: AnnexB: Expected a character in 'ABCD', but got 'x' (0x78).",
+    "status": "error"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.AnnexB.002": {
+   "decode": {
+    "got": "'D'",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "58D8D8D8",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.AnnexB.003": {
+   "decode": {
+    "got": "'A'",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.Bag.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "detail": "TypeError: '<=' not supported between instances of 'int' and 'str'",
+    "status": "error"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.Bag.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "detail": "TypeError: '<=' not supported between instances of 'int' and 'str'",
+    "status": "error"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.Bits.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "detail": "TypeError: '<=' not supported between instances of 'int' and 'str'",
+    "status": "error"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.Bits.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "detail": "TypeError: '<=' not supported between instances of 'int' and 'str'",
+    "status": "error"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.Bits.002": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "detail": "TypeError: '<=' not supported between instances of 'int' and 'str'",
+    "status": "error"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.InSequence.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "detail": "TypeError: '<=' not supported between instances of 'int' and 'str'",
+    "status": "error"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.InSequence.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "detail": "TypeError: '<=' not supported between instances of 'int' and 'str'",
+    "status": "error"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.List.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "detail": "TypeError: '<=' not supported between instances of 'int' and 'str'",
+    "status": "error"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.List.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "detail": "TypeError: '<=' not supported between instances of 'int' and 'str'",
+    "status": "error"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.List.002": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "detail": "TypeError: '<=' not supported between instances of 'int' and 'str'",
+    "status": "error"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.Octets.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "detail": "TypeError: '<=' not supported between instances of 'int' and 'str'",
+    "status": "error"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.Octets.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "detail": "TypeError: '<=' not supported between instances of 'int' and 'str'",
+    "status": "error"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.Octets.002": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "detail": "TypeError: '<=' not supported between instances of 'int' and 'str'",
+    "status": "error"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.OctetsMin.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "detail": "TypeError: '<=' not supported between instances of 'str' and 'int'",
+    "status": "error"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.OctetsMin.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "detail": "TypeError: '<=' not supported between instances of 'str' and 'int'",
+    "status": "error"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.Text.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.Text.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.Text.002": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
    }
   },
   "DirectoryEntry.Entry.000": {
@@ -7748,6 +8535,30 @@
    }
   },
   "EnumeratedExtensible.OneRootOneExt.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "EnumeratedNumbered.AboveBinary64.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "EnumeratedNumbered.AboveBinary64.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "EnumeratedNumbered.AboveBinary64.002": {
    "decode": {
     "status": "ok"
    },
@@ -17704,6 +18515,150 @@
     "status": "ok"
    }
   },
+  "IntegerExtensibleUnbounded.AnnexB.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "detail": "TypeError: '<=' not supported between instances of 'NoneType' and 'int'",
+    "status": "error"
+   }
+  },
+  "IntegerExtensibleUnbounded.AnnexB.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "detail": "TypeError: '<=' not supported between instances of 'NoneType' and 'int'",
+    "status": "error"
+   }
+  },
+  "IntegerExtensibleUnbounded.AnnexB.002": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "detail": "TypeError: '<=' not supported between instances of 'NoneType' and 'int'",
+    "status": "error"
+   }
+  },
+  "IntegerExtensibleUnbounded.AnnexB.003": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "detail": "TypeError: '<=' not supported between instances of 'NoneType' and 'int'",
+    "status": "error"
+   }
+  },
+  "IntegerExtensibleUnbounded.InSequence.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "detail": "TypeError: '<=' not supported between instances of 'NoneType' and 'int'",
+    "status": "error"
+   }
+  },
+  "IntegerExtensibleUnbounded.InSequence.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "detail": "TypeError: '<=' not supported between instances of 'NoneType' and 'int'",
+    "status": "error"
+   }
+  },
+  "IntegerExtensibleUnbounded.MinMaxExt.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "detail": "TypeError: '<=' not supported between instances of 'NoneType' and 'int'",
+    "status": "error"
+   }
+  },
+  "IntegerExtensibleUnbounded.MinMaxExt.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "detail": "TypeError: '<=' not supported between instances of 'NoneType' and 'int'",
+    "status": "error"
+   }
+  },
+  "IntegerExtensibleUnbounded.MinMaxExt.002": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "detail": "TypeError: '<=' not supported between instances of 'NoneType' and 'int'",
+    "status": "error"
+   }
+  },
+  "IntegerExtensibleUnbounded.MinMaxExt.003": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "detail": "TypeError: '<=' not supported between instances of 'NoneType' and 'int'",
+    "status": "error"
+   }
+  },
+  "IntegerExtensibleUnbounded.MinMaxExt.004": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "detail": "TypeError: '<=' not supported between instances of 'NoneType' and 'int'",
+    "status": "error"
+   }
+  },
+  "IntegerExtensibleUnbounded.MinMaxExt.005": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "detail": "TypeError: '<=' not supported between instances of 'NoneType' and 'int'",
+    "status": "error"
+   }
+  },
+  "IntegerExtensibleUnbounded.MinMaxExt.006": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "detail": "TypeError: '<=' not supported between instances of 'NoneType' and 'int'",
+    "status": "error"
+   }
+  },
+  "IntegerExtensibleUnbounded.MinMaxExt.007": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "detail": "TypeError: '<=' not supported between instances of 'NoneType' and 'int'",
+    "status": "error"
+   }
+  },
+  "IntegerExtensibleUnbounded.MinMaxExt.008": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "detail": "TypeError: '<=' not supported between instances of 'NoneType' and 'int'",
+    "status": "error"
+   }
+  },
+  "IntegerExtensibleUnbounded.MinMaxExt.009": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "detail": "TypeError: '<=' not supported between instances of 'NoneType' and 'int'",
+    "status": "error"
+   }
+  },
   "IntegerNamedNumbers.Level.000": {
    "decode": {
     "status": "ok"
@@ -23853,6 +24808,20 @@
    "decode": {
     "got": "{'a': True, 'b': None}",
     "status": "accepted"
+   }
+  },
+  "InvalidLengths.ExtInt.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "InvalidLengths.ExtInt.001": {
+   "decode": {
+    "detail": "ValueError: negative shift count",
+    "status": "ok"
    }
   },
   "InvalidLengths.Id.000": {
@@ -30634,6 +31603,94 @@
     "status": "ok"
    }
   },
+  "SequenceDefault.DefaultAboveBinary64.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "SequenceDefault.DefaultAboveBinary64.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "SequenceDefault.DefaultAboveBinary64.002": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "SequenceDefault.DefaultAboveBinary64.003": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "SequenceDefault.DefaultAboveBinary64.004": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "SequenceDefault.DefaultAboveBinary64.005": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "SequenceDefault.DefaultAboveBinary64.006": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "SequenceDefault.DefaultAboveBinary64.007": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "SequenceDefault.DefaultAboveBinary64.008": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "SequenceDefault.DefaultAboveBinary64.009": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "SequenceDefault.DefaultAboveBinary64.010": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
   "SequenceDefault.Defaults.000": {
    "decode": {
     "got": "{'flag': True, 'level': 'mid', 'count': 0, 'label': 'none', 'mask': '0101', 'key': b'\\x00\\xff', 'end': True}",
@@ -34976,6 +36033,45 @@
     "status": "ok"
    }
   },
+  "SequenceVersions.D1.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "SequenceVersions.D2.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "SequenceVersions.D3.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "SequenceVersions.D3.001": {
+   "decode": {
+    "status": "ok"
+   }
+  },
+  "SequenceVersions.D3.002": {
+   "decode": {
+    "status": "ok"
+   }
+  },
+  "SequenceVersions.D3.003": {
+   "decode": {
+    "status": "ok"
+   }
+  },
   "SequenceVersions.V1.000": {
    "decode": {
     "status": "ok"
@@ -36648,6 +37744,30 @@
    }
   },
   "UTF8StringBasic.Text.012": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "UTF8StringBasic.Text.013": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "UTF8StringBasic.Text.014": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "UTF8StringBasic.Text.015": {
    "decode": {
     "status": "ok"
    },

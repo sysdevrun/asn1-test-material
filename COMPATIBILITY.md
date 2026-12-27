@@ -15,14 +15,14 @@ Legend:
 
 | Tool | Version | Passed | Failed | Not testable | Modules compiled whole |
 |---|---|---:|---:|---:|---:|
-| asn1c | mouse07410/asn1c vlm_master 2483a0168f2c (2483a01-2026-12-17) | 4203 (92.1%) | 201 (4.4%) | 160 (3.5%) | 84 / 97 |
-| Erlang/OTP | OTP 25.3.2.8 (erts 13.2.2.5), asn1 5.0.21.1 | 4265 (93.4%) | 243 (5.3%) | 56 (1.2%) | 88 / 97 |
-| pycrate | 0.8.1 | 4300 (94.2%) | 204 (4.5%) | 60 (1.3%) | 88 / 97 |
-| asn1tools | 0.169.0 | 3916 (85.8%) | 501 (11.0%) | 147 (3.2%) | 84 / 97 |
-| rasn | rasn 0.30.0 / rasn-compiler 0.16.0 | 3905 (85.6%) | 185 (4.1%) | 474 (10.4%) | 73 / 97 |
-| asn1-per-ts | 2.2.0 | 2837 (62.2%) | 393 (8.6%) | 1334 (29.2%) | 38 / 97 |
+| asn1c | mouse07410/asn1c vlm_master 2483a0168f2c (2483a01-2026-12-17) | 4300 (91.6%) | 232 (4.9%) | 160 (3.4%) | 87 / 100 |
+| Erlang/OTP | OTP 25.3.2.8 (erts 13.2.2.5), asn1 5.0.21.1 | 4315 (92.0%) | 309 (6.6%) | 68 (1.4%) | 90 / 100 |
+| pycrate | 0.8.1 | 4418 (94.2%) | 210 (4.5%) | 64 (1.4%) | 90 / 100 |
+| asn1tools | 0.169.0 | 3973 (84.7%) | 572 (12.2%) | 147 (3.1%) | 87 / 100 |
+| rasn | rasn 0.30.0 / rasn-compiler 0.16.0 | 3997 (85.2%) | 217 (4.6%) | 478 (10.2%) | 75 / 100 |
+| asn1-per-ts | 2.2.0 | 2879 (61.4%) | 462 (9.8%) | 1351 (28.8%) | 38 / 100 |
 
-The corpus has 4564 vectors in 97 modules. Their expected results are confirmed as follows: 4 are printed in X.691 Annex A, 4454 by two or more tools, 95 by one tool, 11 by the reference implementation only.
+The corpus has 4692 vectors in 100 modules. Their expected results are confirmed as follows: 4 are printed in X.691 Annex A, 4557 by two or more tools, 116 by one tool, 15 by the reference implementation only.
 
 A module that a tool cannot compile as a whole is given to it again type by type, so one unsupported construct does not hide the rest of the module.
 
@@ -48,6 +48,7 @@ Each vector belongs to exactly one row. Rows with a failure link to the details 
 | Constrained INTEGER: non-zero and negative lower bounds | 13.2.2, 11.5.6 | 124 | ✅ 124 | ✅ 124 | ✅ 124 | ✅ 124 | ✅ 124 | ✅ 124 |
 | [Constrained INTEGER: ranges of 33 to 64 bits](#integerconstrainedwide) | 13.2.2, 11.5.6 | 67 | ❌ 15 / 67 | ✅ 67 | ✅ 67 | ✅ 67 | ✅ 67 | ❌ 42 / 67 |
 | INTEGER with an extensible constraint | 13.1, 13.2.4 | 48 | ✅ 48 | ✅ 48 | ✅ 48 | ✅ 48 | ✅ 48 | ➖ 9 / 48 |
+| [INTEGER with an extensible constraint that has no bound](#integerextensibleunbounded) | 13.1, 13.2.4, B.3 | 16 | ❌ 16 / 16 | ❌ 16 / 16 | ✅ 16 | ❌ 16 / 16 | ❌ 16 / 16 | ❌ 12 ➖ 4 / 16 |
 | INTEGER with named numbers | 13 | 16 | ✅ 16 | ✅ 16 | ✅ 16 | ✅ 16 | ✅ 16 | ➖ |
 | [Semi-constrained INTEGER (lower bound only)](#integersemiconstrained) | 13.2.3, 11.7.4, 11.9.3.6 | 153 | ✅ 153 | ✅ 153 | ✅ 153 | ❌ 141 / 153 | ✅ 153 | ✅ 153 |
 | [Semi-constrained INTEGER: values beyond 64 bits](#integersemiconstrainedbig) | 13.2.3, 11.7.4, 11.9.3.6 | 26 | ❌ 16 / 26 | ✅ 26 | ✅ 26 | ❌ 21 / 26 | ❌ 2 / 26 | ❌ 24 / 26 |
@@ -63,7 +64,7 @@ Each vector belongs to exactly one row. Rows with a failure link to the details 
 |---|---|---:|---|---|---|---|---|---|
 | ENUMERATED without extension marker | 14.1, 14.2 | 77 | ✅ 77 | ✅ 77 | ✅ 77 | ✅ 77 | ✅ 77 | ✅ 77 |
 | [ENUMERATED with extension marker](#enumeratedextensible) | 14.3, 11.6 | 32 | ✅ 32 | ✅ 32 | ✅ 32 | ✅ 32 | ❌ 4 / 32 | ✅ 32 |
-| [ENUMERATED with explicit numbers](#enumeratednumbered) | 14.1, 14.2 | 20 | ✅ 20 | ✅ 20 | ✅ 20 | ✅ 20 | ❌ 17 / 20 | ✅ 20 |
+| [ENUMERATED with explicit numbers](#enumeratednumbered) | 14.1, 14.2 | 23 | ✅ 23 | ✅ 23 | ✅ 23 | ✅ 23 | ❌ 19 / 23 | ❌ 2 / 23 |
 
 ### 05-bitstring
 
@@ -107,7 +108,7 @@ Each vector belongs to exactly one row. Rows with a failure link to the details 
 | Feature | X.691 | Vectors | asn1c | Erlang/OTP | pycrate | asn1tools | rasn | asn1-per-ts |
 |---|---|---:|---|---|---|---|---|---|
 | TeletexString, VideotexString, GraphicString, GeneralString, ObjectDescriptor | 30.6, 10.6.5 | 29 | ✅ 29 | ✅ 29 | ✅ 29 | ➖ 8 / 29 | ➖ 8 / 29 | ➖ |
-| UTF8String | 30.6 | 16 | ✅ 16 | ✅ 16 | ✅ 16 | ✅ 16 | ✅ 16 | ✅ 16 |
+| [UTF8String](#utf8stringbasic) | 30.6 | 19 | ✅ 19 | ✅ 19 | ✅ 19 | ✅ 19 | ✅ 19 | ❌ 2 / 19 |
 | UTF8String with (PER-invisible) constraints | 10.3.7, 30.6 | 11 | ✅ 11 | ✅ 11 | ➖ 3 / 11 | ✅ 11 | ✅ 11 | ➖ 3 / 11 |
 
 ### 09-sequence
@@ -116,7 +117,7 @@ Each vector belongs to exactly one row. Rows with a failure link to the details 
 |---|---|---:|---|---|---|---|---|---|
 | SEQUENCE without optional components | 19.4 | 21 | ➖ 1 / 21 | ✅ 21 | ✅ 21 | ✅ 21 | ✅ 21 | ✅ 21 |
 | [SEQUENCE with COMPONENTS OF](#sequencecomponentsof) | 19.2, 19.4 | 4 | ✅ 4 | ✅ 4 | ❌ 2 / 4 | ✅ 4 | ❌ 2 / 4 | ➖ 2 / 4 |
-| [SEQUENCE with DEFAULT components](#sequencedefault) | 19.2, 19.5 | 72 | ➖ 15 / 72 | ✅ 72 | ✅ 72 | ❌ 23 / 72 | ➖ 33 / 72 | ➖ 33 / 72 |
+| [SEQUENCE with DEFAULT components](#sequencedefault) | 19.2, 19.5 | 83 | ❌ 8 ➖ 15 / 83 | ✅ 83 | ✅ 83 | ❌ 23 / 83 | ➖ 33 / 83 | ❌ 11 ➖ 33 / 83 |
 | SEQUENCE with OPTIONAL components | 19.2, 19.4 | 122 | ✅ 122 | ✅ 122 | ✅ 122 | ✅ 122 | ✅ 122 | ✅ 122 |
 
 ### 10-set
@@ -134,7 +135,7 @@ Each vector belongs to exactly one row. Rows with a failure link to the details 
 |---|---|---:|---|---|---|---|---|---|
 | CHOICE without extension marker | 23.6, 23.2 | 50 | ✅ 50 | ✅ 50 | ✅ 50 | ✅ 50 | ✅ 50 | ✅ 50 |
 | [CHOICE with extension marker](#choiceextensible) | 23.5, 23.7, 23.8 | 73 | ➖ 11 / 73 | ✅ 73 | ✅ 73 | ❌ 3 / 73 | ➖ 11 / 73 | ➖ 11 / 73 |
-| [CHOICE index and canonical tag order](#choicetagorder) | 23.2, 10.2 | 17 | ✅ 17 | ❌ 17 / 17 | ❌ 17 / 17 | ❌ 17 / 17 | ❌ 17 / 17 | ❌ 4 ➖ 13 / 17 |
+| [CHOICE index and canonical tag order](#choicetagorder) | 23.2, 10.2 | 24 | ✅ 24 | ❌ 21 / 24 | ❌ 21 / 24 | ❌ 21 / 24 | ❌ 24 / 24 | ❌ 8 ➖ 16 / 24 |
 
 ### 12-sequence-of
 
@@ -154,7 +155,7 @@ Each vector belongs to exactly one row. Rows with a failure link to the details 
 | [SEQUENCE with extension additions](#sequenceextensible) | 19.1, 19.7, 19.8 | 75 | ✅ 75 | ✅ 75 | ✅ 75 | ❌ 17 / 75 | ❌ 1 / 75 | ✅ 75 |
 | [SEQUENCE with extension addition groups](#sequenceextensiongroups) | 19.9, 19.7 | 68 | ➖ 18 / 68 | ❌ 10 / 68 | ✅ 68 | ❌ 17 / 68 | ✅ 68 | ➖ |
 | SEQUENCE with 64 and 65 extension additions | 19.8, 11.9.3.4 | 8 | ✅ 8 | ✅ 8 | ✅ 8 | ✅ 8 | ✅ 8 | ✅ 8 |
-| [Encodings exchanged between versions of a type](#sequenceversions) | 19.7, 19.9, 11.2 | 14 | ✅ 14 | ❌ 1 / 14 | ✅ 14 | ✅ 14 | ❌ 2 / 14 | ➖ 4 / 14 |
+| [Encodings exchanged between versions of a type](#sequenceversions) | 19.7, 19.9, 11.2 | 20 | ✅ 20 | ❌ 1 / 20 | ✅ 20 | ✅ 20 | ❌ 2 ➖ 4 / 20 | ➖ 4 / 20 |
 | [SET with extension additions](#setextensible) | 21, 19.9 | 27 | ✅ 27 | ❌ 12 / 27 | ❌ 12 / 27 | ✅ 27 | ➖ | ➖ |
 | [DEFAULT value of an extension addition is not encoded](#default-in-extension) | 19.5 | 27 | ✅ 27 | ❌ 1 / 27 | ❌ 7 / 27 | ❌ 1 / 27 | ➖ 11 / 27 | ❌ 1 ➖ 16 / 27 |
 | [Root components after the extension marker pair](#second-root) | 19.9 NOTE 2 | 10 | ❌ 10 / 10 | ✅ 10 | ❌ 10 / 10 | ✅ 10 | ➖ | ✅ 10 |
@@ -166,8 +167,10 @@ Each vector belongs to exactly one row. Rows with a failure link to the details 
 |---|---|---:|---|---|---|---|---|---|
 | [INTEGER: MIN, MAX, named numbers and value references](#constraintsintegerbounds) | 13.2.2, 13.2.3, 13.2.4 | 20 | ✅ 20 | ❌ 4 / 20 | ✅ 20 | ❌ 3 / 20 | ❌ 2 / 20 | ❌ 4 ➖ 5 / 20 |
 | INTEGER: extensible constraints in combination | 13.1, 10.3.20, 10.4.3 | 13 | ✅ 13 | ✅ 13 | ✅ 13 | ✅ 13 | ✅ 13 | ➖ 11 / 13 |
+| [MIN and MAX in a constraint on a constrained type](#constraintsminmaxofparent) | 10.3.20, B.3 | 58 | ✅ 58 | ❌ 24 ➖ 12 / 58 | ❌ 1 / 58 | ❌ 32 / 58 | ❌ 1 / 58 | ❌ 35 ➖ 4 / 58 |
 | [Constraints that are not PER-visible](#constraintsnotvisible) | 10.3.3, 10.3.18, 10.3.20 | 13 | ➖ 1 / 13 | ❌ 1 / 13 | ❌ 3 / 13 | ❌ 1 ➖ 2 / 13 | ➖ 3 / 13 | ➖ 7 / 13 |
 | [Size constraints in combination](#constraintssize) | 10.3.9, 10.3.10 | 12 | ✅ 12 | ➖ 2 / 12 | ✅ 12 | ❌ 1 / 12 | ❌ 1 / 12 | ➖ 2 / 12 |
+| [Extensible size constraints that have no bound](#constraintssizeextensibleunbounded) | B.3, 11.9.4.2 | 22 | ❌ 7 / 22 | ❌ 22 / 22 | ➖ 4 / 22 | ❌ 19 / 22 | ❌ 6 / 22 | ❌ 2 ➖ 6 / 22 |
 | [INTEGER constrained by a union of ranges or values](#constr-int-union) | 10.3.18 | 23 | ✅ 23 | ➖ 4 / 23 | ➖ 6 / 23 | ❌ 19 / 23 | ❌ 8 ➖ 4 / 23 | ➖ |
 | [INTEGER constrained by an intersection](#constr-int-intersection) | 10.3.21 | 5 | ✅ 5 | ✅ 5 | ➖ | ❌ 5 / 5 | ✅ 5 | ➖ |
 | [EXCEPT clauses are ignored](#constr-except) | 10.3.21 | 15 | ✅ 15 | ❌ 10 ➖ 2 / 15 | ➖ 4 / 15 | ➖ 12 / 15 | ❌ 4 / 15 | ➖ |
@@ -249,7 +252,7 @@ Each vector belongs to exactly one row. Rows with a failure link to the details 
 
 | Feature | X.691 | Vectors | asn1c | Erlang/OTP | pycrate | asn1tools | rasn | asn1-per-ts |
 |---|---|---:|---|---|---|---|---|---|
-| [Impossible length determinants and contents](#invalidlengths) |  | 32 | ❌ 9 / 32 | ❌ 15 / 32 | ❌ 5 / 32 | ❌ 4 ➖ 3 / 32 | ❌ 1 ➖ 7 / 32 | ❌ 10 ➖ 10 / 32 |
+| [Impossible length determinants and contents](#invalidlengths) |  | 34 | ❌ 9 / 34 | ❌ 15 / 34 | ❌ 6 / 34 | ❌ 4 ➖ 3 / 34 | ❌ 1 ➖ 7 / 34 | ❌ 11 ➖ 10 / 34 |
 | Truncated encodings | 11.1 | 37 | ✅ 37 | ✅ 37 | ✅ 37 | ✅ 37 | ➖ 2 / 37 | ➖ 2 / 37 |
 | [Field values that do not exist in the type](#invalidvalues) |  | 42 | ❌ 6 / 42 | ❌ 15 / 42 | ❌ 5 / 42 | ❌ 2 / 42 | ❌ 1 / 42 | ➖ 10 / 42 |
 | Strictness: octets after the value, padding bits that are not zero | 11.1 | 7 | ✅ 7 (🟡 2) | ✅ 7 (🟡 5) | ✅ 7 (🟡 5) | ✅ 7 (🟡 5) | ✅ 7 (🟡 2) | ✅ 7 (🟡 5) |
@@ -260,7 +263,7 @@ Each vector belongs to exactly one row. Rows with a failure link to the details 
 ## Findings
 
 Every disagreement between the tools and the reference was checked against the text of X.691. In
-each case the text supports the reference, and at least one other tool agrees with it. The lists
+each case the text supports the reference, and nearly always at least one tool agrees with it. The lists
 below give the cause of the failures, tool by tool; the [details](#details-of-the-failures) give
 an example vector for each.
 
@@ -277,6 +280,7 @@ the compiler does not accept makes every vector of that type untestable.
 | Components after the second `...` belong to the root. | 19.9 NOTE 2 | asn1c, pycrate (both treat them as additions) | Erlang/OTP, asn1tools, asn1-per-ts |
 | A value of zero bits is sent as one zero octet. | 11.1.3.1 | asn1tools (sends nothing) | the other five |
 | The number of extension additions is a normally small length: above 64 it takes the general form. | 11.9.3.4 | pycrate, asn1tools | asn1c, Erlang/OTP, rasn, asn1-per-ts |
+| An extensible constraint without any bound, `INTEGER (MIN..MAX, ...)`, still gives an extension bit. | 13.1, B.3 | asn1c, Erlang/OTP, asn1tools, rasn, asn1-per-ts | pycrate |
 | A constraint applied after an extensible one removes the extensibility; an extensible permitted alphabet is ignored. | 10.3.20, 10.3.11 | each tool on some combination, see area 14 | asn1c passes all but one row of area 14 |
 | A decoder refuses encodings that no encoder can produce (wrong padding, non-minimal lengths, values outside the type). | 11.1.2, 11.9.3 | all six accept some of them | |
 
@@ -289,7 +293,9 @@ refuses every value outside the root of an extensible constraint (`ASN1C_CHECK=1
   the X.691 A.4 example itself.
 - `NumericString (FROM ("0".."7"))` and similar: the field width is right but the characters keep
   the index they have in the full NumericString alphabet (30.5.4).
-- `INTEGER (MIN..0, ...)` gets no extension bit.
+- `INTEGER (MIN..0, ...)` and `INTEGER (MIN..MAX, ...)` get no extension bit.
+- SEQUENCE OF and SET OF with `SIZE (0..MAX, ...)`: the extension bit is 1 for a list that is not
+  empty, although every size is in the root.
 - A bound of 2^64 or more is dropped without a message and the type is encoded as unconstrained.
   Ranges that need 64 bits fail at run time; bounds of 128 bits and more do not compile.
 - The decoder refuses SEQUENCE OF values of more than 200 small elements (`INTEGER (0..1)`, NULL,
@@ -321,7 +327,8 @@ in OTP 25 (`ERLANG_ASN1_MODE=maps` selects it).
 - A constraint applied after an extensible one keeps the extension bit (10.3.20). EXCEPT and
   INCLUDES make the type unconstrained; an intersection keeps its first operand; a union of sizes
   becomes unconstrained.
-- `OCTET STRING (SIZE (2..MAX, ...))` gets no extension bit.
+- `OCTET STRING (SIZE (2..MAX, ...))` gets no extension bit; the same for `INTEGER (MIN..MAX, ...)`
+  and for `SIZE (0..MAX, ...)` on every type.
 - `UTCTime (SIZE (13))`: the size is applied, although constraints on the time types are not
   PER-visible. The length octet is missing.
 - REAL: zero, PLUS-INFINITY and MINUS-INFINITY can be neither encoded nor decoded; NaN, minus zero
@@ -349,9 +356,11 @@ in OTP 25 (`ERLANG_ASN1_MODE=maps` selects it).
 - REAL: PLUS-INFINITY, MINUS-INFINITY and NOT-A-NUMBER cannot be encoded; base 10 values get a
   wrong NR3 form; an exponent of four octets or more gets a wrong length.
 - IA5String refuses DEL (0x7F).
+- The extension marker of a constraint on a constrained type is lost: with
+  `Base ::= INTEGER (10..100)`, `Base (MIN..50, ...)` gets no extension bit.
 - Fragmented BIT STRING: the fragments are counted in octets instead of bits. Fragmented UTF8String
   and one-character strings fail on decode.
-- The decoder checks very little: 39 invalid encodings are accepted.
+- The decoder checks very little: 40 invalid encodings are accepted.
 - Not accepted by the compiler: `^`, `|` and EXCEPT inside FROM or SIZE, INCLUDES, some
   parenthesised unions.
 
@@ -366,7 +375,7 @@ in OTP 25 (`ERLANG_ASN1_MODE=maps` selects it).
 - CHOICE index in text order.
 - An extensible SIZE on BIT STRING, OCTET STRING and character strings is "not yet implemented"
   for sizes outside the root; this is why 15 of the X.691 A.3 vectors fail. An extensible INTEGER
-  with one bound is treated as not extensible.
+  with one bound or none is treated as not extensible or cannot be encoded.
 - Unions, intersections and serial constraints: only part of the constraint is used.
 - Permitted alphabet on NumericString and PrintableString: the 30.5.4 rule that decides whether
   characters are re-indexed is not applied. FROM on BMPString and UniversalString is ignored, and
@@ -395,6 +404,7 @@ construct is dropped.
   X.691 A.1 and A.2 values.
 - A mandatory extension addition is a mandatory field in Rust, so an encoding of the previous
   version cannot be decoded.
+- `INTEGER (MIN..MAX, ...)` and `SIZE (MIN..MAX, ...)` get no extension bit; `SIZE (0..MAX, ...)` does.
 - Union of ranges: only the first is used. Contained subtypes and named-number bounds are ignored.
   The extension marker of the last constraint of a series is lost; the extension bit stays after
   CONSTRAINED BY.
@@ -406,20 +416,23 @@ construct is dropped.
 
 ### asn1-per-ts
 
-The codec itself passes almost everything it can be given. The schema parser is the limit: 1334
+The codec itself passes almost everything it can be given. The schema parser is the limit: 1351
 vectors are in types it does not parse.
 
-Errors (reported as [issues 52 to 58](https://github.com/sysdevrun/asn1-per-ts/issues) of asn1-per-ts):
+Errors of version 2.2.0 (most of them reported as [issues 52 to 58](https://github.com/sysdevrun/asn1-per-ts/issues)
+of asn1-per-ts):
 
 - CHOICE index in text order when the module does not use AUTOMATIC TAGS.
 - A constraint on a type reference replaces the constraint of the referenced type instead of
   intersecting with it: with `Base ::= INTEGER (0..100)`, `Base (MIN..50)` loses its lower bound.
 - A bound beyond 2^53 is rounded while parsing: `INTEGER (-9007199254740993..MAX)` encodes 0 as
   `0720000000000000` instead of `0720000000000001`.
+- Numbers beyond 2^53 are rounded in ENUMERATED too, so two enumerations can get the same index.
+- A constraint that is extensible but has no bound, `INTEGER (MIN..MAX, ...)`, gets no extension bit.
 - An extension addition with a DEFAULT is encoded when it has the default value, and is not filled
   in on decode when absent.
 - Invalid UTF-8 is replaced by U+FFFD without an error, and a leading U+FEFF is dropped.
-- The decoder does not check that the input is used up. It accepts 31 invalid or non-minimal
+- The decoder does not check that the input is used up. It accepts 32 invalid or non-minimal
   encodings, among them a zero-octet INTEGER and a zero-octet open type.
 
 Limits:
@@ -497,6 +510,32 @@ X.691 11.1.3.1: "If the result of encoding the outermost value is an empty bit s
   - refuses to decode (30): `IntegerConstrainedWide.U53plus1.000`, expected `00000000000000`, got `Error: Range 0..9007199254740992 has a bound beyond 2^53, which is not supported`
   - refuses to encode (24): `IntegerConstrainedWide.U53plus1.004`, expected `80000000000000`, got `Error: INTEGER must be a whole number within 2^53, got 9007199254740992`
   - refuses to encode (12): `IntegerConstrainedWide.U53plus1.000`, expected `00000000000000`, got `Error: Range 0..9007199254740992 has a bound beyond 2^53, which is not supported`
+
+<a id="integerextensibleunbounded"></a>
+
+### INTEGER with an extensible constraint that has no bound
+
+`IntegerExtensibleUnbounded` · X.691 13.1, 13.2.4, B.3 · 16 vectors
+
+B.3 gives the type A ::= INTEGER (MIN .. MAX, ..., 1..10) and states: "A is extensible, but the root is unconstrained and the extensibility bit is always set to zero". 13.1 adds the bit because an extension marker is present; the missing bounds do not matter. The value 5 is therefore 0, then 01 05.
+
+- **asn1c**: 16 of 16 vectors fail.
+  - encodes to other bytes (16): `IntegerExtensibleUnbounded.MinMaxExt.000`, expected `008000`, got `0100`
+  - refuses to decode (10): `IntegerExtensibleUnbounded.MinMaxExt.000`, expected `008000`, got `asn_decode (UPER): RC_FAIL after 1 of 3 octets`
+  - refuses to decode (6): `IntegerExtensibleUnbounded.MinMaxExt.004`, expected `01004000`, got `asn_decode returned RC_OK with 2 of 4 octets consumed, value 0`
+- **Erlang/OTP**: 16 of 16 vectors fail.
+  - encodes to other bytes (16): `IntegerExtensibleUnbounded.MinMaxExt.000`, expected `008000`, got `0100`
+  - refuses to decode (10): `IntegerExtensibleUnbounded.MinMaxExt.000`, expected `008000`, got `{case_clause,<<0,128,0>>} in {'IntegerExtensibleUnbounded',dec_MinMaxExt,1}`
+  - decodes to another value (6): `IntegerExtensibleUnbounded.MinMaxExt.004`, expected `01004000`, got `0`
+- **asn1tools**: 16 of 16 vectors fail.
+  - refuses to encode (16): `IntegerExtensibleUnbounded.MinMaxExt.000`, expected `008000`, got `TypeError: '<=' not supported between instances of 'NoneType' and 'int'`
+- **rasn**: 16 of 16 vectors fail.
+  - encodes to other bytes (16): `IntegerExtensibleUnbounded.MinMaxExt.000`, expected `008000`, got `0100`
+  - refuses to decode (9): `IntegerExtensibleUnbounded.MinMaxExt.000`, expected `008000`, got `No input was provided where expected in the given SEQUENCE or INTEGER type (Codec: UPER)`
+  - refuses to decode (6): `IntegerExtensibleUnbounded.MinMaxExt.004`, expected `01004000`, got `Unexpected extra data found: length '2' bytes (Codec: UPER)`
+- **asn1-per-ts**: 12 of 16 vectors fail.
+  - encodes to other bytes (12): `IntegerExtensibleUnbounded.MinMaxExt.000`, expected `008000`, got `0100`
+  - decodes to another value (11): `IntegerExtensibleUnbounded.MinMaxExt.001`, expected `008280`, got `0`
 
 <a id="integersemiconstrained"></a>
 
@@ -591,11 +630,14 @@ X.691 11.1.3.1: "If the result of encoding the outermost value is an empty bit s
 
 ### ENUMERATED with explicit numbers
 
-`EnumeratedNumbered` · X.691 14.1, 14.2 · 20 vectors
+`EnumeratedNumbered` · X.691 14.1, 14.2 · 23 vectors
 
-- **rasn**: 17 of 20 vectors fail.
-  - encodes to other bytes (17): `EnumeratedNumbered.Unsorted.000`, expected `00`, got `40`
-  - decodes to another value (17): `EnumeratedNumbered.Unsorted.000`, expected `00`, got `'c'`
+- **rasn**: 19 of 23 vectors fail.
+  - encodes to other bytes (19): `EnumeratedNumbered.Unsorted.000`, expected `00`, got `40`
+  - decodes to another value (19): `EnumeratedNumbered.Unsorted.000`, expected `00`, got `'c'`
+- **asn1-per-ts**: 2 of 23 vectors fail.
+  - encodes to other bytes (2): `EnumeratedNumbered.AboveBinary64.000`, expected `00`, got `40`
+  - decodes to another value (2): `EnumeratedNumbered.AboveBinary64.000`, expected `00`, got `'b'`
 
 <a id="bitstringextensible"></a>
 
@@ -749,6 +791,15 @@ X.691 11.1.3.1: "If the result of encoding the outermost value is an empty bit s
   - decodes to another value (2): `PermittedAlphabet.Alnum65.001`, expected `015C`, got `'h'`
   - refuses to decode (2): `PermittedAlphabet.Printable95.002`, expected `01FC`, got `DecodeError: Printable95: Expected a value in [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15,…`
 
+<a id="utf8stringbasic"></a>
+
+### UTF8String
+
+`UTF8StringBasic` · X.691 30.6 · 19 vectors
+
+- **asn1-per-ts**: 2 of 19 vectors fail.
+  - decodes to another value (2): `UTF8StringBasic.Text.013`, expected `04EFBBBF41`, got `'A'`
+
 <a id="sequencecomponentsof"></a>
 
 ### SEQUENCE with COMPONENTS OF
@@ -766,12 +817,19 @@ X.691 11.1.3.1: "If the result of encoding the outermost value is an empty bit s
 
 ### SEQUENCE with DEFAULT components
 
-`SequenceDefault` · X.691 19.2, 19.5 · 72 vectors
+`SequenceDefault` · X.691 19.2, 19.5 · 83 vectors
 
-- **asn1tools**: 23 of 72 vectors fail.
+- **asn1c**: 8 of 83 vectors fail.
+  - refuses to encode (8): `SequenceDefault.DefaultAboveBinary64.002`, expected `801000000000000040`, got `asn_encode (UPER) failed at type INTEGER (errno 9)`
+  - refuses to decode (8): `SequenceDefault.DefaultAboveBinary64.002`, expected `801000000000000040`, got `asn_decode (UPER): RC_FAIL after 9 of 9 octets`
+- **asn1tools**: 23 of 83 vectors fail.
   - decodes to another value (13): `SequenceDefault.Defaults.000`, expected `02`, got `{'flag': True, 'level': 'mid', 'count': 0, 'label': 'none', 'mask': '0101', 'key': b'\x00\xff', 'end…`
   - refuses to decode (9): `SequenceDefault.StructDefault.000`, expected `00`, got `IndexError: string index out of range`
   - encodes to other bytes (4): `SequenceDefault.Defaults.001`, expected `02`, got `0AA0`
+- **asn1-per-ts**: 11 of 83 vectors fail.
+  - refuses to encode (8): `SequenceDefault.DefaultAboveBinary64.001`, expected `40`, got `TypeError: Do not know how to serialize a BigInt`
+  - refuses to decode (8): `SequenceDefault.DefaultAboveBinary64.002`, expected `801000000000000040`, got `Error: Range 0..18446744073709552000 has a bound beyond 2^53, which is not supported`
+  - decodes to another value (3): `SequenceDefault.DefaultAboveBinary64.000`, expected `40`, got `{'a': 9007199254740992, 'b': True}`
 
 <a id="setexplicittags"></a>
 
@@ -825,30 +883,30 @@ The type A is the example printed in clause 21 ("the order in which the componen
 
 ### CHOICE index and canonical tag order
 
-`ChoiceTagOrder` · X.691 23.2, 10.2 · 17 vectors
+`ChoiceTagOrder` · X.691 23.2, 10.2 · 24 vectors
 
 X.691 23.2 numbers the alternatives "taking the alternatives in the canonical order specified in Rec. ITU-T X.680 | ISO/IEC 8824-1, 8.6", that is by tag: universal, application, context-specific, private, then by tag number. With AUTOMATIC TAGS that is the textual order, which is why the difference goes unnoticed in most schemas. In a module with EXPLICIT or IMPLICIT TAGS, or with manual tags, the textual order gives a different index.
 
-- **Erlang/OTP**: 17 of 17 vectors fail.
-  - encodes to other bytes (17): `ChoiceTagOrder.ContextShuffled.000`, expected `04`, got `44`
-  - decodes to another value (16): `ChoiceTagOrder.ContextShuffled.000`, expected `04`, got `{'c': 1}`
+- **Erlang/OTP**: 21 of 24 vectors fail.
+  - encodes to other bytes (21): `ChoiceTagOrder.ContextShuffled.000`, expected `04`, got `44`
+  - decodes to another value (18): `ChoiceTagOrder.ContextShuffled.000`, expected `04`, got `{'c': 1}`
   - refuses to decode (1): `ChoiceTagOrder.UniversalOrder.000`, expected `20`, got `{badmatch,<<0:4>>} in {'ChoiceTagOrder',dec_UniversalOrder,1}`
-- **pycrate**: 17 of 17 vectors fail.
-  - encodes to other bytes (17): `ChoiceTagOrder.ContextShuffled.000`, expected `04`, got `44`
-  - decodes to another value (16): `ChoiceTagOrder.ContextShuffled.000`, expected `04`, got `{'c': 1}`
-  - refuses to decode (1): `ChoiceTagOrder.UniversalOrder.000`, expected `20`, got `CharpyErr: bitlen overflow: 7, max 4`
-- **asn1tools**: 17 of 17 vectors fail.
-  - encodes to other bytes (17): `ChoiceTagOrder.ContextShuffled.000`, expected `04`, got `44`
-  - decodes to another value (16): `ChoiceTagOrder.ContextShuffled.000`, expected `04`, got `{'c': 1}`
-  - refuses to decode (1): `ChoiceTagOrder.UniversalOrder.000`, expected `20`, got `OutOfDataError: UniversalOrder.s: out of data (At bit offset: 4)`
-- **rasn**: 17 of 17 vectors fail.
-  - encodes to other bytes (14): `ChoiceTagOrder.ContextShuffled.000`, expected `04`, got `4040`
-  - refuses to decode (9): `ChoiceTagOrder.ContextShuffled.000`, expected `04`, got `Need more data to continue: Size(2) (Codec: UPER)`
+- **pycrate**: 21 of 24 vectors fail.
+  - encodes to other bytes (21): `ChoiceTagOrder.ContextShuffled.000`, expected `04`, got `44`
+  - decodes to another value (18): `ChoiceTagOrder.ContextShuffled.000`, expected `04`, got `{'c': 1}`
+  - refuses to decode (3): `ChoiceTagOrder.UniversalOrder.000`, expected `20`, got `CharpyErr: bitlen overflow: 7, max 4`
+- **asn1tools**: 21 of 24 vectors fail.
+  - encodes to other bytes (21): `ChoiceTagOrder.ContextShuffled.000`, expected `04`, got `44`
+  - decodes to another value (18): `ChoiceTagOrder.ContextShuffled.000`, expected `04`, got `{'c': 1}`
+  - refuses to decode (2): `ChoiceTagOrder.NestedUniversal.000`, expected `10`, got `OutOfDataError: NestedUniversal.text: out of data (At bit offset: 4)`
+- **rasn**: 24 of 24 vectors fail.
+  - encodes to other bytes (16): `ChoiceTagOrder.ContextShuffled.000`, expected `04`, got `4040`
+  - refuses to decode (13): `ChoiceTagOrder.ContextShuffled.000`, expected `04`, got `Need more data to continue: Size(2) (Codec: UPER)`
   - decodes to another value (7): `ChoiceTagOrder.UniversalOrder.002`, expected `9540`, got `{'i': 85}`
-- **asn1-per-ts**: 4 of 17 vectors fail.
-  - encodes to other bytes (4): `ChoiceTagOrder.UniversalOrder.000`, expected `20`, got `E0`
-  - decodes to another value (3): `ChoiceTagOrder.UniversalOrder.001`, expected `41C0`, got `{'o': b'\x07'}`
-  - refuses to decode (1): `ChoiceTagOrder.UniversalOrder.000`, expected `20`, got `Error: BitBuffer: read past end of buffer`
+- **asn1-per-ts**: 8 of 24 vectors fail.
+  - encodes to other bytes (8): `ChoiceTagOrder.UniversalOrder.000`, expected `20`, got `E0`
+  - decodes to another value (5): `ChoiceTagOrder.UniversalOrder.001`, expected `41C0`, got `{'o': b'\x07'}`
+  - refuses to decode (3): `ChoiceTagOrder.UniversalOrder.000`, expected `20`, got `Error: BitBuffer: read past end of buffer`
 
 <a id="sequenceofvariable"></a>
 
@@ -888,11 +946,11 @@ X.691 23.2 numbers the alternatives "taking the alternatives in the canonical or
 
 ### Encodings exchanged between versions of a type
 
-`SequenceVersions` · X.691 19.7, 19.9, 11.2 · 14 vectors
+`SequenceVersions` · X.691 19.7, 19.9, 11.2 · 20 vectors
 
-- **Erlang/OTP**: 1 of 14 vectors fail.
+- **Erlang/OTP**: 1 of 20 vectors fail.
   - refuses to encode (1): `SequenceVersions.V3.001`, expected `81C1F80F80302B432B63637827810708002018000810`, got `badarg in {erlang,byte_size,1}`
-- **rasn**: 2 of 14 vectors fail.
+- **rasn**: 2 of 20 vectors fail.
   - refuses to decode (2): `SequenceVersions.V2.004`, expected `01C0`, got `Error when decoding field 'V2.flags': Extension with class 'context' and tag '2' required, but not p…`
 
 <a id="setextensible"></a>
@@ -980,6 +1038,33 @@ X.691 23.2 numbers the alternatives "taking the alternatives in the canonical or
   - encodes to other bytes (4): `ConstraintsIntegerBounds.ParentMin.000`, expected `00`, got `0100`
   - refuses to decode (2): `ConstraintsIntegerBounds.ParentMin.001`, expected `C8`, got `Error: Fragmented length determinant decoding not yet supported`
 
+<a id="constraintsminmaxofparent"></a>
+
+### MIN and MAX in a constraint on a constrained type
+
+`ConstraintsMinMaxOfParent` · X.691 10.3.20, B.3 · 58 vectors
+
+A serial constraint selects values of its parent type. B.3, type A4, INTEGER (1..32) (MIN .. 63): "MIN is 1, and 63 is illegal". X.691 has no such example for sizes; the types with an open size range are tagged `interpretation`, and are encoded with the sizes the parent also permits.
+
+- **Erlang/OTP**: 24 of 58 vectors fail.
+  - encodes to other bytes (22): `ConstraintsMinMaxOfParent.BaseMinTo50.000`, expected `00`, got `010A`
+  - decodes to another value (10): `ConstraintsMinMaxOfParent.PositiveFrom5.000`, expected `0100`, got `1`
+  - refuses to decode (2): `ConstraintsMinMaxOfParent.BaseMinTo50Ext.000`, expected `00`, got `{case_clause,<<0:7>>} in {'ConstraintsMinMaxOfParent',dec_BaseMinTo50Ext,1}`
+- **pycrate**: 1 of 58 vectors fail.
+  - encodes to other bytes (1): `ConstraintsMinMaxOfParent.BaseMinTo50Ext.001`, expected `50`, got `A0`
+  - decodes to another value (1): `ConstraintsMinMaxOfParent.BaseMinTo50Ext.001`, expected `50`, got `30`
+- **asn1tools**: 32 of 58 vectors fail.
+  - encodes to other bytes (30): `ConstraintsMinMaxOfParent.BaseMinTo50.001`, expected `A0`, got `50`
+  - decodes to another value (15): `ConstraintsMinMaxOfParent.BaseTwice.001`, expected `F0`, got `130`
+  - refuses to decode (2): `ConstraintsMinMaxOfParent.Positive.000`, expected `0100`, got `ConstraintsError: Positive: Expected an integer between 1 and MAX, but got 0.`
+- **rasn**: 1 of 58 vectors fail.
+  - encodes to other bytes (1): `ConstraintsMinMaxOfParent.BaseMinTo50Ext.001`, expected `50`, got `A0`
+  - decodes to another value (1): `ConstraintsMinMaxOfParent.BaseMinTo50Ext.001`, expected `50`, got `30`
+- **asn1-per-ts**: 35 of 58 vectors fail.
+  - encodes to other bytes (31): `ConstraintsMinMaxOfParent.BaseMinToMax.000`, expected `00`, got `010A`
+  - refuses to decode (13): `ConstraintsMinMaxOfParent.BaseMinToMax.001`, expected `5A`, got `Error: BitBuffer: read past end of buffer`
+  - decodes to another value (11): `ConstraintsMinMaxOfParent.BaseMinToMax.000`, expected `00`, got `0`
+
 <a id="constraintsnotvisible"></a>
 
 ### Constraints that are not PER-visible
@@ -1008,6 +1093,31 @@ X.691 23.2 numbers the alternatives "taking the alternatives in the canonical or
 - **rasn**: 1 of 12 vectors fail.
   - encodes to other bytes (1): `ConstraintsSize.SizeMin.001`, expected `A00000000000`, got `050000000000`
   - refuses to decode (1): `ConstraintsSize.SizeMin.001`, expected `A00000000000`, got `Need more data to continue: Size(65504) (Codec: UPER)`
+
+<a id="constraintssizeextensibleunbounded"></a>
+
+### Extensible size constraints that have no bound
+
+`ConstraintsSizeExtensibleUnbounded` · X.691 B.3, 11.9.4.2 · 22 vectors
+
+The same rule for sizes. B.3 describes its type A15 as having "an extensible effective size constraint, but from MIN to MAX, with all values in the root, encoding with an extensibility bit always set to zero".
+
+- **asn1c**: 7 of 22 vectors fail.
+  - encodes to other bytes (7): `ConstraintsSizeExtensibleUnbounded.List.001`, expected `00D0`, got `80D0`
+  - refuses to decode (4): `ConstraintsSizeExtensibleUnbounded.AnnexB.000`, expected `00C1`, got `asn_decode returned RC_OK with 1 of 2 octets consumed, value ''`
+- **Erlang/OTP**: 22 of 22 vectors fail.
+  - encodes to other bytes (22): `ConstraintsSizeExtensibleUnbounded.Octets.000`, expected `0000`, got `00`
+  - decodes to another value (15): `ConstraintsSizeExtensibleUnbounded.Octets.001`, expected `008080`, got `b''`
+- **asn1tools**: 19 of 22 vectors fail.
+  - refuses to encode (13): `ConstraintsSizeExtensibleUnbounded.Octets.000`, expected `0000`, got `TypeError: '<=' not supported between instances of 'int' and 'str'`
+  - encodes to other bytes (3): `ConstraintsSizeExtensibleUnbounded.AnnexB.000`, expected `00C1`, got `00`
+  - decodes to another value (3): `ConstraintsSizeExtensibleUnbounded.AnnexB.001`, expected `01F8F3E8`, got `'A'`
+- **rasn**: 6 of 22 vectors fail.
+  - encodes to other bytes (6): `ConstraintsSizeExtensibleUnbounded.OctetsMin.000`, expected `0000`, got `00`
+  - refuses to decode (6): `ConstraintsSizeExtensibleUnbounded.OctetsMin.000`, expected `0000`, got `Unexpected extra data found: length '1' bytes (Codec: UPER)`
+- **asn1-per-ts**: 2 of 22 vectors fail.
+  - encodes to other bytes (2): `ConstraintsSizeExtensibleUnbounded.OctetsMin.000`, expected `0000`, got `00`
+  - decodes to another value (1): `ConstraintsSizeExtensibleUnbounded.OctetsMin.001`, expected `008080`, got `b''`
 
 <a id="constr-int-union"></a>
 
@@ -1545,22 +1655,22 @@ A SET with tags of three classes and with optional and default components, so th
 
 ### Impossible length determinants and contents
 
-`InvalidLengths` · 32 vectors
+`InvalidLengths` · 34 vectors
 
-- **asn1c**: 9 of 32 vectors fail.
+- **asn1c**: 9 of 34 vectors fail.
   - decodes an invalid encoding (9): `InvalidLengths.Rel.001`, expected `00`, got `''`
-- **Erlang/OTP**: 15 of 32 vectors fail.
+- **Erlang/OTP**: 15 of 34 vectors fail.
   - decodes an invalid encoding (15): `InvalidLengths.Octets.001`, expected `C000`, got `b''`
-- **pycrate**: 5 of 32 vectors fail.
-  - decodes an invalid encoding (5): `InvalidLengths.Any.001`, expected `00`, got `0`
-- **asn1tools**: 4 of 32 vectors fail.
+- **pycrate**: 6 of 34 vectors fail.
+  - decodes an invalid encoding (6): `InvalidLengths.Any.001`, expected `00`, got `0`
+- **asn1tools**: 4 of 34 vectors fail.
   - encodes to other bytes (2): `InvalidLengths.Ext.000`, expected `C0C02000`, got `C0C000`
   - decodes an invalid encoding (2): `InvalidLengths.Ext.001`, expected `C0C000`, got `{'a': True, 'b': None}`
-- **rasn**: 1 of 32 vectors fail.
+- **rasn**: 1 of 34 vectors fail.
   - encodes to other bytes (1): `InvalidLengths.Rel.000`, expected `020102`, got `012A`
   - decodes to another value (1): `InvalidLengths.Rel.000`, expected `020102`, got `'0.1.2'`
-- **asn1-per-ts**: 10 of 32 vectors fail.
-  - decodes an invalid encoding (10): `InvalidLengths.Any.001`, expected `00`, got `0`
+- **asn1-per-ts**: 11 of 34 vectors fail.
+  - decodes an invalid encoding (11): `InvalidLengths.Any.001`, expected `00`, got `0`
 
 <a id="invalidvalues"></a>
 

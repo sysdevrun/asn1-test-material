@@ -45,4 +45,22 @@ Named ::= CHOICE {
     second TaggedA
 }
 
+NestedUniversal ::= CHOICE {
+    text IA5String (SIZE (1..4)),
+    sub CHOICE {
+        o OCTET STRING (SIZE (1)),
+        b BOOLEAN
+    },
+    num INTEGER (0..255)
+}
+
+NestedExtensible ::= CHOICE {
+    y [2] INTEGER (0..15),
+    sub CHOICE {
+        m [3] INTEGER (0..15),
+        ...,
+        n [1] INTEGER (0..15)
+    }
+}
+
 END

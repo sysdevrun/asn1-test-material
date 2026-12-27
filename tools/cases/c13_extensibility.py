@@ -115,6 +115,18 @@ m.decode_only('V3', {'id': 7, 'name': 'seven', 'flags': '1010', 'note': 'hi'},
 m.decode_only('V3', {'id': 7, 'name': 'seven'}, 'sent by V1', via='V1', via_value={'id': 7, 'name': 'seven'},
               tags=['older-version'])
 
+m.add('D1', Sequence([F('id', Integer(0, 255))], ext=[]), [{'id': 7}])
+m.add('D2', Sequence([F('id', Integer(0, 255))], ext=[OPT('note', CharString('IA5String'))]), [{'id': 7, 'note': 'hi'}])
+m.add('D3', Sequence([F('id', Integer(0, 255))],
+                     ext=[OPT('note', CharString('IA5String')), DEF('level', Integer(0, 255), 9)]),
+      [{'id': 7, 'note': 'hi', 'level': 10}], tags=['default'])
+m.decode_only('D3', {'id': 7}, 'sent by D1: extension bit 0, "level" takes its default value 9',
+              via='D1', via_value={'id': 7}, clauses=['19.5'], tags=['older-version'])
+m.decode_only('D3', {'id': 7, 'note': 'hi'}, 'sent by D2: the bitmap has no bit for "level", which takes its default '
+              'value 9', via='D2', via_value={'id': 7, 'note': 'hi'}, clauses=['19.5'], tags=['older-version'])
+m.decode_only('D3', {'id': 7, 'level': 9}, 'the default value of the addition encoded explicitly: forbidden to the '
+              'sender by 19.5, but decodable', encode_defaults=True, clauses=['19.5'], tags=['default-encoded', 'lenient'])
+
 m = module('ChoiceVersions', '13-extensibility', 'Encodings exchanged between versions of a CHOICE and ENUMERATED',
            doc='''A receiver of version 1 cannot decode an alternative or enumeration added later, but it can
            skip it when it is inside a SEQUENCE OF: the reject vectors document the bare case.''',

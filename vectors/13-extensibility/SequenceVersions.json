@@ -403,6 +403,144 @@
         {"offset": 10, "length": 3, "bits": "100", "path": "name", "desc": "length determinant: 5 characters, as 5-1=4 in 3 bits (range 1..8)", "clause": "11.9.4.1"},
         {"offset": 13, "length": 35, "bits": "11100111100101111011011001011101110", "path": "name", "desc": "5 characters x 7 bits; N=128 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"}
       ]
+    },
+    {
+      "id": "SequenceVersions.D1.000",
+      "type": "D1",
+      "kind": "roundtrip",
+      "value": {"id": 7},
+      "asn1": "{ id 7 }",
+      "hex": "0380",
+      "bits": 9,
+      "canonical": true,
+      "clauses": ["19.7", "19.9", "11.2"],
+      "tags": ["sequence", "extensible", "version-compat"],
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
+        {"offset": 1, "length": 8, "bits": "00000111", "path": "id", "desc": "constrained whole number 7, as 7-(0)=7 in 8 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceVersions.D2.000",
+      "type": "D2",
+      "kind": "roundtrip",
+      "value": {"id": 7, "note": "hi"},
+      "asn1": "{ id 7, note \"hi\" }",
+      "hex": "8380818168D200",
+      "bits": 49,
+      "canonical": true,
+      "clauses": ["19.7", "19.9", "11.2"],
+      "tags": ["sequence", "extensible", "version-compat"],
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
+        {"offset": 1, "length": 8, "bits": "00000111", "path": "id", "desc": "constrained whole number 7, as 7-(0)=7 in 8 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "number of extension additions 1, as normally small length (n-1=0)", "clause": "19.8, 11.9.3.4"},
+        {"offset": 16, "length": 1, "bits": "1", "path": "", "desc": "extension addition presence bitmap", "clause": "19.7"},
+        {"offset": 17, "length": 8, "bits": "00000011", "path": "note", "desc": "length determinant: 3 octets of open type (extension addition note)", "clause": "11.9.3.6"},
+        {"offset": 25, "length": 8, "bits": "00000010", "path": "note", "desc": "length determinant: 2 characters", "clause": "11.9.3.6"},
+        {"offset": 33, "length": 14, "bits": "11010001101001", "path": "note", "desc": "2 characters x 7 bits; N=128 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 47, "length": 2, "bits": "00", "path": "note", "desc": "open type: padding to an octet boundary", "clause": "11.1.3.1"},
+        {"offset": 49, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceVersions.D3.000",
+      "type": "D3",
+      "kind": "roundtrip",
+      "value": {"id": 7, "note": "hi", "level": 10},
+      "asn1": "{ id 7, note \"hi\", level 10 }",
+      "hex": "8381C0C0B469004280",
+      "bits": 66,
+      "canonical": true,
+      "clauses": ["19.7", "19.9", "11.2"],
+      "tags": ["sequence", "extensible", "version-compat", "default"],
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "asn1-per-ts"], "level": "confirmed", "unsupported": ["rasn"]},
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
+        {"offset": 1, "length": 8, "bits": "00000111", "path": "id", "desc": "constrained whole number 7, as 7-(0)=7 in 8 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 9, "length": 7, "bits": "0000001", "path": "", "desc": "number of extension additions 2, as normally small length (n-1=1)", "clause": "19.8, 11.9.3.4"},
+        {"offset": 16, "length": 2, "bits": "11", "path": "", "desc": "extension addition presence bitmap", "clause": "19.7"},
+        {"offset": 18, "length": 8, "bits": "00000011", "path": "note", "desc": "length determinant: 3 octets of open type (extension addition note)", "clause": "11.9.3.6"},
+        {"offset": 26, "length": 8, "bits": "00000010", "path": "note", "desc": "length determinant: 2 characters", "clause": "11.9.3.6"},
+        {"offset": 34, "length": 14, "bits": "11010001101001", "path": "note", "desc": "2 characters x 7 bits; N=128 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 48, "length": 2, "bits": "00", "path": "note", "desc": "open type: padding to an octet boundary", "clause": "11.1.3.1"},
+        {"offset": 50, "length": 8, "bits": "00000001", "path": "level", "desc": "length determinant: 1 octets of open type (extension addition level)", "clause": "11.9.3.6"},
+        {"offset": 58, "length": 8, "bits": "00001010", "path": "level", "desc": "constrained whole number 10, as 10-(0)=10 in 8 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 66, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceVersions.D3.001",
+      "type": "D3",
+      "kind": "decode-only",
+      "note": "sent by D1: extension bit 0, \"level\" takes its default value 9",
+      "value": {"id": 7, "level": 9},
+      "asn1": "{ id 7, level 9 }",
+      "hex": "0380",
+      "bits": 9,
+      "canonical": false,
+      "canonicalHex": "0380",
+      "clauses": ["19.7", "19.9", "11.2", "19.5"],
+      "tags": ["sequence", "extensible", "version-compat", "default", "older-version"],
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "asn1-per-ts"], "level": "confirmed", "unsupported": ["rasn"]},
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
+        {"offset": 1, "length": 8, "bits": "00000111", "path": "id", "desc": "constrained whole number 7, as 7-(0)=7 in 8 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceVersions.D3.002",
+      "type": "D3",
+      "kind": "decode-only",
+      "note": "sent by D2: the bitmap has no bit for \"level\", which takes its default value 9",
+      "value": {"id": 7, "note": "hi", "level": 9},
+      "asn1": "{ id 7, note \"hi\", level 9 }",
+      "hex": "8380818168D200",
+      "bits": 49,
+      "canonical": false,
+      "canonicalHex": "838180C0B46900",
+      "clauses": ["19.7", "19.9", "11.2", "19.5"],
+      "tags": ["sequence", "extensible", "version-compat", "default", "older-version"],
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "asn1-per-ts"], "level": "confirmed", "unsupported": ["rasn"]},
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
+        {"offset": 1, "length": 8, "bits": "00000111", "path": "id", "desc": "constrained whole number 7, as 7-(0)=7 in 8 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "number of extension additions 1, as normally small length (n-1=0)", "clause": "19.8, 11.9.3.4"},
+        {"offset": 16, "length": 1, "bits": "1", "path": "", "desc": "extension addition presence bitmap", "clause": "19.7"},
+        {"offset": 17, "length": 8, "bits": "00000011", "path": "note", "desc": "length determinant: 3 octets of open type (extension addition note)", "clause": "11.9.3.6"},
+        {"offset": 25, "length": 8, "bits": "00000010", "path": "note", "desc": "length determinant: 2 characters", "clause": "11.9.3.6"},
+        {"offset": 33, "length": 14, "bits": "11010001101001", "path": "note", "desc": "2 characters x 7 bits; N=128 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 47, "length": 2, "bits": "00", "path": "note", "desc": "open type: padding to an octet boundary", "clause": "11.1.3.1"},
+        {"offset": 49, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceVersions.D3.003",
+      "type": "D3",
+      "kind": "decode-only",
+      "note": "the default value of the addition encoded explicitly: forbidden to the sender by 19.5, but decodable",
+      "value": {"id": 7, "level": 9},
+      "asn1": "{ id 7, level 9 }",
+      "hex": "8381404240",
+      "bits": 34,
+      "canonical": false,
+      "canonicalHex": "0380",
+      "clauses": ["19.7", "19.9", "11.2", "19.5"],
+      "tags": ["sequence", "extensible", "version-compat", "default", "default-encoded", "lenient"],
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "asn1-per-ts"], "level": "confirmed", "unsupported": ["rasn"]},
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
+        {"offset": 1, "length": 8, "bits": "00000111", "path": "id", "desc": "constrained whole number 7, as 7-(0)=7 in 8 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 9, "length": 7, "bits": "0000001", "path": "", "desc": "number of extension additions 2, as normally small length (n-1=1)", "clause": "19.8, 11.9.3.4"},
+        {"offset": 16, "length": 2, "bits": "01", "path": "", "desc": "extension addition presence bitmap", "clause": "19.7"},
+        {"offset": 18, "length": 8, "bits": "00000001", "path": "level", "desc": "length determinant: 1 octets of open type (extension addition level)", "clause": "11.9.3.6"},
+        {"offset": 26, "length": 8, "bits": "00001001", "path": "level", "desc": "constrained whole number 9, as 9-(0)=9 in 8 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 34, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
     }
   ]
 }

@@ -151,6 +151,19 @@ m.add('ExtWide', Integer(0, 2 ** 32 - 1, ext=True), [0, 2 ** 32 - 1, 2 ** 32, -1
 m.add('InSequence', Sequence([F('a', Integer(0, 7, ext=True)), F('b', Integer(0, 7, ext=True))]),
       [{'a': 1, 'b': 2}, {'a': 8, 'b': 2}, {'a': 1, 'b': 300}, {'a': -1, 'b': -1}])
 
+m = module('IntegerExtensibleUnbounded', '02-integer', 'INTEGER with an extensible constraint that has no bound',
+           doc='''The constraint is extensible, so there is an extension bit, although every value is in the
+           root: "A is extensible, but the root is unconstrained and the extensibility bit is always set
+           to zero" (B.3).  The value follows as an unconstrained INTEGER (13.1, 13.2.4).''',
+           clauses=['13.1', '13.2.4', 'B.3'], tags=['integer', 'extensible'])
+m.add('MinMaxExt', Integer(ext=True, asn1='INTEGER (MIN..MAX, ...)'),
+      [0, 5, -1, 127, 128, -128, -129, 65536, 2 ** 40, -2 ** 40])
+m.add('AnnexB', Integer(ext=True, asn1='INTEGER (MIN..MAX, ..., 1..10)'),
+      [V(5, 'listed as an addition, but also in the root: encoded as a root value', clauses=['10.4.3']), 0, 11, -1],
+      note='type A of X.691 B.3', tags=['annex-b'])
+m.add('InSequence', Sequence([F('a', Integer(ext=True, asn1='INTEGER (MIN..MAX, ...)')), F('b', Integer(0, 7))]),
+      [{'a': 5, 'b': 2}, {'a': -300, 'b': 7}])
+
 m = module('IntegerNamedNumbers', '02-integer', 'INTEGER with named numbers',
            doc='Named numbers do not constrain the type and do not change the encoding.',
            clauses=['13'], tags=['integer', 'named-numbers'])

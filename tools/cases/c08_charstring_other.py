@@ -18,6 +18,10 @@ m.add('InSequence', Sequence([F('flag', Boolean()), F('text', CharString('UTF8St
       [{'flag': True, 'text': 'abc', 'n': 5}, {'flag': False, 'text': '', 'n': 0},
        V({'flag': True, 'text': '\u00fc', 'n': 7}, tags=['non-ascii'])])
 
+for text, note in [('\ufeffA', 'U+FEFF at the start is a character of the value, not a byte order mark to drop'),
+                   ('\ufeff', 'U+FEFF alone'), ('A\ufeffB', 'U+FEFF inside the text')]:
+    m.vec('Text', text, note, tags=['non-ascii', 'byte-order-mark'])
+
 m = module('UTF8StringConstrained', '08-charstring-other', 'UTF8String with (PER-invisible) constraints',
            doc='''Constraints on character strings that are not known-multiplier types are not PER-visible
            (10.3.7, 30.6): no constrained length, no extension bit, no compact alphabet.''',

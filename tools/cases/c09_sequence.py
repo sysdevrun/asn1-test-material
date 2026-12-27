@@ -101,6 +101,11 @@ m.decode_only('StructDefault', {'point': {'x': 1, 'y': 2}, 'list': [], 'pick': {
               'default values of constructed types encoded explicitly: a sender option in BASIC-PER (19.5)',
               encode_defaults=True, tags=['default-encoded', 'default-constructed'])
 
+m.add('DefaultAboveBinary64', Sequence([DEF('a', Integer(0, 2 ** 64 - 1), 2 ** 53 + 1), F('b', Boolean())]),
+      [{'b': True}, V({'a': 2 ** 53 + 1, 'b': True}, 'equal to the default: not encoded'),
+       V({'a': 2 ** 53, 'b': True}, 'not the default, although both round to the same binary64 number')],
+      note='the default 9007199254740993 is not a binary64 number', tags=['big-integer'])
+
 m = module('SequenceComponentsOf', '09-sequence', 'SEQUENCE with COMPONENTS OF',
            doc='COMPONENTS OF is replaced by the root components of the referenced type before encoding.',
            clauses=['19.2', '19.4'], tags=['sequence', 'components-of'])

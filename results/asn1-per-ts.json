@@ -82,6 +82,10 @@
    "compile": "error",
    "detail": "parse: line 4, column 25, at \"| 10..20)\": SyntaxError: Expected \")\", \",\", \"--\", or [ \\t\\n\\r] but \"|\" found."
   },
+  "ConstraintsMinMaxOfParent": {
+   "compile": "error",
+   "detail": "parse: line 14, column 28, at \"(MIN..20)\": SyntaxError: Expected \"--\", \"END\", [ \\t\\n\\r], or [A-Z] but \"(\" found."
+  },
   "ConstraintsNotVisible": {
    "compile": "error",
    "detail": "parse: line 4, column 26, at \"CONSTRAINED BY { -- must be prime -- })\": SyntaxError: Expected \"-\", \"--\", \"MAX\", \"MIN\", \"SIZE\", [ \\t\\n\\r], or [0-9] but \"C\" found."
@@ -89,6 +93,10 @@
   "ConstraintsSize": {
    "compile": "error",
    "detail": "parse: line 4, column 1, at \"maxLen INTEGER ::= 16\": SyntaxError: Expected \"--\", \"END\", [ \\t\\n\\r], or [A-Z] but \"m\" found."
+  },
+  "ConstraintsSizeExtensibleUnbounded": {
+   "compile": "error",
+   "detail": "parse: line 14, column 37, at \"INTEGER (0..7)\": SyntaxError: Expected \"--\", \"::=\", or [ \\t\\n\\r] but \"I\" found."
   },
   "DirectoryEntry": {
    "compile": "error",
@@ -144,6 +152,10 @@
   "IntegerExtensible": {
    "compile": "error",
    "detail": "parse: line 14, column 41, at \", 20..30)\": SyntaxError: Expected \")\", \"--\", or [ \\t\\n\\r] but \",\" found."
+  },
+  "IntegerExtensibleUnbounded": {
+   "compile": "error",
+   "detail": "parse: line 6, column 34, at \", 1..10)\": SyntaxError: Expected \")\", \"--\", or [ \\t\\n\\r] but \",\" found."
   },
   "IntegerNamedNumbers": {
    "compile": "error",
@@ -351,7 +363,7 @@
    "detail": "convert: Error: Unresolved type reference: ISO646String"
   }
  },
- "seconds": 763.1,
+ "seconds": 39.7,
  "tool": "asn1-per-ts",
  "vectors": {
   "AnnexA1.PersonnelRecord.000": {
@@ -3908,6 +3920,64 @@
     "status": "error"
    }
   },
+  "ChoiceTagOrder.NestedExtensible.000": {
+   "compile": {
+    "detail": "parse: line 5, column 7, at \"[2] INTEGER (0..15),\": SyntaxError: Expected \"--\", \"BIT\", \"BOOLEAN\", \"CHOICE\", \"ENUMERATED\", \"IA5String\", \"INTEGER\", \"NULL\", \"OBJECT\", \"OCTET\", \"SEQUENCE\", \"UTF8String\", \"VisibleString\", [ \\t\\n\\r], or [A-Z] but \"[\" found.",
+    "status": "error"
+   }
+  },
+  "ChoiceTagOrder.NestedExtensible.001": {
+   "compile": {
+    "detail": "parse: line 5, column 7, at \"[2] INTEGER (0..15),\": SyntaxError: Expected \"--\", \"BIT\", \"BOOLEAN\", \"CHOICE\", \"ENUMERATED\", \"IA5String\", \"INTEGER\", \"NULL\", \"OBJECT\", \"OCTET\", \"SEQUENCE\", \"UTF8String\", \"VisibleString\", [ \\t\\n\\r], or [A-Z] but \"[\" found.",
+    "status": "error"
+   }
+  },
+  "ChoiceTagOrder.NestedExtensible.002": {
+   "compile": {
+    "detail": "parse: line 5, column 7, at \"[2] INTEGER (0..15),\": SyntaxError: Expected \"--\", \"BIT\", \"BOOLEAN\", \"CHOICE\", \"ENUMERATED\", \"IA5String\", \"INTEGER\", \"NULL\", \"OBJECT\", \"OCTET\", \"SEQUENCE\", \"UTF8String\", \"VisibleString\", [ \\t\\n\\r], or [A-Z] but \"[\" found.",
+    "status": "error"
+   }
+  },
+  "ChoiceTagOrder.NestedUniversal.000": {
+   "decode": {
+    "detail": "Error: BitBuffer: read past end of buffer",
+    "status": "error"
+   },
+   "encode": {
+    "got": "70",
+    "status": "mismatch"
+   }
+  },
+  "ChoiceTagOrder.NestedUniversal.001": {
+   "decode": {
+    "detail": "Error: BitBuffer: read past end of buffer",
+    "status": "error"
+   },
+   "encode": {
+    "got": "4AA0",
+    "status": "mismatch"
+   }
+  },
+  "ChoiceTagOrder.NestedUniversal.002": {
+   "decode": {
+    "got": "{'sub': {'o': b'\\x0e'}}",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "81C0",
+    "status": "mismatch"
+   }
+  },
+  "ChoiceTagOrder.NestedUniversal.003": {
+   "decode": {
+    "got": "{'num': 112}",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "1C3880",
+    "status": "mismatch"
+   }
+  },
   "ChoiceTagOrder.NestedUntagged.000": {
    "compile": {
     "detail": "parse: line 5, column 7, at \"[3] INTEGER (0..15),\": SyntaxError: Expected \"--\", \"BIT\", \"BOOLEAN\", \"CHOICE\", \"ENUMERATED\", \"IA5String\", \"INTEGER\", \"NULL\", \"OBJECT\", \"OCTET\", \"SEQUENCE\", \"UTF8String\", \"VisibleString\", [ \\t\\n\\r], or [A-Z] but \"[\" found.",
@@ -5290,6 +5360,514 @@
     "status": "error"
    }
   },
+  "ConstraintsMinMaxOfParent.Base.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.Base.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.BaseMinTo50.000": {
+   "decode": {
+    "got": "0",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "010A",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.BaseMinTo50.001": {
+   "decode": {
+    "detail": "Error: BitBuffer: read past end of buffer",
+    "status": "error"
+   },
+   "encode": {
+    "got": "0132",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.BaseMinTo50.002": {
+   "encode": {
+    "got": "0109",
+    "status": "accepted"
+   }
+  },
+  "ConstraintsMinMaxOfParent.BaseMinTo50Ext.000": {
+   "decode": {
+    "detail": "Error: BitBuffer: read past end of buffer",
+    "status": "error"
+   },
+   "encode": {
+    "got": "008500",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.BaseMinTo50Ext.001": {
+   "decode": {
+    "detail": "Error: BitBuffer: read past end of buffer",
+    "status": "error"
+   },
+   "encode": {
+    "got": "009900",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.BaseMinToMax.000": {
+   "decode": {
+    "got": "0",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "010A",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.BaseMinToMax.001": {
+   "decode": {
+    "detail": "Error: BitBuffer: read past end of buffer",
+    "status": "error"
+   },
+   "encode": {
+    "got": "0137",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.BaseMinToMax.002": {
+   "decode": {
+    "detail": "Error: BitBuffer: read past end of buffer",
+    "status": "error"
+   },
+   "encode": {
+    "got": "0164",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.BaseTwice.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "got": "0100",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.BaseTwice.001": {
+   "decode": {
+    "detail": "Error: Fragmented length determinant decoding not yet supported",
+    "status": "error"
+   },
+   "encode": {
+    "got": "011E",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.BaseTwice.002": {
+   "encode": {
+    "got": "011F",
+    "status": "accepted"
+   }
+  },
+  "ConstraintsMinMaxOfParent.Bits.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.Bits.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.BitsFrom4.000": {
+   "decode": {
+    "detail": "Error: BitBuffer: read past end of buffer",
+    "status": "error"
+   },
+   "encode": {
+    "got": "04A0",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.BitsFrom4.001": {
+   "decode": {
+    "detail": "Error: BitBuffer: read past end of buffer",
+    "status": "error"
+   },
+   "encode": {
+    "got": "08AA",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ExtBase.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ExtBase.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ExtBase.002": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ExtBaseFrom50.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "got": "0100",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ExtBaseFrom50.001": {
+   "decode": {
+    "detail": "Error: Fragmented length determinant decoding not yet supported",
+    "status": "error"
+   },
+   "encode": {
+    "got": "0132",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ExtBaseTo50.000": {
+   "decode": {
+    "got": "0",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "010A",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ExtBaseTo50.001": {
+   "decode": {
+    "detail": "Error: BitBuffer: read past end of buffer",
+    "status": "error"
+   },
+   "encode": {
+    "got": "0132",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ExtOctets.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ExtOctets.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ExtOctetsFrom4.000": {
+   "decode": {
+    "got": "b''",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "0400000000",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ExtOctetsFrom4.001": {
+   "decode": {
+    "got": "b''",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "080000000000000000",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.Inline.000": {
+   "compile": {
+    "detail": "parse: line 4, column 28, at \"(MIN..20)\": SyntaxError: Expected \"--\", \"END\", [ \\t\\n\\r], or [A-Z] but \"(\" found.",
+    "status": "error"
+   }
+  },
+  "ConstraintsMinMaxOfParent.Inline.001": {
+   "compile": {
+    "detail": "parse: line 4, column 28, at \"(MIN..20)\": SyntaxError: Expected \"--\", \"END\", [ \\t\\n\\r], or [A-Z] but \"(\" found.",
+    "status": "error"
+   }
+  },
+  "ConstraintsMinMaxOfParent.List.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.List.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ListFrom4.000": {
+   "decode": {
+    "detail": "Error: BitBuffer: read past end of buffer",
+    "status": "error"
+   },
+   "encode": {
+    "got": "0429C0",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ListFrom4.001": {
+   "decode": {
+    "detail": "Error: BitBuffer: read past end of buffer",
+    "status": "error"
+   },
+   "encode": {
+    "got": "08053977",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ListTo5.000": {
+   "decode": {
+    "got": "[]",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "4500",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ListTo5.001": {
+   "decode": {
+    "detail": "Error: Decoded value 6 out of constrained range [0, 5]",
+    "status": "error"
+   },
+   "encode": {
+    "got": "A53940",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.Octets.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.Octets.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.OctetsFrom4.000": {
+   "decode": {
+    "got": "b''",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "0400000000",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.OctetsFrom4.001": {
+   "decode": {
+    "got": "b''",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "080000000000000000",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.OctetsFrom4.002": {
+   "encode": {
+    "got": "09000000000000000000",
+    "status": "accepted"
+   }
+  },
+  "ConstraintsMinMaxOfParent.OctetsInline.000": {
+   "compile": {
+    "detail": "parse: line 4, column 45, at \"(SIZE (4..MAX))\": SyntaxError: Expected \"--\", \"END\", [ \\t\\n\\r], or [A-Z] but \"(\" found.",
+    "status": "error"
+   }
+  },
+  "ConstraintsMinMaxOfParent.OctetsInline.001": {
+   "compile": {
+    "detail": "parse: line 4, column 45, at \"(SIZE (4..MAX))\": SyntaxError: Expected \"--\", \"END\", [ \\t\\n\\r], or [A-Z] but \"(\" found.",
+    "status": "error"
+   }
+  },
+  "ConstraintsMinMaxOfParent.OctetsTo5.000": {
+   "decode": {
+    "got": "b''",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "400000",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.OctetsTo5.001": {
+   "decode": {
+    "detail": "Error: Decoded value 6 out of constrained range [0, 5]",
+    "status": "error"
+   },
+   "encode": {
+    "got": "A00000000000",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.OctetsTo5.002": {
+   "encode": {
+    "got": "2000",
+    "status": "accepted"
+   }
+  },
+  "ConstraintsMinMaxOfParent.Positive.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.Positive.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.PositiveFrom5.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.PositiveFrom5.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.PositiveTo10.000": {
+   "decode": {
+    "got": "0",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "0101",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.PositiveTo10.001": {
+   "decode": {
+    "detail": "Error: BitBuffer: read past end of buffer",
+    "status": "error"
+   },
+   "encode": {
+    "got": "010A",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.Text.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.Text.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.TextFrom4.000": {
+   "decode": {
+    "detail": "Error: BitBuffer: read past end of buffer",
+    "status": "error"
+   },
+   "encode": {
+    "got": "04C38B1E40",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.TextFrom4.001": {
+   "decode": {
+    "detail": "Error: BitBuffer: read past end of buffer",
+    "status": "error"
+   },
+   "encode": {
+    "got": "08C38B1E4CB9B3E8",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.TextTo5.000": {
+   "decode": {
+    "got": "'C'",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "587100",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.TextTo5.001": {
+   "decode": {
+    "detail": "Error: Decoded value 7 out of constrained range [0, 5]",
+    "status": "error"
+   },
+   "encode": {
+    "got": "B87163C994",
+    "status": "mismatch"
+   }
+  },
   "ConstraintsNotVisible.BooleanTrue.000": {
    "compile": {
     "detail": "parse: line 4, column 26, at \"TRUE)\": SyntaxError: Expected \"-\", \"--\", \"MAX\", \"MIN\", \"SIZE\", [ \\t\\n\\r], or [0-9] but \"T\" found.",
@@ -5695,6 +6273,173 @@
    }
   },
   "ConstraintsSize.StrNarrowed.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.AnnexB.000": {
+   "compile": {
+    "detail": "parse: line 4, column 41, at \"| FROM (\\\"A\\\"..\\\"D\\\"), ...)\": SyntaxError: Expected \")\", \",\", \"--\", or [ \\t\\n\\r] but \"|\" found.",
+    "status": "error"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.AnnexB.001": {
+   "compile": {
+    "detail": "parse: line 4, column 41, at \"| FROM (\\\"A\\\"..\\\"D\\\"), ...)\": SyntaxError: Expected \")\", \",\", \"--\", or [ \\t\\n\\r] but \"|\" found.",
+    "status": "error"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.AnnexB.002": {
+   "compile": {
+    "detail": "parse: line 4, column 41, at \"| FROM (\\\"A\\\"..\\\"D\\\"), ...)\": SyntaxError: Expected \")\", \",\", \"--\", or [ \\t\\n\\r] but \"|\" found.",
+    "status": "error"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.AnnexB.003": {
+   "compile": {
+    "detail": "parse: line 4, column 41, at \"| FROM (\\\"A\\\"..\\\"D\\\"), ...)\": SyntaxError: Expected \")\", \",\", \"--\", or [ \\t\\n\\r] but \"|\" found.",
+    "status": "error"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.Bag.000": {
+   "compile": {
+    "detail": "parse: line 4, column 37, at \"INTEGER (0..7)\": SyntaxError: Expected \"--\", \"::=\", or [ \\t\\n\\r] but \"I\" found.",
+    "status": "error"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.Bag.001": {
+   "compile": {
+    "detail": "parse: line 4, column 37, at \"INTEGER (0..7)\": SyntaxError: Expected \"--\", \"::=\", or [ \\t\\n\\r] but \"I\" found.",
+    "status": "error"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.Bits.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.Bits.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.Bits.002": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.InSequence.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.InSequence.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.List.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.List.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.List.002": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.Octets.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.Octets.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.Octets.002": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.OctetsMin.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "got": "00",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.OctetsMin.001": {
+   "decode": {
+    "got": "b''",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "0101",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.Text.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.Text.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsSizeExtensibleUnbounded.Text.002": {
    "decode": {
     "status": "ok"
    },
@@ -6893,6 +7638,34 @@
    }
   },
   "EnumeratedExtensible.OneRootOneExt.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "EnumeratedNumbered.AboveBinary64.000": {
+   "decode": {
+    "got": "'b'",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "40",
+    "status": "mismatch"
+   }
+  },
+  "EnumeratedNumbered.AboveBinary64.001": {
+   "decode": {
+    "got": "'a'",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "00",
+    "status": "mismatch"
+   }
+  },
+  "EnumeratedNumbered.AboveBinary64.002": {
    "decode": {
     "status": "ok"
    },
@@ -17288,6 +18061,149 @@
     "status": "ok"
    }
   },
+  "IntegerExtensibleUnbounded.AnnexB.000": {
+   "compile": {
+    "detail": "parse: line 4, column 34, at \", 1..10)\": SyntaxError: Expected \")\", \"--\", or [ \\t\\n\\r] but \",\" found.",
+    "status": "error"
+   }
+  },
+  "IntegerExtensibleUnbounded.AnnexB.001": {
+   "compile": {
+    "detail": "parse: line 4, column 34, at \", 1..10)\": SyntaxError: Expected \")\", \"--\", or [ \\t\\n\\r] but \",\" found.",
+    "status": "error"
+   }
+  },
+  "IntegerExtensibleUnbounded.AnnexB.002": {
+   "compile": {
+    "detail": "parse: line 4, column 34, at \", 1..10)\": SyntaxError: Expected \")\", \"--\", or [ \\t\\n\\r] but \",\" found.",
+    "status": "error"
+   }
+  },
+  "IntegerExtensibleUnbounded.AnnexB.003": {
+   "compile": {
+    "detail": "parse: line 4, column 34, at \", 1..10)\": SyntaxError: Expected \")\", \"--\", or [ \\t\\n\\r] but \",\" found.",
+    "status": "error"
+   }
+  },
+  "IntegerExtensibleUnbounded.InSequence.000": {
+   "decode": {
+    "got": "{'a': 0, 'b': 4}",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "010540",
+    "status": "mismatch"
+   }
+  },
+  "IntegerExtensibleUnbounded.InSequence.001": {
+   "decode": {
+    "got": "{'a': 127, 'b': 3}",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "02FED4E0",
+    "status": "mismatch"
+   }
+  },
+  "IntegerExtensibleUnbounded.MinMaxExt.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "got": "0100",
+    "status": "mismatch"
+   }
+  },
+  "IntegerExtensibleUnbounded.MinMaxExt.001": {
+   "decode": {
+    "got": "0",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "0105",
+    "status": "mismatch"
+   }
+  },
+  "IntegerExtensibleUnbounded.MinMaxExt.002": {
+   "decode": {
+    "got": "0",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "01FF",
+    "status": "mismatch"
+   }
+  },
+  "IntegerExtensibleUnbounded.MinMaxExt.003": {
+   "decode": {
+    "got": "0",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "017F",
+    "status": "mismatch"
+   }
+  },
+  "IntegerExtensibleUnbounded.MinMaxExt.004": {
+   "decode": {
+    "got": "0",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "020080",
+    "status": "mismatch"
+   }
+  },
+  "IntegerExtensibleUnbounded.MinMaxExt.005": {
+   "decode": {
+    "got": "0",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "0180",
+    "status": "mismatch"
+   }
+  },
+  "IntegerExtensibleUnbounded.MinMaxExt.006": {
+   "decode": {
+    "got": "127",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "02FF7F",
+    "status": "mismatch"
+   }
+  },
+  "IntegerExtensibleUnbounded.MinMaxExt.007": {
+   "decode": {
+    "got": "-128",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "03010000",
+    "status": "mismatch"
+   }
+  },
+  "IntegerExtensibleUnbounded.MinMaxExt.008": {
+   "decode": {
+    "got": "32768",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "06010000000000",
+    "status": "mismatch"
+   }
+  },
+  "IntegerExtensibleUnbounded.MinMaxExt.009": {
+   "decode": {
+    "got": "8355840",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "06FF0000000000",
+    "status": "mismatch"
+   }
+  },
   "IntegerNamedNumbers.Level.000": {
    "compile": {
     "detail": "parse: line 4, column 19, at \"{ low(1), medium(5), high(10) }\": SyntaxError: Expected \"(\", \"--\", \"END\", [ \\t\\n\\r], or [A-Z] but \"{\" found.",
@@ -23318,6 +24234,20 @@
     "status": "accepted"
    }
   },
+  "InvalidLengths.ExtInt.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "InvalidLengths.ExtInt.001": {
+   "decode": {
+    "got": "0",
+    "status": "accepted"
+   }
+  },
   "InvalidLengths.Id.000": {
    "decode": {
     "status": "ok"
@@ -28970,6 +29900,114 @@
     "status": "error"
    }
   },
+  "SequenceDefault.DefaultAboveBinary64.000": {
+   "decode": {
+    "got": "{'a': 9007199254740992, 'b': True}",
+    "status": "mismatch"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "SequenceDefault.DefaultAboveBinary64.001": {
+   "decode": {
+    "got": "{'a': 9007199254740992, 'b': True}",
+    "status": "mismatch"
+   },
+   "encode": {
+    "detail": "TypeError: Do not know how to serialize a BigInt",
+    "status": "error"
+   }
+  },
+  "SequenceDefault.DefaultAboveBinary64.002": {
+   "decode": {
+    "detail": "Error: Range 0..18446744073709552000 has a bound beyond 2^53, which is not supported",
+    "status": "error"
+   },
+   "encode": {
+    "detail": "TypeError: Do not know how to serialize a BigInt",
+    "status": "error"
+   }
+  },
+  "SequenceDefault.DefaultAboveBinary64.003": {
+   "decode": {
+    "got": "{'a': 9007199254740992, 'b': False}",
+    "status": "mismatch"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "SequenceDefault.DefaultAboveBinary64.004": {
+   "decode": {
+    "detail": "Error: Range 0..18446744073709552000 has a bound beyond 2^53, which is not supported",
+    "status": "error"
+   },
+   "encode": {
+    "detail": "TypeError: Do not know how to serialize a BigInt",
+    "status": "error"
+   }
+  },
+  "SequenceDefault.DefaultAboveBinary64.005": {
+   "decode": {
+    "detail": "Error: Range 0..18446744073709552000 has a bound beyond 2^53, which is not supported",
+    "status": "error"
+   },
+   "encode": {
+    "detail": "TypeError: Do not know how to serialize a BigInt",
+    "status": "error"
+   }
+  },
+  "SequenceDefault.DefaultAboveBinary64.006": {
+   "decode": {
+    "detail": "Error: Range 0..18446744073709552000 has a bound beyond 2^53, which is not supported",
+    "status": "error"
+   },
+   "encode": {
+    "detail": "TypeError: Do not know how to serialize a BigInt",
+    "status": "error"
+   }
+  },
+  "SequenceDefault.DefaultAboveBinary64.007": {
+   "decode": {
+    "detail": "Error: Range 0..18446744073709552000 has a bound beyond 2^53, which is not supported",
+    "status": "error"
+   },
+   "encode": {
+    "detail": "TypeError: Do not know how to serialize a BigInt",
+    "status": "error"
+   }
+  },
+  "SequenceDefault.DefaultAboveBinary64.008": {
+   "decode": {
+    "detail": "Error: Range 0..18446744073709552000 has a bound beyond 2^53, which is not supported",
+    "status": "error"
+   },
+   "encode": {
+    "detail": "TypeError: Do not know how to serialize a BigInt",
+    "status": "error"
+   }
+  },
+  "SequenceDefault.DefaultAboveBinary64.009": {
+   "decode": {
+    "detail": "Error: Range 0..18446744073709552000 has a bound beyond 2^53, which is not supported",
+    "status": "error"
+   },
+   "encode": {
+    "detail": "TypeError: Do not know how to serialize a BigInt",
+    "status": "error"
+   }
+  },
+  "SequenceDefault.DefaultAboveBinary64.010": {
+   "decode": {
+    "detail": "Error: Range 0..18446744073709552000 has a bound beyond 2^53, which is not supported",
+    "status": "error"
+   },
+   "encode": {
+    "detail": "Error: Range 0..18446744073709552000 has a bound beyond 2^53, which is not supported",
+    "status": "error"
+   }
+  },
   "SequenceDefault.Defaults.000": {
    "compile": {
     "detail": "parse: line 9, column 40, at \"'1010'B,\": SyntaxError: Expected \"-\", \"--\", \"FALSE\", \"NULL\", \"TRUE\", \"\\\"\", [ \\t\\n\\r], [0-9], or [a-z] but \"'\" found.",
@@ -33004,6 +34042,45 @@
     "status": "ok"
    }
   },
+  "SequenceVersions.D1.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "SequenceVersions.D2.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "SequenceVersions.D3.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "SequenceVersions.D3.001": {
+   "decode": {
+    "status": "ok"
+   }
+  },
+  "SequenceVersions.D3.002": {
+   "decode": {
+    "status": "ok"
+   }
+  },
+  "SequenceVersions.D3.003": {
+   "decode": {
+    "status": "ok"
+   }
+  },
   "SequenceVersions.V1.000": {
    "decode": {
     "status": "ok"
@@ -34333,6 +35410,32 @@
    }
   },
   "UTF8StringBasic.Text.012": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "UTF8StringBasic.Text.013": {
+   "decode": {
+    "got": "'A'",
+    "status": "mismatch"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "UTF8StringBasic.Text.014": {
+   "decode": {
+    "got": "''",
+    "status": "mismatch"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "UTF8StringBasic.Text.015": {
    "decode": {
     "status": "ok"
    },

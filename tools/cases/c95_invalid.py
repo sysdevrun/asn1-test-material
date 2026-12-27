@@ -144,6 +144,8 @@ m.reject('Ext', H('1 1 0000001 10 00000000'), 'an open type of zero octets: even
 m.add('PickExt', Choice([F('a', Boolean())], ext=[F('b', Null())]), [{'b': None}], clauses=['11.2', '23.8'])
 m.reject('PickExt', H('1 0000000 00000000'), 'extension alternative carried in an open type of zero octets',
          tags=['open-type', 'extensible'])
+m.add('ExtInt', Integer(0, 7, ext=True), [8], clauses=['13.1', '13.2.4'], tags=['extensible'])
+m.reject('ExtInt', H('1 00000000'), 'an extension value of zero octets', tags=['extensible'])
 m.add('Utf8', CharString('UTF8String'), ['\u00e9'], clauses=['30.6'])
 m.reject('Utf8', '02 C3 28', 'invalid UTF-8: a lead octet followed by an ASCII character', tags=['utf8string'])
 m.reject('Utf8', '01 FF', 'invalid UTF-8: octet FF', tags=['utf8string'])
