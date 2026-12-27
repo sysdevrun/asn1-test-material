@@ -14,4 +14,6 @@ Max5 ::= UniversalString (SIZE (0..5))
 
 Ascii ::= UniversalString
 
+ByteOrderMark ::= UniversalString
+
 END

@@ -63,4 +63,23 @@ NestedExtensible ::= CHOICE {
     }
 }
 
+NestedTwice ::= CHOICE {
+    x [2] INTEGER (0..15),
+    outer CHOICE {
+        y [4] INTEGER (0..15),
+        inner CHOICE {
+            z [3] INTEGER (0..15),
+            w [1] INTEGER (0..15)
+        }
+    }
+}
+
+ShuffledExtensible ::= CHOICE {
+    b [1] INTEGER (0..15),
+    a [0] INTEGER (0..15),
+    ...,
+    c [2] INTEGER (0..15),
+    d [3] INTEGER (0..15)
+}
+
 END

@@ -315,7 +315,7 @@
       "bits": 16,
       "canonical": true,
       "clauses": ["B.3", "11.9.4.2", "30.4"],
-      "tags": ["constraints", "size", "extensible", "annex-b"],
+      "tags": ["constraints", "size", "extensible", "annex-b", "interpretation"],
       "verification": {"agree": [], "disagree": ["asn1c", "erlang", "asn1tools", "rasn"], "issues": ["ConstraintsSizeExtensibleUnbounded"], "level": "reference-only", "unsupported": ["pycrate", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 1 is within the extension root", "clause": "30.4"},
@@ -333,7 +333,7 @@
       "bits": 30,
       "canonical": true,
       "clauses": ["B.3", "11.9.4.2", "30.4"],
-      "tags": ["constraints", "size", "extensible", "annex-b"],
+      "tags": ["constraints", "size", "extensible", "annex-b", "interpretation"],
       "verification": {"agree": [], "disagree": ["asn1c", "erlang", "asn1tools", "rasn"], "issues": ["ConstraintsSizeExtensibleUnbounded"], "level": "reference-only", "unsupported": ["pycrate", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 3 is within the extension root", "clause": "30.4"},
@@ -353,7 +353,7 @@
       "bits": 93,
       "canonical": true,
       "clauses": ["B.3", "11.9.4.2", "30.4"],
-      "tags": ["constraints", "size", "extensible", "annex-b"],
+      "tags": ["constraints", "size", "extensible", "annex-b", "interpretation"],
       "verification": {"agree": [], "disagree": ["asn1c", "erlang", "asn1tools", "rasn"], "issues": ["ConstraintsSizeExtensibleUnbounded"], "level": "reference-only", "unsupported": ["pycrate", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 12 is within the extension root", "clause": "30.4"},
@@ -372,7 +372,7 @@
       "bits": 9,
       "canonical": true,
       "clauses": ["B.3", "11.9.4.2", "30.4"],
-      "tags": ["constraints", "size", "extensible", "annex-b"],
+      "tags": ["constraints", "size", "extensible", "annex-b", "interpretation"],
       "verification": {"agree": [], "disagree": ["asn1c", "erlang", "asn1tools", "rasn"], "issues": ["ConstraintsSizeExtensibleUnbounded"], "level": "reference-only", "unsupported": ["pycrate", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 0 is within the extension root", "clause": "30.4"},

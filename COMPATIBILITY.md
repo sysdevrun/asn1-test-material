@@ -15,14 +15,14 @@ Legend:
 
 | Tool | Version | Passed | Failed | Not testable | Modules compiled whole |
 |---|---|---:|---:|---:|---:|
-| asn1c | mouse07410/asn1c vlm_master 2483a0168f2c (2483a01-2026-12-17) | 4300 (91.6%) | 232 (4.9%) | 160 (3.4%) | 87 / 100 |
-| Erlang/OTP | OTP 25.3.2.8 (erts 13.2.2.5), asn1 5.0.21.1 | 4315 (92.0%) | 309 (6.6%) | 68 (1.4%) | 90 / 100 |
-| pycrate | 0.8.1 | 4418 (94.2%) | 210 (4.5%) | 64 (1.4%) | 90 / 100 |
-| asn1tools | 0.169.0 | 3973 (84.7%) | 572 (12.2%) | 147 (3.1%) | 87 / 100 |
-| rasn | rasn 0.30.0 / rasn-compiler 0.16.0 | 3997 (85.2%) | 217 (4.6%) | 478 (10.2%) | 75 / 100 |
-| asn1-per-ts | 2.2.0 | 2879 (61.4%) | 462 (9.8%) | 1351 (28.8%) | 38 / 100 |
+| asn1c | mouse07410/asn1c vlm_master 2483a0168f2c (2483a01-2026-12-17) | 4319 (91.7%) | 232 (4.9%) | 160 (3.4%) | 87 / 100 |
+| Erlang/OTP | OTP 25.3.2.8 (erts 13.2.2.5), asn1 5.0.21.1 | 4322 (91.7%) | 321 (6.8%) | 68 (1.4%) | 90 / 100 |
+| pycrate | 0.8.1 | 4430 (94.0%) | 217 (4.6%) | 64 (1.4%) | 90 / 100 |
+| asn1tools | 0.169.0 | 3980 (84.5%) | 584 (12.4%) | 147 (3.1%) | 87 / 100 |
+| rasn | rasn 0.30.0 / rasn-compiler 0.16.0 | 4005 (85.0%) | 228 (4.8%) | 478 (10.1%) | 75 / 100 |
+| asn1-per-ts | 2.2.0 | 2880 (61.1%) | 468 (9.9%) | 1363 (28.9%) | 38 / 100 |
 
-The corpus has 4692 vectors in 100 modules. Their expected results are confirmed as follows: 4 are printed in X.691 Annex A, 4557 by two or more tools, 116 by one tool, 15 by the reference implementation only.
+The corpus has 4711 vectors in 100 modules. Their expected results are confirmed as follows: 4 are printed in X.691 Annex A, 4569 by two or more tools, 123 by one tool, 15 by the reference implementation only.
 
 A module that a tool cannot compile as a whole is given to it again type by type, so one unsupported construct does not hide the rest of the module.
 
@@ -36,7 +36,7 @@ Each vector belongs to exactly one row. Rows with a failure link to the details 
 | Feature | X.691 | Vectors | asn1c | Erlang/OTP | pycrate | asn1tools | rasn | asn1-per-ts |
 |---|---|---:|---|---|---|---|---|---|
 | BOOLEAN and NULL | 12, 18 | 20 | ✅ 20 | ✅ 20 | ✅ 20 | ✅ 20 | ✅ 20 | ✅ 20 |
-| [Value without any bit: the encoding is one zero octet](#empty-encoding) | 11.1.3.1 | 23 | ➖ 1 / 23 | ➖ 1 / 23 | ❌ 1 / 23 | ❌ 23 / 23 | ➖ 1 / 23 | ➖ 3 / 23 |
+| [Value without any bit: the encoding is one zero octet](#empty-encoding) | 11.1.3.1 | 24 | ➖ 1 / 24 | ❌ 1 ➖ 1 / 24 | ❌ 1 / 24 | ❌ 24 / 24 | ➖ 1 / 24 | ❌ 1 ➖ 3 / 24 |
 
 ### 02-integer
 
@@ -90,7 +90,7 @@ Each vector belongs to exactly one row. Rows with a failure link to the details 
 
 | Feature | X.691 | Vectors | asn1c | Erlang/OTP | pycrate | asn1tools | rasn | asn1-per-ts |
 |---|---|---:|---|---|---|---|---|---|
-| [BMPString](#bmpstringbasic) | 30.5.2, 30.5.3 | 17 | ✅ 17 | ✅ 17 | ✅ 17 | ✅ 17 | ❌ 1 / 17 | ➖ |
+| [BMPString](#bmpstringbasic) | 30.5.2, 30.5.3 | 19 | ✅ 19 | ✅ 19 | ✅ 19 | ✅ 19 | ❌ 1 / 19 | ➖ |
 | [IA5String](#ia5stringbasic) | 30.5.2, 30.5.4, 30.5.7 | 37 | ✅ 37 | ❌ 1 / 37 | ✅ 37 | ✅ 37 | ✅ 37 | ✅ 37 |
 | [IA5String with control characters](#ia5stringcontrol) | 30.5.3 | 7 | ✅ 7 | ✅ 7 | ❌ 1 / 7 | ✅ 7 | ✅ 7 | ✅ 7 |
 | NumericString | 30.5.2, 30.5.4 | 24 | ✅ 24 | ✅ 24 | ✅ 24 | ✅ 24 | ✅ 24 | ➖ |
@@ -98,7 +98,7 @@ Each vector belongs to exactly one row. Rows with a failure link to the details 
 | [Permitted-alphabet constraints on NumericString, PrintableString, VisibleString, BMPString, UniversalString](#permittedalphabetothertypes) | 30.5.2, 30.5.4 | 39 | ❌ 9 / 39 | ➖ 6 / 39 | ❌ 2 ➖ 22 / 39 | ❌ 8 / 39 | ❌ 6 / 39 | ➖ |
 | Permitted alphabet combined with a size constraint | 30.5.2, 30.5.4, 30.5.6 | 15 | ✅ 15 | ✅ 15 | ✅ 15 | ✅ 15 | ✅ 15 | ➖ |
 | [PrintableString](#printablestringbasic) | 30.5.2, 30.5.4 | 15 | ❌ 2 / 15 | ❌ 2 / 15 | ✅ 15 | ✅ 15 | ✅ 15 | ➖ |
-| [UniversalString](#universalstringbasic) | 30.5.2, 30.5.3 | 14 | ✅ 14 | ✅ 14 | ✅ 14 | ❌ 3 / 14 | ❌ 11 / 14 | ➖ |
+| [UniversalString](#universalstringbasic) | 30.5.2, 30.5.3 | 16 | ✅ 16 | ✅ 16 | ✅ 16 | ❌ 3 / 16 | ❌ 13 / 16 | ➖ |
 | [VisibleString / ISO646String](#visiblestringbasic) | 30.5.2, 30.5.4 | 16 | ❌ 1 / 16 | ❌ 1 ➖ 3 / 16 | ✅ 16 | ➖ 3 / 16 | ➖ 3 / 16 | ➖ 3 / 16 |
 | [Character string with an extensible size constraint](#string-size-ext) | 30.4 | 21 | ✅ 21 | ✅ 21 | ✅ 21 | ❌ 10 / 21 | ✅ 21 | ➖ 16 / 21 |
 | [Permitted alphabet where the characters keep their own value (no re-indexing)](#alphabet-above-64) | 30.5.4 | 11 | ✅ 11 | ✅ 11 | ✅ 11 | ❌ 5 / 11 | ✅ 11 | ➖ |
@@ -135,7 +135,7 @@ Each vector belongs to exactly one row. Rows with a failure link to the details 
 |---|---|---:|---|---|---|---|---|---|
 | CHOICE without extension marker | 23.6, 23.2 | 50 | ✅ 50 | ✅ 50 | ✅ 50 | ✅ 50 | ✅ 50 | ✅ 50 |
 | [CHOICE with extension marker](#choiceextensible) | 23.5, 23.7, 23.8 | 73 | ➖ 11 / 73 | ✅ 73 | ✅ 73 | ❌ 3 / 73 | ➖ 11 / 73 | ➖ 11 / 73 |
-| [CHOICE index and canonical tag order](#choicetagorder) | 23.2, 10.2 | 24 | ✅ 24 | ❌ 21 / 24 | ❌ 21 / 24 | ❌ 21 / 24 | ❌ 24 / 24 | ❌ 8 ➖ 16 / 24 |
+| [CHOICE index and canonical tag order](#choicetagorder) | 23.2, 10.2 | 32 | ✅ 32 | ❌ 27 / 32 | ❌ 27 / 32 | ❌ 27 / 32 | ❌ 32 / 32 | ❌ 8 ➖ 24 / 32 |
 
 ### 12-sequence-of
 
@@ -167,7 +167,7 @@ Each vector belongs to exactly one row. Rows with a failure link to the details 
 |---|---|---:|---|---|---|---|---|---|
 | [INTEGER: MIN, MAX, named numbers and value references](#constraintsintegerbounds) | 13.2.2, 13.2.3, 13.2.4 | 20 | ✅ 20 | ❌ 4 / 20 | ✅ 20 | ❌ 3 / 20 | ❌ 2 / 20 | ❌ 4 ➖ 5 / 20 |
 | INTEGER: extensible constraints in combination | 13.1, 10.3.20, 10.4.3 | 13 | ✅ 13 | ✅ 13 | ✅ 13 | ✅ 13 | ✅ 13 | ➖ 11 / 13 |
-| [MIN and MAX in a constraint on a constrained type](#constraintsminmaxofparent) | 10.3.20, B.3 | 58 | ✅ 58 | ❌ 24 ➖ 12 / 58 | ❌ 1 / 58 | ❌ 32 / 58 | ❌ 1 / 58 | ❌ 35 ➖ 4 / 58 |
+| [MIN and MAX in a constraint on a constrained type](#constraintsminmaxofparent) | 10.3.20, B.3 | 64 | ✅ 64 | ❌ 29 ➖ 12 / 64 | ❌ 2 / 64 | ❌ 37 / 64 | ❌ 2 / 64 | ❌ 40 ➖ 4 / 64 |
 | [Constraints that are not PER-visible](#constraintsnotvisible) | 10.3.3, 10.3.18, 10.3.20 | 13 | ➖ 1 / 13 | ❌ 1 / 13 | ❌ 3 / 13 | ❌ 1 ➖ 2 / 13 | ➖ 3 / 13 | ➖ 7 / 13 |
 | [Size constraints in combination](#constraintssize) | 10.3.9, 10.3.10 | 12 | ✅ 12 | ➖ 2 / 12 | ✅ 12 | ❌ 1 / 12 | ❌ 1 / 12 | ➖ 2 / 12 |
 | [Extensible size constraints that have no bound](#constraintssizeextensibleunbounded) | B.3, 11.9.4.2 | 22 | ❌ 7 / 22 | ❌ 22 / 22 | ➖ 4 / 22 | ❌ 19 / 22 | ❌ 6 / 22 | ❌ 2 ➖ 6 / 22 |
@@ -280,8 +280,8 @@ the compiler does not accept makes every vector of that type untestable.
 | Components after the second `...` belong to the root. | 19.9 NOTE 2 | asn1c, pycrate (both treat them as additions) | Erlang/OTP, asn1tools, asn1-per-ts |
 | A value of zero bits is sent as one zero octet. | 11.1.3.1 | asn1tools (sends nothing) | the other five |
 | The number of extension additions is a normally small length: above 64 it takes the general form. | 11.9.3.4 | pycrate, asn1tools | asn1c, Erlang/OTP, rasn, asn1-per-ts |
-| An extensible constraint without any bound, `INTEGER (MIN..MAX, ...)`, still gives an extension bit. | 13.1, B.3 | asn1c, Erlang/OTP, asn1tools, rasn, asn1-per-ts | pycrate |
-| A constraint applied after an extensible one removes the extensibility; an extensible permitted alphabet is ignored. | 10.3.20, 10.3.11 | each tool on some combination, see area 14 | asn1c passes all but one row of area 14 |
+| An extensible constraint without any bound, `INTEGER (MIN..MAX, ...)`, still gives an extension bit. | 13.1, B.3 | asn1c, Erlang/OTP, rasn, asn1-per-ts | pycrate; asn1tools decodes it but cannot encode it |
+| A constraint applied after an extensible one removes the extensibility; an extensible permitted alphabet is ignored. | 10.3.20, 10.3.11 | each tool on some combination, see area 14 | asn1c passes all but two rows of area 14 |
 | A decoder refuses encodings that no encoder can produce (wrong padding, non-minimal lengths, values outside the type). | 11.1.2, 11.9.3 | all six accept some of them | |
 
 ### asn1c (mouse07410 fork)
@@ -323,7 +323,8 @@ in OTP 25 (`ERLANG_ASN1_MODE=maps` selects it).
   addition. Decoding is right.
 - An extension addition with its DEFAULT value is encoded.
 - A constraint applied to a type reference is ignored: with `Byte ::= INTEGER (0..255)`,
-  `Byte (0..15)` still takes 8 bits. The same for SIZE on a referenced SEQUENCE OF.
+  `Byte (0..15)` still takes 8 bits. With MIN or MAX the parent's bounds are lost too: `Byte (MIN..15)`
+  becomes unconstrained. The same for SIZE on a referenced SEQUENCE OF.
 - A constraint applied after an extensible one keeps the extension bit (10.3.20). EXCEPT and
   INCLUDES make the type unconstrained; an intersection keeps its first operand; a union of sizes
   becomes unconstrained.
@@ -339,7 +340,8 @@ in OTP 25 (`ERLANG_ASN1_MODE=maps` selects it).
 - The decoder does not validate: ranges, sizes, alphabets, UTF-8, minimal forms and padding are
   not checked. All 58 invalid encodings that are not truncated are accepted. The encoder accepts
   characters outside IA5String, PrintableString and VisibleString.
-- Internal compiler errors on `(0..10 | 100..MAX)`, `SIZE (MIN..5)`, `SIZE (1..8 EXCEPT 3)`,
+- Internal compiler errors on `(0..10 | 100..MAX)`, a second constraint with MIN or MAX on a type that
+  already has an open end (`Positive (MIN..10)` with `Positive ::= INTEGER (1..MAX)`), `SIZE (MIN..5)`, `SIZE (1..8 EXCEPT 3)`,
   `FROM ("ABCD", ...)`, quadruples, and a `''B` default in an object class. ISO646String is unknown.
 - Not tested: open types with a component relation constraint (`{Operations}{@code}`). Erlang
   takes the value of the actual type there, the corpus has its encoding.
@@ -375,7 +377,8 @@ in OTP 25 (`ERLANG_ASN1_MODE=maps` selects it).
 - CHOICE index in text order.
 - An extensible SIZE on BIT STRING, OCTET STRING and character strings is "not yet implemented"
   for sizes outside the root; this is why 15 of the X.691 A.3 vectors fail. An extensible INTEGER
-  with one bound or none is treated as not extensible or cannot be encoded.
+  with one bound is treated as not extensible. `INTEGER (MIN..MAX, ...)` and `SIZE (0..MAX, ...)` are
+  decoded correctly, but encoding them raises a TypeError (except on character strings).
 - Unions, intersections and serial constraints: only part of the constraint is used.
 - Permitted alphabet on NumericString and PrintableString: the 30.5.4 rule that decides whether
   characters are re-indexed is not applied. FROM on BMPString and UniversalString is ignored, and
@@ -416,7 +419,7 @@ construct is dropped.
 
 ### asn1-per-ts
 
-The codec itself passes almost everything it can be given. The schema parser is the limit: 1351
+The codec itself passes almost everything it can be given. The schema parser is the limit: 1363
 vectors are in types it does not parse.
 
 Errors of version 2.2.0 (most of them reported as [issues 52 to 58](https://github.com/sysdevrun/asn1-per-ts/issues)
@@ -452,15 +455,21 @@ For every row with a failure: the tools that fail, how, and one example each. "e
 
 ### Value without any bit: the encoding is one zero octet
 
-`EMPTY-ENCODING` · X.691 11.1.3.1 · 23 vectors
+`EMPTY-ENCODING` · X.691 11.1.3.1 · 24 vectors
 
 X.691 11.1.3.1: "If the result of encoding the outermost value is an empty bit string, the bit string shall be replaced with a single octet with all bits set to 0." A tool that returns zero octets for such a value, or refuses to decode the single zero octet, fails here.
 
-- **pycrate**: 1 of 23 vectors fail.
+- **Erlang/OTP**: 1 of 24 vectors fail.
+  - encodes to other bytes (1): `ConstraintsMinMaxOfParent.BaseLast.000`, expected `00`, got `015A`
+  - refuses to decode (1): `ConstraintsMinMaxOfParent.BaseLast.000`, expected `00`, got `{case_clause,<<0>>} in {'ConstraintsMinMaxOfParent',dec_BaseLast,1}`
+- **pycrate**: 1 of 24 vectors fail.
   - refuses to decode (1): `PermittedAlphabetSized.OneCharFixed.000`, expected `00`, got `NameError: name 'V' is not defined`
-- **asn1tools**: 23 of 23 vectors fail.
-  - encodes to other bytes (23): `BooleanNull.Nothing.000`, expected `00`
+- **asn1tools**: 24 of 24 vectors fail.
+  - encodes to other bytes (24): `BooleanNull.Nothing.000`, expected `00`
   - refuses to decode (1): `PermittedAlphabetSized.OneCharFixed.000`, expected `00`, got `ConstraintsError: OneCharFixed: Expected between 5 and 5 characters, but got 0.`
+  - refuses to decode (1): `ConstraintsMinMaxOfParent.BaseLast.000`, expected `00`, got `ConstraintsError: BaseLast: Expected an integer between 100 and MAX, but got 10.`
+- **asn1-per-ts**: 1 of 24 vectors fail.
+  - encodes to other bytes (1): `ConstraintsMinMaxOfParent.BaseLast.000`, expected `00`, got `0100`
 
 <a id="integerbitwidths"></a>
 
@@ -679,9 +688,9 @@ B.3 gives the type A ::= INTEGER (MIN .. MAX, ..., 1..10) and states: "A is exte
 
 ### BMPString
 
-`BMPStringBasic` · X.691 30.5.2, 30.5.3 · 17 vectors
+`BMPStringBasic` · X.691 30.5.2, 30.5.3 · 19 vectors
 
-- **rasn**: 1 of 17 vectors fail.
+- **rasn**: 1 of 19 vectors fail.
   - refuses to encode (1): `BMPStringBasic.Text.006`, expected `01FFFF`, got `value refused by the Rust types: BMPString: InvalidRestrictedString { source: InvalidBmpString(Inval…`
   - refuses to decode (1): `BMPStringBasic.Text.006`, expected `01FFFF`, got `Alphabet constraint not satisfied Invalid alphabet constrained string: Invalid BMP string, character…`
 
@@ -747,15 +756,15 @@ B.3 gives the type A ::= INTEGER (MIN .. MAX, ..., 1..10) and states: "A is exte
 
 ### UniversalString
 
-`UniversalStringBasic` · X.691 30.5.2, 30.5.3 · 14 vectors
+`UniversalStringBasic` · X.691 30.5.2, 30.5.3 · 16 vectors
 
-- **asn1tools**: 3 of 14 vectors fail.
+- **asn1tools**: 3 of 16 vectors fail.
   - encodes to other bytes (3): `UniversalStringBasic.Fixed1.000`, expected `00000041`, got `0100000041`
   - refuses to decode (2): `UniversalStringBasic.Fixed1.000`, expected `00000041`, got `ConstraintsError: Fixed1: Expected between 1 and 1 characters, but got 0.`
   - refuses to decode (1): `UniversalStringBasic.Max5.001`, expected `A000000C2000000C4000000C6000000C8000000CA0`, got `OutOfDataError: Max5: out of data (At bit offset: 16)`
-- **rasn**: 11 of 14 vectors fail.
-  - encodes to other bytes (11): `UniversalStringBasic.Text.001`, expected `0100000041`, got `0141`
-  - refuses to decode (10): `UniversalStringBasic.Text.001`, expected `0100000041`, got `Unexpected extra data found: length '3' bytes (Codec: UPER)`
+- **rasn**: 13 of 16 vectors fail.
+  - encodes to other bytes (13): `UniversalStringBasic.Text.001`, expected `0100000041`, got `0141`
+  - refuses to decode (12): `UniversalStringBasic.Text.001`, expected `0100000041`, got `Unexpected extra data found: length '3' bytes (Codec: UPER)`
   - refuses to decode (1): `UniversalStringBasic.Max5.001`, expected `A000000C2000000C4000000C6000000C8000000CA0`, got `Need more data to continue: Size(65384) (Codec: UPER)`
 
 <a id="visiblestringbasic"></a>
@@ -883,27 +892,27 @@ The type A is the example printed in clause 21 ("the order in which the componen
 
 ### CHOICE index and canonical tag order
 
-`ChoiceTagOrder` · X.691 23.2, 10.2 · 24 vectors
+`ChoiceTagOrder` · X.691 23.2, 10.2 · 32 vectors
 
 X.691 23.2 numbers the alternatives "taking the alternatives in the canonical order specified in Rec. ITU-T X.680 | ISO/IEC 8824-1, 8.6", that is by tag: universal, application, context-specific, private, then by tag number. With AUTOMATIC TAGS that is the textual order, which is why the difference goes unnoticed in most schemas. In a module with EXPLICIT or IMPLICIT TAGS, or with manual tags, the textual order gives a different index.
 
-- **Erlang/OTP**: 21 of 24 vectors fail.
-  - encodes to other bytes (21): `ChoiceTagOrder.ContextShuffled.000`, expected `04`, got `44`
-  - decodes to another value (18): `ChoiceTagOrder.ContextShuffled.000`, expected `04`, got `{'c': 1}`
+- **Erlang/OTP**: 27 of 32 vectors fail.
+  - encodes to other bytes (27): `ChoiceTagOrder.ContextShuffled.000`, expected `04`, got `44`
+  - decodes to another value (24): `ChoiceTagOrder.ContextShuffled.000`, expected `04`, got `{'c': 1}`
   - refuses to decode (1): `ChoiceTagOrder.UniversalOrder.000`, expected `20`, got `{badmatch,<<0:4>>} in {'ChoiceTagOrder',dec_UniversalOrder,1}`
-- **pycrate**: 21 of 24 vectors fail.
-  - encodes to other bytes (21): `ChoiceTagOrder.ContextShuffled.000`, expected `04`, got `44`
-  - decodes to another value (18): `ChoiceTagOrder.ContextShuffled.000`, expected `04`, got `{'c': 1}`
+- **pycrate**: 27 of 32 vectors fail.
+  - encodes to other bytes (27): `ChoiceTagOrder.ContextShuffled.000`, expected `04`, got `44`
+  - decodes to another value (24): `ChoiceTagOrder.ContextShuffled.000`, expected `04`, got `{'c': 1}`
   - refuses to decode (3): `ChoiceTagOrder.UniversalOrder.000`, expected `20`, got `CharpyErr: bitlen overflow: 7, max 4`
-- **asn1tools**: 21 of 24 vectors fail.
-  - encodes to other bytes (21): `ChoiceTagOrder.ContextShuffled.000`, expected `04`, got `44`
-  - decodes to another value (18): `ChoiceTagOrder.ContextShuffled.000`, expected `04`, got `{'c': 1}`
+- **asn1tools**: 27 of 32 vectors fail.
+  - encodes to other bytes (27): `ChoiceTagOrder.ContextShuffled.000`, expected `04`, got `44`
+  - decodes to another value (24): `ChoiceTagOrder.ContextShuffled.000`, expected `04`, got `{'c': 1}`
   - refuses to decode (2): `ChoiceTagOrder.NestedUniversal.000`, expected `10`, got `OutOfDataError: NestedUniversal.text: out of data (At bit offset: 4)`
-- **rasn**: 24 of 24 vectors fail.
-  - encodes to other bytes (16): `ChoiceTagOrder.ContextShuffled.000`, expected `04`, got `4040`
-  - refuses to decode (13): `ChoiceTagOrder.ContextShuffled.000`, expected `04`, got `Need more data to continue: Size(2) (Codec: UPER)`
-  - decodes to another value (7): `ChoiceTagOrder.UniversalOrder.002`, expected `9540`, got `{'i': 85}`
-- **asn1-per-ts**: 8 of 24 vectors fail.
+- **rasn**: 32 of 32 vectors fail.
+  - encodes to other bytes (21): `ChoiceTagOrder.ContextShuffled.000`, expected `04`, got `4040`
+  - refuses to decode (18): `ChoiceTagOrder.ContextShuffled.000`, expected `04`, got `Need more data to continue: Size(2) (Codec: UPER)`
+  - decodes to another value (10): `ChoiceTagOrder.UniversalOrder.002`, expected `9540`, got `{'i': 85}`
+- **asn1-per-ts**: 8 of 32 vectors fail.
   - encodes to other bytes (8): `ChoiceTagOrder.UniversalOrder.000`, expected `20`, got `E0`
   - decodes to another value (5): `ChoiceTagOrder.UniversalOrder.001`, expected `41C0`, got `{'o': b'\x07'}`
   - refuses to decode (3): `ChoiceTagOrder.UniversalOrder.000`, expected `20`, got `Error: BitBuffer: read past end of buffer`
@@ -1042,28 +1051,29 @@ X.691 23.2 numbers the alternatives "taking the alternatives in the canonical or
 
 ### MIN and MAX in a constraint on a constrained type
 
-`ConstraintsMinMaxOfParent` · X.691 10.3.20, B.3 · 58 vectors
+`ConstraintsMinMaxOfParent` · X.691 10.3.20, B.3 · 64 vectors
 
 A serial constraint selects values of its parent type. B.3, type A4, INTEGER (1..32) (MIN .. 63): "MIN is 1, and 63 is illegal". X.691 has no such example for sizes; the types with an open size range are tagged `interpretation`, and are encoded with the sizes the parent also permits.
 
-- **Erlang/OTP**: 24 of 58 vectors fail.
-  - encodes to other bytes (22): `ConstraintsMinMaxOfParent.BaseMinTo50.000`, expected `00`, got `010A`
-  - decodes to another value (10): `ConstraintsMinMaxOfParent.PositiveFrom5.000`, expected `0100`, got `1`
-  - refuses to decode (2): `ConstraintsMinMaxOfParent.BaseMinTo50Ext.000`, expected `00`, got `{case_clause,<<0:7>>} in {'ConstraintsMinMaxOfParent',dec_BaseMinTo50Ext,1}`
-- **pycrate**: 1 of 58 vectors fail.
-  - encodes to other bytes (1): `ConstraintsMinMaxOfParent.BaseMinTo50Ext.001`, expected `50`, got `A0`
+- **Erlang/OTP**: 29 of 64 vectors fail.
+  - encodes to other bytes (25): `ConstraintsMinMaxOfParent.BaseMinTo50.000`, expected `00`, got `010A`
+  - decodes to another value (12): `ConstraintsMinMaxOfParent.PositiveFrom5.000`, expected `0100`, got `1`
+  - encodes a value that is outside the type (4): `ConstraintsMinMaxOfParent.BaseMinTo50.002`, got `0109`
+- **pycrate**: 2 of 64 vectors fail.
+  - encodes to other bytes (2): `ConstraintsMinMaxOfParent.BaseMinTo50Ext.001`, expected `50`, got `A0`
+  - decodes to another value (2): `ConstraintsMinMaxOfParent.BaseMinTo50Ext.001`, expected `50`, got `30`
+- **asn1tools**: 37 of 64 vectors fail.
+  - encodes to other bytes (33): `ConstraintsMinMaxOfParent.BaseMinTo50.001`, expected `A0`, got `50`
+  - decodes to another value (18): `ConstraintsMinMaxOfParent.BaseTwice.001`, expected `F0`, got `130`
+  - encodes a value that is outside the type (4): `ConstraintsMinMaxOfParent.BaseMinTo50.002`
+- **rasn**: 2 of 64 vectors fail.
+  - encodes to other bytes (2): `ConstraintsMinMaxOfParent.BaseMinTo50Ext.001`, expected `50`, got `A0`
   - decodes to another value (1): `ConstraintsMinMaxOfParent.BaseMinTo50Ext.001`, expected `50`, got `30`
-- **asn1tools**: 32 of 58 vectors fail.
-  - encodes to other bytes (30): `ConstraintsMinMaxOfParent.BaseMinTo50.001`, expected `A0`, got `50`
-  - decodes to another value (15): `ConstraintsMinMaxOfParent.BaseTwice.001`, expected `F0`, got `130`
-  - refuses to decode (2): `ConstraintsMinMaxOfParent.Positive.000`, expected `0100`, got `ConstraintsError: Positive: Expected an integer between 1 and MAX, but got 0.`
-- **rasn**: 1 of 58 vectors fail.
-  - encodes to other bytes (1): `ConstraintsMinMaxOfParent.BaseMinTo50Ext.001`, expected `50`, got `A0`
-  - decodes to another value (1): `ConstraintsMinMaxOfParent.BaseMinTo50Ext.001`, expected `50`, got `30`
-- **asn1-per-ts**: 35 of 58 vectors fail.
-  - encodes to other bytes (31): `ConstraintsMinMaxOfParent.BaseMinToMax.000`, expected `00`, got `010A`
+  - refuses to decode (1): `ConstraintsMinMaxOfParent.OctetsFrom4Ext.001`, expected `400000000000000000`, got `Unexpected extra data found: length '2' bytes (Codec: UPER)`
+- **asn1-per-ts**: 40 of 64 vectors fail.
+  - encodes to other bytes (34): `ConstraintsMinMaxOfParent.BaseMinToMax.000`, expected `00`, got `010A`
+  - decodes to another value (14): `ConstraintsMinMaxOfParent.BaseMinToMax.000`, expected `00`, got `0`
   - refuses to decode (13): `ConstraintsMinMaxOfParent.BaseMinToMax.001`, expected `5A`, got `Error: BitBuffer: read past end of buffer`
-  - decodes to another value (11): `ConstraintsMinMaxOfParent.BaseMinToMax.000`, expected `00`, got `0`
 
 <a id="constraintsnotvisible"></a>
 

@@ -363,7 +363,7 @@
    "detail": "convert: Error: Unresolved type reference: ISO646String"
   }
  },
- "seconds": 39.7,
+ "seconds": 42.9,
  "tool": "asn1-per-ts",
  "vectors": {
   "AnnexA1.PersonnelRecord.000": {
@@ -1129,6 +1129,18 @@
    }
   },
   "BMPStringBasic.Ascii.002": {
+   "compile": {
+    "detail": "convert: Error: Unresolved type reference: BMPString",
+    "status": "error"
+   }
+  },
+  "BMPStringBasic.ByteOrderMark.000": {
+   "compile": {
+    "detail": "convert: Error: Unresolved type reference: BMPString",
+    "status": "error"
+   }
+  },
+  "BMPStringBasic.ByteOrderMark.001": {
    "compile": {
     "detail": "convert: Error: Unresolved type reference: BMPString",
     "status": "error"
@@ -3938,6 +3950,30 @@
     "status": "error"
    }
   },
+  "ChoiceTagOrder.NestedTwice.000": {
+   "compile": {
+    "detail": "parse: line 5, column 7, at \"[2] INTEGER (0..15),\": SyntaxError: Expected \"--\", \"BIT\", \"BOOLEAN\", \"CHOICE\", \"ENUMERATED\", \"IA5String\", \"INTEGER\", \"NULL\", \"OBJECT\", \"OCTET\", \"SEQUENCE\", \"UTF8String\", \"VisibleString\", [ \\t\\n\\r], or [A-Z] but \"[\" found.",
+    "status": "error"
+   }
+  },
+  "ChoiceTagOrder.NestedTwice.001": {
+   "compile": {
+    "detail": "parse: line 5, column 7, at \"[2] INTEGER (0..15),\": SyntaxError: Expected \"--\", \"BIT\", \"BOOLEAN\", \"CHOICE\", \"ENUMERATED\", \"IA5String\", \"INTEGER\", \"NULL\", \"OBJECT\", \"OCTET\", \"SEQUENCE\", \"UTF8String\", \"VisibleString\", [ \\t\\n\\r], or [A-Z] but \"[\" found.",
+    "status": "error"
+   }
+  },
+  "ChoiceTagOrder.NestedTwice.002": {
+   "compile": {
+    "detail": "parse: line 5, column 7, at \"[2] INTEGER (0..15),\": SyntaxError: Expected \"--\", \"BIT\", \"BOOLEAN\", \"CHOICE\", \"ENUMERATED\", \"IA5String\", \"INTEGER\", \"NULL\", \"OBJECT\", \"OCTET\", \"SEQUENCE\", \"UTF8String\", \"VisibleString\", [ \\t\\n\\r], or [A-Z] but \"[\" found.",
+    "status": "error"
+   }
+  },
+  "ChoiceTagOrder.NestedTwice.003": {
+   "compile": {
+    "detail": "parse: line 5, column 7, at \"[2] INTEGER (0..15),\": SyntaxError: Expected \"--\", \"BIT\", \"BOOLEAN\", \"CHOICE\", \"ENUMERATED\", \"IA5String\", \"INTEGER\", \"NULL\", \"OBJECT\", \"OCTET\", \"SEQUENCE\", \"UTF8String\", \"VisibleString\", [ \\t\\n\\r], or [A-Z] but \"[\" found.",
+    "status": "error"
+   }
+  },
   "ChoiceTagOrder.NestedUniversal.000": {
    "decode": {
     "detail": "Error: BitBuffer: read past end of buffer",
@@ -3999,6 +4035,30 @@
   "ChoiceTagOrder.NestedUntagged.003": {
    "compile": {
     "detail": "parse: line 5, column 7, at \"[3] INTEGER (0..15),\": SyntaxError: Expected \"--\", \"BIT\", \"BOOLEAN\", \"CHOICE\", \"ENUMERATED\", \"IA5String\", \"INTEGER\", \"NULL\", \"OBJECT\", \"OCTET\", \"SEQUENCE\", \"UTF8String\", \"VisibleString\", [ \\t\\n\\r], or [A-Z] but \"[\" found.",
+    "status": "error"
+   }
+  },
+  "ChoiceTagOrder.ShuffledExtensible.000": {
+   "compile": {
+    "detail": "parse: line 5, column 7, at \"[1] INTEGER (0..15),\": SyntaxError: Expected \"--\", \"BIT\", \"BOOLEAN\", \"CHOICE\", \"ENUMERATED\", \"IA5String\", \"INTEGER\", \"NULL\", \"OBJECT\", \"OCTET\", \"SEQUENCE\", \"UTF8String\", \"VisibleString\", [ \\t\\n\\r], or [A-Z] but \"[\" found.",
+    "status": "error"
+   }
+  },
+  "ChoiceTagOrder.ShuffledExtensible.001": {
+   "compile": {
+    "detail": "parse: line 5, column 7, at \"[1] INTEGER (0..15),\": SyntaxError: Expected \"--\", \"BIT\", \"BOOLEAN\", \"CHOICE\", \"ENUMERATED\", \"IA5String\", \"INTEGER\", \"NULL\", \"OBJECT\", \"OCTET\", \"SEQUENCE\", \"UTF8String\", \"VisibleString\", [ \\t\\n\\r], or [A-Z] but \"[\" found.",
+    "status": "error"
+   }
+  },
+  "ChoiceTagOrder.ShuffledExtensible.002": {
+   "compile": {
+    "detail": "parse: line 5, column 7, at \"[1] INTEGER (0..15),\": SyntaxError: Expected \"--\", \"BIT\", \"BOOLEAN\", \"CHOICE\", \"ENUMERATED\", \"IA5String\", \"INTEGER\", \"NULL\", \"OBJECT\", \"OCTET\", \"SEQUENCE\", \"UTF8String\", \"VisibleString\", [ \\t\\n\\r], or [A-Z] but \"[\" found.",
+    "status": "error"
+   }
+  },
+  "ChoiceTagOrder.ShuffledExtensible.003": {
+   "compile": {
+    "detail": "parse: line 5, column 7, at \"[1] INTEGER (0..15),\": SyntaxError: Expected \"--\", \"BIT\", \"BOOLEAN\", \"CHOICE\", \"ENUMERATED\", \"IA5String\", \"INTEGER\", \"NULL\", \"OBJECT\", \"OCTET\", \"SEQUENCE\", \"UTF8String\", \"VisibleString\", [ \\t\\n\\r], or [A-Z] but \"[\" found.",
     "status": "error"
    }
   },
@@ -5376,6 +5436,15 @@
     "status": "ok"
    }
   },
+  "ConstraintsMinMaxOfParent.BaseLast.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "got": "0100",
+    "status": "mismatch"
+   }
+  },
   "ConstraintsMinMaxOfParent.BaseMinTo50.000": {
    "decode": {
     "got": "0",
@@ -5556,6 +5625,12 @@
     "status": "mismatch"
    }
   },
+  "ConstraintsMinMaxOfParent.ExtBaseFrom50.002": {
+   "encode": {
+    "got": "0133",
+    "status": "accepted"
+   }
+  },
   "ConstraintsMinMaxOfParent.ExtBaseTo50.000": {
    "decode": {
     "got": "0",
@@ -5574,6 +5649,12 @@
    "encode": {
     "got": "0132",
     "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ExtBaseTo50.002": {
+   "encode": {
+    "detail": "Error: Value 60 above maximum 50",
+    "status": "ok"
    }
   },
   "ConstraintsMinMaxOfParent.ExtOctets.000": {
@@ -5610,6 +5691,12 @@
    "encode": {
     "got": "080000000000000000",
     "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ExtOctetsFrom4.002": {
+   "encode": {
+    "got": "09000000000000000000",
+    "status": "accepted"
    }
   },
   "ConstraintsMinMaxOfParent.Inline.000": {
@@ -5722,6 +5809,26 @@
     "status": "accepted"
    }
   },
+  "ConstraintsMinMaxOfParent.OctetsFrom4Ext.000": {
+   "decode": {
+    "got": "b''",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "020000000000",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.OctetsFrom4Ext.001": {
+   "decode": {
+    "got": "b''",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "04000000000000000000",
+    "status": "mismatch"
+   }
+  },
   "ConstraintsMinMaxOfParent.OctetsInline.000": {
    "compile": {
     "detail": "parse: line 4, column 45, at \"(SIZE (4..MAX))\": SyntaxError: Expected \"--\", \"END\", [ \\t\\n\\r], or [A-Z] but \"(\" found.",
@@ -5732,6 +5839,16 @@
    "compile": {
     "detail": "parse: line 4, column 45, at \"(SIZE (4..MAX))\": SyntaxError: Expected \"--\", \"END\", [ \\t\\n\\r], or [A-Z] but \"(\" found.",
     "status": "error"
+   }
+  },
+  "ConstraintsMinMaxOfParent.OctetsLast.000": {
+   "decode": {
+    "got": "b''",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "080001020304050607",
+    "status": "mismatch"
    }
   },
   "ConstraintsMinMaxOfParent.OctetsTo5.000": {
@@ -35532,6 +35649,18 @@
    }
   },
   "UniversalStringBasic.Ascii.001": {
+   "compile": {
+    "detail": "convert: Error: Unresolved type reference: UniversalString",
+    "status": "error"
+   }
+  },
+  "UniversalStringBasic.ByteOrderMark.000": {
+   "compile": {
+    "detail": "convert: Error: Unresolved type reference: UniversalString",
+    "status": "error"
+   }
+  },
+  "UniversalStringBasic.ByteOrderMark.001": {
    "compile": {
     "detail": "convert: Error: Unresolved type reference: UniversalString",
     "status": "error"

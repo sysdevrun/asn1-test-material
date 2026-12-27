@@ -311,7 +311,7 @@
    "compile": "ok"
   }
  },
- "seconds": 2.3,
+ "seconds": 2.6,
  "tool": "pycrate",
  "vectors": {
   "AnnexA1.PersonnelRecord.000": {
@@ -1418,6 +1418,22 @@
    }
   },
   "BMPStringBasic.Ascii.002": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "BMPStringBasic.ByteOrderMark.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "BMPStringBasic.ByteOrderMark.001": {
    "decode": {
     "status": "ok"
    },
@@ -4385,6 +4401,46 @@
     "status": "ok"
    }
   },
+  "ChoiceTagOrder.NestedTwice.000": {
+   "decode": {
+    "got": "{'x': 0}",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "E2",
+    "status": "mismatch"
+   }
+  },
+  "ChoiceTagOrder.NestedTwice.001": {
+   "decode": {
+    "got": "{'x': 4}",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "C4",
+    "status": "mismatch"
+   }
+  },
+  "ChoiceTagOrder.NestedTwice.002": {
+   "decode": {
+    "got": "{'x': 9}",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "8C",
+    "status": "mismatch"
+   }
+  },
+  "ChoiceTagOrder.NestedTwice.003": {
+   "decode": {
+    "got": "{'outer': {'y': 8}}",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "20",
+    "status": "mismatch"
+   }
+  },
   "ChoiceTagOrder.NestedUniversal.000": {
    "decode": {
     "detail": "CharpyErr: bitlen overflow: 7, max 4",
@@ -4463,6 +4519,42 @@
    "encode": {
     "got": "10",
     "status": "mismatch"
+   }
+  },
+  "ChoiceTagOrder.ShuffledExtensible.000": {
+   "decode": {
+    "got": "{'b': 1}",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "44",
+    "status": "mismatch"
+   }
+  },
+  "ChoiceTagOrder.ShuffledExtensible.001": {
+   "decode": {
+    "got": "{'a': 2}",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "08",
+    "status": "mismatch"
+   }
+  },
+  "ChoiceTagOrder.ShuffledExtensible.002": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ChoiceTagOrder.ShuffledExtensible.003": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
    }
   },
   "ChoiceTagOrder.UniversalOrder.000": {
@@ -6013,6 +6105,14 @@
     "status": "ok"
    }
   },
+  "ConstraintsMinMaxOfParent.BaseLast.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
   "ConstraintsMinMaxOfParent.BaseMinTo50.000": {
    "decode": {
     "status": "ok"
@@ -6171,6 +6271,12 @@
     "status": "ok"
    }
   },
+  "ConstraintsMinMaxOfParent.ExtBaseFrom50.002": {
+   "encode": {
+    "detail": "ASN1ObjErr: ExtBaseFrom50: INTEGER value out of constraint, 101",
+    "status": "ok"
+   }
+  },
   "ConstraintsMinMaxOfParent.ExtBaseTo50.000": {
    "decode": {
     "status": "ok"
@@ -6184,6 +6290,12 @@
     "status": "ok"
    },
    "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ExtBaseTo50.002": {
+   "encode": {
+    "detail": "ASN1ObjErr: ExtBaseTo50: INTEGER value out of constraint, 60",
     "status": "ok"
    }
   },
@@ -6216,6 +6328,12 @@
     "status": "ok"
    },
    "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ExtOctetsFrom4.002": {
+   "encode": {
+    "detail": "ASN1ObjErr: ExtOctetsFrom4: value out of size constraint, b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
     "status": "ok"
    }
   },
@@ -6321,6 +6439,24 @@
     "status": "ok"
    }
   },
+  "ConstraintsMinMaxOfParent.OctetsFrom4Ext.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.OctetsFrom4Ext.001": {
+   "decode": {
+    "got": "b'\\x00\\x00\\x00\\x00\\x00\\x00'",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "800000000000000000",
+    "status": "mismatch"
+   }
+  },
   "ConstraintsMinMaxOfParent.OctetsInline.000": {
    "decode": {
     "status": "ok"
@@ -6330,6 +6466,14 @@
    }
   },
   "ConstraintsMinMaxOfParent.OctetsInline.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.OctetsLast.000": {
    "decode": {
     "status": "ok"
    },
@@ -37433,6 +37577,22 @@
    }
   },
   "UniversalStringBasic.Ascii.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "UniversalStringBasic.ByteOrderMark.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "UniversalStringBasic.ByteOrderMark.001": {
    "decode": {
     "status": "ok"
    },

@@ -311,7 +311,7 @@
    "detail": "VisibleStringBasic:6: 'ISO646String' is referenced, but is not defined | {error,[{structured_error,{'VisibleStringBasic',6},asn1ct_check,{undefined,'ISO646String'}}]}"
   }
  },
- "seconds": 44.4,
+ "seconds": 50.0,
  "tool": "erlang",
  "vectors": {
   "AnnexA1.PersonnelRecord.000": {
@@ -1331,6 +1331,22 @@
    }
   },
   "BMPStringBasic.Ascii.002": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "BMPStringBasic.ByteOrderMark.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "BMPStringBasic.ByteOrderMark.001": {
    "decode": {
     "status": "ok"
    },
@@ -4296,6 +4312,46 @@
     "status": "ok"
    }
   },
+  "ChoiceTagOrder.NestedTwice.000": {
+   "decode": {
+    "got": "{'x': 0}",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "E2",
+    "status": "mismatch"
+   }
+  },
+  "ChoiceTagOrder.NestedTwice.001": {
+   "decode": {
+    "got": "{'x': 4}",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "C4",
+    "status": "mismatch"
+   }
+  },
+  "ChoiceTagOrder.NestedTwice.002": {
+   "decode": {
+    "got": "{'x': 9}",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "8C",
+    "status": "mismatch"
+   }
+  },
+  "ChoiceTagOrder.NestedTwice.003": {
+   "decode": {
+    "got": "{'outer': {'y': 8}}",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "20",
+    "status": "mismatch"
+   }
+  },
   "ChoiceTagOrder.NestedUniversal.000": {
    "decode": {
     "detail": "{badmatch,<<0:4>>} in {'ChoiceTagOrder',dec_NestedUniversal,1}",
@@ -4374,6 +4430,42 @@
    "encode": {
     "got": "10",
     "status": "mismatch"
+   }
+  },
+  "ChoiceTagOrder.ShuffledExtensible.000": {
+   "decode": {
+    "got": "{'b': 1}",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "44",
+    "status": "mismatch"
+   }
+  },
+  "ChoiceTagOrder.ShuffledExtensible.001": {
+   "decode": {
+    "got": "{'a': 2}",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "08",
+    "status": "mismatch"
+   }
+  },
+  "ChoiceTagOrder.ShuffledExtensible.002": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ChoiceTagOrder.ShuffledExtensible.003": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
    }
   },
   "ChoiceTagOrder.UniversalOrder.000": {
@@ -6014,6 +6106,16 @@
     "status": "ok"
    }
   },
+  "ConstraintsMinMaxOfParent.BaseLast.000": {
+   "decode": {
+    "detail": "{case_clause,<<0>>} in {'ConstraintsMinMaxOfParent',dec_BaseLast,1}",
+    "status": "error"
+   },
+   "encode": {
+    "got": "015A",
+    "status": "mismatch"
+   }
+  },
   "ConstraintsMinMaxOfParent.BaseMinTo50.000": {
    "decode": {
     "detail": "{case_clause,<<0>>} in {'ConstraintsMinMaxOfParent',dec_BaseMinTo50,1}",
@@ -6182,6 +6284,12 @@
     "status": "mismatch"
    }
   },
+  "ConstraintsMinMaxOfParent.ExtBaseFrom50.002": {
+   "encode": {
+    "got": "0133",
+    "status": "accepted"
+   }
+  },
   "ConstraintsMinMaxOfParent.ExtBaseTo50.000": {
    "decode": {
     "detail": "{case_clause,<<0>>} in {'ConstraintsMinMaxOfParent',dec_ExtBaseTo50,1}",
@@ -6200,6 +6308,12 @@
    "encode": {
     "got": "0132",
     "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ExtBaseTo50.002": {
+   "encode": {
+    "detail": "{illegal_integer,60} in {'ConstraintsMinMaxOfParent',enc_ExtBaseTo50,1}",
+    "status": "ok"
    }
   },
   "ConstraintsMinMaxOfParent.ExtOctets.000": {
@@ -6236,6 +6350,12 @@
    "encode": {
     "got": "080000000000000000",
     "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ExtOctetsFrom4.002": {
+   "encode": {
+    "got": "09000000000000000000",
+    "status": "accepted"
    }
   },
   "ConstraintsMinMaxOfParent.Inline.000": {
@@ -6344,6 +6464,26 @@
     "status": "accepted"
    }
   },
+  "ConstraintsMinMaxOfParent.OctetsFrom4Ext.000": {
+   "decode": {
+    "got": "b''",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "0400000000",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.OctetsFrom4Ext.001": {
+   "decode": {
+    "detail": "{case_clause,<<64,0,0,0,0,0,0,0,0>>} in {'ConstraintsMinMaxOfParent',dec_OctetsFrom4Ext,1}",
+    "status": "error"
+   },
+   "encode": {
+    "got": "080000000000000000",
+    "status": "mismatch"
+   }
+  },
   "ConstraintsMinMaxOfParent.OctetsInline.000": {
    "decode": {
     "got": "b'\\x00\\x00'",
@@ -6361,6 +6501,16 @@
    },
    "encode": {
     "got": "C00000000000000000",
+    "status": "mismatch"
+   }
+  },
+  "ConstraintsMinMaxOfParent.OctetsLast.000": {
+   "decode": {
+    "got": "b''",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "080001020304050607",
     "status": "mismatch"
    }
   },
@@ -37601,6 +37751,22 @@
    }
   },
   "UniversalStringBasic.Ascii.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "UniversalStringBasic.ByteOrderMark.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "UniversalStringBasic.ByteOrderMark.001": {
    "decode": {
     "status": "ok"
    },

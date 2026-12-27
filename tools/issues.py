@@ -185,8 +185,8 @@ the compiler does not accept makes every vector of that type untestable.
 | Components after the second `...` belong to the root. | 19.9 NOTE 2 | asn1c, pycrate (both treat them as additions) | Erlang/OTP, asn1tools, asn1-per-ts |
 | A value of zero bits is sent as one zero octet. | 11.1.3.1 | asn1tools (sends nothing) | the other five |
 | The number of extension additions is a normally small length: above 64 it takes the general form. | 11.9.3.4 | pycrate, asn1tools | asn1c, Erlang/OTP, rasn, asn1-per-ts |
-| An extensible constraint without any bound, `INTEGER (MIN..MAX, ...)`, still gives an extension bit. | 13.1, B.3 | asn1c, Erlang/OTP, asn1tools, rasn, asn1-per-ts | pycrate |
-| A constraint applied after an extensible one removes the extensibility; an extensible permitted alphabet is ignored. | 10.3.20, 10.3.11 | each tool on some combination, see area 14 | asn1c passes all but one row of area 14 |
+| An extensible constraint without any bound, `INTEGER (MIN..MAX, ...)`, still gives an extension bit. | 13.1, B.3 | asn1c, Erlang/OTP, rasn, asn1-per-ts | pycrate; asn1tools decodes it but cannot encode it |
+| A constraint applied after an extensible one removes the extensibility; an extensible permitted alphabet is ignored. | 10.3.20, 10.3.11 | each tool on some combination, see area 14 | asn1c passes all but two rows of area 14 |
 | A decoder refuses encodings that no encoder can produce (wrong padding, non-minimal lengths, values outside the type). | 11.1.2, 11.9.3 | all six accept some of them | |
 
 ### asn1c (mouse07410 fork)
@@ -228,7 +228,8 @@ in OTP 25 (`ERLANG_ASN1_MODE=maps` selects it).
   addition. Decoding is right.
 - An extension addition with its DEFAULT value is encoded.
 - A constraint applied to a type reference is ignored: with `Byte ::= INTEGER (0..255)`,
-  `Byte (0..15)` still takes 8 bits. The same for SIZE on a referenced SEQUENCE OF.
+  `Byte (0..15)` still takes 8 bits. With MIN or MAX the parent's bounds are lost too: `Byte (MIN..15)`
+  becomes unconstrained. The same for SIZE on a referenced SEQUENCE OF.
 - A constraint applied after an extensible one keeps the extension bit (10.3.20). EXCEPT and
   INCLUDES make the type unconstrained; an intersection keeps its first operand; a union of sizes
   becomes unconstrained.
@@ -244,7 +245,8 @@ in OTP 25 (`ERLANG_ASN1_MODE=maps` selects it).
 - The decoder does not validate: ranges, sizes, alphabets, UTF-8, minimal forms and padding are
   not checked. All 58 invalid encodings that are not truncated are accepted. The encoder accepts
   characters outside IA5String, PrintableString and VisibleString.
-- Internal compiler errors on `(0..10 | 100..MAX)`, `SIZE (MIN..5)`, `SIZE (1..8 EXCEPT 3)`,
+- Internal compiler errors on `(0..10 | 100..MAX)`, a second constraint with MIN or MAX on a type that
+  already has an open end (`Positive (MIN..10)` with `Positive ::= INTEGER (1..MAX)`), `SIZE (MIN..5)`, `SIZE (1..8 EXCEPT 3)`,
   `FROM ("ABCD", ...)`, quadruples, and a `''B` default in an object class. ISO646String is unknown.
 - Not tested: open types with a component relation constraint (`{Operations}{@code}`). Erlang
   takes the value of the actual type there, the corpus has its encoding.
@@ -280,7 +282,8 @@ in OTP 25 (`ERLANG_ASN1_MODE=maps` selects it).
 - CHOICE index in text order.
 - An extensible SIZE on BIT STRING, OCTET STRING and character strings is "not yet implemented"
   for sizes outside the root; this is why 15 of the X.691 A.3 vectors fail. An extensible INTEGER
-  with one bound or none is treated as not extensible or cannot be encoded.
+  with one bound is treated as not extensible. `INTEGER (MIN..MAX, ...)` and `SIZE (0..MAX, ...)` are
+  decoded correctly, but encoding them raises a TypeError (except on character strings).
 - Unions, intersections and serial constraints: only part of the constraint is used.
 - Permitted alphabet on NumericString and PrintableString: the 30.5.4 rule that decides whether
   characters are re-indexed is not applied. FROM on BMPString and UniversalString is ignored, and
@@ -321,7 +324,7 @@ construct is dropped.
 
 ### asn1-per-ts
 
-The codec itself passes almost everything it can be given. The schema parser is the limit: 1351
+The codec itself passes almost everything it can be given. The schema parser is the limit: 1363
 vectors are in types it does not parse.
 
 Errors of version 2.2.0 (most of them reported as [issues 52 to 58](https://github.com/sysdevrun/asn1-per-ts/issues)

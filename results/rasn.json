@@ -326,7 +326,7 @@
    "detail": "generated bindings do not compile: gen.rs:21: error[E0425]: cannot find type `ISO646String` in this scope: not found in this scope (+1 more errors)"
   }
  },
- "seconds": 2.6,
+ "seconds": 5.2,
  "tool": "rasn",
  "vectors": {
   "AnnexA1.PersonnelRecord.000": {
@@ -1294,6 +1294,22 @@
    }
   },
   "BMPStringBasic.Ascii.002": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "BMPStringBasic.ByteOrderMark.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "BMPStringBasic.ByteOrderMark.001": {
    "decode": {
     "status": "ok"
    },
@@ -4243,6 +4259,46 @@
     "status": "error"
    }
   },
+  "ChoiceTagOrder.NestedTwice.000": {
+   "decode": {
+    "detail": "Need more data to continue: Size(1) (Codec: UPER)",
+    "status": "error"
+   },
+   "encode": {
+    "detail": "Selected Variant not found in Choice (Codec: UPER)",
+    "status": "error"
+   }
+  },
+  "ChoiceTagOrder.NestedTwice.001": {
+   "decode": {
+    "detail": "Need more data to continue: Size(1) (Codec: UPER)",
+    "status": "error"
+   },
+   "encode": {
+    "detail": "Selected Variant not found in Choice (Codec: UPER)",
+    "status": "error"
+   }
+  },
+  "ChoiceTagOrder.NestedTwice.002": {
+   "decode": {
+    "detail": "Need more data to continue: Size(1) (Codec: UPER)",
+    "status": "error"
+   },
+   "encode": {
+    "detail": "Selected Variant not found in Choice (Codec: UPER)",
+    "status": "error"
+   }
+  },
+  "ChoiceTagOrder.NestedTwice.003": {
+   "decode": {
+    "got": "{'outer': {'y': 8}}",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "0200",
+    "status": "mismatch"
+   }
+  },
   "ChoiceTagOrder.NestedUniversal.000": {
    "decode": {
     "detail": "Need more data to continue: Size(2) (Codec: UPER)",
@@ -4320,6 +4376,46 @@
    },
    "encode": {
     "got": "0100",
+    "status": "mismatch"
+   }
+  },
+  "ChoiceTagOrder.ShuffledExtensible.000": {
+   "decode": {
+    "detail": "Need more data to continue: Size(2) (Codec: UPER)",
+    "status": "error"
+   },
+   "encode": {
+    "got": "4040",
+    "status": "mismatch"
+   }
+  },
+  "ChoiceTagOrder.ShuffledExtensible.001": {
+   "decode": {
+    "detail": "Need more data to continue: Size(2) (Codec: UPER)",
+    "status": "error"
+   },
+   "encode": {
+    "got": "0080",
+    "status": "mismatch"
+   }
+  },
+  "ChoiceTagOrder.ShuffledExtensible.002": {
+   "decode": {
+    "got": "{'c': 48}",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "800103",
+    "status": "mismatch"
+   }
+  },
+  "ChoiceTagOrder.ShuffledExtensible.003": {
+   "decode": {
+    "got": "{'d': 64}",
+    "status": "mismatch"
+   },
+   "encode": {
+    "got": "810104",
     "status": "mismatch"
    }
   },
@@ -5966,6 +6062,14 @@
     "status": "ok"
    }
   },
+  "ConstraintsMinMaxOfParent.BaseLast.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
   "ConstraintsMinMaxOfParent.BaseMinTo50.000": {
    "decode": {
     "status": "ok"
@@ -6124,6 +6228,12 @@
     "status": "ok"
    }
   },
+  "ConstraintsMinMaxOfParent.ExtBaseFrom50.002": {
+   "encode": {
+    "detail": "Value constraint not satisfied: expected: 50..100; actual: 101 (Codec: UPER)",
+    "status": "ok"
+   }
+  },
   "ConstraintsMinMaxOfParent.ExtBaseTo50.000": {
    "decode": {
     "status": "ok"
@@ -6137,6 +6247,12 @@
     "status": "ok"
    },
    "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ExtBaseTo50.002": {
+   "encode": {
+    "detail": "Value constraint not satisfied: expected: 10..50; actual: 60 (Codec: UPER)",
     "status": "ok"
    }
   },
@@ -6169,6 +6285,12 @@
     "status": "ok"
    },
    "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.ExtOctetsFrom4.002": {
+   "encode": {
+    "detail": "Invalid length, expected: 4..8; actual: 9 (Codec: UPER)",
     "status": "ok"
    }
   },
@@ -6274,6 +6396,24 @@
     "status": "ok"
    }
   },
+  "ConstraintsMinMaxOfParent.OctetsFrom4Ext.000": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.OctetsFrom4Ext.001": {
+   "decode": {
+    "detail": "Unexpected extra data found: length `2` bytes (Codec: UPER)",
+    "status": "error"
+   },
+   "encode": {
+    "got": "800000000000000000",
+    "status": "mismatch"
+   }
+  },
   "ConstraintsMinMaxOfParent.OctetsInline.000": {
    "decode": {
     "status": "ok"
@@ -6283,6 +6423,14 @@
    }
   },
   "ConstraintsMinMaxOfParent.OctetsInline.001": {
+   "decode": {
+    "status": "ok"
+   },
+   "encode": {
+    "status": "ok"
+   }
+  },
+  "ConstraintsMinMaxOfParent.OctetsLast.000": {
    "decode": {
     "status": "ok"
    },
@@ -36653,6 +36801,26 @@
    },
    "encode": {
     "got": "10706C61696E2041534349492074657874",
+    "status": "mismatch"
+   }
+  },
+  "UniversalStringBasic.ByteOrderMark.000": {
+   "decode": {
+    "detail": "Unexpected extra data found: length `6` bytes (Codec: UPER)",
+    "status": "error"
+   },
+   "encode": {
+    "got": "04EFBBBF41",
+    "status": "mismatch"
+   }
+  },
+  "UniversalStringBasic.ByteOrderMark.001": {
+   "decode": {
+    "detail": "Unexpected extra data found: length `6` bytes (Codec: UPER)",
+    "status": "error"
+   },
+   "encode": {
+    "got": "0441EFBBBF",
     "status": "mismatch"
    }
   },
