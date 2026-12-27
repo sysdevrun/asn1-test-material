@@ -16,6 +16,7 @@
       "canonical": true,
       "clauses": ["21", "10.2"],
       "tags": ["set", "automatic-tags"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 3, "bits": "101", "path": "a", "desc": "constrained whole number 5, as 5-(0)=5 in 3 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 3, "length": 1, "bits": "1", "path": "b", "desc": "BOOLEAN TRUE", "clause": "12.2"},
@@ -33,6 +34,7 @@
       "canonical": true,
       "clauses": ["21", "10.2"],
       "tags": ["set", "automatic-tags"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 3, "bits": "000", "path": "a", "desc": "constrained whole number 0, as 0-(0)=0 in 3 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 3, "length": 1, "bits": "0", "path": "b", "desc": "BOOLEAN FALSE", "clause": "12.2"},
@@ -50,6 +52,7 @@
       "canonical": true,
       "clauses": ["21", "10.2"],
       "tags": ["set", "automatic-tags"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 2, "bits": "01", "path": "s", "desc": "length determinant: 2 characters, as 2-1=1 in 2 bits (range 1..4)", "clause": "11.9.4.1"},
         {"offset": 2, "length": 14, "bits": "11000011100010", "path": "s", "desc": "2 characters x 7 bits; N=128 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
@@ -70,6 +73,7 @@
       "canonical": true,
       "clauses": ["21", "10.2"],
       "tags": ["set", "automatic-tags"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 2, "bits": "00", "path": "", "desc": "preamble: presence of a, c", "clause": "19.2"},
         {"offset": 2, "length": 1, "bits": "1", "path": "b", "desc": "BOOLEAN TRUE", "clause": "12.2"},
@@ -87,6 +91,7 @@
       "canonical": true,
       "clauses": ["21", "10.2"],
       "tags": ["set", "automatic-tags"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 2, "bits": "10", "path": "", "desc": "preamble: presence of a, c", "clause": "19.2"},
         {"offset": 2, "length": 3, "bits": "111", "path": "a", "desc": "constrained whole number 7, as 7-(0)=7 in 3 bits", "clause": "13.2.2, 11.5.6"},
@@ -105,6 +110,7 @@
       "canonical": true,
       "clauses": ["21", "10.2"],
       "tags": ["set", "automatic-tags"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 2, "bits": "01", "path": "", "desc": "preamble: presence of a, c", "clause": "19.2"},
         {"offset": 2, "length": 1, "bits": "1", "path": "b", "desc": "BOOLEAN TRUE", "clause": "12.2"},
@@ -123,6 +129,7 @@
       "canonical": true,
       "clauses": ["21", "10.2"],
       "tags": ["set", "automatic-tags"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 2, "bits": "10", "path": "", "desc": "preamble: presence of a, c", "clause": "19.2"},
         {"offset": 2, "length": 3, "bits": "001", "path": "a", "desc": "constrained whole number 1, as 1-(0)=1 in 3 bits", "clause": "13.2.2, 11.5.6"},
@@ -141,6 +148,7 @@
       "canonical": true,
       "clauses": ["21", "10.2"],
       "tags": ["set", "automatic-tags"],
+      "verification": {"agree": ["erlang", "pycrate"], "disagree": ["asn1tools"], "issues": ["EMPTY-ENCODING"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "empty encoding replaced by a single zero octet", "clause": "11.1.3.1"}
       ]

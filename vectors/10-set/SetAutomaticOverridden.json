@@ -17,6 +17,7 @@
       "canonical": true,
       "clauses": ["21", "10.2"],
       "tags": ["set", "tag-order", "automatic-tags"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 4, "bits": "1010", "path": "x", "desc": "constrained whole number 10, as 10-(0)=10 in 4 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 4, "length": 4, "bits": "1011", "path": "y", "desc": "constrained whole number 11, as 11-(0)=11 in 4 bits", "clause": "13.2.2, 11.5.6"},
@@ -36,6 +37,7 @@
       "canonical": true,
       "clauses": ["21", "10.2"],
       "tags": ["set", "tag-order", "automatic-tags"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 4, "bits": "1100", "path": "z", "desc": "constrained whole number 12, as 12-(0)=12 in 4 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 4, "length": 4, "bits": "1011", "path": "y", "desc": "constrained whole number 11, as 11-(0)=11 in 4 bits", "clause": "13.2.2, 11.5.6"},

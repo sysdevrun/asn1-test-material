@@ -1,0 +1,5 @@
+# Needed only for tools/check.py (JSON Schema validation) and the two Python oracles.
+# The generator itself (tools/build.py, tools/refuper) uses the standard library only.
+jsonschema>=4
+asn1tools==0.169.0
+pycrate==0.8.1

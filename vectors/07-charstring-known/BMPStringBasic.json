@@ -16,6 +16,7 @@
       "canonical": true,
       "clauses": ["30.5.2", "30.5.3"],
       "tags": ["charstring", "bmpstring", "non-ascii"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "length determinant: 0 characters", "clause": "11.9.3.6"}
       ]
@@ -31,6 +32,7 @@
       "canonical": true,
       "clauses": ["30.5.2", "30.5.3"],
       "tags": ["charstring", "bmpstring", "non-ascii"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 characters", "clause": "11.9.3.6"},
         {"offset": 8, "length": 16, "bits": "0000000001000001", "path": "", "desc": "1 characters x 16 bits; N=65536 characters, b=16, character values used directly (30.5.4 a)", "clause": "30.5"}
@@ -47,6 +49,7 @@
       "canonical": true,
       "clauses": ["30.5.2", "30.5.3"],
       "tags": ["charstring", "bmpstring", "non-ascii"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000101", "path": "", "desc": "length determinant: 5 characters", "clause": "11.9.3.6"},
         {"offset": 8, "length": 80, "path": "", "desc": "5 characters x 16 bits; N=65536 characters, b=16, character values used directly (30.5.4 a)", "clause": "30.5"}
@@ -64,6 +67,7 @@
       "canonical": true,
       "clauses": ["30.5.2", "30.5.3"],
       "tags": ["charstring", "bmpstring", "non-ascii"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 characters", "clause": "11.9.3.6"},
         {"offset": 8, "length": 64, "bits": "0000000001100011000000000110000100000000011001100000000011101001", "path": "", "desc": "4 characters x 16 bits; N=65536 characters, b=16, character values used directly (30.5.4 a)", "clause": "30.5"}
@@ -81,6 +85,7 @@
       "canonical": true,
       "clauses": ["30.5.2", "30.5.3"],
       "tags": ["charstring", "bmpstring", "non-ascii"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000101", "path": "", "desc": "length determinant: 5 characters", "clause": "11.9.3.6"},
         {"offset": 8, "length": 80, "path": "", "desc": "5 characters x 16 bits; N=65536 characters, b=16, character values used directly (30.5.4 a)", "clause": "30.5"}
@@ -98,6 +103,7 @@
       "canonical": true,
       "clauses": ["30.5.2", "30.5.3"],
       "tags": ["charstring", "bmpstring", "non-ascii"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 characters", "clause": "11.9.3.6"},
         {"offset": 8, "length": 32, "bits": "01001110001011010110010110000111", "path": "", "desc": "2 characters x 16 bits; N=65536 characters, b=16, character values used directly (30.5.4 a)", "clause": "30.5"}
@@ -115,6 +121,7 @@
       "canonical": true,
       "clauses": ["30.5.2", "30.5.3"],
       "tags": ["charstring", "bmpstring", "non-ascii", "noncharacter"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "disagree": ["rasn"], "issues": ["BMPStringBasic"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 characters", "clause": "11.9.3.6"},
         {"offset": 8, "length": 16, "bits": "1111111111111111", "path": "", "desc": "1 characters x 16 bits; N=65536 characters, b=16, character values used directly (30.5.4 a)", "clause": "30.5"}
@@ -132,6 +139,7 @@
       "canonical": true,
       "clauses": ["30.5.2", "30.5.3"],
       "tags": ["charstring", "bmpstring", "non-ascii"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 characters", "clause": "11.9.3.6"},
         {"offset": 8, "length": 64, "bits": "0010000010101100000000000011000100000000001100000000000000110000", "path": "", "desc": "4 characters x 16 bits; N=65536 characters, b=16, character values used directly (30.5.4 a)", "clause": "30.5"}
@@ -148,6 +156,7 @@
       "canonical": true,
       "clauses": ["30.5.2", "30.5.3"],
       "tags": ["charstring", "bmpstring", "non-ascii"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 16, "bits": "1000000010000000", "path": "", "desc": "length determinant: 128 characters", "clause": "11.9.3.7"},
         {"offset": 16, "length": 2048, "path": "", "desc": "128 characters x 16 bits; N=65536 characters, b=16, character values used directly (30.5.4 a)", "clause": "30.5"}
@@ -164,6 +173,7 @@
       "canonical": true,
       "clauses": ["30.5.2", "30.5.3"],
       "tags": ["charstring", "bmpstring", "non-ascii"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 32, "bits": "00000000010000010000000001000010", "path": "", "desc": "2 characters x 16 bits; N=65536 characters, b=16, character values used directly (30.5.4 a)", "clause": "30.5"}
       ]
@@ -179,6 +189,7 @@
       "canonical": true,
       "clauses": ["30.5.2", "30.5.3"],
       "tags": ["charstring", "bmpstring", "non-ascii"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 32, "bits": "00000000111010010000000011101000", "path": "", "desc": "2 characters x 16 bits; N=65536 characters, b=16, character values used directly (30.5.4 a)", "clause": "30.5"}
       ]
@@ -194,6 +205,7 @@
       "canonical": true,
       "clauses": ["30.5.2", "30.5.3"],
       "tags": ["charstring", "bmpstring", "non-ascii"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 4, "bits": "0000", "path": "", "desc": "length determinant: 0 characters, as 0-0=0 in 4 bits (range 0..10)", "clause": "11.9.4.1"},
         {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -210,6 +222,7 @@
       "canonical": true,
       "clauses": ["30.5.2", "30.5.3"],
       "tags": ["charstring", "bmpstring", "non-ascii"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 4, "bits": "0011", "path": "", "desc": "length determinant: 3 characters, as 3-0=3 in 4 bits (range 0..10)", "clause": "11.9.4.1"},
         {"offset": 4, "length": 48, "bits": "000000000110000100000000011000100000000001100011", "path": "", "desc": "3 characters x 16 bits; N=65536 characters, b=16, character values used directly (30.5.4 a)", "clause": "30.5"},
@@ -227,6 +240,7 @@
       "canonical": true,
       "clauses": ["30.5.2", "30.5.3"],
       "tags": ["charstring", "bmpstring", "non-ascii"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 4, "bits": "1010", "path": "", "desc": "length determinant: 10 characters, as 10-0=10 in 4 bits (range 0..10)", "clause": "11.9.4.1"},
         {"offset": 4, "length": 160, "path": "", "desc": "10 characters x 16 bits; N=65536 characters, b=16, character values used directly (30.5.4 a)", "clause": "30.5"},
@@ -244,6 +258,7 @@
       "canonical": true,
       "clauses": ["30.5.2", "30.5.3"],
       "tags": ["charstring", "bmpstring", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 1 is within the extension root", "clause": "30.4"},
         {"offset": 1, "length": 2, "bits": "00", "path": "", "desc": "length determinant: 1 characters, as 1-1=0 in 2 bits (range 1..4)", "clause": "11.9.4.1"},
@@ -262,6 +277,7 @@
       "canonical": true,
       "clauses": ["30.5.2", "30.5.3"],
       "tags": ["charstring", "bmpstring", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 4 is within the extension root", "clause": "30.4"},
         {"offset": 1, "length": 2, "bits": "11", "path": "", "desc": "length determinant: 4 characters, as 4-1=3 in 2 bits (range 1..4)", "clause": "11.9.4.1"},
@@ -280,6 +296,7 @@
       "canonical": true,
       "clauses": ["30.5.2", "30.5.3"],
       "tags": ["charstring", "bmpstring", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "rasn"], "disagree": ["asn1tools"], "issues": ["STRING-SIZE-EXT"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: size 0 is outside the extension root", "clause": "30.4"},
         {"offset": 1, "length": 8, "bits": "00000000", "path": "", "desc": "length determinant: 0 characters", "clause": "11.9.3.6"},
@@ -297,6 +314,7 @@
       "canonical": true,
       "clauses": ["30.5.2", "30.5.3"],
       "tags": ["charstring", "bmpstring", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "rasn"], "disagree": ["asn1tools"], "issues": ["STRING-SIZE-EXT"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: size 5 is outside the extension root", "clause": "30.4"},
         {"offset": 1, "length": 8, "bits": "00000101", "path": "", "desc": "length determinant: 5 characters", "clause": "11.9.3.6"},
@@ -315,6 +333,7 @@
       "canonical": true,
       "clauses": ["30.5.2", "30.5.3"],
       "tags": ["charstring", "bmpstring"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "length determinant: 0 characters", "clause": "11.9.3.6"}
       ]
@@ -330,6 +349,7 @@
       "canonical": true,
       "clauses": ["30.5.2", "30.5.3"],
       "tags": ["charstring", "bmpstring"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00010000", "path": "", "desc": "length determinant: 16 characters", "clause": "11.9.3.6"},
         {"offset": 8, "length": 256, "path": "", "desc": "16 characters x 16 bits; N=65536 characters, b=16, character values used directly (30.5.4 a)", "clause": "30.5"}
@@ -346,6 +366,7 @@
       "canonical": true,
       "clauses": ["30.5.2", "30.5.3"],
       "tags": ["charstring", "bmpstring"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00001010", "path": "", "desc": "length determinant: 10 characters", "clause": "11.9.3.6"},
         {"offset": 8, "length": 160, "path": "", "desc": "10 characters x 16 bits; N=65536 characters, b=16, character values used directly (30.5.4 a)", "clause": "30.5"}

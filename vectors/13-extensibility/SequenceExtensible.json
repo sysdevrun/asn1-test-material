@@ -17,6 +17,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 3, "bits": "101", "path": "a", "desc": "constrained whole number 5, as 5-(0)=5 in 3 bits", "clause": "13.2.2, 11.5.6"},
@@ -35,6 +36,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -52,6 +54,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "asn1-per-ts"], "disagree": ["rasn"], "issues": ["SequenceExtensible"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 3, "bits": "101", "path": "a", "desc": "constrained whole number 5, as 5-(0)=5 in 3 bits", "clause": "13.2.2, 11.5.6"},
@@ -69,6 +72,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 3, "bits": "101", "path": "a", "desc": "constrained whole number 5, as 5-(0)=5 in 3 bits", "clause": "13.2.2, 11.5.6"},
@@ -91,6 +95,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 3, "bits": "000", "path": "a", "desc": "constrained whole number 0, as 0-(0)=0 in 3 bits", "clause": "13.2.2, 11.5.6"},
@@ -113,6 +118,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 3, "bits": "001", "path": "a", "desc": "constrained whole number 1, as 1-(0)=1 in 3 bits", "clause": "13.2.2, 11.5.6"},
@@ -130,6 +136,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 3, "bits": "001", "path": "a", "desc": "constrained whole number 1, as 1-(0)=1 in 3 bits", "clause": "13.2.2, 11.5.6"},
@@ -151,6 +158,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "0", "path": "", "desc": "preamble: presence of o", "clause": "19.2"},
@@ -169,6 +177,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "0", "path": "", "desc": "preamble: presence of o", "clause": "19.2"},
@@ -191,6 +200,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "0", "path": "", "desc": "preamble: presence of o", "clause": "19.2"},
@@ -215,6 +225,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["SequenceExtensible"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "0", "path": "", "desc": "preamble: presence of o", "clause": "19.2"},
@@ -238,6 +249,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "0", "path": "", "desc": "preamble: presence of o", "clause": "19.2"},
@@ -264,6 +276,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["SequenceExtensible"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "0", "path": "", "desc": "preamble: presence of o", "clause": "19.2"},
@@ -289,6 +302,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["SequenceExtensible"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "0", "path": "", "desc": "preamble: presence of o", "clause": "19.2"},
@@ -316,6 +330,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["SequenceExtensible"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "0", "path": "", "desc": "preamble: presence of o", "clause": "19.2"},
@@ -345,6 +360,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["SequenceExtensible"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "1", "path": "", "desc": "preamble: presence of o", "clause": "19.2"},
@@ -373,6 +389,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "default"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "asn1-per-ts"], "level": "confirmed", "unsupported": ["rasn"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 3, "bits": "001", "path": "a", "desc": "constrained whole number 1, as 1-(0)=1 in 3 bits", "clause": "13.2.2, 11.5.6"},
@@ -391,6 +408,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "default"],
+      "verification": {"agree": [], "disagree": ["erlang", "pycrate", "asn1tools", "asn1-per-ts"], "issues": ["DEFAULT-IN-EXTENSION"], "level": "reference-only", "unsupported": ["rasn"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 3, "bits": "001", "path": "a", "desc": "constrained whole number 1, as 1-(0)=1 in 3 bits", "clause": "13.2.2, 11.5.6"},
@@ -408,6 +426,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "default"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "asn1-per-ts"], "level": "confirmed", "unsupported": ["rasn"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 3, "bits": "001", "path": "a", "desc": "constrained whole number 1, as 1-(0)=1 in 3 bits", "clause": "13.2.2, 11.5.6"},
@@ -429,6 +448,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "default"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "asn1-per-ts"], "level": "confirmed", "unsupported": ["rasn"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 3, "bits": "001", "path": "a", "desc": "constrained whole number 1, as 1-(0)=1 in 3 bits", "clause": "13.2.2, 11.5.6"},
@@ -451,6 +471,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "default"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "asn1-per-ts"], "level": "confirmed", "unsupported": ["rasn"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 3, "bits": "001", "path": "a", "desc": "constrained whole number 1, as 1-(0)=1 in 3 bits", "clause": "13.2.2, 11.5.6"},
@@ -476,6 +497,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2", "11.1.3.1"],
       "tags": ["sequence", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["SequenceExtensible"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "1", "path": "a", "desc": "BOOLEAN TRUE", "clause": "12.2"},
@@ -497,6 +519,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "1", "path": "a", "desc": "BOOLEAN TRUE", "clause": "12.2"},
@@ -518,6 +541,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "1", "path": "a", "desc": "BOOLEAN TRUE", "clause": "12.2"},
@@ -539,6 +563,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "0", "path": "a", "desc": "BOOLEAN FALSE", "clause": "12.2"},
@@ -559,6 +584,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "0", "path": "a", "desc": "BOOLEAN FALSE", "clause": "12.2"},
@@ -581,6 +607,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "1", "path": "a", "desc": "BOOLEAN TRUE", "clause": "12.2"},
@@ -603,6 +630,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2", "11.9.3.7"],
       "tags": ["sequence", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "1", "path": "a", "desc": "BOOLEAN TRUE", "clause": "12.2"},
@@ -624,6 +652,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "1", "path": "a", "desc": "BOOLEAN TRUE", "clause": "12.2"},
@@ -644,6 +673,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "1", "path": "a", "desc": "BOOLEAN TRUE", "clause": "12.2"},
@@ -668,6 +698,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "1", "path": "a", "desc": "BOOLEAN TRUE", "clause": "12.2"},
@@ -690,6 +721,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "1", "path": "a", "desc": "BOOLEAN TRUE", "clause": "12.2"},
@@ -712,6 +744,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2", "11.1.3.1"],
       "tags": ["sequence", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["SequenceExtensible"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "1", "path": "a", "desc": "BOOLEAN TRUE", "clause": "12.2"},
@@ -733,6 +766,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["SequenceExtensible"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "1", "path": "a", "desc": "BOOLEAN TRUE", "clause": "12.2"},
@@ -775,6 +809,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "second-root"],
+      "verification": {"agree": ["erlang", "asn1tools", "asn1-per-ts"], "disagree": ["pycrate"], "issues": ["SECOND-ROOT"], "level": "confirmed", "unsupported": ["rasn"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "0", "path": "", "desc": "preamble: presence of c", "clause": "19.2"},
@@ -793,6 +828,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "second-root"],
+      "verification": {"agree": ["erlang", "asn1tools", "asn1-per-ts"], "disagree": ["pycrate"], "issues": ["SECOND-ROOT"], "level": "confirmed", "unsupported": ["rasn"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "1", "path": "", "desc": "preamble: presence of c", "clause": "19.2"},
@@ -813,6 +849,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "second-root"],
+      "verification": {"agree": ["erlang", "asn1tools", "asn1-per-ts"], "disagree": ["pycrate"], "issues": ["SECOND-ROOT"], "level": "confirmed", "unsupported": ["rasn"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "0", "path": "", "desc": "preamble: presence of c", "clause": "19.2"},
@@ -835,6 +872,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "second-root"],
+      "verification": {"agree": ["erlang", "asn1tools", "asn1-per-ts"], "disagree": ["pycrate"], "issues": ["SECOND-ROOT"], "level": "confirmed", "unsupported": ["rasn"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "1", "path": "", "desc": "preamble: presence of c", "clause": "19.2"},
@@ -859,6 +897,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "0", "path": "i", "desc": "extension bit: extension additions absent", "clause": "19.1"},
@@ -877,6 +916,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "1", "path": "i", "desc": "extension bit: extension additions present", "clause": "19.1"},
@@ -900,6 +940,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "0", "path": "i", "desc": "extension bit: extension additions absent", "clause": "19.1"},
@@ -924,6 +965,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "1", "path": "i", "desc": "extension bit: extension additions present", "clause": "19.1"},
@@ -959,6 +1001,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 3, "bits": "011", "path": "a", "desc": "constrained whole number 3, as 3-(0)=3 in 3 bits", "clause": "13.2.2, 11.5.6"},
@@ -977,6 +1020,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 3, "bits": "000", "path": "a", "desc": "constrained whole number 0, as 0-(0)=0 in 3 bits", "clause": "13.2.2, 11.5.6"},
@@ -995,6 +1039,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 3, "bits": "111", "path": "a", "desc": "constrained whole number 7, as 7-(0)=7 in 3 bits", "clause": "13.2.2, 11.5.6"},
@@ -1013,6 +1058,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 3, "bits": "010", "path": "a", "desc": "constrained whole number 2, as 2-(0)=2 in 3 bits", "clause": "13.2.2, 11.5.6"},
@@ -1031,6 +1077,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 3, "bits": "110", "path": "a", "desc": "constrained whole number 6, as 6-(0)=6 in 3 bits", "clause": "13.2.2, 11.5.6"},
@@ -1049,6 +1096,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 3, "bits": "100", "path": "a", "desc": "constrained whole number 4, as 4-(0)=4 in 3 bits", "clause": "13.2.2, 11.5.6"},
@@ -1056,37 +1104,21 @@
       ]
     },
     {
-      "id": "SequenceExtensible.EmptyRoot.001",
-      "type": "EmptyRoot",
-      "kind": "roundtrip",
-      "note": "pseudo-random value",
-      "value": {},
-      "asn1": "{ }",
-      "hex": "00",
-      "bits": 1,
-      "canonical": true,
-      "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
-      "tags": ["sequence", "extensible", "random"],
-      "breakdown": [
-        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
-        {"offset": 1, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
-      ]
-    },
-    {
       "id": "SequenceExtensible.OneAddition.003",
       "type": "OneAddition",
       "kind": "roundtrip",
       "note": "pseudo-random value",
-      "value": {"a": 0, "b": false},
-      "asn1": "{ a 0, b FALSE }",
-      "hex": "80101000",
+      "value": {"a": 1, "b": false},
+      "asn1": "{ a 1, b FALSE }",
+      "hex": "90101000",
       "bits": 28,
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
-        {"offset": 1, "length": 3, "bits": "000", "path": "a", "desc": "constrained whole number 0, as 0-(0)=0 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 1, "length": 3, "bits": "001", "path": "a", "desc": "constrained whole number 1, as 1-(0)=1 in 3 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 4, "length": 7, "bits": "0000000", "path": "", "desc": "number of extension additions 1, as normally small length (n-1=0)", "clause": "19.8, 11.9.3.4"},
         {"offset": 11, "length": 1, "bits": "1", "path": "", "desc": "extension addition presence bitmap", "clause": "19.7"},
         {"offset": 12, "length": 8, "bits": "00000001", "path": "b", "desc": "length determinant: 1 octets of open type (extension addition b)", "clause": "11.9.3.6"},
@@ -1100,16 +1132,17 @@
       "type": "OneAddition",
       "kind": "roundtrip",
       "note": "pseudo-random value",
-      "value": {"a": 5, "b": true},
-      "asn1": "{ a 5, b TRUE }",
-      "hex": "D0101800",
+      "value": {"a": 7, "b": true},
+      "asn1": "{ a 7, b TRUE }",
+      "hex": "F0101800",
       "bits": 28,
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
-        {"offset": 1, "length": 3, "bits": "101", "path": "a", "desc": "constrained whole number 5, as 5-(0)=5 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 1, "length": 3, "bits": "111", "path": "a", "desc": "constrained whole number 7, as 7-(0)=7 in 3 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 4, "length": 7, "bits": "0000000", "path": "", "desc": "number of extension additions 1, as normally small length (n-1=0)", "clause": "19.8, 11.9.3.4"},
         {"offset": 11, "length": 1, "bits": "1", "path": "", "desc": "extension addition presence bitmap", "clause": "19.7"},
         {"offset": 12, "length": 8, "bits": "00000001", "path": "b", "desc": "length determinant: 1 octets of open type (extension addition b)", "clause": "11.9.3.6"},
@@ -1123,20 +1156,21 @@
       "type": "OneAddition",
       "kind": "roundtrip",
       "note": "pseudo-random value",
-      "value": {"a": 1, "b": false},
-      "asn1": "{ a 1, b FALSE }",
-      "hex": "90101000",
+      "value": {"a": 0, "b": true},
+      "asn1": "{ a 0, b TRUE }",
+      "hex": "80101800",
       "bits": 28,
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
-        {"offset": 1, "length": 3, "bits": "001", "path": "a", "desc": "constrained whole number 1, as 1-(0)=1 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 1, "length": 3, "bits": "000", "path": "a", "desc": "constrained whole number 0, as 0-(0)=0 in 3 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 4, "length": 7, "bits": "0000000", "path": "", "desc": "number of extension additions 1, as normally small length (n-1=0)", "clause": "19.8, 11.9.3.4"},
         {"offset": 11, "length": 1, "bits": "1", "path": "", "desc": "extension addition presence bitmap", "clause": "19.7"},
         {"offset": 12, "length": 8, "bits": "00000001", "path": "b", "desc": "length determinant: 1 octets of open type (extension addition b)", "clause": "11.9.3.6"},
-        {"offset": 20, "length": 1, "bits": "0", "path": "b", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 20, "length": 1, "bits": "1", "path": "b", "desc": "BOOLEAN TRUE", "clause": "12.2"},
         {"offset": 21, "length": 7, "bits": "0000000", "path": "b", "desc": "open type: padding to an octet boundary", "clause": "11.1.3.1"},
         {"offset": 28, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
       ]
@@ -1146,16 +1180,17 @@
       "type": "OneAddition",
       "kind": "roundtrip",
       "note": "pseudo-random value",
-      "value": {"a": 7, "b": true},
-      "asn1": "{ a 7, b TRUE }",
-      "hex": "F0101800",
+      "value": {"a": 6, "b": true},
+      "asn1": "{ a 6, b TRUE }",
+      "hex": "E0101800",
       "bits": 28,
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
-        {"offset": 1, "length": 3, "bits": "111", "path": "a", "desc": "constrained whole number 7, as 7-(0)=7 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 1, "length": 3, "bits": "110", "path": "a", "desc": "constrained whole number 6, as 6-(0)=6 in 3 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 4, "length": 7, "bits": "0000000", "path": "", "desc": "number of extension additions 1, as normally small length (n-1=0)", "clause": "19.8, 11.9.3.4"},
         {"offset": 11, "length": 1, "bits": "1", "path": "", "desc": "extension addition presence bitmap", "clause": "19.7"},
         {"offset": 12, "length": 8, "bits": "00000001", "path": "b", "desc": "length determinant: 1 octets of open type (extension addition b)", "clause": "11.9.3.6"},
@@ -1169,20 +1204,21 @@
       "type": "OneAddition",
       "kind": "roundtrip",
       "note": "pseudo-random value",
-      "value": {"a": 0, "b": true},
-      "asn1": "{ a 0, b TRUE }",
-      "hex": "80101800",
+      "value": {"a": 7, "b": false},
+      "asn1": "{ a 7, b FALSE }",
+      "hex": "F0101000",
       "bits": 28,
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
-        {"offset": 1, "length": 3, "bits": "000", "path": "a", "desc": "constrained whole number 0, as 0-(0)=0 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 1, "length": 3, "bits": "111", "path": "a", "desc": "constrained whole number 7, as 7-(0)=7 in 3 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 4, "length": 7, "bits": "0000000", "path": "", "desc": "number of extension additions 1, as normally small length (n-1=0)", "clause": "19.8, 11.9.3.4"},
         {"offset": 11, "length": 1, "bits": "1", "path": "", "desc": "extension addition presence bitmap", "clause": "19.7"},
         {"offset": 12, "length": 8, "bits": "00000001", "path": "b", "desc": "length determinant: 1 octets of open type (extension addition b)", "clause": "11.9.3.6"},
-        {"offset": 20, "length": 1, "bits": "1", "path": "b", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 20, "length": 1, "bits": "0", "path": "b", "desc": "BOOLEAN FALSE", "clause": "12.2"},
         {"offset": 21, "length": 7, "bits": "0000000", "path": "b", "desc": "open type: padding to an octet boundary", "clause": "11.1.3.1"},
         {"offset": 28, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
       ]
@@ -1192,16 +1228,17 @@
       "type": "OneAddition",
       "kind": "roundtrip",
       "note": "pseudo-random value",
-      "value": {"a": 6, "b": true},
-      "asn1": "{ a 6, b TRUE }",
-      "hex": "E0101800",
+      "value": {"a": 2, "b": true},
+      "asn1": "{ a 2, b TRUE }",
+      "hex": "A0101800",
       "bits": 28,
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
-        {"offset": 1, "length": 3, "bits": "110", "path": "a", "desc": "constrained whole number 6, as 6-(0)=6 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 1, "length": 3, "bits": "010", "path": "a", "desc": "constrained whole number 2, as 2-(0)=2 in 3 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 4, "length": 7, "bits": "0000000", "path": "", "desc": "number of extension additions 1, as normally small length (n-1=0)", "clause": "19.8, 11.9.3.4"},
         {"offset": 11, "length": 1, "bits": "1", "path": "", "desc": "extension addition presence bitmap", "clause": "19.7"},
         {"offset": 12, "length": 8, "bits": "00000001", "path": "b", "desc": "length determinant: 1 octets of open type (extension addition b)", "clause": "11.9.3.6"},
@@ -1222,6 +1259,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 3, "bits": "011", "path": "a", "desc": "constrained whole number 3, as 3-(0)=3 in 3 bits", "clause": "13.2.2, 11.5.6"},
@@ -1244,6 +1282,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 3, "bits": "000", "path": "a", "desc": "constrained whole number 0, as 0-(0)=0 in 3 bits", "clause": "13.2.2, 11.5.6"},
@@ -1266,6 +1305,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 3, "bits": "111", "path": "a", "desc": "constrained whole number 7, as 7-(0)=7 in 3 bits", "clause": "13.2.2, 11.5.6"},
@@ -1288,6 +1328,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 3, "bits": "001", "path": "a", "desc": "constrained whole number 1, as 1-(0)=1 in 3 bits", "clause": "13.2.2, 11.5.6"},
@@ -1310,6 +1351,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 3, "bits": "010", "path": "a", "desc": "constrained whole number 2, as 2-(0)=2 in 3 bits", "clause": "13.2.2, 11.5.6"},
@@ -1332,6 +1374,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 3, "bits": "000", "path": "a", "desc": "constrained whole number 0, as 0-(0)=0 in 3 bits", "clause": "13.2.2, 11.5.6"},
@@ -1354,6 +1397,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["SequenceExtensible"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "1", "path": "", "desc": "preamble: presence of o", "clause": "19.2"},
@@ -1378,6 +1422,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["SequenceExtensible"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "0", "path": "", "desc": "preamble: presence of o", "clause": "19.2"},
@@ -1406,6 +1451,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["SequenceExtensible"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "1", "path": "", "desc": "preamble: presence of o", "clause": "19.2"},
@@ -1430,6 +1476,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["SequenceExtensible"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "0", "path": "", "desc": "preamble: presence of o", "clause": "19.2"},
@@ -1458,6 +1505,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["SequenceExtensible"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "0", "path": "", "desc": "preamble: presence of o", "clause": "19.2"},
@@ -1484,6 +1532,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "1", "path": "", "desc": "preamble: presence of o", "clause": "19.2"},
@@ -1502,24 +1551,6 @@
       "type": "DefaultAddition",
       "kind": "roundtrip",
       "note": "pseudo-random value",
-      "value": {"a": 1, "b": 9, "c": false},
-      "asn1": "{ a 1, b 9, c FALSE }",
-      "hex": "10",
-      "bits": 4,
-      "canonical": true,
-      "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
-      "tags": ["sequence", "extensible", "default", "random"],
-      "breakdown": [
-        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
-        {"offset": 1, "length": 3, "bits": "001", "path": "a", "desc": "constrained whole number 1, as 1-(0)=1 in 3 bits", "clause": "13.2.2, 11.5.6"},
-        {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
-      ]
-    },
-    {
-      "id": "SequenceExtensible.DefaultAddition.006",
-      "type": "DefaultAddition",
-      "kind": "roundtrip",
-      "note": "pseudo-random value",
       "value": {"a": 0, "b": 9, "c": false},
       "asn1": "{ a 0, b 9, c FALSE }",
       "hex": "00",
@@ -1527,6 +1558,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "default", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "asn1-per-ts"], "level": "confirmed", "unsupported": ["rasn"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 3, "bits": "000", "path": "a", "desc": "constrained whole number 0, as 0-(0)=0 in 3 bits", "clause": "13.2.2, 11.5.6"},
@@ -1534,7 +1566,7 @@
       ]
     },
     {
-      "id": "SequenceExtensible.DefaultAddition.007",
+      "id": "SequenceExtensible.DefaultAddition.006",
       "type": "DefaultAddition",
       "kind": "roundtrip",
       "note": "pseudo-random value",
@@ -1545,6 +1577,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "default", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "asn1-per-ts"], "level": "confirmed", "unsupported": ["rasn"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 3, "bits": "111", "path": "a", "desc": "constrained whole number 7, as 7-(0)=7 in 3 bits", "clause": "13.2.2, 11.5.6"},
@@ -1557,7 +1590,7 @@
       ]
     },
     {
-      "id": "SequenceExtensible.DefaultAddition.008",
+      "id": "SequenceExtensible.DefaultAddition.007",
       "type": "DefaultAddition",
       "kind": "roundtrip",
       "note": "pseudo-random value",
@@ -1568,6 +1601,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "default", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "asn1-per-ts"], "level": "confirmed", "unsupported": ["rasn"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 3, "bits": "111", "path": "a", "desc": "constrained whole number 7, as 7-(0)=7 in 3 bits", "clause": "13.2.2, 11.5.6"},
@@ -1575,7 +1609,7 @@
       ]
     },
     {
-      "id": "SequenceExtensible.DefaultAddition.009",
+      "id": "SequenceExtensible.DefaultAddition.008",
       "type": "DefaultAddition",
       "kind": "roundtrip",
       "note": "pseudo-random value",
@@ -1586,6 +1620,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "default", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "asn1-per-ts"], "level": "confirmed", "unsupported": ["rasn"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 3, "bits": "001", "path": "a", "desc": "constrained whole number 1, as 1-(0)=1 in 3 bits", "clause": "13.2.2, 11.5.6"},
@@ -1597,7 +1632,7 @@
       ]
     },
     {
-      "id": "SequenceExtensible.DefaultAddition.010",
+      "id": "SequenceExtensible.DefaultAddition.009",
       "type": "DefaultAddition",
       "kind": "roundtrip",
       "note": "pseudo-random value",
@@ -1608,6 +1643,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "default", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "asn1-per-ts"], "level": "confirmed", "unsupported": ["rasn"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 3, "bits": "000", "path": "a", "desc": "constrained whole number 0, as 0-(0)=0 in 3 bits", "clause": "13.2.2, 11.5.6"},
@@ -1615,6 +1651,29 @@
         {"offset": 11, "length": 2, "bits": "10", "path": "", "desc": "extension addition presence bitmap", "clause": "19.7"},
         {"offset": 13, "length": 8, "bits": "00000001", "path": "b", "desc": "length determinant: 1 octets of open type (extension addition b)", "clause": "11.9.3.6"},
         {"offset": 21, "length": 8, "bits": "00011000", "path": "b", "desc": "constrained whole number 24, as 24-(0)=24 in 8 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 29, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceExtensible.DefaultAddition.010",
+      "type": "DefaultAddition",
+      "kind": "roundtrip",
+      "note": "pseudo-random value",
+      "value": {"a": 4, "b": 25, "c": false},
+      "asn1": "{ a 4, b 25, c FALSE }",
+      "hex": "C03008C8",
+      "bits": 29,
+      "canonical": true,
+      "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
+      "tags": ["sequence", "extensible", "default", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "asn1-per-ts"], "level": "confirmed", "unsupported": ["rasn"]},
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
+        {"offset": 1, "length": 3, "bits": "100", "path": "a", "desc": "constrained whole number 4, as 4-(0)=4 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 4, "length": 7, "bits": "0000001", "path": "", "desc": "number of extension additions 2, as normally small length (n-1=1)", "clause": "19.8, 11.9.3.4"},
+        {"offset": 11, "length": 2, "bits": "10", "path": "", "desc": "extension addition presence bitmap", "clause": "19.7"},
+        {"offset": 13, "length": 8, "bits": "00000001", "path": "b", "desc": "length determinant: 1 octets of open type (extension addition b)", "clause": "11.9.3.6"},
+        {"offset": 21, "length": 8, "bits": "00011001", "path": "b", "desc": "constrained whole number 25, as 25-(0)=25 in 8 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 29, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
       ]
     },
@@ -1630,6 +1689,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "1", "path": "a", "desc": "BOOLEAN TRUE", "clause": "12.2"},
@@ -1658,6 +1718,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["SequenceExtensible"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "1", "path": "a", "desc": "BOOLEAN TRUE", "clause": "12.2"},
@@ -1696,6 +1757,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "1", "path": "a", "desc": "BOOLEAN TRUE", "clause": "12.2"},
@@ -1730,6 +1792,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["SequenceExtensible"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "0", "path": "a", "desc": "BOOLEAN FALSE", "clause": "12.2"},
@@ -1767,6 +1830,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["SequenceExtensible"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "1", "path": "a", "desc": "BOOLEAN TRUE", "clause": "12.2"},
@@ -1798,6 +1862,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["SequenceExtensible"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "0", "path": "a", "desc": "BOOLEAN FALSE", "clause": "12.2"},
@@ -1837,6 +1902,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "second-root", "random"],
+      "verification": {"agree": ["erlang", "asn1tools", "asn1-per-ts"], "disagree": ["pycrate"], "issues": ["SECOND-ROOT"], "level": "confirmed", "unsupported": ["rasn"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "1", "path": "", "desc": "preamble: presence of c", "clause": "19.2"},
@@ -1862,6 +1928,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "second-root", "random"],
+      "verification": {"agree": ["erlang", "asn1tools", "asn1-per-ts"], "disagree": ["pycrate"], "issues": ["SECOND-ROOT"], "level": "confirmed", "unsupported": ["rasn"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "0", "path": "", "desc": "preamble: presence of c", "clause": "19.2"},
@@ -1881,6 +1948,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "second-root", "random"],
+      "verification": {"agree": ["erlang", "asn1tools", "asn1-per-ts"], "disagree": ["pycrate"], "issues": ["SECOND-ROOT"], "level": "confirmed", "unsupported": ["rasn"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "1", "path": "", "desc": "preamble: presence of c", "clause": "19.2"},
@@ -1906,6 +1974,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "second-root", "random"],
+      "verification": {"agree": ["erlang", "asn1tools", "asn1-per-ts"], "disagree": ["pycrate"], "issues": ["SECOND-ROOT"], "level": "confirmed", "unsupported": ["rasn"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "1", "path": "", "desc": "preamble: presence of c", "clause": "19.2"},
@@ -1927,6 +1996,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "second-root", "random"],
+      "verification": {"agree": ["erlang", "asn1tools", "asn1-per-ts"], "disagree": ["pycrate"], "issues": ["SECOND-ROOT"], "level": "confirmed", "unsupported": ["rasn"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "1", "path": "", "desc": "preamble: presence of c", "clause": "19.2"},
@@ -1952,6 +2022,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "second-root", "random"],
+      "verification": {"agree": ["erlang", "asn1tools", "asn1-per-ts"], "disagree": ["pycrate"], "issues": ["SECOND-ROOT"], "level": "confirmed", "unsupported": ["rasn"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "0", "path": "", "desc": "preamble: presence of c", "clause": "19.2"},
@@ -1971,6 +2042,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "11", "path": "p", "desc": "constrained whole number 3, as 3-(0)=3 in 2 bits", "clause": "13.2.2, 11.5.6"},
@@ -1994,6 +2066,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "11", "path": "p", "desc": "constrained whole number 3, as 3-(0)=3 in 2 bits", "clause": "13.2.2, 11.5.6"},
@@ -2012,6 +2085,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "11", "path": "p", "desc": "constrained whole number 3, as 3-(0)=3 in 2 bits", "clause": "13.2.2, 11.5.6"},
@@ -2035,6 +2109,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "01", "path": "p", "desc": "constrained whole number 1, as 1-(0)=1 in 2 bits", "clause": "13.2.2, 11.5.6"},
@@ -2058,6 +2133,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "00", "path": "p", "desc": "constrained whole number 0, as 0-(0)=0 in 2 bits", "clause": "13.2.2, 11.5.6"},
@@ -2076,6 +2152,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "11", "path": "p", "desc": "constrained whole number 3, as 3-(0)=3 in 2 bits", "clause": "13.2.2, 11.5.6"},
@@ -2099,6 +2176,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "1", "path": "i", "desc": "extension bit: extension additions present", "clause": "19.1"},
@@ -2123,6 +2201,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "1", "path": "i", "desc": "extension bit: extension additions present", "clause": "19.1"},
@@ -2147,6 +2226,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "0", "path": "i", "desc": "extension bit: extension additions absent", "clause": "19.1"},
@@ -2177,6 +2257,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "1", "path": "i", "desc": "extension bit: extension additions present", "clause": "19.1"},
@@ -2212,6 +2293,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "1", "path": "i", "desc": "extension bit: extension additions present", "clause": "19.1"},
@@ -2236,6 +2318,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "1", "path": "i", "desc": "extension bit: extension additions present", "clause": "19.1"},

@@ -16,6 +16,7 @@
       "canonical": true,
       "clauses": ["16.6"],
       "tags": ["bitstring", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 4 is within the extension root", "clause": "16.6"},
         {"offset": 1, "length": 4, "bits": "1010", "path": "", "desc": "bit string value (4 bits)", "clause": "16"},
@@ -34,6 +35,7 @@
       "canonical": true,
       "clauses": ["16.6"],
       "tags": ["bitstring", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["BitStringExtensible"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: size 3 is outside the extension root", "clause": "16.6"},
         {"offset": 1, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 bits", "clause": "11.9.3.6"},
@@ -52,6 +54,7 @@
       "canonical": true,
       "clauses": ["16.6"],
       "tags": ["bitstring", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["BitStringExtensible"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: size 5 is outside the extension root", "clause": "16.6"},
         {"offset": 1, "length": 8, "bits": "00000101", "path": "", "desc": "length determinant: 5 bits", "clause": "11.9.3.6"},
@@ -70,6 +73,7 @@
       "canonical": true,
       "clauses": ["16.6"],
       "tags": ["bitstring", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["BitStringExtensible"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: size 0 is outside the extension root", "clause": "16.6"},
         {"offset": 1, "length": 8, "bits": "00000000", "path": "", "desc": "length determinant: 0 bits", "clause": "11.9.3.6"},
@@ -87,6 +91,7 @@
       "canonical": true,
       "clauses": ["16.6"],
       "tags": ["bitstring", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["BitStringExtensible"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: size 130 is outside the extension root", "clause": "16.6"},
         {"offset": 1, "length": 16, "bits": "1000000010000010", "path": "", "desc": "length determinant: 130 bits", "clause": "11.9.3.7"},
@@ -105,6 +110,7 @@
       "canonical": true,
       "clauses": ["16.6"],
       "tags": ["bitstring", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 0 is within the extension root", "clause": "16.6"},
         {"offset": 1, "length": 4, "bits": "0000", "path": "", "desc": "length determinant: 0 bits, as 0-0=0 in 4 bits (range 0..8)", "clause": "11.9.4.1"},
@@ -122,6 +128,7 @@
       "canonical": true,
       "clauses": ["16.6"],
       "tags": ["bitstring", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 1 is within the extension root", "clause": "16.6"},
         {"offset": 1, "length": 4, "bits": "0001", "path": "", "desc": "length determinant: 1 bits, as 1-0=1 in 4 bits (range 0..8)", "clause": "11.9.4.1"},
@@ -140,6 +147,7 @@
       "canonical": true,
       "clauses": ["16.6"],
       "tags": ["bitstring", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 8 is within the extension root", "clause": "16.6"},
         {"offset": 1, "length": 4, "bits": "1000", "path": "", "desc": "length determinant: 8 bits, as 8-0=8 in 4 bits (range 0..8)", "clause": "11.9.4.1"},
@@ -158,6 +166,7 @@
       "canonical": true,
       "clauses": ["16.6"],
       "tags": ["bitstring", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["BitStringExtensible"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: size 9 is outside the extension root", "clause": "16.6"},
         {"offset": 1, "length": 8, "bits": "00001001", "path": "", "desc": "length determinant: 9 bits", "clause": "11.9.3.6"},
@@ -176,6 +185,7 @@
       "canonical": true,
       "clauses": ["16.6"],
       "tags": ["bitstring", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["BitStringExtensible"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: size 200 is outside the extension root", "clause": "16.6"},
         {"offset": 1, "length": 16, "bits": "1000000011001000", "path": "", "desc": "length determinant: 200 bits", "clause": "11.9.3.7"},
@@ -194,6 +204,7 @@
       "canonical": true,
       "clauses": ["16.6"],
       "tags": ["bitstring", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 2 is within the extension root", "clause": "16.6"},
         {"offset": 1, "length": 3, "bits": "000", "path": "", "desc": "length determinant: 2 bits, as 2-2=0 in 3 bits (range 2..6)", "clause": "11.9.4.1"},
@@ -212,6 +223,7 @@
       "canonical": true,
       "clauses": ["16.6"],
       "tags": ["bitstring", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 6 is within the extension root", "clause": "16.6"},
         {"offset": 1, "length": 3, "bits": "100", "path": "", "desc": "length determinant: 6 bits, as 6-2=4 in 3 bits (range 2..6)", "clause": "11.9.4.1"},
@@ -230,6 +242,7 @@
       "canonical": true,
       "clauses": ["16.6"],
       "tags": ["bitstring", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "rasn"], "disagree": ["asn1tools"], "issues": ["BitStringExtensible"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: size 1 is outside the extension root", "clause": "16.6"},
         {"offset": 1, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 bits", "clause": "11.9.3.6"},
@@ -248,6 +261,7 @@
       "canonical": true,
       "clauses": ["16.6"],
       "tags": ["bitstring", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "rasn"], "disagree": ["asn1tools"], "issues": ["BitStringExtensible"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: size 7 is outside the extension root", "clause": "16.6"},
         {"offset": 1, "length": 8, "bits": "00000111", "path": "", "desc": "length determinant: 7 bits", "clause": "11.9.3.6"},
@@ -265,6 +279,7 @@
       "canonical": true,
       "clauses": ["16.6"],
       "tags": ["bitstring", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "rasn"], "disagree": ["asn1tools"], "issues": ["BitStringExtensible"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: size 10 is outside the extension root", "clause": "16.6"},
         {"offset": 1, "length": 8, "bits": "00001010", "path": "", "desc": "length determinant: 10 bits", "clause": "11.9.3.6"},
@@ -284,6 +299,7 @@
       "canonical": true,
       "clauses": ["16.6"],
       "tags": ["bitstring", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 0 is within the extension root", "clause": "16.6"},
         {"offset": 1, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -300,6 +316,7 @@
       "canonical": true,
       "clauses": ["16.6"],
       "tags": ["bitstring", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["BitStringExtensible"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: size 1 is outside the extension root", "clause": "16.6"},
         {"offset": 1, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 bits", "clause": "11.9.3.6"},

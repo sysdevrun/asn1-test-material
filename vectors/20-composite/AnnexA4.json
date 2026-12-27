@@ -16,7 +16,8 @@
       "bits": 62,
       "canonical": true,
       "clauses": ["A.4"],
-      "tags": ["annex-a", "sequence", "choice", "extensible", "extension-group", "second-root"],
+      "tags": ["annex-a", "sequence", "choice", "extensible", "extension-group", "second-root", "spec-example"],
+      "verification": {"agree": ["erlang", "asn1tools"], "disagree": ["pycrate"], "issues": ["AnnexA4"], "level": "spec", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "00", "path": "", "desc": "preamble: presence of i, j", "clause": "19.2"},
@@ -49,6 +50,7 @@
       "canonical": true,
       "clauses": ["A.4"],
       "tags": ["annex-a", "sequence", "choice", "extensible", "extension-group", "second-root"],
+      "verification": {"agree": ["erlang", "asn1tools"], "disagree": ["pycrate"], "issues": ["AnnexA4"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "00", "path": "", "desc": "preamble: presence of i, j", "clause": "19.2"},
@@ -73,6 +75,7 @@
       "canonical": true,
       "clauses": ["A.4"],
       "tags": ["annex-a", "sequence", "choice", "extensible", "extension-group", "second-root"],
+      "verification": {"agree": ["erlang", "asn1tools"], "disagree": ["pycrate"], "issues": ["AnnexA4"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "11", "path": "", "desc": "preamble: presence of i, j", "clause": "19.2"},
@@ -109,6 +112,7 @@
       "canonical": true,
       "clauses": ["A.4"],
       "tags": ["annex-a", "sequence", "choice", "extensible", "extension-group", "second-root"],
+      "verification": {"agree": ["erlang", "asn1tools"], "disagree": ["pycrate"], "issues": ["AnnexA4"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "01", "path": "", "desc": "preamble: presence of i, j", "clause": "19.2"},
@@ -135,6 +139,7 @@
       "canonical": true,
       "clauses": ["A.4"],
       "tags": ["annex-a", "sequence", "choice", "extensible", "extension-group", "second-root", "random"],
+      "verification": {"agree": ["erlang", "asn1tools"], "disagree": ["pycrate"], "issues": ["AnnexA4"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "01", "path": "", "desc": "preamble: presence of i, j", "clause": "19.2"},
@@ -169,6 +174,7 @@
       "canonical": true,
       "clauses": ["A.4"],
       "tags": ["annex-a", "sequence", "choice", "extensible", "extension-group", "second-root", "random"],
+      "verification": {"agree": ["erlang", "asn1tools"], "disagree": ["pycrate"], "issues": ["AnnexA4"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "00", "path": "", "desc": "preamble: presence of i, j", "clause": "19.2"},
@@ -200,6 +206,7 @@
       "canonical": true,
       "clauses": ["A.4"],
       "tags": ["annex-a", "sequence", "choice", "extensible", "extension-group", "second-root", "random"],
+      "verification": {"agree": ["erlang", "asn1tools"], "disagree": ["pycrate"], "issues": ["AnnexA4"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "10", "path": "", "desc": "preamble: presence of i, j", "clause": "19.2"},
@@ -234,6 +241,7 @@
       "canonical": true,
       "clauses": ["A.4"],
       "tags": ["annex-a", "sequence", "choice", "extensible", "extension-group", "second-root", "random"],
+      "verification": {"agree": ["erlang", "asn1tools"], "disagree": ["pycrate"], "issues": ["AnnexA4"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "01", "path": "", "desc": "preamble: presence of i, j", "clause": "19.2"},
@@ -268,6 +276,7 @@
       "canonical": true,
       "clauses": ["A.4"],
       "tags": ["annex-a", "sequence", "choice", "extensible", "extension-group", "second-root", "random"],
+      "verification": {"agree": ["erlang", "asn1tools"], "disagree": ["pycrate"], "issues": ["AnnexA4"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "01", "path": "", "desc": "preamble: presence of i, j", "clause": "19.2"},
@@ -301,6 +310,7 @@
       "canonical": true,
       "clauses": ["A.4"],
       "tags": ["annex-a", "sequence", "choice", "extensible", "extension-group", "second-root", "random"],
+      "verification": {"agree": ["erlang", "asn1tools"], "disagree": ["pycrate"], "issues": ["AnnexA4"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "00", "path": "", "desc": "preamble: presence of i, j", "clause": "19.2"},
@@ -332,6 +342,7 @@
       "canonical": true,
       "clauses": ["A.4"],
       "tags": ["annex-a", "sequence", "choice", "extensible", "extension-group", "second-root", "random"],
+      "verification": {"agree": ["erlang", "asn1tools"], "disagree": ["pycrate"], "issues": ["AnnexA4"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "01", "path": "", "desc": "preamble: presence of i, j", "clause": "19.2"},
@@ -365,6 +376,7 @@
       "canonical": true,
       "clauses": ["A.4"],
       "tags": ["annex-a", "sequence", "choice", "extensible", "extension-group", "second-root", "random"],
+      "verification": {"agree": ["erlang", "asn1tools"], "disagree": ["pycrate"], "issues": ["AnnexA4"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "10", "path": "", "desc": "preamble: presence of i, j", "clause": "19.2"},
@@ -400,6 +412,7 @@
       "canonical": true,
       "clauses": ["A.4"],
       "tags": ["annex-a", "sequence", "choice", "extensible", "extension-group", "second-root", "random"],
+      "verification": {"agree": ["erlang", "asn1tools"], "disagree": ["pycrate"], "issues": ["AnnexA4"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "00", "path": "", "desc": "preamble: presence of i, j", "clause": "19.2"},
@@ -431,6 +444,7 @@
       "canonical": true,
       "clauses": ["A.4"],
       "tags": ["annex-a", "sequence", "choice", "extensible", "extension-group", "second-root", "random"],
+      "verification": {"agree": ["erlang", "asn1tools"], "disagree": ["pycrate"], "issues": ["AnnexA4"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "00", "path": "", "desc": "preamble: presence of i, j", "clause": "19.2"},
@@ -463,6 +477,7 @@
       "canonical": true,
       "clauses": ["A.4"],
       "tags": ["annex-a", "sequence", "choice", "extensible", "extension-group", "second-root", "random"],
+      "verification": {"agree": ["erlang", "asn1tools"], "disagree": ["pycrate"], "issues": ["AnnexA4"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "01", "path": "", "desc": "preamble: presence of i, j", "clause": "19.2"},
@@ -497,6 +512,7 @@
       "canonical": true,
       "clauses": ["A.4"],
       "tags": ["annex-a", "sequence", "choice", "extensible", "extension-group", "second-root", "random"],
+      "verification": {"agree": ["erlang", "asn1tools"], "disagree": ["pycrate"], "issues": ["AnnexA4"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "00", "path": "", "desc": "preamble: presence of i, j", "clause": "19.2"},
@@ -529,6 +545,7 @@
       "canonical": true,
       "clauses": ["A.4"],
       "tags": ["annex-a", "sequence", "choice", "extensible", "extension-group", "second-root", "random"],
+      "verification": {"agree": ["erlang", "asn1tools"], "disagree": ["pycrate"], "issues": ["AnnexA4"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "10", "path": "", "desc": "preamble: presence of i, j", "clause": "19.2"},
@@ -562,6 +579,7 @@
       "canonical": true,
       "clauses": ["A.4"],
       "tags": ["annex-a", "sequence", "choice", "extensible", "extension-group", "second-root", "random"],
+      "verification": {"agree": ["erlang", "asn1tools"], "disagree": ["pycrate"], "issues": ["AnnexA4"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "11", "path": "", "desc": "preamble: presence of i, j", "clause": "19.2"},
@@ -596,6 +614,7 @@
       "canonical": true,
       "clauses": ["A.4"],
       "tags": ["annex-a", "sequence", "choice", "extensible", "extension-group", "second-root", "random"],
+      "verification": {"agree": ["erlang", "asn1tools"], "disagree": ["pycrate"], "issues": ["AnnexA4"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "01", "path": "", "desc": "preamble: presence of i, j", "clause": "19.2"},
@@ -628,6 +647,7 @@
       "canonical": true,
       "clauses": ["A.4"],
       "tags": ["annex-a", "sequence", "choice", "extensible", "extension-group", "second-root", "random"],
+      "verification": {"agree": ["erlang", "asn1tools"], "disagree": ["pycrate"], "issues": ["AnnexA4"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "01", "path": "", "desc": "preamble: presence of i, j", "clause": "19.2"},
@@ -661,6 +681,7 @@
       "canonical": true,
       "clauses": ["A.4"],
       "tags": ["annex-a", "sequence", "choice", "extensible", "extension-group", "second-root", "random"],
+      "verification": {"agree": ["erlang", "asn1tools"], "disagree": ["pycrate"], "issues": ["AnnexA4"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "00", "path": "", "desc": "preamble: presence of i, j", "clause": "19.2"},
@@ -693,6 +714,7 @@
       "canonical": true,
       "clauses": ["A.4"],
       "tags": ["annex-a", "sequence", "choice", "extensible", "extension-group", "second-root", "random"],
+      "verification": {"agree": ["erlang", "asn1tools"], "disagree": ["pycrate"], "issues": ["AnnexA4"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "11", "path": "", "desc": "preamble: presence of i, j", "clause": "19.2"},
@@ -728,6 +750,7 @@
       "canonical": true,
       "clauses": ["A.4"],
       "tags": ["annex-a", "sequence", "choice", "extensible", "extension-group", "second-root", "random"],
+      "verification": {"agree": ["erlang", "asn1tools"], "disagree": ["pycrate"], "issues": ["AnnexA4"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "00", "path": "", "desc": "preamble: presence of i, j", "clause": "19.2"},
@@ -758,6 +781,7 @@
       "canonical": true,
       "clauses": ["A.4"],
       "tags": ["annex-a", "sequence", "choice", "extensible", "extension-group", "second-root", "random"],
+      "verification": {"agree": ["erlang", "asn1tools"], "disagree": ["pycrate"], "issues": ["AnnexA4"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "00", "path": "", "desc": "preamble: presence of i, j", "clause": "19.2"},
@@ -790,6 +814,7 @@
       "canonical": true,
       "clauses": ["A.4"],
       "tags": ["annex-a", "sequence", "choice", "extensible", "extension-group", "second-root", "random"],
+      "verification": {"agree": ["erlang", "asn1tools"], "disagree": ["pycrate"], "issues": ["AnnexA4"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "10", "path": "", "desc": "preamble: presence of i, j", "clause": "19.2"},
@@ -822,6 +847,7 @@
       "canonical": true,
       "clauses": ["A.4"],
       "tags": ["annex-a", "sequence", "choice", "extensible", "extension-group", "second-root", "random"],
+      "verification": {"agree": ["erlang", "asn1tools"], "disagree": ["pycrate"], "issues": ["AnnexA4"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "10", "path": "", "desc": "preamble: presence of i, j", "clause": "19.2"},
@@ -855,6 +881,7 @@
       "canonical": true,
       "clauses": ["A.4"],
       "tags": ["annex-a", "sequence", "choice", "extensible", "extension-group", "second-root", "random"],
+      "verification": {"agree": ["erlang", "asn1tools"], "disagree": ["pycrate"], "issues": ["AnnexA4"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "01", "path": "", "desc": "preamble: presence of i, j", "clause": "19.2"},
@@ -887,6 +914,7 @@
       "canonical": true,
       "clauses": ["A.4"],
       "tags": ["annex-a", "sequence", "choice", "extensible", "extension-group", "second-root", "random"],
+      "verification": {"agree": ["erlang", "asn1tools"], "disagree": ["pycrate"], "issues": ["AnnexA4"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "00", "path": "", "desc": "preamble: presence of i, j", "clause": "19.2"},
@@ -919,6 +947,7 @@
       "canonical": true,
       "clauses": ["A.4"],
       "tags": ["annex-a", "sequence", "choice", "extensible", "extension-group", "second-root", "random"],
+      "verification": {"agree": ["erlang", "asn1tools"], "disagree": ["pycrate"], "issues": ["AnnexA4"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "01", "path": "", "desc": "preamble: presence of i, j", "clause": "19.2"},
@@ -952,6 +981,7 @@
       "canonical": true,
       "clauses": ["A.4"],
       "tags": ["annex-a", "sequence", "choice", "extensible", "extension-group", "second-root", "random"],
+      "verification": {"agree": ["erlang", "asn1tools"], "disagree": ["pycrate"], "issues": ["AnnexA4"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "10", "path": "", "desc": "preamble: presence of i, j", "clause": "19.2"},
@@ -984,6 +1014,7 @@
       "canonical": true,
       "clauses": ["A.4"],
       "tags": ["annex-a", "sequence", "choice", "extensible", "extension-group", "second-root", "random"],
+      "verification": {"agree": ["erlang", "asn1tools"], "disagree": ["pycrate"], "issues": ["AnnexA4"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "00", "path": "", "desc": "preamble: presence of i, j", "clause": "19.2"},
@@ -1016,6 +1047,7 @@
       "canonical": true,
       "clauses": ["A.4"],
       "tags": ["annex-a", "sequence", "choice", "extensible", "extension-group", "second-root", "random"],
+      "verification": {"agree": ["erlang", "asn1tools"], "disagree": ["pycrate"], "issues": ["AnnexA4"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "10", "path": "", "desc": "preamble: presence of i, j", "clause": "19.2"},
@@ -1048,6 +1080,7 @@
       "canonical": true,
       "clauses": ["A.4"],
       "tags": ["annex-a", "sequence", "choice", "extensible", "extension-group", "second-root", "random"],
+      "verification": {"agree": ["erlang", "asn1tools"], "disagree": ["pycrate"], "issues": ["AnnexA4"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "11", "path": "", "desc": "preamble: presence of i, j", "clause": "19.2"},
@@ -1083,6 +1116,7 @@
       "canonical": true,
       "clauses": ["A.4"],
       "tags": ["annex-a", "sequence", "choice", "extensible", "extension-group", "second-root", "random"],
+      "verification": {"agree": ["erlang", "asn1tools"], "disagree": ["pycrate"], "issues": ["AnnexA4"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "00", "path": "", "desc": "preamble: presence of i, j", "clause": "19.2"},
@@ -1116,6 +1150,7 @@
       "canonical": true,
       "clauses": ["A.4"],
       "tags": ["annex-a", "sequence", "choice", "extensible", "extension-group", "second-root", "random"],
+      "verification": {"agree": ["erlang", "asn1tools"], "disagree": ["pycrate"], "issues": ["AnnexA4"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "01", "path": "", "desc": "preamble: presence of i, j", "clause": "19.2"},
@@ -1148,6 +1183,7 @@
       "canonical": true,
       "clauses": ["A.4"],
       "tags": ["annex-a", "sequence", "choice", "extensible", "extension-group", "second-root", "random"],
+      "verification": {"agree": ["erlang", "asn1tools"], "disagree": ["pycrate"], "issues": ["AnnexA4"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "11", "path": "", "desc": "preamble: presence of i, j", "clause": "19.2"},
@@ -1184,6 +1220,7 @@
       "canonical": true,
       "clauses": ["A.4"],
       "tags": ["annex-a", "sequence", "choice", "extensible", "extension-group", "second-root", "random"],
+      "verification": {"agree": ["erlang", "asn1tools"], "disagree": ["pycrate"], "issues": ["AnnexA4"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "01", "path": "", "desc": "preamble: presence of i, j", "clause": "19.2"},
@@ -1215,6 +1252,7 @@
       "canonical": true,
       "clauses": ["A.4"],
       "tags": ["annex-a", "sequence", "choice", "extensible", "extension-group", "second-root", "random"],
+      "verification": {"agree": ["erlang", "asn1tools"], "disagree": ["pycrate"], "issues": ["AnnexA4"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "11", "path": "", "desc": "preamble: presence of i, j", "clause": "19.2"},
@@ -1247,6 +1285,7 @@
       "canonical": true,
       "clauses": ["A.4"],
       "tags": ["annex-a", "sequence", "choice", "extensible", "extension-group", "second-root", "random"],
+      "verification": {"agree": ["erlang", "asn1tools"], "disagree": ["pycrate"], "issues": ["AnnexA4"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "10", "path": "", "desc": "preamble: presence of i, j", "clause": "19.2"},
@@ -1279,6 +1318,7 @@
       "canonical": true,
       "clauses": ["A.4"],
       "tags": ["annex-a", "sequence", "choice", "extensible", "extension-group", "second-root", "random"],
+      "verification": {"agree": ["erlang", "asn1tools"], "disagree": ["pycrate"], "issues": ["AnnexA4"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "01", "path": "", "desc": "preamble: presence of i, j", "clause": "19.2"},
@@ -1314,6 +1354,7 @@
       "canonical": true,
       "clauses": ["A.4"],
       "tags": ["annex-a", "sequence", "choice", "extensible", "extension-group", "second-root", "random"],
+      "verification": {"agree": ["erlang", "asn1tools"], "disagree": ["pycrate"], "issues": ["AnnexA4"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "10", "path": "", "desc": "preamble: presence of i, j", "clause": "19.2"},
@@ -1348,6 +1389,7 @@
       "canonical": true,
       "clauses": ["A.4"],
       "tags": ["annex-a", "sequence", "choice", "extensible", "extension-group", "second-root", "random"],
+      "verification": {"agree": ["erlang", "asn1tools"], "disagree": ["pycrate"], "issues": ["AnnexA4"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "10", "path": "", "desc": "preamble: presence of i, j", "clause": "19.2"},
@@ -1381,6 +1423,7 @@
       "canonical": true,
       "clauses": ["A.4"],
       "tags": ["annex-a", "sequence", "choice", "extensible", "extension-group", "second-root", "random"],
+      "verification": {"agree": ["erlang", "asn1tools"], "disagree": ["pycrate"], "issues": ["AnnexA4"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "10", "path": "", "desc": "preamble: presence of i, j", "clause": "19.2"},
@@ -1413,6 +1456,7 @@
       "canonical": true,
       "clauses": ["A.4"],
       "tags": ["annex-a", "sequence", "choice", "extensible", "extension-group", "second-root", "random"],
+      "verification": {"agree": ["erlang", "asn1tools"], "disagree": ["pycrate"], "issues": ["AnnexA4"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "01", "path": "", "desc": "preamble: presence of i, j", "clause": "19.2"},

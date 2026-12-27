@@ -37,6 +37,8 @@ ExtSeq ::= SEQUENCE {
     b BOOLEAN OPTIONAL
 }
 
+Id ::= OBJECT IDENTIFIER
+
 Num ::= REAL
 
 END

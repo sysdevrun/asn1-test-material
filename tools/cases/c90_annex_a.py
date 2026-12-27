@@ -42,7 +42,7 @@ m = module('AnnexA1', '20-composite', 'X.691 A.1: personnel record without subty
 personnel(m, Sequence([F('givenName', CharString('VisibleString')), F('initial', CharString('VisibleString')),
                        F('familyName', CharString('VisibleString'))]),
           CharString('VisibleString'))
-v = m.vec('PersonnelRecord', VALUE, note='Record value of A.1.2; encoding as printed in A.1.4.1 (84 octets)')
+v = m.vec('PersonnelRecord', VALUE, note='Record value of A.1.2; encoding as printed in A.1.4.1 (84 octets)', tags=['spec-example'])
 assert v.hex == A1_HEX, v.hex
 
 m = module('AnnexA2', '20-composite', 'X.691 A.2: personnel record with subtype constraints',
@@ -56,7 +56,7 @@ personnel(m, Sequence([F('givenName', Ref('NameString')),
                      asn1='VisibleString (FROM ("0".."9") ^ SIZE (8))'))
 m.add('NameString', CharString('VisibleString', 1, 64, alphabet=NAME_ALPHA,
                                asn1='VisibleString (FROM ("a".."z" | "A".."Z" | "-.") ^ SIZE (1..64))'))
-v = m.vec('PersonnelRecord', VALUE, note='Record value of A.2.2; encoding as printed in A.2.4.1 (61 octets)')
+v = m.vec('PersonnelRecord', VALUE, note='Record value of A.2.2; encoding as printed in A.2.4.1 (61 octets)', tags=['spec-example'])
 assert v.hex == A2_HEX, v.hex
 
 # ---------------------------------------------------------------------- A.3
@@ -99,7 +99,7 @@ VALUE3 = {
          'sex': 'female'},
     ],
 }
-v = m.vec('PersonnelRecord', VALUE3, note='Record value of A.3.2; encoding as printed in A.3.4.1 (65 octets)')
+v = m.vec('PersonnelRecord', VALUE3, note='Record value of A.3.2; encoding as printed in A.3.4.1 (65 octets)', tags=['spec-example'])
 assert v.hex == A3_HEX, v.hex
 no_children = dict(VALUE3)
 del no_children['children']
@@ -120,7 +120,7 @@ m.add('Ax', Sequence(
     ext=[Group([F('g', CharString('NumericString', 3, 3)), OPT('h', Boolean())])],
     root2=[OPT('i', CharString('BMPString')), OPT('j', CharString('PrintableString'))]))
 v = m.vec('Ax', {'a': 253, 'b': True, 'c': {'e': True}, 'g': '123', 'h': True},
-          note='Value of A.4.2; encoding as printed in A.4.4.1 (8 octets)')
+          note='Value of A.4.2; encoding as printed in A.4.4.1 (8 octets)', tags=['spec-example'])
 assert v.hex == '9E000600040A4690', v.hex
 m.vec('Ax', {'a': 250, 'b': False, 'c': {'d': 0}}, note='root only')
 m.vec('Ax', {'a': 251, 'b': True, 'c': {'f': 'text'}, 'g': '007', 'i': 'bmp', 'j': 'Print'},

@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/sysdevrun/asn1-test-material/docs/vector.schema.json",
+  "title": "asn1-test-material vector file",
+  "type": "object",
+  "required": ["format", "encodingRules", "module", "schema", "title", "vectors"],
+  "additionalProperties": false,
+  "properties": {
+    "format": {"const": "asn1-test-material/1"},
+    "encodingRules": {"enum": ["BASIC-PER UNALIGNED"]},
+    "module": {"type": "string", "description": "Name of the ASN.1 module"},
+    "schema": {"type": "string", "description": "Path of the ASN.1 module, relative to the repository root"},
+    "title": {"type": "string"},
+    "vectors": {"type": "array", "items": {"$ref": "#/$defs/vector"}}
+  },
+  "$defs": {
+    "vector": {
+      "type": "object",
+      "required": ["id", "type", "kind", "clauses", "tags"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {"type": "string", "pattern": "^[A-Za-z0-9]+\\.[A-Za-z0-9-]+\\.[0-9]{3,}$",
+               "description": "<Module>.<Type>.<number>; stable across releases"},
+        "type": {"type": "string", "description": "Name of the type in the module"},
+        "kind": {"enum": ["roundtrip", "decode-only", "reject", "encode-reject"]},
+        "note": {"type": "string"},
+        "value": {"description": "The abstract value, in the JSON form described in docs/FORMAT.md"},
+        "asn1": {"type": "string", "description": "The same value in ASN.1 value notation"},
+        "hex": {"type": "string", "pattern": "^([0-9A-F]{2})*$", "description": "The complete encoding"},
+        "bits": {"type": "integer", "minimum": 0,
+                 "description": "Number of bits before the padding of the last octet"},
+        "canonical": {"type": "boolean",
+                      "description": "true if hex is also the CANONICAL-PER encoding of the value"},
+        "canonicalHex": {"type": "string", "pattern": "^([0-9A-F]{2})*$",
+                         "description": "decode-only: what an encoder produces for the decoded value"},
+        "reason": {"type": "string", "description": "reject: why the reference decoder refuses the encoding"},
+        "strictObjections": {"type": "array", "items": {"type": "string"},
+                             "description": "decode-only: rules the encoding breaks although it can be decoded"},
+        "clauses": {"type": "array", "items": {"type": "string"},
+                    "description": "Clauses of ITU-T X.691 (02/2021) exercised"},
+        "tags": {"type": "array", "items": {"type": "string"}},
+        "verification": {
+          "type": "object",
+          "required": ["level", "agree"],
+          "additionalProperties": false,
+          "properties": {
+            "level": {"enum": ["spec", "confirmed", "single", "reference-only"]},
+            "agree": {"type": "array", "items": {"type": "string"}},
+            "disagree": {"type": "array", "items": {"type": "string"}},
+            "unsupported": {"type": "array", "items": {"type": "string"}},
+            "issues": {"type": "array", "items": {"type": "string"}}
+          }
+        },
+        "breakdown": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["offset", "length", "path", "desc"],
+            "additionalProperties": false,
+            "properties": {
+              "offset": {"type": "integer", "minimum": 0},
+              "length": {"type": "integer", "minimum": 0},
+              "bits": {"type": "string", "pattern": "^[01]*$"},
+              "path": {"type": "string"},
+              "desc": {"type": "string"},
+              "clause": {"type": "string"}
+            }
+          }
+        }
+      },
+      "allOf": [
+        {"if": {"properties": {"kind": {"const": "roundtrip"}}},
+         "then": {"required": ["value", "hex", "bits", "canonical"]}},
+        {"if": {"properties": {"kind": {"const": "decode-only"}}},
+         "then": {"required": ["value", "hex", "bits"]}},
+        {"if": {"properties": {"kind": {"const": "reject"}}},
+         "then": {"required": ["hex", "reason"]}},
+        {"if": {"properties": {"kind": {"const": "encode-reject"}}},
+         "then": {"required": ["value"]}}
+      ]
+    }
+  }
+}

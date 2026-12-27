@@ -17,6 +17,7 @@
       "canonical": true,
       "clauses": ["11.2", "11.1", "10.3.3"],
       "tags": ["open-type", "information-object-class", "zero-bits"],
+      "verification": {"agree": ["pycrate", "rasn"], "disagree": ["asn1tools"], "issues": ["OpenTypeTable"], "level": "confirmed", "unsupported": ["erlang", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 16, "bits": "0000000000000001", "path": "invokeId", "desc": "constrained whole number 1, as 1-(0)=1 in 16 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 16, "length": 8, "bits": "00000001", "path": "code", "desc": "constrained whole number 1, as 1-(0)=1 in 8 bits", "clause": "13.2.2, 11.5.6"},
@@ -36,6 +37,7 @@
       "canonical": true,
       "clauses": ["11.2", "11.1", "10.3.3"],
       "tags": ["open-type", "information-object-class"],
+      "verification": {"agree": ["pycrate", "rasn"], "disagree": ["asn1tools"], "issues": ["OpenTypeTable"], "level": "confirmed", "unsupported": ["erlang", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 16, "bits": "0000000000000010", "path": "invokeId", "desc": "constrained whole number 2, as 2-(0)=2 in 16 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 16, "length": 8, "bits": "00000010", "path": "code", "desc": "constrained whole number 2, as 2-(0)=2 in 8 bits", "clause": "13.2.2, 11.5.6"},
@@ -55,6 +57,7 @@
       "canonical": true,
       "clauses": ["11.2", "11.1", "10.3.3"],
       "tags": ["open-type", "information-object-class"],
+      "verification": {"agree": ["pycrate", "rasn"], "disagree": ["asn1tools"], "issues": ["OpenTypeTable"], "level": "confirmed", "unsupported": ["erlang", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 16, "bits": "0000000000000011", "path": "invokeId", "desc": "constrained whole number 3, as 3-(0)=3 in 16 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 16, "length": 8, "bits": "00000011", "path": "code", "desc": "constrained whole number 3, as 3-(0)=3 in 8 bits", "clause": "13.2.2, 11.5.6"},
@@ -74,6 +77,7 @@
       "canonical": true,
       "clauses": ["11.2", "11.1", "10.3.3"],
       "tags": ["open-type", "information-object-class"],
+      "verification": {"agree": ["pycrate", "rasn"], "disagree": ["asn1tools"], "issues": ["OpenTypeTable"], "level": "confirmed", "unsupported": ["erlang", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 16, "bits": "0000000000000100", "path": "invokeId", "desc": "constrained whole number 4, as 4-(0)=4 in 16 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 16, "length": 8, "bits": "00000011", "path": "code", "desc": "constrained whole number 3, as 3-(0)=3 in 8 bits", "clause": "13.2.2, 11.5.6"},
@@ -93,6 +97,7 @@
       "canonical": true,
       "clauses": ["11.2", "11.1", "10.3.3"],
       "tags": ["open-type", "information-object-class"],
+      "verification": {"agree": ["pycrate", "rasn"], "disagree": ["asn1tools"], "issues": ["OpenTypeTable"], "level": "confirmed", "unsupported": ["erlang", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 16, "bits": "1111111111111111", "path": "invokeId", "desc": "constrained whole number 65535, as 65535-(0)=65535 in 16 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 16, "length": 8, "bits": "00000100", "path": "code", "desc": "constrained whole number 4, as 4-(0)=4 in 8 bits", "clause": "13.2.2, 11.5.6"},
@@ -112,6 +117,7 @@
       "canonical": true,
       "clauses": ["11.2", "11.1", "10.3.3"],
       "tags": ["open-type", "information-object-class"],
+      "verification": {"agree": ["pycrate", "rasn"], "disagree": ["asn1tools"], "issues": ["OpenTypeTable"], "level": "confirmed", "unsupported": ["erlang", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 16, "bits": "0000000000000101", "path": "invokeId", "desc": "constrained whole number 5, as 5-(0)=5 in 16 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 16, "length": 8, "bits": "00000100", "path": "code", "desc": "constrained whole number 4, as 4-(0)=4 in 8 bits", "clause": "13.2.2, 11.5.6"},
@@ -131,6 +137,7 @@
       "canonical": true,
       "clauses": ["11.2", "11.1", "10.3.3"],
       "tags": ["open-type", "information-object-class"],
+      "verification": {"agree": ["pycrate", "rasn"], "disagree": ["asn1tools"], "issues": ["OpenTypeTable"], "level": "confirmed", "unsupported": ["erlang", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 16, "bits": "0000000000000110", "path": "invokeId", "desc": "constrained whole number 6, as 6-(0)=6 in 16 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 16, "length": 8, "bits": "00000101", "path": "code", "desc": "constrained whole number 5, as 5-(0)=5 in 8 bits", "clause": "13.2.2, 11.5.6"},
@@ -150,6 +157,7 @@
       "canonical": true,
       "clauses": ["11.2", "11.1", "10.3.3"],
       "tags": ["open-type", "information-object-class", "length-determinant"],
+      "verification": {"agree": ["pycrate", "rasn"], "disagree": ["asn1tools"], "issues": ["OpenTypeTable"], "level": "confirmed", "unsupported": ["erlang", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 16, "bits": "0000000000000111", "path": "invokeId", "desc": "constrained whole number 7, as 7-(0)=7 in 16 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 16, "length": 8, "bits": "00000100", "path": "code", "desc": "constrained whole number 4, as 4-(0)=4 in 8 bits", "clause": "13.2.2, 11.5.6"},
@@ -169,6 +177,7 @@
       "canonical": true,
       "clauses": ["11.2", "11.1", "10.3.3"],
       "tags": ["open-type", "information-object-class"],
+      "verification": {"agree": ["erlang", "pycrate", "rasn"], "disagree": ["asn1tools"], "issues": ["OpenTypeTable"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "00", "path": "", "desc": "preamble: presence of argument, urgent", "clause": "19.2"},
@@ -188,6 +197,7 @@
       "canonical": true,
       "clauses": ["11.2", "11.1", "10.3.3"],
       "tags": ["open-type", "information-object-class"],
+      "verification": {"agree": ["pycrate", "rasn"], "disagree": ["asn1tools"], "issues": ["OpenTypeTable"], "level": "confirmed", "unsupported": ["erlang", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "11", "path": "", "desc": "preamble: presence of argument, urgent", "clause": "19.2"},
@@ -210,6 +220,7 @@
       "canonical": true,
       "clauses": ["11.2", "11.1", "10.3.3"],
       "tags": ["open-type", "information-object-class", "extensible"],
+      "verification": {"agree": ["pycrate", "rasn"], "disagree": ["asn1tools"], "issues": ["OpenTypeTable"], "level": "confirmed", "unsupported": ["erlang", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "10", "path": "", "desc": "preamble: presence of argument, urgent", "clause": "19.2"},
@@ -236,6 +247,7 @@
       "canonical": true,
       "clauses": ["11.2", "11.1", "10.3.3"],
       "tags": ["open-type", "information-object-class"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 3, "bits": "000", "path": "", "desc": "length determinant: 0 components, as 0-0=0 in 3 bits (range 0..4)", "clause": "11.9.4.1"},
         {"offset": 3, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -253,6 +265,7 @@
       "canonical": true,
       "clauses": ["11.2", "11.1", "10.3.3"],
       "tags": ["open-type", "information-object-class"],
+      "verification": {"agree": ["pycrate", "rasn"], "disagree": ["asn1tools"], "issues": ["OpenTypeTable"], "level": "confirmed", "unsupported": ["erlang", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 3, "bits": "011", "path": "", "desc": "length determinant: 3 components, as 3-0=3 in 3 bits (range 0..4)", "clause": "11.9.4.1"},
         {"offset": 3, "length": 16, "bits": "0000000000000001", "path": "[0].invokeId", "desc": "constrained whole number 1, as 1-(0)=1 in 16 bits", "clause": "13.2.2, 11.5.6"},
@@ -282,6 +295,7 @@
       "canonical": true,
       "clauses": ["11.2", "11.1", "10.3.3"],
       "tags": ["open-type", "information-object-class", "choice"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "choice index of other = 1 in 1 bits (2 root alternatives)", "clause": "23.6"},
         {"offset": 1, "length": 8, "bits": "00000100", "path": "other", "desc": "length determinant: 4 octets of open type", "clause": "11.9.3.6"},
@@ -300,6 +314,7 @@
       "canonical": true,
       "clauses": ["11.2", "11.1", "10.3.3"],
       "tags": ["open-type", "information-object-class", "choice"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "choice index of known = 0 in 1 bits (2 root alternatives)", "clause": "23.6"},
         {"offset": 1, "length": 1, "bits": "0", "path": "known", "desc": "preamble: presence of label", "clause": "19.2"},
@@ -320,6 +335,7 @@
       "canonical": true,
       "clauses": ["11.2", "11.1", "10.3.3"],
       "tags": ["open-type", "information-object-class", "random"],
+      "verification": {"agree": ["pycrate", "rasn"], "disagree": ["erlang", "asn1tools"], "issues": ["OpenTypeTable"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "11", "path": "", "desc": "preamble: presence of argument, urgent", "clause": "19.2"},
@@ -342,6 +358,7 @@
       "canonical": true,
       "clauses": ["11.2", "11.1", "10.3.3"],
       "tags": ["open-type", "information-object-class", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "rasn"], "disagree": ["asn1tools"], "issues": ["OpenTypeTable"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "00", "path": "", "desc": "preamble: presence of argument, urgent", "clause": "19.2"},
@@ -361,6 +378,7 @@
       "canonical": true,
       "clauses": ["11.2", "11.1", "10.3.3"],
       "tags": ["open-type", "information-object-class", "random"],
+      "verification": {"agree": ["pycrate", "rasn"], "disagree": ["erlang", "asn1tools"], "issues": ["OpenTypeTable"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "10", "path": "", "desc": "preamble: presence of argument, urgent", "clause": "19.2"},
@@ -387,6 +405,7 @@
       "canonical": true,
       "clauses": ["11.2", "11.1", "10.3.3"],
       "tags": ["open-type", "information-object-class", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "rasn"], "disagree": ["asn1tools"], "issues": ["OpenTypeTable"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "01", "path": "", "desc": "preamble: presence of argument, urgent", "clause": "19.2"},
@@ -412,6 +431,7 @@
       "canonical": true,
       "clauses": ["11.2", "11.1", "10.3.3"],
       "tags": ["open-type", "information-object-class", "random"],
+      "verification": {"agree": ["pycrate", "rasn"], "disagree": ["erlang", "asn1tools"], "issues": ["OpenTypeTable"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "10", "path": "", "desc": "preamble: presence of argument, urgent", "clause": "19.2"},
@@ -438,6 +458,7 @@
       "canonical": true,
       "clauses": ["11.2", "11.1", "10.3.3"],
       "tags": ["open-type", "information-object-class", "random"],
+      "verification": {"agree": ["pycrate", "rasn"], "disagree": ["erlang", "asn1tools"], "issues": ["OpenTypeTable"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "10", "path": "", "desc": "preamble: presence of argument, urgent", "clause": "19.2"},
@@ -464,6 +485,7 @@
       "canonical": true,
       "clauses": ["11.2", "11.1", "10.3.3"],
       "tags": ["open-type", "information-object-class", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "rasn"], "disagree": ["asn1tools"], "issues": ["OpenTypeTable"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "00", "path": "", "desc": "preamble: presence of argument, urgent", "clause": "19.2"},
@@ -483,6 +505,7 @@
       "canonical": true,
       "clauses": ["11.2", "11.1", "10.3.3"],
       "tags": ["open-type", "information-object-class", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "rasn"], "disagree": ["asn1tools"], "issues": ["OpenTypeTable"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "00", "path": "", "desc": "preamble: presence of argument, urgent", "clause": "19.2"},
@@ -507,6 +530,7 @@
       "canonical": true,
       "clauses": ["11.2", "11.1", "10.3.3"],
       "tags": ["open-type", "information-object-class", "random"],
+      "verification": {"agree": ["pycrate", "rasn"], "disagree": ["erlang", "asn1tools"], "issues": ["OpenTypeTable"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "10", "path": "", "desc": "preamble: presence of argument, urgent", "clause": "19.2"},
@@ -528,6 +552,7 @@
       "canonical": true,
       "clauses": ["11.2", "11.1", "10.3.3"],
       "tags": ["open-type", "information-object-class", "random"],
+      "verification": {"agree": ["pycrate", "rasn"], "disagree": ["erlang", "asn1tools"], "issues": ["OpenTypeTable"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "11", "path": "", "desc": "preamble: presence of argument, urgent", "clause": "19.2"},
@@ -550,6 +575,7 @@
       "canonical": true,
       "clauses": ["11.2", "11.1", "10.3.3"],
       "tags": ["open-type", "information-object-class", "random"],
+      "verification": {"agree": ["pycrate", "rasn"], "disagree": ["erlang", "asn1tools"], "issues": ["OpenTypeTable"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "10", "path": "", "desc": "preamble: presence of argument, urgent", "clause": "19.2"},
@@ -571,6 +597,7 @@
       "canonical": true,
       "clauses": ["11.2", "11.1", "10.3.3"],
       "tags": ["open-type", "information-object-class", "random"],
+      "verification": {"agree": ["pycrate", "rasn"], "disagree": ["erlang", "asn1tools"], "issues": ["OpenTypeTable"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "11", "path": "", "desc": "preamble: presence of argument, urgent", "clause": "19.2"},
@@ -598,6 +625,7 @@
       "canonical": true,
       "clauses": ["11.2", "11.1", "10.3.3"],
       "tags": ["open-type", "information-object-class", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "rasn"], "disagree": ["asn1tools"], "issues": ["OpenTypeTable"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "00", "path": "", "desc": "preamble: presence of argument, urgent", "clause": "19.2"},
@@ -622,6 +650,7 @@
       "canonical": true,
       "clauses": ["11.2", "11.1", "10.3.3"],
       "tags": ["open-type", "information-object-class", "random"],
+      "verification": {"agree": ["pycrate", "rasn"], "disagree": ["erlang", "asn1tools"], "issues": ["OpenTypeTable"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "11", "path": "", "desc": "preamble: presence of argument, urgent", "clause": "19.2"},
@@ -644,6 +673,7 @@
       "canonical": true,
       "clauses": ["11.2", "11.1", "10.3.3"],
       "tags": ["open-type", "information-object-class", "random"],
+      "verification": {"agree": ["pycrate", "rasn"], "disagree": ["erlang", "asn1tools"], "issues": ["OpenTypeTable"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 2, "bits": "10", "path": "", "desc": "preamble: presence of argument, urgent", "clause": "19.2"},

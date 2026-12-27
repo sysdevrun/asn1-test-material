@@ -16,7 +16,8 @@
       "bits": 671,
       "canonical": true,
       "clauses": ["A.1"],
-      "tags": ["annex-a", "set", "sequence", "visiblestring"],
+      "tags": ["annex-a", "set", "sequence", "visiblestring", "spec-example"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "level": "spec", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "preamble: presence of children", "clause": "19.2"},
         {"offset": 1, "length": 8, "bits": "00000100", "path": "name.givenName", "desc": "length determinant: 4 characters", "clause": "11.9.3.6"},
@@ -69,6 +70,7 @@
       "canonical": true,
       "clauses": ["A.1"],
       "tags": ["annex-a", "set", "sequence", "visiblestring", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "disagree": ["rasn"], "issues": ["AnnexA1"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "preamble: presence of children", "clause": "19.2"},
         {"offset": 1, "length": 8, "bits": "00000011", "path": "name.givenName", "desc": "length determinant: 3 characters", "clause": "11.9.3.6"},
@@ -102,6 +104,7 @@
       "canonical": true,
       "clauses": ["A.1"],
       "tags": ["annex-a", "set", "sequence", "visiblestring", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "disagree": ["rasn"], "issues": ["AnnexA1"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "preamble: presence of children", "clause": "19.2"},
         {"offset": 1, "length": 8, "bits": "00000001", "path": "name.givenName", "desc": "length determinant: 1 characters", "clause": "11.9.3.6"},
@@ -133,6 +136,7 @@
       "canonical": true,
       "clauses": ["A.1"],
       "tags": ["annex-a", "set", "sequence", "visiblestring", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "preamble: presence of children", "clause": "19.2"},
         {"offset": 1, "length": 8, "bits": "00000010", "path": "name.givenName", "desc": "length determinant: 2 characters", "clause": "11.9.3.6"},
@@ -175,6 +179,7 @@
       "canonical": true,
       "clauses": ["A.1"],
       "tags": ["annex-a", "set", "sequence", "visiblestring", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "disagree": ["rasn"], "issues": ["AnnexA1"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "preamble: presence of children", "clause": "19.2"},
         {"offset": 1, "length": 8, "bits": "00000010", "path": "name.givenName", "desc": "length determinant: 2 characters", "clause": "11.9.3.6"},
@@ -209,6 +214,7 @@
       "canonical": true,
       "clauses": ["A.1"],
       "tags": ["annex-a", "set", "sequence", "visiblestring", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "disagree": ["rasn"], "issues": ["AnnexA1"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "preamble: presence of children", "clause": "19.2"},
         {"offset": 1, "length": 8, "bits": "00001110", "path": "name.givenName", "desc": "length determinant: 14 characters", "clause": "11.9.3.6"},
@@ -242,6 +248,7 @@
       "canonical": true,
       "clauses": ["A.1"],
       "tags": ["annex-a", "set", "sequence", "visiblestring", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "disagree": ["rasn"], "issues": ["AnnexA1"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "preamble: presence of children", "clause": "19.2"},
         {"offset": 1, "length": 8, "bits": "00000001", "path": "name.givenName", "desc": "length determinant: 1 characters", "clause": "11.9.3.6"},
@@ -276,6 +283,7 @@
       "canonical": true,
       "clauses": ["A.1"],
       "tags": ["annex-a", "set", "sequence", "visiblestring", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "disagree": ["rasn"], "issues": ["AnnexA1"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "preamble: presence of children", "clause": "19.2"},
         {"offset": 1, "length": 8, "bits": "00000000", "path": "name.givenName", "desc": "length determinant: 0 characters", "clause": "11.9.3.6"},
@@ -308,6 +316,7 @@
       "canonical": true,
       "clauses": ["A.1"],
       "tags": ["annex-a", "set", "sequence", "visiblestring", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "preamble: presence of children", "clause": "19.2"},
         {"offset": 1, "length": 8, "bits": "00000000", "path": "name.givenName", "desc": "length determinant: 0 characters", "clause": "11.9.3.6"},
@@ -362,6 +371,7 @@
       "canonical": true,
       "clauses": ["A.1"],
       "tags": ["annex-a", "set", "sequence", "visiblestring", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "preamble: presence of children", "clause": "19.2"},
         {"offset": 1, "length": 8, "bits": "00000010", "path": "name.givenName", "desc": "length determinant: 2 characters", "clause": "11.9.3.6"},
@@ -425,6 +435,7 @@
       "canonical": true,
       "clauses": ["A.1"],
       "tags": ["annex-a", "set", "sequence", "visiblestring", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "disagree": ["rasn"], "issues": ["AnnexA1"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "preamble: presence of children", "clause": "19.2"},
         {"offset": 1, "length": 8, "bits": "00000101", "path": "name.givenName", "desc": "length determinant: 5 characters", "clause": "11.9.3.6"},
@@ -459,6 +470,7 @@
       "canonical": true,
       "clauses": ["A.1"],
       "tags": ["annex-a", "set", "sequence", "visiblestring", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "disagree": ["rasn"], "issues": ["AnnexA1"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "preamble: presence of children", "clause": "19.2"},
         {"offset": 1, "length": 8, "bits": "00000010", "path": "name.givenName", "desc": "length determinant: 2 characters", "clause": "11.9.3.6"},
@@ -491,6 +503,7 @@
       "canonical": true,
       "clauses": ["A.1"],
       "tags": ["annex-a", "set", "sequence", "visiblestring", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "disagree": ["rasn"], "issues": ["AnnexA1"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "preamble: presence of children", "clause": "19.2"},
         {"offset": 1, "length": 8, "bits": "00000000", "path": "name.givenName", "desc": "length determinant: 0 characters", "clause": "11.9.3.6"},
@@ -521,6 +534,7 @@
       "canonical": true,
       "clauses": ["A.1"],
       "tags": ["annex-a", "set", "sequence", "visiblestring", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "preamble: presence of children", "clause": "19.2"},
         {"offset": 1, "length": 8, "bits": "00000000", "path": "name.givenName", "desc": "length determinant: 0 characters", "clause": "11.9.3.6"},
@@ -584,6 +598,7 @@
       "canonical": true,
       "clauses": ["A.1"],
       "tags": ["annex-a", "set", "sequence", "visiblestring", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "disagree": ["rasn"], "issues": ["AnnexA1"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "preamble: presence of children", "clause": "19.2"},
         {"offset": 1, "length": 8, "bits": "00000101", "path": "name.givenName", "desc": "length determinant: 5 characters", "clause": "11.9.3.6"},
@@ -617,6 +632,7 @@
       "canonical": true,
       "clauses": ["A.1"],
       "tags": ["annex-a", "set", "sequence", "visiblestring", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "disagree": ["rasn"], "issues": ["AnnexA1"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "preamble: presence of children", "clause": "19.2"},
         {"offset": 1, "length": 8, "bits": "00000000", "path": "name.givenName", "desc": "length determinant: 0 characters", "clause": "11.9.3.6"},
@@ -650,6 +666,7 @@
       "canonical": true,
       "clauses": ["A.1"],
       "tags": ["annex-a", "set", "sequence", "visiblestring", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "disagree": ["rasn"], "issues": ["AnnexA1"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "preamble: presence of children", "clause": "19.2"},
         {"offset": 1, "length": 8, "bits": "00000001", "path": "name.givenName", "desc": "length determinant: 1 characters", "clause": "11.9.3.6"},
@@ -681,6 +698,7 @@
       "canonical": true,
       "clauses": ["A.1"],
       "tags": ["annex-a", "set", "sequence", "visiblestring", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "disagree": ["rasn"], "issues": ["AnnexA1"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "preamble: presence of children", "clause": "19.2"},
         {"offset": 1, "length": 8, "bits": "00000000", "path": "name.givenName", "desc": "length determinant: 0 characters", "clause": "11.9.3.6"},
@@ -712,6 +730,7 @@
       "canonical": true,
       "clauses": ["A.1"],
       "tags": ["annex-a", "set", "sequence", "visiblestring", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "disagree": ["rasn"], "issues": ["AnnexA1"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "preamble: presence of children", "clause": "19.2"},
         {"offset": 1, "length": 8, "bits": "00000011", "path": "name.givenName", "desc": "length determinant: 3 characters", "clause": "11.9.3.6"},
@@ -744,6 +763,7 @@
       "canonical": true,
       "clauses": ["A.1"],
       "tags": ["annex-a", "set", "sequence", "visiblestring", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "disagree": ["rasn"], "issues": ["AnnexA1"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "preamble: presence of children", "clause": "19.2"},
         {"offset": 1, "length": 8, "bits": "00000000", "path": "name.givenName", "desc": "length determinant: 0 characters", "clause": "11.9.3.6"},
@@ -776,6 +796,7 @@
       "canonical": true,
       "clauses": ["A.1"],
       "tags": ["annex-a", "set", "sequence", "visiblestring", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "disagree": ["rasn"], "issues": ["AnnexA1"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "preamble: presence of children", "clause": "19.2"},
         {"offset": 1, "length": 8, "bits": "00001110", "path": "name.givenName", "desc": "length determinant: 14 characters", "clause": "11.9.3.6"},
@@ -809,6 +830,7 @@
       "canonical": true,
       "clauses": ["A.1"],
       "tags": ["annex-a", "set", "sequence", "visiblestring", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "preamble: presence of children", "clause": "19.2"},
         {"offset": 1, "length": 8, "bits": "00000000", "path": "name.givenName", "desc": "length determinant: 0 characters", "clause": "11.9.3.6"},
@@ -850,6 +872,7 @@
       "canonical": true,
       "clauses": ["A.1"],
       "tags": ["annex-a", "set", "sequence", "visiblestring", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "disagree": ["rasn"], "issues": ["AnnexA1"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "preamble: presence of children", "clause": "19.2"},
         {"offset": 1, "length": 8, "bits": "00000001", "path": "name.givenName", "desc": "length determinant: 1 characters", "clause": "11.9.3.6"},
@@ -881,6 +904,7 @@
       "canonical": true,
       "clauses": ["A.1"],
       "tags": ["annex-a", "set", "sequence", "visiblestring", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "disagree": ["rasn"], "issues": ["AnnexA1"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "preamble: presence of children", "clause": "19.2"},
         {"offset": 1, "length": 8, "bits": "00000010", "path": "name.givenName", "desc": "length determinant: 2 characters", "clause": "11.9.3.6"},
@@ -916,6 +940,7 @@
       "canonical": true,
       "clauses": ["A.1"],
       "tags": ["annex-a", "set", "sequence", "visiblestring", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "preamble: presence of children", "clause": "19.2"},
         {"offset": 1, "length": 8, "bits": "00001110", "path": "name.givenName", "desc": "length determinant: 14 characters", "clause": "11.9.3.6"},
@@ -978,6 +1003,7 @@
       "canonical": true,
       "clauses": ["A.1"],
       "tags": ["annex-a", "set", "sequence", "visiblestring", "random"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "disagree": ["rasn"], "issues": ["AnnexA1"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "preamble: presence of children", "clause": "19.2"},
         {"offset": 1, "length": 8, "bits": "00000000", "path": "name.givenName", "desc": "length determinant: 0 characters", "clause": "11.9.3.6"},

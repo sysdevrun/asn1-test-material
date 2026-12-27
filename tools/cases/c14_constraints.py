@@ -86,6 +86,9 @@ m = module('ConstraintsIntegerExtensible', '14-constraints', 'INTEGER: extensibl
 m.add('RootUnion', Integer(1, 20, ext=True, asn1='INTEGER (1..5 | 10..20, ...)'), [1, 20, 0, 21, V(7, 'between the root parts')],
       note='root 1..20 for PER; 7 lies within those bounds and encodes as a root value',
       tags=['interpretation'])
+m.decode_only('RootUnion', 7, 'the same value 7 sent as an extension value: tools that test membership of the root '
+              'value set (1..5 | 10..20) instead of its range produce this', hex='80 83 80',
+              tags=['interpretation'])
 m.add('WithAdditions', Integer(1, 10, ext=True, asn1='INTEGER (1..10, ..., 11..20)'), [1, 10, 11, 20])
 m.add('AdditionInsideRoot', Integer(0, 10, ext=True, asn1='INTEGER (0..10, ..., 5)'), [5, 0, 10], clauses=['10.4.3'])
 m.add('AdditionBelowRoot', Integer(10, 20, ext=True, asn1='INTEGER (10..20, ..., 0..9)'), [10, 20, 0, 9])

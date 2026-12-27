@@ -16,6 +16,7 @@
       "canonical": true,
       "clauses": ["14.3", "11.6"],
       "tags": ["enumerated", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: a is in the extension root", "clause": "14.3"},
         {"offset": 1, "length": 1, "bits": "0", "path": "", "desc": "enumeration index of a = 0 in 1 bits (2 root enumerations)", "clause": "14.2"},
@@ -33,6 +34,7 @@
       "canonical": true,
       "clauses": ["14.3", "11.6"],
       "tags": ["enumerated", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: b is in the extension root", "clause": "14.3"},
         {"offset": 1, "length": 1, "bits": "1", "path": "", "desc": "enumeration index of b = 1 in 1 bits (2 root enumerations)", "clause": "14.2"},
@@ -51,6 +53,7 @@
       "canonical": true,
       "clauses": ["14.3", "11.6"],
       "tags": ["enumerated", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: only is in the extension root", "clause": "14.3"},
         {"offset": 1, "length": 0, "bits": "", "path": "", "desc": "enumeration index of only = 0 in 0 bits (1 root enumerations)", "clause": "14.2"},
@@ -68,6 +71,7 @@
       "canonical": true,
       "clauses": ["14.3", "11.6"],
       "tags": ["enumerated", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: a is in the extension root", "clause": "14.3"},
         {"offset": 1, "length": 0, "bits": "", "path": "", "desc": "enumeration index of a = 0 in 0 bits (1 root enumerations)", "clause": "14.2"},
@@ -85,6 +89,7 @@
       "canonical": true,
       "clauses": ["14.3", "11.6"],
       "tags": ["enumerated", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: b is not in the extension root", "clause": "14.3"},
         {"offset": 1, "length": 7, "bits": "0000000", "path": "", "desc": "index of extension addition b = 0 as a normally small non-negative whole number", "clause": "11.6.1"}
@@ -101,6 +106,7 @@
       "canonical": true,
       "clauses": ["14.3", "11.6"],
       "tags": ["enumerated", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: a is in the extension root", "clause": "14.3"},
         {"offset": 1, "length": 2, "bits": "00", "path": "", "desc": "enumeration index of a = 0 in 2 bits (3 root enumerations)", "clause": "14.2"},
@@ -118,6 +124,7 @@
       "canonical": true,
       "clauses": ["14.3", "11.6"],
       "tags": ["enumerated", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: b is in the extension root", "clause": "14.3"},
         {"offset": 1, "length": 2, "bits": "01", "path": "", "desc": "enumeration index of b = 1 in 2 bits (3 root enumerations)", "clause": "14.2"},
@@ -135,6 +142,7 @@
       "canonical": true,
       "clauses": ["14.3", "11.6"],
       "tags": ["enumerated", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: c is in the extension root", "clause": "14.3"},
         {"offset": 1, "length": 2, "bits": "10", "path": "", "desc": "enumeration index of c = 2 in 2 bits (3 root enumerations)", "clause": "14.2"},
@@ -152,6 +160,7 @@
       "canonical": true,
       "clauses": ["14.3", "11.6"],
       "tags": ["enumerated", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: d is not in the extension root", "clause": "14.3"},
         {"offset": 1, "length": 7, "bits": "0000000", "path": "", "desc": "index of extension addition d = 0 as a normally small non-negative whole number", "clause": "11.6.1"}
@@ -168,6 +177,7 @@
       "canonical": true,
       "clauses": ["14.3", "11.6"],
       "tags": ["enumerated", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: e is not in the extension root", "clause": "14.3"},
         {"offset": 1, "length": 7, "bits": "0000001", "path": "", "desc": "index of extension addition e = 1 as a normally small non-negative whole number", "clause": "11.6.1"}
@@ -185,6 +195,7 @@
       "canonical": true,
       "clauses": ["14.3", "11.6"],
       "tags": ["enumerated", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "asn1-per-ts"], "disagree": ["rasn"], "issues": ["EnumeratedExtensible"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: a is in the extension root", "clause": "14.3"},
         {"offset": 1, "length": 1, "bits": "0", "path": "", "desc": "enumeration index of a = 0 in 1 bits (2 root enumerations)", "clause": "14.2"},
@@ -203,6 +214,7 @@
       "canonical": true,
       "clauses": ["14.3", "11.6"],
       "tags": ["enumerated", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "asn1-per-ts"], "disagree": ["rasn"], "issues": ["EnumeratedExtensible"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: b is in the extension root", "clause": "14.3"},
         {"offset": 1, "length": 1, "bits": "1", "path": "", "desc": "enumeration index of b = 1 in 1 bits (2 root enumerations)", "clause": "14.2"},
@@ -221,6 +233,7 @@
       "canonical": true,
       "clauses": ["14.3", "11.6"],
       "tags": ["enumerated", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: c is not in the extension root", "clause": "14.3"},
         {"offset": 1, "length": 7, "bits": "0000000", "path": "", "desc": "index of extension addition c = 0 as a normally small non-negative whole number", "clause": "11.6.1"}
@@ -238,6 +251,7 @@
       "canonical": true,
       "clauses": ["14.3", "11.6"],
       "tags": ["enumerated", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: d is not in the extension root", "clause": "14.3"},
         {"offset": 1, "length": 7, "bits": "0000001", "path": "", "desc": "index of extension addition d = 1 as a normally small non-negative whole number", "clause": "11.6.1"}
@@ -255,6 +269,7 @@
       "canonical": true,
       "clauses": ["14.3", "11.6"],
       "tags": ["enumerated", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "asn1-per-ts"], "disagree": ["rasn"], "issues": ["EnumeratedExtensible"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: lo is in the extension root", "clause": "14.3"},
         {"offset": 1, "length": 1, "bits": "0", "path": "", "desc": "enumeration index of lo = 0 in 1 bits (2 root enumerations)", "clause": "14.2"},
@@ -273,6 +288,7 @@
       "canonical": true,
       "clauses": ["14.3", "11.6"],
       "tags": ["enumerated", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "asn1-per-ts"], "disagree": ["rasn"], "issues": ["EnumeratedExtensible"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: hi is in the extension root", "clause": "14.3"},
         {"offset": 1, "length": 1, "bits": "1", "path": "", "desc": "enumeration index of hi = 1 in 1 bits (2 root enumerations)", "clause": "14.2"},
@@ -291,6 +307,7 @@
       "canonical": true,
       "clauses": ["14.3", "11.6"],
       "tags": ["enumerated", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: x is not in the extension root", "clause": "14.3"},
         {"offset": 1, "length": 7, "bits": "0000000", "path": "", "desc": "index of extension addition x = 0 as a normally small non-negative whole number", "clause": "11.6.1"}
@@ -308,6 +325,7 @@
       "canonical": true,
       "clauses": ["14.3", "11.6"],
       "tags": ["enumerated", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: y is not in the extension root", "clause": "14.3"},
         {"offset": 1, "length": 7, "bits": "0000001", "path": "", "desc": "index of extension addition y = 1 as a normally small non-negative whole number", "clause": "11.6.1"}
@@ -324,6 +342,7 @@
       "canonical": true,
       "clauses": ["14.3", "11.6", "11.6.1", "11.6.2"],
       "tags": ["enumerated", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: r0 is in the extension root", "clause": "14.3"},
         {"offset": 1, "length": 1, "bits": "0", "path": "", "desc": "enumeration index of r0 = 0 in 1 bits (2 root enumerations)", "clause": "14.2"},
@@ -341,6 +360,7 @@
       "canonical": true,
       "clauses": ["14.3", "11.6", "11.6.1", "11.6.2"],
       "tags": ["enumerated", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: r1 is in the extension root", "clause": "14.3"},
         {"offset": 1, "length": 1, "bits": "1", "path": "", "desc": "enumeration index of r1 = 1 in 1 bits (2 root enumerations)", "clause": "14.2"},
@@ -358,6 +378,7 @@
       "canonical": true,
       "clauses": ["14.3", "11.6", "11.6.1", "11.6.2"],
       "tags": ["enumerated", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: x0 is not in the extension root", "clause": "14.3"},
         {"offset": 1, "length": 7, "bits": "0000000", "path": "", "desc": "index of extension addition x0 = 0 as a normally small non-negative whole number", "clause": "11.6.1"}
@@ -374,6 +395,7 @@
       "canonical": true,
       "clauses": ["14.3", "11.6", "11.6.1", "11.6.2"],
       "tags": ["enumerated", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: x1 is not in the extension root", "clause": "14.3"},
         {"offset": 1, "length": 7, "bits": "0000001", "path": "", "desc": "index of extension addition x1 = 1 as a normally small non-negative whole number", "clause": "11.6.1"}
@@ -390,6 +412,7 @@
       "canonical": true,
       "clauses": ["14.3", "11.6", "11.6.1", "11.6.2"],
       "tags": ["enumerated", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: x62 is not in the extension root", "clause": "14.3"},
         {"offset": 1, "length": 7, "bits": "0111110", "path": "", "desc": "index of extension addition x62 = 62 as a normally small non-negative whole number", "clause": "11.6.1"}
@@ -407,6 +430,7 @@
       "canonical": true,
       "clauses": ["14.3", "11.6", "11.6.1", "11.6.2"],
       "tags": ["enumerated", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: x63 is not in the extension root", "clause": "14.3"},
         {"offset": 1, "length": 7, "bits": "0111111", "path": "", "desc": "index of extension addition x63 = 63 as a normally small non-negative whole number", "clause": "11.6.1"}
@@ -424,6 +448,7 @@
       "canonical": true,
       "clauses": ["14.3", "11.6", "11.6.1", "11.6.2"],
       "tags": ["enumerated", "extensible", "normally-small-long-form"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: x64 is not in the extension root", "clause": "14.3"},
         {"offset": 1, "length": 1, "bits": "1", "path": "", "desc": "index of extension addition x64 = 64 >= 64: normally small number, long form", "clause": "11.6.2"},
@@ -443,6 +468,7 @@
       "canonical": true,
       "clauses": ["14.3", "11.6", "11.6.1", "11.6.2"],
       "tags": ["enumerated", "extensible", "normally-small-long-form"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: x65 is not in the extension root", "clause": "14.3"},
         {"offset": 1, "length": 1, "bits": "1", "path": "", "desc": "index of extension addition x65 = 65 >= 64: normally small number, long form", "clause": "11.6.2"},
@@ -462,6 +488,7 @@
       "canonical": true,
       "clauses": ["14.3", "11.6", "11.6.1", "11.6.2"],
       "tags": ["enumerated", "extensible", "normally-small-long-form"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: x127 is not in the extension root", "clause": "14.3"},
         {"offset": 1, "length": 1, "bits": "1", "path": "", "desc": "index of extension addition x127 = 127 >= 64: normally small number, long form", "clause": "11.6.2"},
@@ -481,6 +508,7 @@
       "canonical": true,
       "clauses": ["14.3", "11.6", "11.6.1", "11.6.2"],
       "tags": ["enumerated", "extensible", "normally-small-long-form"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: x128 is not in the extension root", "clause": "14.3"},
         {"offset": 1, "length": 1, "bits": "1", "path": "", "desc": "index of extension addition x128 = 128 >= 64: normally small number, long form", "clause": "11.6.2"},
@@ -500,6 +528,7 @@
       "canonical": true,
       "clauses": ["14.3", "11.6", "11.6.1", "11.6.2"],
       "tags": ["enumerated", "extensible", "normally-small-long-form"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: x129 is not in the extension root", "clause": "14.3"},
         {"offset": 1, "length": 1, "bits": "1", "path": "", "desc": "index of extension addition x129 = 129 >= 64: normally small number, long form", "clause": "11.6.2"},
@@ -519,6 +548,7 @@
       "canonical": true,
       "clauses": ["14.3", "11.6"],
       "tags": ["enumerated", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "a", "desc": "extension bit: p is in the extension root", "clause": "14.3"},
         {"offset": 1, "length": 1, "bits": "0", "path": "a", "desc": "enumeration index of p = 0 in 1 bits (2 root enumerations)", "clause": "14.2"},
@@ -537,6 +567,7 @@
       "canonical": true,
       "clauses": ["14.3", "11.6"],
       "tags": ["enumerated", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "a", "desc": "extension bit: r is not in the extension root", "clause": "14.3"},
         {"offset": 1, "length": 7, "bits": "0000000", "path": "a", "desc": "index of extension addition r = 0 as a normally small non-negative whole number", "clause": "11.6.1"},
@@ -555,6 +586,7 @@
       "canonical": true,
       "clauses": ["14.3", "11.6"],
       "tags": ["enumerated", "extensible"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "a", "desc": "extension bit: q is in the extension root", "clause": "14.3"},
         {"offset": 1, "length": 1, "bits": "1", "path": "a", "desc": "enumeration index of q = 1 in 1 bits (2 root enumerations)", "clause": "14.2"},

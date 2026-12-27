@@ -16,6 +16,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained", "wide-range", "big-integer", "beyond-64-bit"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1-per-ts"], "issues": ["IntegerConstrainedHuge"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 65, "path": "", "desc": "constrained whole number 0, as 0-(0)=0 in 65 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 65, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -32,6 +33,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained", "wide-range", "big-integer", "beyond-64-bit"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1-per-ts"], "issues": ["IntegerConstrainedHuge"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 65, "path": "", "desc": "constrained whole number 1, as 1-(0)=1 in 65 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 65, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -48,6 +50,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained", "wide-range", "big-integer", "beyond-64-bit"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1-per-ts"], "issues": ["IntegerConstrainedHuge"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 65, "path": "", "desc": "constrained whole number 9223372036854775808, as 9223372036854775808-(0)=9223372036854775808 in 65 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 65, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -64,6 +67,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained", "wide-range", "big-integer", "beyond-64-bit"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1-per-ts"], "issues": ["IntegerConstrainedHuge"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 65, "path": "", "desc": "constrained whole number 18446744073709551615, as 18446744073709551615-(0)=18446744073709551615 in 65 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 65, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -80,6 +84,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained", "wide-range", "big-integer", "beyond-64-bit"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1-per-ts"], "issues": ["IntegerConstrainedHuge"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 65, "path": "", "desc": "constrained whole number 18446744073709551616, as 18446744073709551616-(0)=18446744073709551616 in 65 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 65, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -96,6 +101,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained", "wide-range", "big-integer", "beyond-64-bit"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1-per-ts"], "issues": ["IntegerConstrainedHuge"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 66, "path": "", "desc": "constrained whole number -18446744073709551616, as -18446744073709551616-(-18446744073709551616)=0 in 66 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 66, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -112,6 +118,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained", "wide-range", "big-integer", "beyond-64-bit"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1-per-ts"], "issues": ["IntegerConstrainedHuge"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 66, "path": "", "desc": "constrained whole number -18446744073709551615, as -18446744073709551615-(-18446744073709551616)=1 in 66 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 66, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -128,6 +135,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained", "wide-range", "big-integer", "beyond-64-bit"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1-per-ts"], "issues": ["IntegerConstrainedHuge"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 66, "path": "", "desc": "constrained whole number 0, as 0-(-18446744073709551616)=18446744073709551616 in 66 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 66, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -144,6 +152,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained", "wide-range", "big-integer", "beyond-64-bit"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1-per-ts"], "issues": ["IntegerConstrainedHuge"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 66, "path": "", "desc": "constrained whole number 18446744073709551615, as 18446744073709551615-(-18446744073709551616)=36893488147419103231 in 66 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 66, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -160,6 +169,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained", "wide-range", "big-integer", "beyond-64-bit"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1-per-ts"], "issues": ["IntegerConstrainedHuge"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 66, "path": "", "desc": "constrained whole number 18446744073709551616, as 18446744073709551616-(-18446744073709551616)=36893488147419103232 in 66 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 66, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -176,6 +186,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained", "wide-range", "big-integer", "beyond-64-bit"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1-per-ts"], "issues": ["IntegerConstrainedHuge"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 101, "path": "", "desc": "constrained whole number 0, as 0-(0)=0 in 101 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 101, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -192,6 +203,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained", "wide-range", "big-integer", "beyond-64-bit"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1-per-ts"], "issues": ["IntegerConstrainedHuge"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 101, "path": "", "desc": "constrained whole number 1, as 1-(0)=1 in 101 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 101, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -208,6 +220,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained", "wide-range", "big-integer", "beyond-64-bit"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1-per-ts"], "issues": ["IntegerConstrainedHuge"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 101, "path": "", "desc": "constrained whole number 633825300114114700748351602688, as 633825300114114700748351602688-(0)=633825300114114700748351602688 in 101 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 101, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -224,6 +237,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained", "wide-range", "big-integer", "beyond-64-bit"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1-per-ts"], "issues": ["IntegerConstrainedHuge"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 101, "path": "", "desc": "constrained whole number 1267650600228229401496703205375, as 1267650600228229401496703205375-(0)=1267650600228229401496703205375 in 101 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 101, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -240,6 +254,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained", "wide-range", "big-integer", "beyond-64-bit"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1-per-ts"], "issues": ["IntegerConstrainedHuge"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 101, "path": "", "desc": "constrained whole number 1267650600228229401496703205376, as 1267650600228229401496703205376-(0)=1267650600228229401496703205376 in 101 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 101, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -256,6 +271,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained", "wide-range", "big-integer", "beyond-64-bit"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "disagree": ["rasn", "asn1-per-ts"], "issues": ["IntegerConstrainedHuge"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 128, "path": "", "desc": "constrained whole number 0, as 0-(0)=0 in 128 bits", "clause": "13.2.2, 11.5.6"}
       ]
@@ -271,6 +287,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained", "wide-range", "big-integer", "beyond-64-bit"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "disagree": ["rasn", "asn1-per-ts"], "issues": ["IntegerConstrainedHuge"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 128, "path": "", "desc": "constrained whole number 1, as 1-(0)=1 in 128 bits", "clause": "13.2.2, 11.5.6"}
       ]
@@ -286,6 +303,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained", "wide-range", "big-integer", "beyond-64-bit"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "disagree": ["rasn", "asn1-per-ts"], "issues": ["IntegerConstrainedHuge"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 128, "path": "", "desc": "constrained whole number 170141183460469231731687303715884105727, as 170141183460469231731687303715884105727-(0)=170141183460469231731687303715884105727 in 128 bits", "clause": "13.2.2, 11.5.6"}
       ]
@@ -301,6 +319,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained", "wide-range", "big-integer", "beyond-64-bit"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "disagree": ["rasn", "asn1-per-ts"], "issues": ["IntegerConstrainedHuge"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 128, "path": "", "desc": "constrained whole number 340282366920938463463374607431768211454, as 340282366920938463463374607431768211454-(0)=340282366920938463463374607431768211454 in 128 bits", "clause": "13.2.2, 11.5.6"}
       ]
@@ -316,6 +335,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained", "wide-range", "big-integer", "beyond-64-bit"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "disagree": ["rasn", "asn1-per-ts"], "issues": ["IntegerConstrainedHuge"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 128, "path": "", "desc": "constrained whole number 340282366920938463463374607431768211455, as 340282366920938463463374607431768211455-(0)=340282366920938463463374607431768211455 in 128 bits", "clause": "13.2.2, 11.5.6"}
       ]
@@ -331,6 +351,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained", "wide-range", "big-integer", "beyond-64-bit"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "disagree": ["rasn", "asn1-per-ts"], "issues": ["IntegerConstrainedHuge"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 128, "path": "", "desc": "constrained whole number -170141183460469231731687303715884105728, as -170141183460469231731687303715884105728-(-170141183460469231731687303715884105728)=0 in 128 bits", "clause": "13.2.2, 11.5.6"}
       ]
@@ -346,6 +367,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained", "wide-range", "big-integer", "beyond-64-bit"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "disagree": ["rasn", "asn1-per-ts"], "issues": ["IntegerConstrainedHuge"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 128, "path": "", "desc": "constrained whole number -170141183460469231731687303715884105727, as -170141183460469231731687303715884105727-(-170141183460469231731687303715884105728)=1 in 128 bits", "clause": "13.2.2, 11.5.6"}
       ]
@@ -361,6 +383,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained", "wide-range", "big-integer", "beyond-64-bit"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "disagree": ["rasn", "asn1-per-ts"], "issues": ["IntegerConstrainedHuge"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 128, "path": "", "desc": "constrained whole number -1, as -1-(-170141183460469231731687303715884105728)=170141183460469231731687303715884105727 in 128 bits", "clause": "13.2.2, 11.5.6"}
       ]
@@ -376,6 +399,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained", "wide-range", "big-integer", "beyond-64-bit"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "disagree": ["rasn", "asn1-per-ts"], "issues": ["IntegerConstrainedHuge"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 128, "path": "", "desc": "constrained whole number 170141183460469231731687303715884105726, as 170141183460469231731687303715884105726-(-170141183460469231731687303715884105728)=340282366920938463463374607431768211454 in 128 bits", "clause": "13.2.2, 11.5.6"}
       ]
@@ -391,6 +415,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained", "wide-range", "big-integer", "beyond-64-bit"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "disagree": ["rasn", "asn1-per-ts"], "issues": ["IntegerConstrainedHuge"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 128, "path": "", "desc": "constrained whole number 170141183460469231731687303715884105727, as 170141183460469231731687303715884105727-(-170141183460469231731687303715884105728)=340282366920938463463374607431768211455 in 128 bits", "clause": "13.2.2, 11.5.6"}
       ]
@@ -406,6 +431,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained", "wide-range", "big-integer", "beyond-64-bit"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "disagree": ["rasn", "asn1-per-ts"], "issues": ["IntegerConstrainedHuge"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 256, "path": "", "desc": "constrained whole number 0, as 0-(0)=0 in 256 bits", "clause": "13.2.2, 11.5.6"}
       ]
@@ -421,6 +447,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained", "wide-range", "big-integer", "beyond-64-bit"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "disagree": ["rasn", "asn1-per-ts"], "issues": ["IntegerConstrainedHuge"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 256, "path": "", "desc": "constrained whole number 1, as 1-(0)=1 in 256 bits", "clause": "13.2.2, 11.5.6"}
       ]
@@ -436,6 +463,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained", "wide-range", "big-integer", "beyond-64-bit"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "disagree": ["rasn", "asn1-per-ts"], "issues": ["IntegerConstrainedHuge"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 256, "path": "", "desc": "constrained whole number 57896044618658097711785492504343953926634992332820282019728792003956564819967, as 57896044618658097711785492504343953926634992332820282019728792003956564819967-(0)=57896044618658097711785492504343953926634992332820282019728792003956564819967 in 256 bits", "clause": "13.2.2, 11.5.6"}
       ]
@@ -451,6 +479,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained", "wide-range", "big-integer", "beyond-64-bit"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "disagree": ["rasn", "asn1-per-ts"], "issues": ["IntegerConstrainedHuge"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 256, "path": "", "desc": "constrained whole number 115792089237316195423570985008687907853269984665640564039457584007913129639934, as 115792089237316195423570985008687907853269984665640564039457584007913129639934-(0)=115792089237316195423570985008687907853269984665640564039457584007913129639934 in 256 bits", "clause": "13.2.2, 11.5.6"}
       ]
@@ -466,6 +495,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained", "wide-range", "big-integer", "beyond-64-bit"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "disagree": ["rasn", "asn1-per-ts"], "issues": ["IntegerConstrainedHuge"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 256, "path": "", "desc": "constrained whole number 115792089237316195423570985008687907853269984665640564039457584007913129639935, as 115792089237316195423570985008687907853269984665640564039457584007913129639935-(0)=115792089237316195423570985008687907853269984665640564039457584007913129639935 in 256 bits", "clause": "13.2.2, 11.5.6"}
       ]

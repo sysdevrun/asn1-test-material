@@ -17,6 +17,7 @@
       "canonical": true,
       "clauses": ["15.1", "15.2"],
       "tags": ["real", "real-base10"],
+      "verification": {"agree": ["erlang"], "disagree": ["pycrate", "asn1tools"], "issues": ["RealDecimal"], "level": "single", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000110", "path": "", "desc": "length determinant: 6 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 48, "bits": "000000110011000100101110010001010010101100110000", "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
@@ -34,6 +35,7 @@
       "canonical": true,
       "clauses": ["15.1", "15.2"],
       "tags": ["real", "real-base10"],
+      "verification": {"agree": ["erlang", "pycrate"], "disagree": ["asn1tools"], "issues": ["RealDecimal"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000111", "path": "", "desc": "length determinant: 7 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 56, "bits": "00000011001100010011010100101110010001010010110100110001", "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
@@ -51,6 +53,7 @@
       "canonical": true,
       "clauses": ["15.1", "15.2"],
       "tags": ["real", "real-base10"],
+      "verification": {"agree": ["erlang", "pycrate"], "disagree": ["asn1tools"], "issues": ["RealDecimal"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000111", "path": "", "desc": "length determinant: 7 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 56, "bits": "00000011001011010011000100101110010001010010110100110011", "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
@@ -68,6 +71,7 @@
       "canonical": true,
       "clauses": ["15.1", "15.2"],
       "tags": ["real", "real-base10"],
+      "verification": {"agree": ["erlang", "pycrate"], "disagree": ["asn1tools"], "issues": ["RealDecimal"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000111", "path": "", "desc": "length determinant: 7 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 56, "bits": "00000011001100010010111001000101001100010011000000110000", "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
@@ -85,6 +89,7 @@
       "canonical": true,
       "clauses": ["15.1", "15.2"],
       "tags": ["real", "real-base10"],
+      "verification": {"agree": ["erlang", "pycrate"], "disagree": ["asn1tools"], "issues": ["RealDecimal"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00001110", "path": "", "desc": "length determinant: 14 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 112, "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
@@ -102,6 +107,7 @@
       "canonical": true,
       "clauses": ["15.1", "15.2"],
       "tags": ["real", "real-base10"],
+      "verification": {"agree": ["erlang", "pycrate"], "disagree": ["asn1tools"], "issues": ["RealDecimal"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00001011", "path": "", "desc": "length determinant: 11 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 88, "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
@@ -119,6 +125,7 @@
       "canonical": true,
       "clauses": ["15.1", "15.2"],
       "tags": ["real", "real-base10"],
+      "verification": {"agree": ["erlang"], "disagree": ["pycrate", "asn1tools"], "issues": ["RealDecimal"], "level": "single", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000111", "path": "", "desc": "length determinant: 7 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 56, "bits": "00000011001011010011010100101110010001010010101100110000", "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
@@ -136,6 +143,7 @@
       "canonical": true,
       "clauses": ["15.1", "15.2"],
       "tags": ["real", "real-base10"],
+      "verification": {"agree": ["erlang", "pycrate"], "disagree": ["asn1tools"], "issues": ["RealDecimal"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000101", "path": "", "desc": "length determinant: 5 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 40, "bits": "0000001100110001001011100100010100110001", "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
@@ -153,6 +161,7 @@
       "canonical": true,
       "clauses": ["15.1", "15.2"],
       "tags": ["real", "real-base10"],
+      "verification": {"agree": ["erlang", "pycrate"], "disagree": ["asn1tools"], "issues": ["RealDecimal"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000111", "path": "", "desc": "length determinant: 7 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 56, "bits": "00000011001101110010111001000101001011010011000100110000", "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}

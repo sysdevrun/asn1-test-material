@@ -16,6 +16,7 @@
       "canonical": true,
       "clauses": ["13.2.1", "11.5.4"],
       "tags": ["integer", "constrained", "zero-bits"],
+      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["EMPTY-ENCODING"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 0, "bits": "", "path": "", "desc": "single value 0: no bits", "clause": "13.2.1"},
         {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "empty encoding replaced by a single zero octet", "clause": "11.1.3.1"}
@@ -32,6 +33,7 @@
       "canonical": true,
       "clauses": ["13.2.1", "11.5.4"],
       "tags": ["integer", "constrained", "zero-bits"],
+      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["EMPTY-ENCODING"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 0, "bits": "", "path": "", "desc": "single value 1: no bits", "clause": "13.2.1"},
         {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "empty encoding replaced by a single zero octet", "clause": "11.1.3.1"}
@@ -48,6 +50,7 @@
       "canonical": true,
       "clauses": ["13.2.1", "11.5.4"],
       "tags": ["integer", "constrained", "zero-bits"],
+      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["EMPTY-ENCODING"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 0, "bits": "", "path": "", "desc": "single value 5: no bits", "clause": "13.2.1"},
         {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "empty encoding replaced by a single zero octet", "clause": "11.1.3.1"}
@@ -64,6 +67,7 @@
       "canonical": true,
       "clauses": ["13.2.1", "11.5.4"],
       "tags": ["integer", "constrained", "zero-bits"],
+      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["EMPTY-ENCODING"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 0, "bits": "", "path": "", "desc": "single value -1: no bits", "clause": "13.2.1"},
         {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "empty encoding replaced by a single zero octet", "clause": "11.1.3.1"}
@@ -80,6 +84,7 @@
       "canonical": true,
       "clauses": ["13.2.1", "11.5.4"],
       "tags": ["integer", "constrained", "zero-bits"],
+      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["EMPTY-ENCODING"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 0, "bits": "", "path": "", "desc": "single value 255: no bits", "clause": "13.2.1"},
         {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "empty encoding replaced by a single zero octet", "clause": "11.1.3.1"}
@@ -96,6 +101,7 @@
       "canonical": true,
       "clauses": ["13.2.1", "11.5.4"],
       "tags": ["integer", "constrained", "zero-bits"],
+      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["EMPTY-ENCODING"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 0, "bits": "", "path": "", "desc": "single value 65536: no bits", "clause": "13.2.1"},
         {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "empty encoding replaced by a single zero octet", "clause": "11.1.3.1"}
@@ -112,6 +118,7 @@
       "canonical": true,
       "clauses": ["13.2.1", "11.5.4"],
       "tags": ["integer", "constrained", "zero-bits"],
+      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["EMPTY-ENCODING"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 0, "bits": "", "path": "", "desc": "single value -1000000: no bits", "clause": "13.2.1"},
         {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "empty encoding replaced by a single zero octet", "clause": "11.1.3.1"}
@@ -128,6 +135,7 @@
       "canonical": true,
       "clauses": ["13.2.1", "11.5.4"],
       "tags": ["integer", "constrained", "zero-bits"],
+      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["EMPTY-ENCODING"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 0, "bits": "", "path": "", "desc": "single value 1099511627776: no bits", "clause": "13.2.1"},
         {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "empty encoding replaced by a single zero octet", "clause": "11.1.3.1"}
@@ -144,6 +152,7 @@
       "canonical": true,
       "clauses": ["13.2.1", "11.5.4"],
       "tags": ["integer", "constrained", "zero-bits"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "a", "desc": "BOOLEAN TRUE", "clause": "12.2"},
         {"offset": 1, "length": 0, "bits": "", "path": "k", "desc": "single value 7: no bits", "clause": "13.2.1"},
@@ -162,6 +171,7 @@
       "canonical": true,
       "clauses": ["13.2.1", "11.5.4"],
       "tags": ["integer", "constrained", "zero-bits"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "a", "desc": "BOOLEAN FALSE", "clause": "12.2"},
         {"offset": 1, "length": 0, "bits": "", "path": "k", "desc": "single value 7: no bits", "clause": "13.2.1"},

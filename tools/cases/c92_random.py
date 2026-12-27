@@ -20,7 +20,7 @@ for mod, type_name, count in PLAN:
     names = [type_name] if type_name else [n for n in m.types if n not in m.hidden]
     for name in names:
         g = Gen(m, '%s.%s' % (mod, name))
-        seen = set()
+        seen = {repr(v.value) for v in m.vectors if v.type_name == name and v.kind == 'roundtrip'}
         done = tries = 0
         while done < count and tries < count * 20:
             tries += 1

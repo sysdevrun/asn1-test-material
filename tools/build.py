@@ -104,6 +104,81 @@ def load_verification():
     return None
 
 
+AREAS = {
+    '01-boolean-null': 'BOOLEAN, NULL',
+    '02-integer': 'constrained, semi-constrained, unconstrained and extensible INTEGER; every field width; big integers',
+    '03-enumerated': 'ENUMERATED: numbering, extension additions, up to 257 enumerations',
+    '05-bitstring': 'BIT STRING: fixed, variable and extensible sizes, named bits, CONTAINING',
+    '06-octetstring': 'OCTET STRING: fixed, variable and extensible sizes, CONTAINING',
+    '07-charstring-known': 'IA5String, VisibleString, PrintableString, NumericString, BMPString, UniversalString; '
+                           'permitted alphabets',
+    '08-charstring-other': 'UTF8String, TeletexString, VideotexString, GraphicString, GeneralString, ObjectDescriptor',
+    '09-sequence': 'SEQUENCE: OPTIONAL, DEFAULT, COMPONENTS OF, preambles of up to 65 bits',
+    '10-set': 'SET: canonical order under automatic, explicit and implicit tagging',
+    '11-choice': 'CHOICE: index width, canonical tag order, extension alternatives',
+    '12-sequence-of': 'SEQUENCE OF and SET OF: fixed, variable and extensible sizes, nesting',
+    '13-extensibility': 'extension additions and groups, second root, exchanges between versions, more than 64 additions',
+    '14-constraints': 'PER-visible and invisible constraints, set arithmetic, serial constraints, the examples of Annex B',
+    '15-real': 'REAL: base 2, base 10, special values',
+    '16-object-identifier': 'OBJECT IDENTIFIER, RELATIVE-OID',
+    '17-useful-types': 'UTCTime, GeneralizedTime',
+    '18-open-types': 'open types from information object classes, TYPE-IDENTIFIER, INSTANCE OF',
+    '19-fragmentation': 'values of 16K items and more, the 64K boundary of length determinants',
+    '20-composite': 'the four examples of X.691 Annex A; five protocol-style schemas with pseudo-random values',
+    '21-complete-encoding': 'padding of the last octet, values without bits',
+    '22-invalid': 'encodings to refuse: truncated, out of range, impossible lengths, non-minimal forms',
+}
+
+
+def replace_block(text, name, body):
+    a = '<!-- %s:begin -->' % name
+    b = '<!-- %s:end -->' % name
+    i, j = text.index(a) + len(a), text.index(b)
+    return text[:i] + '\n' + body.rstrip('\n') + '\n' + text[j:]
+
+
+def update_readme(mods, verification):
+    """Keep the figures and the example of README.md in step with the corpus."""
+    path = os.path.join(ROOT, 'README.md')
+    text = open(path).read()
+    vectors = [(m, v) for m in mods for v in m.vectors]
+    types = sum(len([t for t in m.types if t not in m.hidden]) for m in mods)
+    text = replace_block(text, 'counts', '- **%d test vectors** for **%d types** in **%d ASN.1 modules**'
+                         % (len(vectors), types, len(mods)))
+    rows = ['| Area | Modules | Vectors | Covers |', '|---|---:|---:|---|']
+    for area in sorted({m.area for m in mods}):
+        ms = [m for m in mods if m.area == area]
+        rows.append('| [`%s`](schemas/%s) | %d | %d | %s |' % (area, area, len(ms), sum(len(m.vectors) for m in ms),
+                                                             AREAS[area]))
+    kinds = {}
+    for m, v in vectors:
+        kinds[v.kind] = kinds.get(v.kind, 0) + 1
+    names = [('roundtrip', 'round trips'), ('decode-only', 'decode-only (valid, not canonical)'),
+             ('reject', 'encodings to refuse'), ('encode-reject', 'values to refuse')]
+    rows += ['', 'Vectors by kind: %s.' % ', '.join('%d %s' % (kinds.get(k, 0), n) for k, n in names)]
+    text = replace_block(text, 'areas', '\n'.join(rows))
+    if verification:
+        lv = {}
+        for m, v in vectors:
+            k = verification.get(v.id, {}).get('level', 'reference-only')
+            lv[k] = lv.get(k, 0) + 1
+        text = replace_block(
+            text, 'levels',
+            'Each vector states how well it is confirmed (`verification.level`): %d encodings are printed in the '
+            'standard (`spec`), %d are confirmed by two or more tools (`confirmed`), %d by one tool (`single`), '
+            'and %d rest on the reference implementation alone (`reference-only`).'
+            % (lv.get('spec', 0), lv.get('confirmed', 0), lv.get('single', 0), lv.get('reference-only', 0)))
+    for m, v in vectors:
+        if v.id == 'SequenceExtensible.OneAddition.001':
+            e = vector_entry(m, Renderer(m), v, verification)
+            doc = dump_vectors_file({'vectors': [e]})
+            body = doc[doc.index('    {'):doc.rindex('\n  ]')]
+            body = '\n'.join(line[4:] for line in body.splitlines())
+            text = replace_block(text, 'example', '```json\n' + body + '\n```')
+    with open(path, 'w') as f:
+        f.write(text)
+
+
 def main():
     mods = load_cases()
     verification = load_verification()
@@ -135,6 +210,7 @@ def main():
     with open(os.path.join(ROOT, 'vectors', 'index.json'), 'w') as f:
         f.write('{\n  "format": %s,\n  "modules": [\n%s\n  ]\n}\n'
                 % (json.dumps(FORMAT), ',\n'.join('    ' + compact(i) for i in index)))
+    update_readme(mods, verification)
     print('%d modules, %d vectors' % (len(mods), total))
 
 

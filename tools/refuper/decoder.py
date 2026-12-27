@@ -315,7 +315,7 @@ class Decoder:
         out, cur, start = [], 0, True
         for x in o:
             if start and x == 0x80:
-                raise DecodeError('object identifier: subidentifier with leading 0x80')
+                self.lenient('object identifier: subidentifier with a leading 0x80 octet (X.690 8.19.2)')
             cur = (cur << 7) | (x & 0x7F)
             start = False
             if not x & 0x80:

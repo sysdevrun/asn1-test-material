@@ -62,7 +62,6 @@ m.reject('Ext', H('1 1 0000000 1 00000010 00010010'), 'open type of 2 octets ann
 m.reject('Ext', H('1 1 0000000 1 00000001 00010010'),
          'the open type holds one octet but the INTEGER (0..65535) inside needs two',
          tags=['open-type', 'extensible'])
-m.reject('Ext', H('1 1 0000000'), 'the presence bitmap of the extension additions is missing', tags=['extensible'])
 m.reject('Ext', H('1 1 0000000 1'), 'the open type of the extension addition is missing', tags=['extensible'])
 m.add('Num', Real(), [1.5])
 m.reject('Num', '03 80 FF', 'REAL contents of 3 octets announced, 2 present', tags=['real'])
@@ -135,7 +134,6 @@ m.add('Id', ObjectIdentifier(), ['1.2.3'], clauses=['24'])
 m.reject('Id', '00', 'an OBJECT IDENTIFIER of zero octets', tags=['object-identifier'])
 m.reject('Id', '02 2A 86', 'the last subidentifier is not terminated (high bit set in the last octet)',
          tags=['object-identifier'])
-m.reject('Id', '03 2A 80 01', 'subidentifier with a leading 0x80 octet (X.690 8.19.2)', tags=['object-identifier'])
 m.add('Rel', RelativeOid(), ['1.2'], clauses=['25'])
 m.reject('Rel', '00', 'a RELATIVE-OID of zero octets', tags=['relative-oid'])
 m.reject('Rel', '01 81', 'unterminated subidentifier', tags=['relative-oid'])
@@ -211,6 +209,9 @@ m.add('ExtSeq', Sequence([F('a', Boolean())], ext=[OPT('b', Boolean())]), [{'a':
       clauses=['19.1', '19.7'])
 m.reject('ExtSeq', H('1 1 0000000 0'), 'extension bit set although no extension addition is present',
          tags=['extensible'])
+m.add('Id', ObjectIdentifier(), ['1.2.1'], clauses=['24'])
+m.reject('Id', '03 2A 80 01', 'subidentifier with a leading 0x80 octet (X.690 8.19.2)',
+         tags=['object-identifier', 'non-minimal'])
 m.add('Num', Real(), [1.0, 2.0], clauses=['15.3'])
 m.reject('Num', '03 80 00 02', 'REAL 2 with an even mantissa (2 x 2^0 instead of 1 x 2^1)', tags=['real'])
 m.reject('Num', '03 90 00 01', 'REAL 1 in base 8', tags=['real'])

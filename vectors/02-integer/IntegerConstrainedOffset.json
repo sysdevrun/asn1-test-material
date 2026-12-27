@@ -16,6 +16,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "constrained whole number 1, as 1-(1)=0 in 1 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 1, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -32,6 +33,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "constrained whole number 2, as 2-(1)=1 in 1 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 1, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -48,6 +50,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 3, "bits": "000", "path": "", "desc": "constrained whole number 1, as 1-(1)=0 in 3 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 3, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -64,6 +67,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 3, "bits": "001", "path": "", "desc": "constrained whole number 2, as 2-(1)=1 in 3 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 3, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -80,6 +84,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 3, "bits": "011", "path": "", "desc": "constrained whole number 4, as 4-(1)=3 in 3 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 3, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -96,6 +101,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 3, "bits": "110", "path": "", "desc": "constrained whole number 7, as 7-(1)=6 in 3 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 3, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -112,6 +118,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 3, "bits": "111", "path": "", "desc": "constrained whole number 8, as 8-(1)=7 in 3 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 3, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -128,6 +135,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 4, "bits": "0000", "path": "", "desc": "constrained whole number 1, as 1-(1)=0 in 4 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -144,6 +152,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 4, "bits": "0001", "path": "", "desc": "constrained whole number 2, as 2-(1)=1 in 4 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -160,6 +169,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 4, "bits": "0100", "path": "", "desc": "constrained whole number 5, as 5-(1)=4 in 4 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -176,6 +186,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 4, "bits": "0111", "path": "", "desc": "constrained whole number 8, as 8-(1)=7 in 4 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -192,6 +203,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 4, "bits": "1000", "path": "", "desc": "constrained whole number 9, as 9-(1)=8 in 4 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -208,6 +220,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 2, "bits": "00", "path": "", "desc": "constrained whole number 3, as 3-(3)=0 in 2 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 2, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -224,6 +237,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 2, "bits": "01", "path": "", "desc": "constrained whole number 4, as 4-(3)=1 in 2 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 2, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -240,6 +254,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 2, "bits": "10", "path": "", "desc": "constrained whole number 5, as 5-(3)=2 in 2 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 2, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -256,6 +271,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 2, "bits": "11", "path": "", "desc": "constrained whole number 6, as 6-(3)=3 in 2 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 2, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -272,6 +288,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 4, "bits": "0000", "path": "", "desc": "constrained whole number 10, as 10-(10)=0 in 4 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -288,6 +305,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 4, "bits": "0001", "path": "", "desc": "constrained whole number 11, as 11-(10)=1 in 4 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -304,6 +322,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 4, "bits": "0101", "path": "", "desc": "constrained whole number 15, as 15-(10)=5 in 4 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -320,6 +339,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 4, "bits": "1001", "path": "", "desc": "constrained whole number 19, as 19-(10)=9 in 4 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -336,6 +356,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 4, "bits": "1010", "path": "", "desc": "constrained whole number 20, as 20-(10)=10 in 4 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -352,6 +373,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 6, "bits": "000000", "path": "", "desc": "constrained whole number 100, as 100-(100)=0 in 6 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 6, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -368,6 +390,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 6, "bits": "000001", "path": "", "desc": "constrained whole number 101, as 101-(100)=1 in 6 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 6, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -384,6 +407,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 6, "bits": "011111", "path": "", "desc": "constrained whole number 131, as 131-(100)=31 in 6 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 6, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -400,6 +424,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 6, "bits": "111110", "path": "", "desc": "constrained whole number 162, as 162-(100)=62 in 6 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 6, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -416,6 +441,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 6, "bits": "111111", "path": "", "desc": "constrained whole number 163, as 163-(100)=63 in 6 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 6, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -432,6 +458,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 7, "bits": "0000000", "path": "", "desc": "constrained whole number 100, as 100-(100)=0 in 7 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -448,6 +475,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 7, "bits": "0000001", "path": "", "desc": "constrained whole number 101, as 101-(100)=1 in 7 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -464,6 +492,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 7, "bits": "0100000", "path": "", "desc": "constrained whole number 132, as 132-(100)=32 in 7 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -480,6 +509,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 7, "bits": "0111111", "path": "", "desc": "constrained whole number 163, as 163-(100)=63 in 7 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -496,6 +526,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 7, "bits": "1000000", "path": "", "desc": "constrained whole number 164, as 164-(100)=64 in 7 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -512,6 +543,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "constrained whole number 1000, as 1000-(1000)=0 in 1 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 1, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -528,6 +560,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "constrained whole number 1001, as 1001-(1000)=1 in 1 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 1, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -544,6 +577,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "constrained whole number 255, as 255-(255)=0 in 1 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 1, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -560,6 +594,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "constrained whole number 256, as 256-(255)=1 in 1 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 1, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -576,6 +611,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "constrained whole number 256, as 256-(256)=0 in 8 bits", "clause": "13.2.2, 11.5.6"}
       ]
@@ -591,6 +627,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "constrained whole number 257, as 257-(256)=1 in 8 bits", "clause": "13.2.2, 11.5.6"}
       ]
@@ -606,6 +643,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "01111111", "path": "", "desc": "constrained whole number 383, as 383-(256)=127 in 8 bits", "clause": "13.2.2, 11.5.6"}
       ]
@@ -621,6 +659,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "11111110", "path": "", "desc": "constrained whole number 510, as 510-(256)=254 in 8 bits", "clause": "13.2.2, 11.5.6"}
       ]
@@ -636,6 +675,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "11111111", "path": "", "desc": "constrained whole number 511, as 511-(256)=255 in 8 bits", "clause": "13.2.2, 11.5.6"}
       ]
@@ -651,6 +691,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "constrained whole number 65535, as 65535-(65535)=0 in 1 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 1, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -667,6 +708,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "constrained whole number 65536, as 65536-(65535)=1 in 1 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 1, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -683,6 +725,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 16, "bits": "0000000000000000", "path": "", "desc": "constrained whole number 65536, as 65536-(65536)=0 in 16 bits", "clause": "13.2.2, 11.5.6"}
       ]
@@ -698,6 +741,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 16, "bits": "0000000000000001", "path": "", "desc": "constrained whole number 65537, as 65537-(65536)=1 in 16 bits", "clause": "13.2.2, 11.5.6"}
       ]
@@ -713,6 +757,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 16, "bits": "0111111111111111", "path": "", "desc": "constrained whole number 98303, as 98303-(65536)=32767 in 16 bits", "clause": "13.2.2, 11.5.6"}
       ]
@@ -728,6 +773,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 16, "bits": "1111111111111110", "path": "", "desc": "constrained whole number 131070, as 131070-(65536)=65534 in 16 bits", "clause": "13.2.2, 11.5.6"}
       ]
@@ -743,6 +789,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 16, "bits": "1111111111111111", "path": "", "desc": "constrained whole number 131071, as 131071-(65536)=65535 in 16 bits", "clause": "13.2.2, 11.5.6"}
       ]
@@ -758,6 +805,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "constrained whole number 1000000, as 1000000-(1000000)=0 in 8 bits", "clause": "13.2.2, 11.5.6"}
       ]
@@ -773,6 +821,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "constrained whole number 1000001, as 1000001-(1000000)=1 in 8 bits", "clause": "13.2.2, 11.5.6"}
       ]
@@ -788,6 +837,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "01111111", "path": "", "desc": "constrained whole number 1000127, as 1000127-(1000000)=127 in 8 bits", "clause": "13.2.2, 11.5.6"}
       ]
@@ -803,6 +853,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "11111110", "path": "", "desc": "constrained whole number 1000254, as 1000254-(1000000)=254 in 8 bits", "clause": "13.2.2, 11.5.6"}
       ]
@@ -818,6 +869,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "11111111", "path": "", "desc": "constrained whole number 1000255, as 1000255-(1000000)=255 in 8 bits", "clause": "13.2.2, 11.5.6"}
       ]
@@ -833,6 +885,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "constrained whole number 4294967295, as 4294967295-(4294967295)=0 in 1 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 1, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -849,6 +902,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "constrained whole number 4294967296, as 4294967296-(4294967295)=1 in 1 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 1, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -865,6 +919,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "constrained whole number -1, as -1-(-1)=0 in 1 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 1, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -881,6 +936,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "constrained whole number 0, as 0-(-1)=1 in 1 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 1, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -897,6 +953,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 2, "bits": "00", "path": "", "desc": "constrained whole number -1, as -1-(-1)=0 in 2 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 2, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -913,6 +970,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 2, "bits": "01", "path": "", "desc": "constrained whole number 0, as 0-(-1)=1 in 2 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 2, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -929,6 +987,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 2, "bits": "10", "path": "", "desc": "constrained whole number 1, as 1-(-1)=2 in 2 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 2, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -945,6 +1004,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 4, "bits": "0000", "path": "", "desc": "constrained whole number -8, as -8-(-8)=0 in 4 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -961,6 +1021,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 4, "bits": "0001", "path": "", "desc": "constrained whole number -7, as -7-(-8)=1 in 4 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -977,6 +1038,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 4, "bits": "0111", "path": "", "desc": "constrained whole number -1, as -1-(-8)=7 in 4 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -993,6 +1055,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 4, "bits": "1110", "path": "", "desc": "constrained whole number 6, as 6-(-8)=14 in 4 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1009,6 +1072,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 4, "bits": "1111", "path": "", "desc": "constrained whole number 7, as 7-(-8)=15 in 4 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1025,6 +1089,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "constrained whole number -128, as -128-(-128)=0 in 8 bits", "clause": "13.2.2, 11.5.6"}
       ]
@@ -1040,6 +1105,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "constrained whole number -127, as -127-(-128)=1 in 8 bits", "clause": "13.2.2, 11.5.6"}
       ]
@@ -1055,6 +1121,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "01111111", "path": "", "desc": "constrained whole number -1, as -1-(-128)=127 in 8 bits", "clause": "13.2.2, 11.5.6"}
       ]
@@ -1070,6 +1137,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "11111110", "path": "", "desc": "constrained whole number 126, as 126-(-128)=254 in 8 bits", "clause": "13.2.2, 11.5.6"}
       ]
@@ -1085,6 +1153,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "11111111", "path": "", "desc": "constrained whole number 127, as 127-(-128)=255 in 8 bits", "clause": "13.2.2, 11.5.6"}
       ]
@@ -1100,6 +1169,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 9, "bits": "000000000", "path": "", "desc": "constrained whole number -129, as -129-(-129)=0 in 9 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1116,6 +1186,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 9, "bits": "000000001", "path": "", "desc": "constrained whole number -128, as -128-(-129)=1 in 9 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1132,6 +1203,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 9, "bits": "010000000", "path": "", "desc": "constrained whole number -1, as -1-(-129)=128 in 9 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1148,6 +1220,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 9, "bits": "011111111", "path": "", "desc": "constrained whole number 126, as 126-(-129)=255 in 9 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1164,6 +1237,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 9, "bits": "100000000", "path": "", "desc": "constrained whole number 127, as 127-(-129)=256 in 9 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1180,6 +1254,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 9, "bits": "000000000", "path": "", "desc": "constrained whole number -128, as -128-(-128)=0 in 9 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1196,6 +1271,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 9, "bits": "000000001", "path": "", "desc": "constrained whole number -127, as -127-(-128)=1 in 9 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1212,6 +1288,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 9, "bits": "010000000", "path": "", "desc": "constrained whole number 0, as 0-(-128)=128 in 9 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1228,6 +1305,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 9, "bits": "011111111", "path": "", "desc": "constrained whole number 127, as 127-(-128)=255 in 9 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1244,6 +1322,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 9, "bits": "100000000", "path": "", "desc": "constrained whole number 128, as 128-(-128)=256 in 9 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1260,6 +1339,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 9, "bits": "000000000", "path": "", "desc": "constrained whole number -255, as -255-(-255)=0 in 9 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1276,6 +1356,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 9, "bits": "000000001", "path": "", "desc": "constrained whole number -254, as -254-(-255)=1 in 9 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1292,6 +1373,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 9, "bits": "011111111", "path": "", "desc": "constrained whole number 0, as 0-(-255)=255 in 9 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1308,6 +1390,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 9, "bits": "111111101", "path": "", "desc": "constrained whole number 254, as 254-(-255)=509 in 9 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1324,6 +1407,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 9, "bits": "111111110", "path": "", "desc": "constrained whole number 255, as 255-(-255)=510 in 9 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1340,6 +1424,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 9, "bits": "000000000", "path": "", "desc": "constrained whole number -256, as -256-(-256)=0 in 9 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1356,6 +1441,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 9, "bits": "000000001", "path": "", "desc": "constrained whole number -255, as -255-(-256)=1 in 9 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1372,6 +1458,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 9, "bits": "011111111", "path": "", "desc": "constrained whole number -1, as -1-(-256)=255 in 9 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1388,6 +1475,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 9, "bits": "111111110", "path": "", "desc": "constrained whole number 254, as 254-(-256)=510 in 9 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1404,6 +1492,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 9, "bits": "111111111", "path": "", "desc": "constrained whole number 255, as 255-(-256)=511 in 9 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1420,6 +1509,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 16, "bits": "0000000000000000", "path": "", "desc": "constrained whole number -32768, as -32768-(-32768)=0 in 16 bits", "clause": "13.2.2, 11.5.6"}
       ]
@@ -1435,6 +1525,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 16, "bits": "0000000000000001", "path": "", "desc": "constrained whole number -32767, as -32767-(-32768)=1 in 16 bits", "clause": "13.2.2, 11.5.6"}
       ]
@@ -1450,6 +1541,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 16, "bits": "0111111111111111", "path": "", "desc": "constrained whole number -1, as -1-(-32768)=32767 in 16 bits", "clause": "13.2.2, 11.5.6"}
       ]
@@ -1465,6 +1557,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 16, "bits": "1111111111111110", "path": "", "desc": "constrained whole number 32766, as 32766-(-32768)=65534 in 16 bits", "clause": "13.2.2, 11.5.6"}
       ]
@@ -1480,6 +1573,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 16, "bits": "1111111111111111", "path": "", "desc": "constrained whole number 32767, as 32767-(-32768)=65535 in 16 bits", "clause": "13.2.2, 11.5.6"}
       ]
@@ -1495,6 +1589,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 17, "bits": "00000000000000000", "path": "", "desc": "constrained whole number -32769, as -32769-(-32769)=0 in 17 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 17, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1511,6 +1606,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 17, "bits": "00000000000000001", "path": "", "desc": "constrained whole number -32768, as -32768-(-32769)=1 in 17 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 17, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1527,6 +1623,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 17, "bits": "01000000000000000", "path": "", "desc": "constrained whole number -1, as -1-(-32769)=32768 in 17 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 17, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1543,6 +1640,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 17, "bits": "01111111111111111", "path": "", "desc": "constrained whole number 32766, as 32766-(-32769)=65535 in 17 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 17, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1559,6 +1657,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 17, "bits": "10000000000000000", "path": "", "desc": "constrained whole number 32767, as 32767-(-32769)=65536 in 17 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 17, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1575,6 +1674,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 7, "bits": "0000000", "path": "", "desc": "constrained whole number -100, as -100-(-100)=0 in 7 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1591,6 +1691,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 7, "bits": "0000001", "path": "", "desc": "constrained whole number -99, as -99-(-100)=1 in 7 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1607,6 +1708,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 7, "bits": "0110001", "path": "", "desc": "constrained whole number -51, as -51-(-100)=49 in 7 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1623,6 +1725,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 7, "bits": "1100010", "path": "", "desc": "constrained whole number -2, as -2-(-100)=98 in 7 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1639,6 +1742,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 7, "bits": "1100011", "path": "", "desc": "constrained whole number -1, as -1-(-100)=99 in 7 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1655,6 +1759,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 4, "bits": "0000", "path": "", "desc": "constrained whole number -1000, as -1000-(-1000)=0 in 4 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1671,6 +1776,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 4, "bits": "0001", "path": "", "desc": "constrained whole number -999, as -999-(-1000)=1 in 4 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1687,6 +1793,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 4, "bits": "0101", "path": "", "desc": "constrained whole number -995, as -995-(-1000)=5 in 4 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1703,6 +1810,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 4, "bits": "1001", "path": "", "desc": "constrained whole number -991, as -991-(-1000)=9 in 4 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1719,6 +1827,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 4, "bits": "1010", "path": "", "desc": "constrained whole number -990, as -990-(-1000)=10 in 4 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1735,6 +1844,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 32, "bits": "00000000000000000000000000000000", "path": "", "desc": "constrained whole number -2147483648, as -2147483648-(-2147483648)=0 in 32 bits", "clause": "13.2.2, 11.5.6"}
       ]
@@ -1750,6 +1860,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 32, "bits": "00000000000000000000000000000001", "path": "", "desc": "constrained whole number -2147483647, as -2147483647-(-2147483648)=1 in 32 bits", "clause": "13.2.2, 11.5.6"}
       ]
@@ -1765,6 +1876,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 32, "bits": "01111111111111111111111111111111", "path": "", "desc": "constrained whole number -1, as -1-(-2147483648)=2147483647 in 32 bits", "clause": "13.2.2, 11.5.6"}
       ]
@@ -1780,6 +1892,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 32, "bits": "11111111111111111111111111111110", "path": "", "desc": "constrained whole number 2147483646, as 2147483646-(-2147483648)=4294967294 in 32 bits", "clause": "13.2.2, 11.5.6"}
       ]
@@ -1795,6 +1908,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 32, "bits": "11111111111111111111111111111111", "path": "", "desc": "constrained whole number 2147483647, as 2147483647-(-2147483648)=4294967295 in 32 bits", "clause": "13.2.2, 11.5.6"}
       ]
@@ -1810,6 +1924,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 31, "bits": "0000000000000000000000000000000", "path": "", "desc": "constrained whole number -2147483648, as -2147483648-(-2147483648)=0 in 31 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 31, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1826,6 +1941,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 31, "bits": "0000000000000000000000000000001", "path": "", "desc": "constrained whole number -2147483647, as -2147483647-(-2147483648)=1 in 31 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 31, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1842,6 +1958,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 31, "bits": "0111111111111111111111111111111", "path": "", "desc": "constrained whole number -1073741825, as -1073741825-(-2147483648)=1073741823 in 31 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 31, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1858,6 +1975,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 31, "bits": "1111111111111111111111111111110", "path": "", "desc": "constrained whole number -2, as -2-(-2147483648)=2147483646 in 31 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 31, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1874,6 +1992,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 31, "bits": "1111111111111111111111111111111", "path": "", "desc": "constrained whole number -1, as -1-(-2147483648)=2147483647 in 31 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 31, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1890,6 +2009,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 18, "bits": "000000000000000000", "path": "", "desc": "constrained whole number -99999, as -99999-(-99999)=0 in 18 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 18, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1906,6 +2026,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 18, "bits": "000000000000000001", "path": "", "desc": "constrained whole number -99998, as -99998-(-99999)=1 in 18 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 18, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1922,6 +2043,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 18, "bits": "011000011010011111", "path": "", "desc": "constrained whole number 0, as 0-(-99999)=99999 in 18 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 18, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1938,6 +2060,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 18, "bits": "110000110100111101", "path": "", "desc": "constrained whole number 99998, as 99998-(-99999)=199997 in 18 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 18, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1954,6 +2077,7 @@
       "canonical": true,
       "clauses": ["13.2.2", "11.5.6"],
       "tags": ["integer", "constrained"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 18, "bits": "110000110100111110", "path": "", "desc": "constrained whole number 99999, as 99999-(-99999)=199998 in 18 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 18, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}

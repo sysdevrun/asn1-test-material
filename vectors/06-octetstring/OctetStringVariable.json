@@ -16,6 +16,7 @@
       "canonical": true,
       "clauses": ["17.8", "11.9.4.1"],
       "tags": ["octetstring", "variable-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "length determinant: 0 octets, as 0-0=0 in 1 bits (range 0..1)", "clause": "11.9.4.1"},
         {"offset": 1, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -32,6 +33,7 @@
       "canonical": true,
       "clauses": ["17.8", "11.9.4.1"],
       "tags": ["octetstring", "variable-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "length determinant: 1 octets, as 1-0=1 in 1 bits (range 0..1)", "clause": "11.9.4.1"},
         {"offset": 1, "length": 8, "bits": "00000000", "path": "", "desc": "octet string value (1 octets)", "clause": "17"},
@@ -49,6 +51,7 @@
       "canonical": true,
       "clauses": ["17.8", "11.9.4.1"],
       "tags": ["octetstring", "variable-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "length determinant: 1 octets, as 1-0=1 in 1 bits (range 0..1)", "clause": "11.9.4.1"},
         {"offset": 1, "length": 8, "bits": "11111111", "path": "", "desc": "octet string value (1 octets)", "clause": "17"},
@@ -66,6 +69,7 @@
       "canonical": true,
       "clauses": ["17.8", "11.9.4.1"],
       "tags": ["octetstring", "variable-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "length determinant: 1 octets, as 1-1=0 in 1 bits (range 1..2)", "clause": "11.9.4.1"},
         {"offset": 1, "length": 8, "bits": "10101011", "path": "", "desc": "octet string value (1 octets)", "clause": "17"},
@@ -83,6 +87,7 @@
       "canonical": true,
       "clauses": ["17.8", "11.9.4.1"],
       "tags": ["octetstring", "variable-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "length determinant: 2 octets, as 2-1=1 in 1 bits (range 1..2)", "clause": "11.9.4.1"},
         {"offset": 1, "length": 16, "bits": "1010101111001101", "path": "", "desc": "octet string value (2 octets)", "clause": "17"},
@@ -100,6 +105,7 @@
       "canonical": true,
       "clauses": ["17.8", "11.9.4.1"],
       "tags": ["octetstring", "variable-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 2, "bits": "00", "path": "", "desc": "length determinant: 0 octets, as 0-0=0 in 2 bits (range 0..2)", "clause": "11.9.4.1"},
         {"offset": 2, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -116,6 +122,7 @@
       "canonical": true,
       "clauses": ["17.8", "11.9.4.1"],
       "tags": ["octetstring", "variable-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 2, "bits": "01", "path": "", "desc": "length determinant: 1 octets, as 1-0=1 in 2 bits (range 0..2)", "clause": "11.9.4.1"},
         {"offset": 2, "length": 8, "bits": "00000001", "path": "", "desc": "octet string value (1 octets)", "clause": "17"},
@@ -133,6 +140,7 @@
       "canonical": true,
       "clauses": ["17.8", "11.9.4.1"],
       "tags": ["octetstring", "variable-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 2, "bits": "10", "path": "", "desc": "length determinant: 2 octets, as 2-0=2 in 2 bits (range 0..2)", "clause": "11.9.4.1"},
         {"offset": 2, "length": 16, "bits": "0000000100000010", "path": "", "desc": "octet string value (2 octets)", "clause": "17"},
@@ -150,6 +158,7 @@
       "canonical": true,
       "clauses": ["17.8", "11.9.4.1"],
       "tags": ["octetstring", "variable-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 2, "bits": "00", "path": "", "desc": "length determinant: 3 octets, as 3-3=0 in 2 bits (range 3..6)", "clause": "11.9.4.1"},
         {"offset": 2, "length": 24, "bits": "000000000000011100001110", "path": "", "desc": "octet string value (3 octets)", "clause": "17"},
@@ -167,6 +176,7 @@
       "canonical": true,
       "clauses": ["17.8", "11.9.4.1"],
       "tags": ["octetstring", "variable-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 2, "bits": "01", "path": "", "desc": "length determinant: 4 octets, as 4-3=1 in 2 bits (range 3..6)", "clause": "11.9.4.1"},
         {"offset": 2, "length": 32, "bits": "00000000000001110000111000010101", "path": "", "desc": "octet string value (4 octets)", "clause": "17"},
@@ -184,6 +194,7 @@
       "canonical": true,
       "clauses": ["17.8", "11.9.4.1"],
       "tags": ["octetstring", "variable-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 2, "bits": "11", "path": "", "desc": "length determinant: 6 octets, as 6-3=3 in 2 bits (range 3..6)", "clause": "11.9.4.1"},
         {"offset": 2, "length": 48, "bits": "000000000000011100001110000101010001110000100011", "path": "", "desc": "octet string value (6 octets)", "clause": "17"},
@@ -201,6 +212,7 @@
       "canonical": true,
       "clauses": ["17.8", "11.9.4.1"],
       "tags": ["octetstring", "variable-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "length determinant: 0 octets, as 0-0=0 in 8 bits (range 0..255)", "clause": "11.9.4.1"}
       ]
@@ -216,6 +228,7 @@
       "canonical": true,
       "clauses": ["17.8", "11.9.4.1"],
       "tags": ["octetstring", "variable-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets, as 1-0=1 in 8 bits (range 0..255)", "clause": "11.9.4.1"},
         {"offset": 8, "length": 8, "bits": "00000000", "path": "", "desc": "octet string value (1 octets)", "clause": "17"}
@@ -232,6 +245,7 @@
       "canonical": true,
       "clauses": ["17.8", "11.9.4.1"],
       "tags": ["octetstring", "variable-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "11111111", "path": "", "desc": "length determinant: 255 octets, as 255-0=255 in 8 bits (range 0..255)", "clause": "11.9.4.1"},
         {"offset": 8, "length": 2040, "path": "", "desc": "octet string value (255 octets)", "clause": "17"}
@@ -248,6 +262,7 @@
       "canonical": true,
       "clauses": ["17.8", "11.9.4.1"],
       "tags": ["octetstring", "variable-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "length determinant: 1 octets, as 1-1=0 in 8 bits (range 1..256)", "clause": "11.9.4.1"},
         {"offset": 8, "length": 8, "bits": "00000000", "path": "", "desc": "octet string value (1 octets)", "clause": "17"}
@@ -264,6 +279,7 @@
       "canonical": true,
       "clauses": ["17.8", "11.9.4.1"],
       "tags": ["octetstring", "variable-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "11111111", "path": "", "desc": "length determinant: 256 octets, as 256-1=255 in 8 bits (range 1..256)", "clause": "11.9.4.1"},
         {"offset": 8, "length": 2048, "path": "", "desc": "octet string value (256 octets)", "clause": "17"}
@@ -280,6 +296,7 @@
       "canonical": true,
       "clauses": ["17.8", "11.9.4.1"],
       "tags": ["octetstring", "variable-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 9, "bits": "000000000", "path": "", "desc": "length determinant: 0 octets, as 0-0=0 in 9 bits (range 0..256)", "clause": "11.9.4.1"},
         {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -296,6 +313,7 @@
       "canonical": true,
       "clauses": ["17.8", "11.9.4.1"],
       "tags": ["octetstring", "variable-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 9, "bits": "100000000", "path": "", "desc": "length determinant: 256 octets, as 256-0=256 in 9 bits (range 0..256)", "clause": "11.9.4.1"},
         {"offset": 9, "length": 2048, "path": "", "desc": "octet string value (256 octets)", "clause": "17"},
@@ -313,6 +331,7 @@
       "canonical": true,
       "clauses": ["17.8", "11.9.4.1"],
       "tags": ["octetstring", "variable-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 4, "bits": "0000", "path": "", "desc": "length determinant: 10 octets, as 10-10=0 in 4 bits (range 10..20)", "clause": "11.9.4.1"},
         {"offset": 4, "length": 80, "path": "", "desc": "octet string value (10 octets)", "clause": "17"},
@@ -330,6 +349,7 @@
       "canonical": true,
       "clauses": ["17.8", "11.9.4.1"],
       "tags": ["octetstring", "variable-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 4, "bits": "0101", "path": "", "desc": "length determinant: 15 octets, as 15-10=5 in 4 bits (range 10..20)", "clause": "11.9.4.1"},
         {"offset": 4, "length": 120, "path": "", "desc": "octet string value (15 octets)", "clause": "17"},
@@ -347,6 +367,7 @@
       "canonical": true,
       "clauses": ["17.8", "11.9.4.1"],
       "tags": ["octetstring", "variable-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 4, "bits": "1010", "path": "", "desc": "length determinant: 20 octets, as 20-10=10 in 4 bits (range 10..20)", "clause": "11.9.4.1"},
         {"offset": 4, "length": 160, "path": "", "desc": "octet string value (20 octets)", "clause": "17"},
@@ -364,6 +385,7 @@
       "canonical": true,
       "clauses": ["17.8", "11.9.4.1"],
       "tags": ["octetstring", "variable-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 7, "bits": "0000000", "path": "", "desc": "length determinant: 500 octets, as 500-500=0 in 7 bits (range 500..600)", "clause": "11.9.4.1"},
         {"offset": 7, "length": 4000, "path": "", "desc": "octet string value (500 octets)", "clause": "17"},
@@ -381,6 +403,7 @@
       "canonical": true,
       "clauses": ["17.8", "11.9.4.1"],
       "tags": ["octetstring", "variable-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 7, "bits": "1100100", "path": "", "desc": "length determinant: 600 octets, as 600-500=100 in 7 bits (range 500..600)", "clause": "11.9.4.1"},
         {"offset": 7, "length": 4800, "path": "", "desc": "octet string value (600 octets)", "clause": "17"},
@@ -398,6 +421,7 @@
       "canonical": true,
       "clauses": ["17.8", "11.9.4.1"],
       "tags": ["octetstring", "variable-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 16, "bits": "0000000000000000", "path": "", "desc": "length determinant: 0 octets, as 0-0=0 in 16 bits (range 0..65535)", "clause": "11.9.4.1"}
       ]
@@ -413,6 +437,7 @@
       "canonical": true,
       "clauses": ["17.8", "11.9.4.1"],
       "tags": ["octetstring", "variable-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 16, "bits": "0000000000000001", "path": "", "desc": "length determinant: 1 octets, as 1-0=1 in 16 bits (range 0..65535)", "clause": "11.9.4.1"},
         {"offset": 16, "length": 8, "bits": "00000000", "path": "", "desc": "octet string value (1 octets)", "clause": "17"}
@@ -429,6 +454,7 @@
       "canonical": true,
       "clauses": ["17.8", "11.9.4.1"],
       "tags": ["octetstring", "variable-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 16, "bits": "0000000100101100", "path": "", "desc": "length determinant: 300 octets, as 300-0=300 in 16 bits (range 0..65535)", "clause": "11.9.4.1"},
         {"offset": 16, "length": 2400, "path": "", "desc": "octet string value (300 octets)", "clause": "17"}
@@ -442,7 +468,8 @@
       "value": "0102",
       "asn1": "'0102'H",
       "clauses": ["17.8", "11.9.4.1"],
-      "tags": ["octetstring", "variable-size"]
+      "tags": ["octetstring", "variable-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"}
     },
     {
       "id": "OctetStringVariable.From3To6.004",
@@ -452,7 +479,8 @@
       "value": "00000000000000",
       "asn1": "'00000000000000'H",
       "clauses": ["17.8", "11.9.4.1"],
-      "tags": ["octetstring", "variable-size"]
+      "tags": ["octetstring", "variable-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"}
     }
   ]
 }

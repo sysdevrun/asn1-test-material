@@ -16,6 +16,7 @@
       "canonical": true,
       "clauses": ["10.6.5"],
       "tags": ["useful-types", "utctime"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00001101", "path": "", "desc": "length determinant: 13 characters", "clause": "11.9.3.6"},
         {"offset": 8, "length": 91, "path": "", "desc": "13 characters x 7 bits; N=95 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
@@ -33,6 +34,7 @@
       "canonical": true,
       "clauses": ["10.6.5"],
       "tags": ["useful-types", "utctime"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00001101", "path": "", "desc": "length determinant: 13 characters", "clause": "11.9.3.6"},
         {"offset": 8, "length": 91, "path": "", "desc": "13 characters x 7 bits; N=95 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
@@ -50,6 +52,7 @@
       "canonical": true,
       "clauses": ["10.6.5"],
       "tags": ["useful-types", "utctime"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00001101", "path": "", "desc": "length determinant: 13 characters", "clause": "11.9.3.6"},
         {"offset": 8, "length": 91, "path": "", "desc": "13 characters x 7 bits; N=95 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
@@ -67,6 +70,7 @@
       "canonical": true,
       "clauses": ["10.6.5"],
       "tags": ["useful-types", "utctime"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00001101", "path": "", "desc": "length determinant: 13 characters", "clause": "11.9.3.6"},
         {"offset": 8, "length": 91, "path": "", "desc": "13 characters x 7 bits; N=95 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
@@ -84,6 +88,7 @@
       "canonical": true,
       "clauses": ["10.6.5"],
       "tags": ["useful-types", "generalizedtime"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00001111", "path": "", "desc": "length determinant: 15 characters", "clause": "11.9.3.6"},
         {"offset": 8, "length": 105, "path": "", "desc": "15 characters x 7 bits; N=95 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
@@ -101,6 +106,7 @@
       "canonical": true,
       "clauses": ["10.6.5"],
       "tags": ["useful-types", "generalizedtime"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00001111", "path": "", "desc": "length determinant: 15 characters", "clause": "11.9.3.6"},
         {"offset": 8, "length": 105, "path": "", "desc": "15 characters x 7 bits; N=95 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
@@ -118,6 +124,7 @@
       "canonical": true,
       "clauses": ["10.6.5"],
       "tags": ["useful-types", "generalizedtime"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00010001", "path": "", "desc": "length determinant: 17 characters", "clause": "11.9.3.6"},
         {"offset": 8, "length": 119, "path": "", "desc": "17 characters x 7 bits; N=95 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
@@ -135,6 +142,7 @@
       "canonical": true,
       "clauses": ["10.6.5"],
       "tags": ["useful-types", "generalizedtime"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00010011", "path": "", "desc": "length determinant: 19 characters", "clause": "11.9.3.6"},
         {"offset": 8, "length": 133, "path": "", "desc": "19 characters x 7 bits; N=95 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
@@ -152,6 +160,7 @@
       "canonical": true,
       "clauses": ["10.6.5"],
       "tags": ["useful-types", "generalizedtime"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00001111", "path": "", "desc": "length determinant: 15 characters", "clause": "11.9.3.6"},
         {"offset": 8, "length": 105, "path": "", "desc": "15 characters x 7 bits; N=95 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
@@ -169,6 +178,7 @@
       "canonical": true,
       "clauses": ["10.6.5"],
       "tags": ["useful-types", "utctime", "generalizedtime"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00001101", "path": "created", "desc": "length determinant: 13 characters", "clause": "11.9.3.6"},
         {"offset": 8, "length": 91, "path": "created", "desc": "13 characters x 7 bits; N=95 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
@@ -189,6 +199,7 @@
       "canonical": true,
       "clauses": ["10.6.5", "10.3.16"],
       "tags": ["useful-types", "utctime", "per-invisible"],
+      "verification": {"agree": ["asn1tools", "rasn"], "disagree": ["erlang"], "issues": ["UsefulTimeTypes"], "level": "confirmed", "unsupported": ["pycrate", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00001101", "path": "", "desc": "length determinant: 13 characters", "clause": "11.9.3.6"},
         {"offset": 8, "length": 91, "path": "", "desc": "13 characters x 7 bits; N=95 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},

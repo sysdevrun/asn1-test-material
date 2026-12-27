@@ -16,6 +16,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "bit string value (1 bits)", "clause": "16"},
         {"offset": 1, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -32,6 +33,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "bit string value (1 bits)", "clause": "16"},
         {"offset": 1, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -48,6 +50,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 2, "bits": "00", "path": "", "desc": "bit string value (2 bits)", "clause": "16"},
         {"offset": 2, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -64,6 +67,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 2, "bits": "11", "path": "", "desc": "bit string value (2 bits)", "clause": "16"},
         {"offset": 2, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -80,6 +84,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 2, "bits": "10", "path": "", "desc": "bit string value (2 bits)", "clause": "16"},
         {"offset": 2, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -96,6 +101,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 2, "bits": "01", "path": "", "desc": "bit string value (2 bits)", "clause": "16"},
         {"offset": 2, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -112,6 +118,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 3, "bits": "000", "path": "", "desc": "bit string value (3 bits)", "clause": "16"},
         {"offset": 3, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -128,6 +135,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 3, "bits": "111", "path": "", "desc": "bit string value (3 bits)", "clause": "16"},
         {"offset": 3, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -144,6 +152,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 3, "bits": "101", "path": "", "desc": "bit string value (3 bits)", "clause": "16"},
         {"offset": 3, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -160,6 +169,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 3, "bits": "001", "path": "", "desc": "bit string value (3 bits)", "clause": "16"},
         {"offset": 3, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -176,6 +186,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 3, "bits": "100", "path": "", "desc": "bit string value (3 bits)", "clause": "16"},
         {"offset": 3, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -192,6 +203,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 7, "bits": "0000000", "path": "", "desc": "bit string value (7 bits)", "clause": "16"},
         {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -208,6 +220,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 7, "bits": "1111111", "path": "", "desc": "bit string value (7 bits)", "clause": "16"},
         {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -224,6 +237,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 7, "bits": "1010101", "path": "", "desc": "bit string value (7 bits)", "clause": "16"},
         {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -240,6 +254,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 7, "bits": "0000001", "path": "", "desc": "bit string value (7 bits)", "clause": "16"},
         {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -256,6 +271,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 7, "bits": "1000000", "path": "", "desc": "bit string value (7 bits)", "clause": "16"},
         {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -272,6 +288,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "bit string value (8 bits)", "clause": "16"}
       ]
@@ -287,6 +304,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "11111111", "path": "", "desc": "bit string value (8 bits)", "clause": "16"}
       ]
@@ -302,6 +320,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "10101010", "path": "", "desc": "bit string value (8 bits)", "clause": "16"}
       ]
@@ -317,6 +336,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "bit string value (8 bits)", "clause": "16"}
       ]
@@ -332,6 +352,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "10000000", "path": "", "desc": "bit string value (8 bits)", "clause": "16"}
       ]
@@ -347,6 +368,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 9, "bits": "000000000", "path": "", "desc": "bit string value (9 bits)", "clause": "16"},
         {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -363,6 +385,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 9, "bits": "111111111", "path": "", "desc": "bit string value (9 bits)", "clause": "16"},
         {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -379,6 +402,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 9, "bits": "101010101", "path": "", "desc": "bit string value (9 bits)", "clause": "16"},
         {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -395,6 +419,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 9, "bits": "000000001", "path": "", "desc": "bit string value (9 bits)", "clause": "16"},
         {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -411,6 +436,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 9, "bits": "100000000", "path": "", "desc": "bit string value (9 bits)", "clause": "16"},
         {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -427,6 +453,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 15, "bits": "000000000000000", "path": "", "desc": "bit string value (15 bits)", "clause": "16"},
         {"offset": 15, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -443,6 +470,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 15, "bits": "111111111111111", "path": "", "desc": "bit string value (15 bits)", "clause": "16"},
         {"offset": 15, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -459,6 +487,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 15, "bits": "101010101010101", "path": "", "desc": "bit string value (15 bits)", "clause": "16"},
         {"offset": 15, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -475,6 +504,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 15, "bits": "000000000000001", "path": "", "desc": "bit string value (15 bits)", "clause": "16"},
         {"offset": 15, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -491,6 +521,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 15, "bits": "100000000000000", "path": "", "desc": "bit string value (15 bits)", "clause": "16"},
         {"offset": 15, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -507,6 +538,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 16, "bits": "0000000000000000", "path": "", "desc": "bit string value (16 bits)", "clause": "16"}
       ]
@@ -522,6 +554,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 16, "bits": "1111111111111111", "path": "", "desc": "bit string value (16 bits)", "clause": "16"}
       ]
@@ -537,6 +570,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 16, "bits": "1010101010101010", "path": "", "desc": "bit string value (16 bits)", "clause": "16"}
       ]
@@ -552,6 +586,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 16, "bits": "0000000000000001", "path": "", "desc": "bit string value (16 bits)", "clause": "16"}
       ]
@@ -567,6 +602,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 16, "bits": "1000000000000000", "path": "", "desc": "bit string value (16 bits)", "clause": "16"}
       ]
@@ -582,6 +618,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 17, "bits": "00000000000000000", "path": "", "desc": "bit string value (17 bits)", "clause": "16"},
         {"offset": 17, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -598,6 +635,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 17, "bits": "11111111111111111", "path": "", "desc": "bit string value (17 bits)", "clause": "16"},
         {"offset": 17, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -614,6 +652,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 17, "bits": "10101010101010101", "path": "", "desc": "bit string value (17 bits)", "clause": "16"},
         {"offset": 17, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -630,6 +669,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 17, "bits": "00000000000000001", "path": "", "desc": "bit string value (17 bits)", "clause": "16"},
         {"offset": 17, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -646,6 +686,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 17, "bits": "10000000000000000", "path": "", "desc": "bit string value (17 bits)", "clause": "16"},
         {"offset": 17, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -662,6 +703,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 23, "bits": "00000000000000000000000", "path": "", "desc": "bit string value (23 bits)", "clause": "16"},
         {"offset": 23, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -678,6 +720,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 23, "bits": "11111111111111111111111", "path": "", "desc": "bit string value (23 bits)", "clause": "16"},
         {"offset": 23, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -694,6 +737,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 23, "bits": "10101010101010101010101", "path": "", "desc": "bit string value (23 bits)", "clause": "16"},
         {"offset": 23, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -710,6 +754,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 23, "bits": "00000000000000000000001", "path": "", "desc": "bit string value (23 bits)", "clause": "16"},
         {"offset": 23, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -726,6 +771,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 23, "bits": "10000000000000000000000", "path": "", "desc": "bit string value (23 bits)", "clause": "16"},
         {"offset": 23, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -742,6 +788,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 24, "bits": "000000000000000000000000", "path": "", "desc": "bit string value (24 bits)", "clause": "16"}
       ]
@@ -757,6 +804,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 24, "bits": "111111111111111111111111", "path": "", "desc": "bit string value (24 bits)", "clause": "16"}
       ]
@@ -772,6 +820,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 24, "bits": "101010101010101010101010", "path": "", "desc": "bit string value (24 bits)", "clause": "16"}
       ]
@@ -787,6 +836,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 24, "bits": "000000000000000000000001", "path": "", "desc": "bit string value (24 bits)", "clause": "16"}
       ]
@@ -802,6 +852,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 24, "bits": "100000000000000000000000", "path": "", "desc": "bit string value (24 bits)", "clause": "16"}
       ]
@@ -817,6 +868,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 25, "bits": "0000000000000000000000000", "path": "", "desc": "bit string value (25 bits)", "clause": "16"},
         {"offset": 25, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -833,6 +885,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 25, "bits": "1111111111111111111111111", "path": "", "desc": "bit string value (25 bits)", "clause": "16"},
         {"offset": 25, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -849,6 +902,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 25, "bits": "1010101010101010101010101", "path": "", "desc": "bit string value (25 bits)", "clause": "16"},
         {"offset": 25, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -865,6 +919,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 25, "bits": "0000000000000000000000001", "path": "", "desc": "bit string value (25 bits)", "clause": "16"},
         {"offset": 25, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -881,6 +936,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 25, "bits": "1000000000000000000000000", "path": "", "desc": "bit string value (25 bits)", "clause": "16"},
         {"offset": 25, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -897,6 +953,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 31, "bits": "0000000000000000000000000000000", "path": "", "desc": "bit string value (31 bits)", "clause": "16"},
         {"offset": 31, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -913,6 +970,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 31, "bits": "1111111111111111111111111111111", "path": "", "desc": "bit string value (31 bits)", "clause": "16"},
         {"offset": 31, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -929,6 +987,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 31, "bits": "1010101010101010101010101010101", "path": "", "desc": "bit string value (31 bits)", "clause": "16"},
         {"offset": 31, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -945,6 +1004,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 31, "bits": "0000000000000000000000000000001", "path": "", "desc": "bit string value (31 bits)", "clause": "16"},
         {"offset": 31, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -961,6 +1021,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 31, "bits": "1000000000000000000000000000000", "path": "", "desc": "bit string value (31 bits)", "clause": "16"},
         {"offset": 31, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -977,6 +1038,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 32, "bits": "00000000000000000000000000000000", "path": "", "desc": "bit string value (32 bits)", "clause": "16"}
       ]
@@ -992,6 +1054,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 32, "bits": "11111111111111111111111111111111", "path": "", "desc": "bit string value (32 bits)", "clause": "16"}
       ]
@@ -1007,6 +1070,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 32, "bits": "10101010101010101010101010101010", "path": "", "desc": "bit string value (32 bits)", "clause": "16"}
       ]
@@ -1022,6 +1086,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 32, "bits": "00000000000000000000000000000001", "path": "", "desc": "bit string value (32 bits)", "clause": "16"}
       ]
@@ -1037,6 +1102,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 32, "bits": "10000000000000000000000000000000", "path": "", "desc": "bit string value (32 bits)", "clause": "16"}
       ]
@@ -1052,6 +1118,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 33, "bits": "000000000000000000000000000000000", "path": "", "desc": "bit string value (33 bits)", "clause": "16"},
         {"offset": 33, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1068,6 +1135,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 33, "bits": "111111111111111111111111111111111", "path": "", "desc": "bit string value (33 bits)", "clause": "16"},
         {"offset": 33, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1084,6 +1152,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 33, "bits": "101010101010101010101010101010101", "path": "", "desc": "bit string value (33 bits)", "clause": "16"},
         {"offset": 33, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1100,6 +1169,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 33, "bits": "000000000000000000000000000000001", "path": "", "desc": "bit string value (33 bits)", "clause": "16"},
         {"offset": 33, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1116,6 +1186,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 33, "bits": "100000000000000000000000000000000", "path": "", "desc": "bit string value (33 bits)", "clause": "16"},
         {"offset": 33, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1132,6 +1203,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 63, "bits": "000000000000000000000000000000000000000000000000000000000000000", "path": "", "desc": "bit string value (63 bits)", "clause": "16"},
         {"offset": 63, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1148,6 +1220,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 63, "bits": "111111111111111111111111111111111111111111111111111111111111111", "path": "", "desc": "bit string value (63 bits)", "clause": "16"},
         {"offset": 63, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1164,6 +1237,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 63, "bits": "101010101010101010101010101010101010101010101010101010101010101", "path": "", "desc": "bit string value (63 bits)", "clause": "16"},
         {"offset": 63, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1180,6 +1254,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 63, "bits": "000000000000000000000000000000000000000000000000000000000000001", "path": "", "desc": "bit string value (63 bits)", "clause": "16"},
         {"offset": 63, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1196,6 +1271,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 63, "bits": "100000000000000000000000000000000000000000000000000000000000000", "path": "", "desc": "bit string value (63 bits)", "clause": "16"},
         {"offset": 63, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1212,6 +1288,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 64, "bits": "0000000000000000000000000000000000000000000000000000000000000000", "path": "", "desc": "bit string value (64 bits)", "clause": "16"}
       ]
@@ -1227,6 +1304,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 64, "bits": "1111111111111111111111111111111111111111111111111111111111111111", "path": "", "desc": "bit string value (64 bits)", "clause": "16"}
       ]
@@ -1242,6 +1320,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 64, "bits": "1010101010101010101010101010101010101010101010101010101010101010", "path": "", "desc": "bit string value (64 bits)", "clause": "16"}
       ]
@@ -1257,6 +1336,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 64, "bits": "0000000000000000000000000000000000000000000000000000000000000001", "path": "", "desc": "bit string value (64 bits)", "clause": "16"}
       ]
@@ -1272,6 +1352,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 64, "bits": "1000000000000000000000000000000000000000000000000000000000000000", "path": "", "desc": "bit string value (64 bits)", "clause": "16"}
       ]
@@ -1287,6 +1368,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 65, "path": "", "desc": "bit string value (65 bits)", "clause": "16"},
         {"offset": 65, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1303,6 +1385,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 65, "path": "", "desc": "bit string value (65 bits)", "clause": "16"},
         {"offset": 65, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1319,6 +1402,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 65, "path": "", "desc": "bit string value (65 bits)", "clause": "16"},
         {"offset": 65, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1335,6 +1419,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 65, "path": "", "desc": "bit string value (65 bits)", "clause": "16"},
         {"offset": 65, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1351,6 +1436,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 65, "path": "", "desc": "bit string value (65 bits)", "clause": "16"},
         {"offset": 65, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1367,6 +1453,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 100, "path": "", "desc": "bit string value (100 bits)", "clause": "16"},
         {"offset": 100, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1383,6 +1470,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 100, "path": "", "desc": "bit string value (100 bits)", "clause": "16"},
         {"offset": 100, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1399,6 +1487,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 100, "path": "", "desc": "bit string value (100 bits)", "clause": "16"},
         {"offset": 100, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1415,6 +1504,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 100, "path": "", "desc": "bit string value (100 bits)", "clause": "16"},
         {"offset": 100, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1431,6 +1521,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 100, "path": "", "desc": "bit string value (100 bits)", "clause": "16"},
         {"offset": 100, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1447,6 +1538,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 128, "path": "", "desc": "bit string value (128 bits)", "clause": "16"}
       ]
@@ -1462,6 +1554,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 128, "path": "", "desc": "bit string value (128 bits)", "clause": "16"}
       ]
@@ -1477,6 +1570,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 128, "path": "", "desc": "bit string value (128 bits)", "clause": "16"}
       ]
@@ -1492,6 +1586,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 128, "path": "", "desc": "bit string value (128 bits)", "clause": "16"}
       ]
@@ -1507,6 +1602,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 128, "path": "", "desc": "bit string value (128 bits)", "clause": "16"}
       ]
@@ -1522,6 +1618,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 129, "path": "", "desc": "bit string value (129 bits)", "clause": "16"},
         {"offset": 129, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1538,6 +1635,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 129, "path": "", "desc": "bit string value (129 bits)", "clause": "16"},
         {"offset": 129, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1554,6 +1652,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 129, "path": "", "desc": "bit string value (129 bits)", "clause": "16"},
         {"offset": 129, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1570,6 +1669,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 129, "path": "", "desc": "bit string value (129 bits)", "clause": "16"},
         {"offset": 129, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1586,6 +1686,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 129, "path": "", "desc": "bit string value (129 bits)", "clause": "16"},
         {"offset": 129, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -1602,6 +1703,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 256, "path": "", "desc": "bit string value (256 bits)", "clause": "16"}
       ]
@@ -1617,6 +1719,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 256, "path": "", "desc": "bit string value (256 bits)", "clause": "16"}
       ]
@@ -1632,6 +1735,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 256, "path": "", "desc": "bit string value (256 bits)", "clause": "16"}
       ]
@@ -1647,6 +1751,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 256, "path": "", "desc": "bit string value (256 bits)", "clause": "16"}
       ]
@@ -1662,6 +1767,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 256, "path": "", "desc": "bit string value (256 bits)", "clause": "16"}
       ]
@@ -1677,6 +1783,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 3, "bits": "101", "path": "a", "desc": "bit string value (3 bits)", "clause": "16"},
         {"offset": 3, "length": 5, "bits": "11111", "path": "b", "desc": "bit string value (5 bits)", "clause": "16"},
@@ -1695,6 +1802,7 @@
       "canonical": true,
       "clauses": ["16.9", "16.10"],
       "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 3, "bits": "000", "path": "a", "desc": "bit string value (3 bits)", "clause": "16"},
         {"offset": 3, "length": 5, "bits": "00000", "path": "b", "desc": "bit string value (5 bits)", "clause": "16"},
@@ -1710,7 +1818,8 @@
       "value": {"value": "AA", "length": 7},
       "asn1": "'1010101'B",
       "clauses": ["16.9", "16.10"],
-      "tags": ["bitstring", "fixed-size"]
+      "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"}
     },
     {
       "id": "BitStringFixed.Bits8.006",
@@ -1720,7 +1829,8 @@
       "value": {"value": "AA80", "length": 9},
       "asn1": "'101010101'B",
       "clauses": ["16.9", "16.10"],
-      "tags": ["bitstring", "fixed-size"]
+      "tags": ["bitstring", "fixed-size"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"}
     }
   ]
 }

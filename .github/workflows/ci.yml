@@ -1,0 +1,32 @@
+name: corpus
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  corpus:
+    name: Regenerate and validate the corpus
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: pip install jsonschema
+      # Rebuilds schemas/ and vectors/ with the reference encoder (which re-decodes every
+      # vector with the reference decoder), fails if a committed file changes, and validates
+      # the vector files against docs/vector.schema.json.
+      - run: python tools/check.py
+
+  python-oracles:
+    name: asn1tools and pycrate still behave as recorded
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: pip install -r requirements.txt
+      - run: python tools/oracles/asn1tools_oracle.py --check
+      - run: python tools/oracles/pycrate_oracle.py --check

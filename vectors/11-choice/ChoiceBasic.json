@@ -17,6 +17,7 @@
       "canonical": true,
       "clauses": ["23.6", "23.2", "23.4"],
       "tags": ["choice"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 0, "bits": "", "path": "", "desc": "single root alternative: no index", "clause": "23.4"},
         {"offset": 0, "length": 8, "bits": "10100101", "path": "only", "desc": "constrained whole number 165, as 165-(0)=165 in 8 bits", "clause": "13.2.2, 11.5.6"}
@@ -33,6 +34,7 @@
       "canonical": true,
       "clauses": ["23.6", "23.2"],
       "tags": ["choice"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "choice index of a0 = 0 in 1 bits (2 root alternatives)", "clause": "23.6"},
         {"offset": 1, "length": 4, "bits": "0001", "path": "a0", "desc": "constrained whole number 1, as 1-(0)=1 in 4 bits", "clause": "13.2.2, 11.5.6"},
@@ -50,6 +52,7 @@
       "canonical": true,
       "clauses": ["23.6", "23.2"],
       "tags": ["choice"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "choice index of a1 = 1 in 1 bits (2 root alternatives)", "clause": "23.6"},
         {"offset": 1, "length": 4, "bits": "0010", "path": "a1", "desc": "constrained whole number 2, as 2-(0)=2 in 4 bits", "clause": "13.2.2, 11.5.6"},
@@ -67,6 +70,7 @@
       "canonical": true,
       "clauses": ["23.6", "23.2"],
       "tags": ["choice"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 2, "bits": "00", "path": "", "desc": "choice index of a0 = 0 in 2 bits (3 root alternatives)", "clause": "23.6"},
         {"offset": 2, "length": 4, "bits": "0001", "path": "a0", "desc": "constrained whole number 1, as 1-(0)=1 in 4 bits", "clause": "13.2.2, 11.5.6"},
@@ -84,6 +88,7 @@
       "canonical": true,
       "clauses": ["23.6", "23.2"],
       "tags": ["choice"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 2, "bits": "01", "path": "", "desc": "choice index of a1 = 1 in 2 bits (3 root alternatives)", "clause": "23.6"},
         {"offset": 2, "length": 4, "bits": "0010", "path": "a1", "desc": "constrained whole number 2, as 2-(0)=2 in 4 bits", "clause": "13.2.2, 11.5.6"},
@@ -101,6 +106,7 @@
       "canonical": true,
       "clauses": ["23.6", "23.2"],
       "tags": ["choice"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 2, "bits": "10", "path": "", "desc": "choice index of a2 = 2 in 2 bits (3 root alternatives)", "clause": "23.6"},
         {"offset": 2, "length": 4, "bits": "0011", "path": "a2", "desc": "constrained whole number 3, as 3-(0)=3 in 4 bits", "clause": "13.2.2, 11.5.6"},
@@ -118,6 +124,7 @@
       "canonical": true,
       "clauses": ["23.6", "23.2"],
       "tags": ["choice"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 2, "bits": "00", "path": "", "desc": "choice index of a0 = 0 in 2 bits (4 root alternatives)", "clause": "23.6"},
         {"offset": 2, "length": 4, "bits": "0001", "path": "a0", "desc": "constrained whole number 1, as 1-(0)=1 in 4 bits", "clause": "13.2.2, 11.5.6"},
@@ -135,6 +142,7 @@
       "canonical": true,
       "clauses": ["23.6", "23.2"],
       "tags": ["choice"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 2, "bits": "01", "path": "", "desc": "choice index of a1 = 1 in 2 bits (4 root alternatives)", "clause": "23.6"},
         {"offset": 2, "length": 4, "bits": "0010", "path": "a1", "desc": "constrained whole number 2, as 2-(0)=2 in 4 bits", "clause": "13.2.2, 11.5.6"},
@@ -152,6 +160,7 @@
       "canonical": true,
       "clauses": ["23.6", "23.2"],
       "tags": ["choice"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 2, "bits": "10", "path": "", "desc": "choice index of a2 = 2 in 2 bits (4 root alternatives)", "clause": "23.6"},
         {"offset": 2, "length": 4, "bits": "0011", "path": "a2", "desc": "constrained whole number 3, as 3-(0)=3 in 4 bits", "clause": "13.2.2, 11.5.6"},
@@ -169,6 +178,7 @@
       "canonical": true,
       "clauses": ["23.6", "23.2"],
       "tags": ["choice"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 2, "bits": "11", "path": "", "desc": "choice index of a3 = 3 in 2 bits (4 root alternatives)", "clause": "23.6"},
         {"offset": 2, "length": 4, "bits": "0100", "path": "a3", "desc": "constrained whole number 4, as 4-(0)=4 in 4 bits", "clause": "13.2.2, 11.5.6"},
@@ -186,6 +196,7 @@
       "canonical": true,
       "clauses": ["23.6", "23.2"],
       "tags": ["choice"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 3, "bits": "000", "path": "", "desc": "choice index of a0 = 0 in 3 bits (5 root alternatives)", "clause": "23.6"},
         {"offset": 3, "length": 4, "bits": "0001", "path": "a0", "desc": "constrained whole number 1, as 1-(0)=1 in 4 bits", "clause": "13.2.2, 11.5.6"},
@@ -203,6 +214,7 @@
       "canonical": true,
       "clauses": ["23.6", "23.2"],
       "tags": ["choice"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 3, "bits": "001", "path": "", "desc": "choice index of a1 = 1 in 3 bits (5 root alternatives)", "clause": "23.6"},
         {"offset": 3, "length": 4, "bits": "0010", "path": "a1", "desc": "constrained whole number 2, as 2-(0)=2 in 4 bits", "clause": "13.2.2, 11.5.6"},
@@ -220,6 +232,7 @@
       "canonical": true,
       "clauses": ["23.6", "23.2"],
       "tags": ["choice"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 3, "bits": "010", "path": "", "desc": "choice index of a2 = 2 in 3 bits (5 root alternatives)", "clause": "23.6"},
         {"offset": 3, "length": 4, "bits": "0011", "path": "a2", "desc": "constrained whole number 3, as 3-(0)=3 in 4 bits", "clause": "13.2.2, 11.5.6"},
@@ -237,6 +250,7 @@
       "canonical": true,
       "clauses": ["23.6", "23.2"],
       "tags": ["choice"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 3, "bits": "100", "path": "", "desc": "choice index of a4 = 4 in 3 bits (5 root alternatives)", "clause": "23.6"},
         {"offset": 3, "length": 4, "bits": "0101", "path": "a4", "desc": "constrained whole number 5, as 5-(0)=5 in 4 bits", "clause": "13.2.2, 11.5.6"},
@@ -254,6 +268,7 @@
       "canonical": true,
       "clauses": ["23.6", "23.2"],
       "tags": ["choice"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 3, "bits": "000", "path": "", "desc": "choice index of a0 = 0 in 3 bits (8 root alternatives)", "clause": "23.6"},
         {"offset": 3, "length": 4, "bits": "0001", "path": "a0", "desc": "constrained whole number 1, as 1-(0)=1 in 4 bits", "clause": "13.2.2, 11.5.6"},
@@ -271,6 +286,7 @@
       "canonical": true,
       "clauses": ["23.6", "23.2"],
       "tags": ["choice"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 3, "bits": "001", "path": "", "desc": "choice index of a1 = 1 in 3 bits (8 root alternatives)", "clause": "23.6"},
         {"offset": 3, "length": 4, "bits": "0010", "path": "a1", "desc": "constrained whole number 2, as 2-(0)=2 in 4 bits", "clause": "13.2.2, 11.5.6"},
@@ -288,6 +304,7 @@
       "canonical": true,
       "clauses": ["23.6", "23.2"],
       "tags": ["choice"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 3, "bits": "100", "path": "", "desc": "choice index of a4 = 4 in 3 bits (8 root alternatives)", "clause": "23.6"},
         {"offset": 3, "length": 4, "bits": "0101", "path": "a4", "desc": "constrained whole number 5, as 5-(0)=5 in 4 bits", "clause": "13.2.2, 11.5.6"},
@@ -305,6 +322,7 @@
       "canonical": true,
       "clauses": ["23.6", "23.2"],
       "tags": ["choice"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 3, "bits": "111", "path": "", "desc": "choice index of a7 = 7 in 3 bits (8 root alternatives)", "clause": "23.6"},
         {"offset": 3, "length": 4, "bits": "1000", "path": "a7", "desc": "constrained whole number 8, as 8-(0)=8 in 4 bits", "clause": "13.2.2, 11.5.6"},
@@ -322,6 +340,7 @@
       "canonical": true,
       "clauses": ["23.6", "23.2"],
       "tags": ["choice"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 4, "bits": "0000", "path": "", "desc": "choice index of a0 = 0 in 4 bits (9 root alternatives)", "clause": "23.6"},
         {"offset": 4, "length": 4, "bits": "0001", "path": "a0", "desc": "constrained whole number 1, as 1-(0)=1 in 4 bits", "clause": "13.2.2, 11.5.6"}
@@ -338,6 +357,7 @@
       "canonical": true,
       "clauses": ["23.6", "23.2"],
       "tags": ["choice"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 4, "bits": "0001", "path": "", "desc": "choice index of a1 = 1 in 4 bits (9 root alternatives)", "clause": "23.6"},
         {"offset": 4, "length": 4, "bits": "0010", "path": "a1", "desc": "constrained whole number 2, as 2-(0)=2 in 4 bits", "clause": "13.2.2, 11.5.6"}
@@ -354,6 +374,7 @@
       "canonical": true,
       "clauses": ["23.6", "23.2"],
       "tags": ["choice"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 4, "bits": "0100", "path": "", "desc": "choice index of a4 = 4 in 4 bits (9 root alternatives)", "clause": "23.6"},
         {"offset": 4, "length": 4, "bits": "0101", "path": "a4", "desc": "constrained whole number 5, as 5-(0)=5 in 4 bits", "clause": "13.2.2, 11.5.6"}
@@ -370,6 +391,7 @@
       "canonical": true,
       "clauses": ["23.6", "23.2"],
       "tags": ["choice"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 4, "bits": "1000", "path": "", "desc": "choice index of a8 = 8 in 4 bits (9 root alternatives)", "clause": "23.6"},
         {"offset": 4, "length": 4, "bits": "1001", "path": "a8", "desc": "constrained whole number 9, as 9-(0)=9 in 4 bits", "clause": "13.2.2, 11.5.6"}
@@ -386,6 +408,7 @@
       "canonical": true,
       "clauses": ["23.6", "23.2"],
       "tags": ["choice"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 4, "bits": "0000", "path": "", "desc": "choice index of a0 = 0 in 4 bits (16 root alternatives)", "clause": "23.6"},
         {"offset": 4, "length": 4, "bits": "0001", "path": "a0", "desc": "constrained whole number 1, as 1-(0)=1 in 4 bits", "clause": "13.2.2, 11.5.6"}
@@ -402,6 +425,7 @@
       "canonical": true,
       "clauses": ["23.6", "23.2"],
       "tags": ["choice"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 4, "bits": "0001", "path": "", "desc": "choice index of a1 = 1 in 4 bits (16 root alternatives)", "clause": "23.6"},
         {"offset": 4, "length": 4, "bits": "0010", "path": "a1", "desc": "constrained whole number 2, as 2-(0)=2 in 4 bits", "clause": "13.2.2, 11.5.6"}
@@ -418,6 +442,7 @@
       "canonical": true,
       "clauses": ["23.6", "23.2"],
       "tags": ["choice"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 4, "bits": "1000", "path": "", "desc": "choice index of a8 = 8 in 4 bits (16 root alternatives)", "clause": "23.6"},
         {"offset": 4, "length": 4, "bits": "1001", "path": "a8", "desc": "constrained whole number 9, as 9-(0)=9 in 4 bits", "clause": "13.2.2, 11.5.6"}
@@ -434,6 +459,7 @@
       "canonical": true,
       "clauses": ["23.6", "23.2"],
       "tags": ["choice"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 4, "bits": "1111", "path": "", "desc": "choice index of a15 = 15 in 4 bits (16 root alternatives)", "clause": "23.6"},
         {"offset": 4, "length": 4, "bits": "0000", "path": "a15", "desc": "constrained whole number 0, as 0-(0)=0 in 4 bits", "clause": "13.2.2, 11.5.6"}
@@ -450,6 +476,7 @@
       "canonical": true,
       "clauses": ["23.6", "23.2"],
       "tags": ["choice"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 5, "bits": "00000", "path": "", "desc": "choice index of a0 = 0 in 5 bits (17 root alternatives)", "clause": "23.6"},
         {"offset": 5, "length": 4, "bits": "0001", "path": "a0", "desc": "constrained whole number 1, as 1-(0)=1 in 4 bits", "clause": "13.2.2, 11.5.6"},
@@ -467,6 +494,7 @@
       "canonical": true,
       "clauses": ["23.6", "23.2"],
       "tags": ["choice"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 5, "bits": "00001", "path": "", "desc": "choice index of a1 = 1 in 5 bits (17 root alternatives)", "clause": "23.6"},
         {"offset": 5, "length": 4, "bits": "0010", "path": "a1", "desc": "constrained whole number 2, as 2-(0)=2 in 4 bits", "clause": "13.2.2, 11.5.6"},
@@ -484,6 +512,7 @@
       "canonical": true,
       "clauses": ["23.6", "23.2"],
       "tags": ["choice"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 5, "bits": "01000", "path": "", "desc": "choice index of a8 = 8 in 5 bits (17 root alternatives)", "clause": "23.6"},
         {"offset": 5, "length": 4, "bits": "1001", "path": "a8", "desc": "constrained whole number 9, as 9-(0)=9 in 4 bits", "clause": "13.2.2, 11.5.6"},
@@ -501,6 +530,7 @@
       "canonical": true,
       "clauses": ["23.6", "23.2"],
       "tags": ["choice"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 5, "bits": "10000", "path": "", "desc": "choice index of a16 = 16 in 5 bits (17 root alternatives)", "clause": "23.6"},
         {"offset": 5, "length": 4, "bits": "0001", "path": "a16", "desc": "constrained whole number 1, as 1-(0)=1 in 4 bits", "clause": "13.2.2, 11.5.6"},
@@ -518,6 +548,7 @@
       "canonical": true,
       "clauses": ["23.6", "23.2"],
       "tags": ["choice"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 6, "bits": "000000", "path": "", "desc": "choice index of a0 = 0 in 6 bits (33 root alternatives)", "clause": "23.6"},
         {"offset": 6, "length": 4, "bits": "0001", "path": "a0", "desc": "constrained whole number 1, as 1-(0)=1 in 4 bits", "clause": "13.2.2, 11.5.6"},
@@ -535,6 +566,7 @@
       "canonical": true,
       "clauses": ["23.6", "23.2"],
       "tags": ["choice"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 6, "bits": "000001", "path": "", "desc": "choice index of a1 = 1 in 6 bits (33 root alternatives)", "clause": "23.6"},
         {"offset": 6, "length": 4, "bits": "0010", "path": "a1", "desc": "constrained whole number 2, as 2-(0)=2 in 4 bits", "clause": "13.2.2, 11.5.6"},
@@ -552,6 +584,7 @@
       "canonical": true,
       "clauses": ["23.6", "23.2"],
       "tags": ["choice"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 6, "bits": "010000", "path": "", "desc": "choice index of a16 = 16 in 6 bits (33 root alternatives)", "clause": "23.6"},
         {"offset": 6, "length": 4, "bits": "0001", "path": "a16", "desc": "constrained whole number 1, as 1-(0)=1 in 4 bits", "clause": "13.2.2, 11.5.6"},
@@ -569,6 +602,7 @@
       "canonical": true,
       "clauses": ["23.6", "23.2"],
       "tags": ["choice"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 6, "bits": "100000", "path": "", "desc": "choice index of a32 = 32 in 6 bits (33 root alternatives)", "clause": "23.6"},
         {"offset": 6, "length": 4, "bits": "0001", "path": "a32", "desc": "constrained whole number 1, as 1-(0)=1 in 4 bits", "clause": "13.2.2, 11.5.6"},
@@ -586,6 +620,7 @@
       "canonical": true,
       "clauses": ["23.6", "23.2"],
       "tags": ["choice"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 3, "bits": "000", "path": "", "desc": "choice index of flag = 0 in 3 bits (7 root alternatives)", "clause": "23.6"},
         {"offset": 3, "length": 1, "bits": "1", "path": "flag", "desc": "BOOLEAN TRUE", "clause": "12.2"},
@@ -603,6 +638,7 @@
       "canonical": true,
       "clauses": ["23.6", "23.2"],
       "tags": ["choice"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 3, "bits": "000", "path": "", "desc": "choice index of flag = 0 in 3 bits (7 root alternatives)", "clause": "23.6"},
         {"offset": 3, "length": 1, "bits": "0", "path": "flag", "desc": "BOOLEAN FALSE", "clause": "12.2"},
@@ -620,6 +656,7 @@
       "canonical": true,
       "clauses": ["23.6", "23.2"],
       "tags": ["choice"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 3, "bits": "001", "path": "", "desc": "choice index of number = 1 in 3 bits (7 root alternatives)", "clause": "23.6"},
         {"offset": 3, "length": 8, "bits": "00000001", "path": "number", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
@@ -638,6 +675,7 @@
       "canonical": true,
       "clauses": ["23.6", "23.2"],
       "tags": ["choice"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 3, "bits": "001", "path": "", "desc": "choice index of number = 1 in 3 bits (7 root alternatives)", "clause": "23.6"},
         {"offset": 3, "length": 8, "bits": "00000011", "path": "number", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
@@ -656,6 +694,7 @@
       "canonical": true,
       "clauses": ["23.6", "23.2"],
       "tags": ["choice"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 3, "bits": "010", "path": "", "desc": "choice index of text = 2 in 3 bits (7 root alternatives)", "clause": "23.6"},
         {"offset": 3, "length": 8, "bits": "00000010", "path": "text", "desc": "length determinant: 2 characters", "clause": "11.9.3.6"},
@@ -674,6 +713,7 @@
       "canonical": true,
       "clauses": ["23.6", "23.2"],
       "tags": ["choice"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 3, "bits": "010", "path": "", "desc": "choice index of text = 2 in 3 bits (7 root alternatives)", "clause": "23.6"},
         {"offset": 3, "length": 8, "bits": "00000000", "path": "text", "desc": "length determinant: 0 characters", "clause": "11.9.3.6"},
@@ -691,6 +731,7 @@
       "canonical": true,
       "clauses": ["23.6", "23.2"],
       "tags": ["choice"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 3, "bits": "011", "path": "", "desc": "choice index of raw = 3 in 3 bits (7 root alternatives)", "clause": "23.6"},
         {"offset": 3, "length": 8, "bits": "00000010", "path": "raw", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
@@ -710,6 +751,7 @@
       "canonical": true,
       "clauses": ["23.6", "23.2"],
       "tags": ["choice"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 3, "bits": "100", "path": "", "desc": "choice index of nothing = 4 in 3 bits (7 root alternatives)", "clause": "23.6"},
         {"offset": 3, "length": 0, "bits": "", "path": "nothing", "desc": "NULL: no bits", "clause": "18"},
@@ -727,6 +769,7 @@
       "canonical": true,
       "clauses": ["23.6", "23.2"],
       "tags": ["choice"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 3, "bits": "101", "path": "", "desc": "choice index of pair = 5 in 3 bits (7 root alternatives)", "clause": "23.6"},
         {"offset": 3, "length": 3, "bits": "001", "path": "pair.x", "desc": "constrained whole number 1, as 1-(0)=1 in 3 bits", "clause": "13.2.2, 11.5.6"},
@@ -745,6 +788,7 @@
       "canonical": true,
       "clauses": ["23.6", "23.2"],
       "tags": ["choice"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 3, "bits": "110", "path": "", "desc": "choice index of list = 6 in 3 bits (7 root alternatives)", "clause": "23.6"},
         {"offset": 3, "length": 8, "bits": "00000011", "path": "list", "desc": "length determinant: 3 components", "clause": "11.9.3.6"},
@@ -765,6 +809,7 @@
       "canonical": true,
       "clauses": ["23.6", "23.2"],
       "tags": ["choice"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "choice index of inner = 0 in 1 bits (2 root alternatives)", "clause": "23.6"},
         {"offset": 1, "length": 2, "bits": "00", "path": "inner", "desc": "choice index of p = 0 in 2 bits (3 root alternatives)", "clause": "23.6"},
@@ -783,6 +828,7 @@
       "canonical": true,
       "clauses": ["23.6", "23.2"],
       "tags": ["choice"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "choice index of inner = 0 in 1 bits (2 root alternatives)", "clause": "23.6"},
         {"offset": 1, "length": 2, "bits": "01", "path": "inner", "desc": "choice index of q = 1 in 2 bits (3 root alternatives)", "clause": "23.6"},
@@ -801,6 +847,7 @@
       "canonical": true,
       "clauses": ["23.6", "23.2"],
       "tags": ["choice"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "choice index of inner = 0 in 1 bits (2 root alternatives)", "clause": "23.6"},
         {"offset": 1, "length": 2, "bits": "10", "path": "inner", "desc": "choice index of r = 2 in 2 bits (3 root alternatives)", "clause": "23.6"},
@@ -819,6 +866,7 @@
       "canonical": true,
       "clauses": ["23.6", "23.2"],
       "tags": ["choice"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "choice index of leaf = 1 in 1 bits (2 root alternatives)", "clause": "23.6"},
         {"offset": 1, "length": 2, "bits": "10", "path": "leaf", "desc": "constrained whole number 2, as 2-(0)=2 in 2 bits", "clause": "13.2.2, 11.5.6"},
@@ -836,6 +884,7 @@
       "canonical": true,
       "clauses": ["23.6", "23.2"],
       "tags": ["choice"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "before", "desc": "BOOLEAN TRUE", "clause": "12.2"},
         {"offset": 1, "length": 1, "bits": "1", "path": "c", "desc": "choice index of leaf = 1 in 1 bits (2 root alternatives)", "clause": "23.6"},
@@ -855,6 +904,7 @@
       "canonical": true,
       "clauses": ["23.6", "23.2"],
       "tags": ["choice"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "before", "desc": "BOOLEAN FALSE", "clause": "12.2"},
         {"offset": 1, "length": 1, "bits": "0", "path": "c", "desc": "choice index of inner = 0 in 1 bits (2 root alternatives)", "clause": "23.6"},

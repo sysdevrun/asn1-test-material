@@ -15,7 +15,8 @@
       "bits": 16400,
       "canonical": true,
       "clauses": ["11.9.3.8", "20.6"],
-      "tags": ["fragmentation", "large", "sequence-of"]
+      "tags": ["fragmentation", "large", "sequence-of"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1-per-ts"], "issues": ["FragmentationSequenceOf"], "level": "confirmed"}
     },
     {
       "id": "FragmentationSequenceOf.Bools.001",
@@ -27,7 +28,8 @@
       "bits": 16401,
       "canonical": true,
       "clauses": ["11.9.3.8", "20.6"],
-      "tags": ["fragmentation", "large", "sequence-of"]
+      "tags": ["fragmentation", "large", "sequence-of"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1-per-ts"], "issues": ["FragmentationSequenceOf"], "level": "confirmed"}
     },
     {
       "id": "FragmentationSequenceOf.Bools.002",
@@ -39,7 +41,8 @@
       "bits": 65552,
       "canonical": true,
       "clauses": ["11.9.3.8", "20.6"],
-      "tags": ["fragmentation", "large", "sequence-of"]
+      "tags": ["fragmentation", "large", "sequence-of"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1-per-ts"], "issues": ["FragmentationSequenceOf"], "level": "confirmed"}
     },
     {
       "id": "FragmentationSequenceOf.Nulls.000",
@@ -51,7 +54,8 @@
       "bits": 16,
       "canonical": true,
       "clauses": ["11.9.3.8", "20.6"],
-      "tags": ["fragmentation", "large", "sequence-of", "zero-bits"]
+      "tags": ["fragmentation", "large", "sequence-of", "zero-bits"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1-per-ts"], "issues": ["FragmentationSequenceOf"], "level": "confirmed"}
     },
     {
       "id": "FragmentationSequenceOf.Nulls.001",
@@ -63,7 +67,8 @@
       "bits": 16,
       "canonical": true,
       "clauses": ["11.9.3.8", "20.6"],
-      "tags": ["fragmentation", "large", "sequence-of", "zero-bits"]
+      "tags": ["fragmentation", "large", "sequence-of", "zero-bits"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1-per-ts"], "issues": ["FragmentationSequenceOf"], "level": "confirmed"}
     },
     {
       "id": "FragmentationSequenceOf.Nulls.002",
@@ -75,7 +80,8 @@
       "bits": 24,
       "canonical": true,
       "clauses": ["11.9.3.8", "20.6"],
-      "tags": ["fragmentation", "large", "sequence-of", "zero-bits"]
+      "tags": ["fragmentation", "large", "sequence-of", "zero-bits"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1-per-ts"], "issues": ["FragmentationSequenceOf"], "level": "confirmed"}
     },
     {
       "id": "FragmentationSequenceOf.Bytes.000",
@@ -87,7 +93,8 @@
       "bits": 131104,
       "canonical": true,
       "clauses": ["11.9.3.8", "20.6"],
-      "tags": ["fragmentation", "large", "sequence-of"]
+      "tags": ["fragmentation", "large", "sequence-of"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1-per-ts"], "issues": ["FragmentationSequenceOf"], "level": "confirmed"}
     },
     {
       "id": "FragmentationSequenceOf.Ints.000",
@@ -99,7 +106,8 @@
       "bits": 262160,
       "canonical": true,
       "clauses": ["11.9.3.8", "20.6"],
-      "tags": ["fragmentation", "large", "sequence-of"]
+      "tags": ["fragmentation", "large", "sequence-of"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1-per-ts"], "issues": ["FragmentationSequenceOf"], "level": "confirmed"}
     },
     {
       "id": "FragmentationSequenceOf.Records.000",
@@ -111,7 +119,8 @@
       "bits": 57020,
       "canonical": true,
       "clauses": ["11.9.3.8", "20.6"],
-      "tags": ["fragmentation", "large", "sequence-of"]
+      "tags": ["fragmentation", "large", "sequence-of"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1-per-ts"], "issues": ["FragmentationSequenceOf"], "level": "confirmed"}
     },
     {
       "id": "FragmentationSequenceOf.SetOfBits.000",
@@ -123,7 +132,8 @@
       "bits": 32784,
       "canonical": true,
       "clauses": ["11.9.3.8", "20.6"],
-      "tags": ["fragmentation", "large", "sequence-of", "set-of"]
+      "tags": ["fragmentation", "large", "sequence-of", "set-of"],
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]}
     }
   ]
 }

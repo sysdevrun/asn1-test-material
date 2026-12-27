@@ -129,7 +129,7 @@ def classify(m, vec, out):
     return res
 
 
-def run(adapter, only=None, quiet=False):
+def run(adapter, only=None, quiet=False, check=False):
     mods = load_cases()
     results = {'tool': adapter.name, 'version': adapter.version, 'modules': {}, 'vectors': {}}
     t0 = time.time()
@@ -166,12 +166,34 @@ def run(adapter, only=None, quiet=False):
         if not quiet:
             print('%-32s %s' % (m.name, results['modules'][m.name]['compile']), flush=True)
     results['seconds'] = round(time.time() - t0, 1)
+    if check:
+        return compare_with_saved(results)
     if not only:
         os.makedirs(os.path.join(ROOT, 'results'), exist_ok=True)
         with open(os.path.join(ROOT, 'results', adapter.name + '.json'), 'w') as f:
             json.dump(results, f, indent=1, sort_keys=True)
             f.write('\n')
     summarize(results)
+    return results
+
+
+def compare_with_saved(results):
+    """--check: the statuses must be those of the committed results/<tool>.json."""
+    path = os.path.join(ROOT, 'results', results['tool'] + '.json')
+    saved = json.load(open(path))
+    diffs = []
+    for vid in sorted(set(saved['vectors']) | set(results['vectors'])):
+        a = {k: d['status'] for k, d in saved['vectors'].get(vid, {}).items()}
+        b = {k: d['status'] for k, d in results['vectors'].get(vid, {}).items()}
+        if a != b:
+            diffs.append('%s: saved %s, now %s' % (vid, a, b))
+    summarize(results)
+    for d in diffs[:40]:
+        print('DIFF', d)
+    print('%d vectors differ from %s (saved with version %s, now %s)'
+          % (len(diffs), os.path.relpath(path, ROOT), saved['version'], results['version']))
+    if diffs:
+        sys.exit(1)
     return results
 
 
@@ -190,8 +212,10 @@ def main(adapter_cls):
     ap = argparse.ArgumentParser()
     ap.add_argument('--only', help='regular expression on module names (results are not saved)')
     ap.add_argument('--show', action='store_true', help='print every non-ok vector')
+    ap.add_argument('--check', action='store_true',
+                    help='do not save; fail if the outcomes differ from the committed results')
     a = ap.parse_args()
-    res = run(adapter_cls(), only=a.only)
+    res = run(adapter_cls(), only=a.only, check=a.check)
     if a.show:
         for vid, r in sorted(res['vectors'].items()):
             for phase, d in r.items():
