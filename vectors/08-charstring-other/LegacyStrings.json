@@ -1,0 +1,467 @@
+{
+  "format": "asn1-test-material/1",
+  "encodingRules": "BASIC-PER UNALIGNED",
+  "module": "LegacyStrings",
+  "schema": "schemas/08-charstring-other/LegacyStrings.asn",
+  "title": "TeletexString, VideotexString, GraphicString, GeneralString, ObjectDescriptor",
+  "vectors": [
+    {
+      "id": "LegacyStrings.TeletexStr.000",
+      "type": "TeletexStr",
+      "kind": "roundtrip",
+      "value": "",
+      "asn1": "\"\"",
+      "hex": "00",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["30.6", "10.6.5"],
+      "tags": ["charstring", "legacy-string", "teletexstring"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "length determinant: 0 octets", "clause": "11.9.3.6"}
+      ]
+    },
+    {
+      "id": "LegacyStrings.TeletexStr.001",
+      "type": "TeletexStr",
+      "kind": "roundtrip",
+      "value": "A",
+      "asn1": "\"A\"",
+      "hex": "0141",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["30.6", "10.6.5"],
+      "tags": ["charstring", "legacy-string", "teletexstring"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "01000001", "path": "", "desc": "TeletexString contents octets", "clause": "30.6"}
+      ]
+    },
+    {
+      "id": "LegacyStrings.TeletexStr.002",
+      "type": "TeletexStr",
+      "kind": "roundtrip",
+      "value": "Hello World",
+      "asn1": "\"Hello World\"",
+      "hex": "0B48656C6C6F20576F726C64",
+      "bits": 96,
+      "canonical": true,
+      "clauses": ["30.6", "10.6.5"],
+      "tags": ["charstring", "legacy-string", "teletexstring"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00001011", "path": "", "desc": "length determinant: 11 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 88, "path": "", "desc": "TeletexString contents octets", "clause": "30.6"}
+      ]
+    },
+    {
+      "id": "LegacyStrings.TeletexStr.003",
+      "type": "TeletexStr",
+      "kind": "roundtrip",
+      "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "asn1": "\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\"",
+      "hex": "80807878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878",
+      "bits": 1040,
+      "canonical": true,
+      "clauses": ["30.6", "10.6.5"],
+      "tags": ["charstring", "legacy-string", "teletexstring"],
+      "breakdown": [
+        {"offset": 0, "length": 16, "bits": "1000000010000000", "path": "", "desc": "length determinant: 128 octets", "clause": "11.9.3.7"},
+        {"offset": 16, "length": 1024, "path": "", "desc": "TeletexString contents octets", "clause": "30.6"}
+      ]
+    },
+    {
+      "id": "LegacyStrings.T61Str.000",
+      "type": "T61Str",
+      "kind": "roundtrip",
+      "value": "",
+      "asn1": "\"\"",
+      "hex": "00",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["30.6", "10.6.5"],
+      "tags": ["charstring", "legacy-string", "t61string"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "length determinant: 0 octets", "clause": "11.9.3.6"}
+      ]
+    },
+    {
+      "id": "LegacyStrings.T61Str.001",
+      "type": "T61Str",
+      "kind": "roundtrip",
+      "value": "A",
+      "asn1": "\"A\"",
+      "hex": "0141",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["30.6", "10.6.5"],
+      "tags": ["charstring", "legacy-string", "t61string"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "01000001", "path": "", "desc": "T61String contents octets", "clause": "30.6"}
+      ]
+    },
+    {
+      "id": "LegacyStrings.T61Str.002",
+      "type": "T61Str",
+      "kind": "roundtrip",
+      "value": "Hello World",
+      "asn1": "\"Hello World\"",
+      "hex": "0B48656C6C6F20576F726C64",
+      "bits": 96,
+      "canonical": true,
+      "clauses": ["30.6", "10.6.5"],
+      "tags": ["charstring", "legacy-string", "t61string"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00001011", "path": "", "desc": "length determinant: 11 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 88, "path": "", "desc": "T61String contents octets", "clause": "30.6"}
+      ]
+    },
+    {
+      "id": "LegacyStrings.T61Str.003",
+      "type": "T61Str",
+      "kind": "roundtrip",
+      "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "asn1": "\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\"",
+      "hex": "80807878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878",
+      "bits": 1040,
+      "canonical": true,
+      "clauses": ["30.6", "10.6.5"],
+      "tags": ["charstring", "legacy-string", "t61string"],
+      "breakdown": [
+        {"offset": 0, "length": 16, "bits": "1000000010000000", "path": "", "desc": "length determinant: 128 octets", "clause": "11.9.3.7"},
+        {"offset": 16, "length": 1024, "path": "", "desc": "T61String contents octets", "clause": "30.6"}
+      ]
+    },
+    {
+      "id": "LegacyStrings.VideotexStr.000",
+      "type": "VideotexStr",
+      "kind": "roundtrip",
+      "value": "",
+      "asn1": "\"\"",
+      "hex": "00",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["30.6", "10.6.5"],
+      "tags": ["charstring", "legacy-string", "videotexstring"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "length determinant: 0 octets", "clause": "11.9.3.6"}
+      ]
+    },
+    {
+      "id": "LegacyStrings.VideotexStr.001",
+      "type": "VideotexStr",
+      "kind": "roundtrip",
+      "value": "A",
+      "asn1": "\"A\"",
+      "hex": "0141",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["30.6", "10.6.5"],
+      "tags": ["charstring", "legacy-string", "videotexstring"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "01000001", "path": "", "desc": "VideotexString contents octets", "clause": "30.6"}
+      ]
+    },
+    {
+      "id": "LegacyStrings.VideotexStr.002",
+      "type": "VideotexStr",
+      "kind": "roundtrip",
+      "value": "Hello World",
+      "asn1": "\"Hello World\"",
+      "hex": "0B48656C6C6F20576F726C64",
+      "bits": 96,
+      "canonical": true,
+      "clauses": ["30.6", "10.6.5"],
+      "tags": ["charstring", "legacy-string", "videotexstring"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00001011", "path": "", "desc": "length determinant: 11 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 88, "path": "", "desc": "VideotexString contents octets", "clause": "30.6"}
+      ]
+    },
+    {
+      "id": "LegacyStrings.VideotexStr.003",
+      "type": "VideotexStr",
+      "kind": "roundtrip",
+      "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "asn1": "\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\"",
+      "hex": "80807878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878",
+      "bits": 1040,
+      "canonical": true,
+      "clauses": ["30.6", "10.6.5"],
+      "tags": ["charstring", "legacy-string", "videotexstring"],
+      "breakdown": [
+        {"offset": 0, "length": 16, "bits": "1000000010000000", "path": "", "desc": "length determinant: 128 octets", "clause": "11.9.3.7"},
+        {"offset": 16, "length": 1024, "path": "", "desc": "VideotexString contents octets", "clause": "30.6"}
+      ]
+    },
+    {
+      "id": "LegacyStrings.GraphicStr.000",
+      "type": "GraphicStr",
+      "kind": "roundtrip",
+      "value": "",
+      "asn1": "\"\"",
+      "hex": "00",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["30.6", "10.6.5"],
+      "tags": ["charstring", "legacy-string", "graphicstring"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "length determinant: 0 octets", "clause": "11.9.3.6"}
+      ]
+    },
+    {
+      "id": "LegacyStrings.GraphicStr.001",
+      "type": "GraphicStr",
+      "kind": "roundtrip",
+      "value": "A",
+      "asn1": "\"A\"",
+      "hex": "0141",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["30.6", "10.6.5"],
+      "tags": ["charstring", "legacy-string", "graphicstring"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "01000001", "path": "", "desc": "GraphicString contents octets", "clause": "30.6"}
+      ]
+    },
+    {
+      "id": "LegacyStrings.GraphicStr.002",
+      "type": "GraphicStr",
+      "kind": "roundtrip",
+      "value": "Hello World",
+      "asn1": "\"Hello World\"",
+      "hex": "0B48656C6C6F20576F726C64",
+      "bits": 96,
+      "canonical": true,
+      "clauses": ["30.6", "10.6.5"],
+      "tags": ["charstring", "legacy-string", "graphicstring"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00001011", "path": "", "desc": "length determinant: 11 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 88, "path": "", "desc": "GraphicString contents octets", "clause": "30.6"}
+      ]
+    },
+    {
+      "id": "LegacyStrings.GraphicStr.003",
+      "type": "GraphicStr",
+      "kind": "roundtrip",
+      "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "asn1": "\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\"",
+      "hex": "80807878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878",
+      "bits": 1040,
+      "canonical": true,
+      "clauses": ["30.6", "10.6.5"],
+      "tags": ["charstring", "legacy-string", "graphicstring"],
+      "breakdown": [
+        {"offset": 0, "length": 16, "bits": "1000000010000000", "path": "", "desc": "length determinant: 128 octets", "clause": "11.9.3.7"},
+        {"offset": 16, "length": 1024, "path": "", "desc": "GraphicString contents octets", "clause": "30.6"}
+      ]
+    },
+    {
+      "id": "LegacyStrings.GeneralStr.000",
+      "type": "GeneralStr",
+      "kind": "roundtrip",
+      "value": "",
+      "asn1": "\"\"",
+      "hex": "00",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["30.6", "10.6.5"],
+      "tags": ["charstring", "legacy-string", "generalstring"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "length determinant: 0 octets", "clause": "11.9.3.6"}
+      ]
+    },
+    {
+      "id": "LegacyStrings.GeneralStr.001",
+      "type": "GeneralStr",
+      "kind": "roundtrip",
+      "value": "A",
+      "asn1": "\"A\"",
+      "hex": "0141",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["30.6", "10.6.5"],
+      "tags": ["charstring", "legacy-string", "generalstring"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "01000001", "path": "", "desc": "GeneralString contents octets", "clause": "30.6"}
+      ]
+    },
+    {
+      "id": "LegacyStrings.GeneralStr.002",
+      "type": "GeneralStr",
+      "kind": "roundtrip",
+      "value": "Hello World",
+      "asn1": "\"Hello World\"",
+      "hex": "0B48656C6C6F20576F726C64",
+      "bits": 96,
+      "canonical": true,
+      "clauses": ["30.6", "10.6.5"],
+      "tags": ["charstring", "legacy-string", "generalstring"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00001011", "path": "", "desc": "length determinant: 11 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 88, "path": "", "desc": "GeneralString contents octets", "clause": "30.6"}
+      ]
+    },
+    {
+      "id": "LegacyStrings.GeneralStr.003",
+      "type": "GeneralStr",
+      "kind": "roundtrip",
+      "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "asn1": "\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\"",
+      "hex": "80807878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878",
+      "bits": 1040,
+      "canonical": true,
+      "clauses": ["30.6", "10.6.5"],
+      "tags": ["charstring", "legacy-string", "generalstring"],
+      "breakdown": [
+        {"offset": 0, "length": 16, "bits": "1000000010000000", "path": "", "desc": "length determinant: 128 octets", "clause": "11.9.3.7"},
+        {"offset": 16, "length": 1024, "path": "", "desc": "GeneralString contents octets", "clause": "30.6"}
+      ]
+    },
+    {
+      "id": "LegacyStrings.ObjectDescriptor.000",
+      "type": "ObjectDescriptor",
+      "kind": "roundtrip",
+      "value": "",
+      "asn1": "\"\"",
+      "hex": "00",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["30.6", "10.6.5"],
+      "tags": ["charstring", "legacy-string", "objectdescriptor"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "length determinant: 0 octets", "clause": "11.9.3.6"}
+      ]
+    },
+    {
+      "id": "LegacyStrings.ObjectDescriptor.001",
+      "type": "ObjectDescriptor",
+      "kind": "roundtrip",
+      "value": "A",
+      "asn1": "\"A\"",
+      "hex": "0141",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["30.6", "10.6.5"],
+      "tags": ["charstring", "legacy-string", "objectdescriptor"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "01000001", "path": "", "desc": "ObjectDescriptor contents octets", "clause": "30.6"}
+      ]
+    },
+    {
+      "id": "LegacyStrings.ObjectDescriptor.002",
+      "type": "ObjectDescriptor",
+      "kind": "roundtrip",
+      "value": "Hello World",
+      "asn1": "\"Hello World\"",
+      "hex": "0B48656C6C6F20576F726C64",
+      "bits": 96,
+      "canonical": true,
+      "clauses": ["30.6", "10.6.5"],
+      "tags": ["charstring", "legacy-string", "objectdescriptor"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00001011", "path": "", "desc": "length determinant: 11 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 88, "path": "", "desc": "ObjectDescriptor contents octets", "clause": "30.6"}
+      ]
+    },
+    {
+      "id": "LegacyStrings.ObjectDescriptor.003",
+      "type": "ObjectDescriptor",
+      "kind": "roundtrip",
+      "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "asn1": "\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\"",
+      "hex": "80807878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878",
+      "bits": 1040,
+      "canonical": true,
+      "clauses": ["30.6", "10.6.5"],
+      "tags": ["charstring", "legacy-string", "objectdescriptor"],
+      "breakdown": [
+        {"offset": 0, "length": 16, "bits": "1000000010000000", "path": "", "desc": "length determinant: 128 octets", "clause": "11.9.3.7"},
+        {"offset": 16, "length": 1024, "path": "", "desc": "ObjectDescriptor contents octets", "clause": "30.6"}
+      ]
+    },
+    {
+      "id": "LegacyStrings.GeneralSized.000",
+      "type": "GeneralSized",
+      "kind": "roundtrip",
+      "value": "a",
+      "asn1": "\"a\"",
+      "hex": "0161",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["30.6", "10.6.5", "10.3.7"],
+      "tags": ["charstring", "legacy-string", "per-invisible", "generalstring"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "01100001", "path": "", "desc": "GeneralString contents octets", "clause": "30.6"}
+      ]
+    },
+    {
+      "id": "LegacyStrings.GeneralSized.001",
+      "type": "GeneralSized",
+      "kind": "roundtrip",
+      "value": "abcdefghij",
+      "asn1": "\"abcdefghij\"",
+      "hex": "0A6162636465666768696A",
+      "bits": 88,
+      "canonical": true,
+      "clauses": ["30.6", "10.6.5", "10.3.7"],
+      "tags": ["charstring", "legacy-string", "per-invisible", "generalstring"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00001010", "path": "", "desc": "length determinant: 10 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 80, "path": "", "desc": "GeneralString contents octets", "clause": "30.6"}
+      ]
+    },
+    {
+      "id": "LegacyStrings.GraphicSized.000",
+      "type": "GraphicSized",
+      "kind": "roundtrip",
+      "value": "abcd",
+      "asn1": "\"abcd\"",
+      "hex": "0461626364",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["30.6", "10.6.5", "10.3.7"],
+      "tags": ["charstring", "legacy-string", "per-invisible", "graphicstring"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 32, "bits": "01100001011000100110001101100100", "path": "", "desc": "GraphicString contents octets", "clause": "30.6"}
+      ]
+    },
+    {
+      "id": "LegacyStrings.TeletexSizedExt.000",
+      "type": "TeletexSizedExt",
+      "kind": "roundtrip",
+      "value": "a",
+      "asn1": "\"a\"",
+      "hex": "0161",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["30.6", "10.6.5", "10.3.7"],
+      "tags": ["charstring", "legacy-string", "per-invisible", "teletexstring"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "01100001", "path": "", "desc": "TeletexString contents octets", "clause": "30.6"}
+      ]
+    },
+    {
+      "id": "LegacyStrings.TeletexSizedExt.001",
+      "type": "TeletexSizedExt",
+      "kind": "roundtrip",
+      "value": "xxxxxxxxxxxxxxxxxxxx",
+      "asn1": "\"xxxxxxxxxxxxxxxxxxxx\"",
+      "hex": "147878787878787878787878787878787878787878",
+      "bits": 168,
+      "canonical": true,
+      "clauses": ["30.6", "10.6.5", "10.3.7"],
+      "tags": ["charstring", "legacy-string", "per-invisible", "teletexstring"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00010100", "path": "", "desc": "length determinant: 20 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 160, "path": "", "desc": "TeletexString contents octets", "clause": "30.6"}
+      ]
+    }
+  ]
+}

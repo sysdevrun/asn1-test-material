@@ -1,0 +1,162 @@
+{
+  "format": "asn1-test-material/1",
+  "encodingRules": "BASIC-PER UNALIGNED",
+  "module": "RealDecimal",
+  "schema": "schemas/15-real/RealDecimal.asn",
+  "title": "REAL: base 10 values",
+  "vectors": [
+    {
+      "id": "RealDecimal.Decimal.000",
+      "type": "Decimal",
+      "kind": "roundtrip",
+      "note": "\"1.E+0\"",
+      "value": {"base10Value": {"mantissa": 1, "exponent": 0}},
+      "asn1": "{ mantissa 1, base 10, exponent 0 }",
+      "hex": "0603312E452B30",
+      "bits": 56,
+      "canonical": true,
+      "clauses": ["15.1", "15.2"],
+      "tags": ["real", "real-base10"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000110", "path": "", "desc": "length determinant: 6 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 48, "bits": "000000110011000100101110010001010010101100110000", "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
+      ]
+    },
+    {
+      "id": "RealDecimal.Decimal.001",
+      "type": "Decimal",
+      "kind": "roundtrip",
+      "note": "1.5 as \"15.E-1\"",
+      "value": {"base10Value": {"mantissa": 15, "exponent": -1}},
+      "asn1": "{ mantissa 15, base 10, exponent -1 }",
+      "hex": "070331352E452D31",
+      "bits": 64,
+      "canonical": true,
+      "clauses": ["15.1", "15.2"],
+      "tags": ["real", "real-base10"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000111", "path": "", "desc": "length determinant: 7 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 56, "bits": "00000011001100010011010100101110010001010010110100110001", "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
+      ]
+    },
+    {
+      "id": "RealDecimal.Decimal.002",
+      "type": "Decimal",
+      "kind": "roundtrip",
+      "note": "\"-1.E-3\"",
+      "value": {"base10Value": {"mantissa": -1, "exponent": -3}},
+      "asn1": "{ mantissa -1, base 10, exponent -3 }",
+      "hex": "07032D312E452D33",
+      "bits": 64,
+      "canonical": true,
+      "clauses": ["15.1", "15.2"],
+      "tags": ["real", "real-base10"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000111", "path": "", "desc": "length determinant: 7 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 56, "bits": "00000011001011010011000100101110010001010010110100110011", "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
+      ]
+    },
+    {
+      "id": "RealDecimal.Decimal.003",
+      "type": "Decimal",
+      "kind": "roundtrip",
+      "note": "\"1.E100\"",
+      "value": {"base10Value": {"mantissa": 1, "exponent": 100}},
+      "asn1": "{ mantissa 1, base 10, exponent 100 }",
+      "hex": "0703312E45313030",
+      "bits": 64,
+      "canonical": true,
+      "clauses": ["15.1", "15.2"],
+      "tags": ["real", "real-base10"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000111", "path": "", "desc": "length determinant: 7 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 56, "bits": "00000011001100010010111001000101001100010011000000110000", "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
+      ]
+    },
+    {
+      "id": "RealDecimal.Decimal.004",
+      "type": "Decimal",
+      "kind": "roundtrip",
+      "note": "\"123456789.E-4\"",
+      "value": {"base10Value": {"mantissa": 123456789, "exponent": -4}},
+      "asn1": "{ mantissa 123456789, base 10, exponent -4 }",
+      "hex": "0E033132333435363738392E452D34",
+      "bits": 120,
+      "canonical": true,
+      "clauses": ["15.1", "15.2"],
+      "tags": ["real", "real-base10"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00001110", "path": "", "desc": "length determinant: 14 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 112, "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
+      ]
+    },
+    {
+      "id": "RealDecimal.Decimal.005",
+      "type": "Decimal",
+      "kind": "roundtrip",
+      "note": "\"314159.E-5\"",
+      "value": {"base10Value": {"mantissa": 314159, "exponent": -5}},
+      "asn1": "{ mantissa 314159, base 10, exponent -5 }",
+      "hex": "0B033331343135392E452D35",
+      "bits": 96,
+      "canonical": true,
+      "clauses": ["15.1", "15.2"],
+      "tags": ["real", "real-base10"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00001011", "path": "", "desc": "length determinant: 11 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 88, "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
+      ]
+    },
+    {
+      "id": "RealDecimal.Decimal.006",
+      "type": "Decimal",
+      "kind": "roundtrip",
+      "note": "\"-5.E+0\"",
+      "value": {"base10Value": {"mantissa": -5, "exponent": 0}},
+      "asn1": "{ mantissa -5, base 10, exponent 0 }",
+      "hex": "07032D352E452B30",
+      "bits": 64,
+      "canonical": true,
+      "clauses": ["15.1", "15.2"],
+      "tags": ["real", "real-base10"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000111", "path": "", "desc": "length determinant: 7 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 56, "bits": "00000011001011010011010100101110010001010010101100110000", "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
+      ]
+    },
+    {
+      "id": "RealDecimal.Decimal.007",
+      "type": "Decimal",
+      "kind": "roundtrip",
+      "note": "ten as \"1.E1\"",
+      "value": {"base10Value": {"mantissa": 1, "exponent": 1}},
+      "asn1": "{ mantissa 1, base 10, exponent 1 }",
+      "hex": "0503312E4531",
+      "bits": 48,
+      "canonical": true,
+      "clauses": ["15.1", "15.2"],
+      "tags": ["real", "real-base10"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000101", "path": "", "desc": "length determinant: 5 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 40, "bits": "0000001100110001001011100100010100110001", "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
+      ]
+    },
+    {
+      "id": "RealDecimal.Decimal.008",
+      "type": "Decimal",
+      "kind": "roundtrip",
+      "note": "\"7.E-10\"",
+      "value": {"base10Value": {"mantissa": 7, "exponent": -10}},
+      "asn1": "{ mantissa 7, base 10, exponent -10 }",
+      "hex": "0703372E452D3130",
+      "bits": 64,
+      "canonical": true,
+      "clauses": ["15.1", "15.2"],
+      "tags": ["real", "real-base10"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000111", "path": "", "desc": "length determinant: 7 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 56, "bits": "00000011001101110010111001000101001011010011000100110000", "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
+      ]
+    }
+  ]
+}

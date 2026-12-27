@@ -1,0 +1,206 @@
+{
+  "format": "asn1-test-material/1",
+  "encodingRules": "BASIC-PER UNALIGNED",
+  "module": "RelativeOidBasic",
+  "schema": "schemas/16-object-identifier/RelativeOidBasic.asn",
+  "title": "RELATIVE-OID",
+  "vectors": [
+    {
+      "id": "RelativeOidBasic.Rel.000",
+      "type": "Rel",
+      "kind": "roundtrip",
+      "value": "0",
+      "asn1": "{ 0 }",
+      "hex": "0100",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["25"],
+      "tags": ["relative-oid"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "00000000", "path": "", "desc": "BER contents octets of 0", "clause": "25"}
+      ]
+    },
+    {
+      "id": "RelativeOidBasic.Rel.001",
+      "type": "Rel",
+      "kind": "roundtrip",
+      "value": "1",
+      "asn1": "{ 1 }",
+      "hex": "0101",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["25"],
+      "tags": ["relative-oid"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "00000001", "path": "", "desc": "BER contents octets of 1", "clause": "25"}
+      ]
+    },
+    {
+      "id": "RelativeOidBasic.Rel.002",
+      "type": "Rel",
+      "kind": "roundtrip",
+      "value": "127",
+      "asn1": "{ 127 }",
+      "hex": "017F",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["25"],
+      "tags": ["relative-oid"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "01111111", "path": "", "desc": "BER contents octets of 127", "clause": "25"}
+      ]
+    },
+    {
+      "id": "RelativeOidBasic.Rel.003",
+      "type": "Rel",
+      "kind": "roundtrip",
+      "note": "two octets",
+      "value": "128",
+      "asn1": "{ 128 }",
+      "hex": "028100",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["25"],
+      "tags": ["relative-oid"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 16, "bits": "1000000100000000", "path": "", "desc": "BER contents octets of 128", "clause": "25"}
+      ]
+    },
+    {
+      "id": "RelativeOidBasic.Rel.004",
+      "type": "Rel",
+      "kind": "roundtrip",
+      "value": "1.2.3",
+      "asn1": "{ 1 2 3 }",
+      "hex": "03010203",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["25"],
+      "tags": ["relative-oid"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 24, "bits": "000000010000001000000011", "path": "", "desc": "BER contents octets of 1.2.3", "clause": "25"}
+      ]
+    },
+    {
+      "id": "RelativeOidBasic.Rel.005",
+      "type": "Rel",
+      "kind": "roundtrip",
+      "value": "8571.3.2",
+      "asn1": "{ 8571 3 2 }",
+      "hex": "04C27B0302",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["25"],
+      "tags": ["relative-oid"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 32, "bits": "11000010011110110000001100000010", "path": "", "desc": "BER contents octets of 8571.3.2", "clause": "25"}
+      ]
+    },
+    {
+      "id": "RelativeOidBasic.Rel.006",
+      "type": "Rel",
+      "kind": "roundtrip",
+      "value": "0.0.0",
+      "asn1": "{ 0 0 0 }",
+      "hex": "03000000",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["25"],
+      "tags": ["relative-oid"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 24, "bits": "000000000000000000000000", "path": "", "desc": "BER contents octets of 0.0.0", "clause": "25"}
+      ]
+    },
+    {
+      "id": "RelativeOidBasic.Rel.007",
+      "type": "Rel",
+      "kind": "roundtrip",
+      "value": "16383.16384",
+      "asn1": "{ 16383 16384 }",
+      "hex": "05FF7F818000",
+      "bits": 48,
+      "canonical": true,
+      "clauses": ["25"],
+      "tags": ["relative-oid"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000101", "path": "", "desc": "length determinant: 5 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 40, "bits": "1111111101111111100000011000000000000000", "path": "", "desc": "BER contents octets of 16383.16384", "clause": "25"}
+      ]
+    },
+    {
+      "id": "RelativeOidBasic.Rel.008",
+      "type": "Rel",
+      "kind": "roundtrip",
+      "note": "arc 2^32-1",
+      "value": "4294967295",
+      "asn1": "{ 4294967295 }",
+      "hex": "058FFFFFFF7F",
+      "bits": 48,
+      "canonical": true,
+      "clauses": ["25"],
+      "tags": ["relative-oid"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000101", "path": "", "desc": "length determinant: 5 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 40, "bits": "1000111111111111111111111111111101111111", "path": "", "desc": "BER contents octets of 4294967295", "clause": "25"}
+      ]
+    },
+    {
+      "id": "RelativeOidBasic.Rel.009",
+      "type": "Rel",
+      "kind": "roundtrip",
+      "note": "arc 2^32",
+      "value": "4294967296",
+      "asn1": "{ 4294967296 }",
+      "hex": "059080808000",
+      "bits": 48,
+      "canonical": true,
+      "clauses": ["25"],
+      "tags": ["relative-oid", "big-arc"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000101", "path": "", "desc": "length determinant: 5 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 40, "bits": "1001000010000000100000001000000000000000", "path": "", "desc": "BER contents octets of 4294967296", "clause": "25"}
+      ]
+    },
+    {
+      "id": "RelativeOidBasic.Rel.010",
+      "type": "Rel",
+      "kind": "roundtrip",
+      "value": "40.50.60.70.80.90.100",
+      "asn1": "{ 40 50 60 70 80 90 100 }",
+      "hex": "0728323C46505A64",
+      "bits": 64,
+      "canonical": true,
+      "clauses": ["25"],
+      "tags": ["relative-oid"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000111", "path": "", "desc": "length determinant: 7 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 56, "bits": "00101000001100100011110001000110010100000101101001100100", "path": "", "desc": "BER contents octets of 40.50.60.70.80.90.100", "clause": "25"}
+      ]
+    },
+    {
+      "id": "RelativeOidBasic.InSequence.000",
+      "type": "InSequence",
+      "kind": "roundtrip",
+      "value": {"base": "1.3.6.1", "rel": "4.1.311"},
+      "asn1": "{ base { 1 3 6 1 }, rel { 4 1 311 } }",
+      "hex": "032B06010404018237",
+      "bits": 72,
+      "canonical": true,
+      "clauses": ["25"],
+      "tags": ["relative-oid"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "base", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 24, "bits": "001010110000011000000001", "path": "base", "desc": "BER contents octets of 1.3.6.1", "clause": "24"},
+        {"offset": 32, "length": 8, "bits": "00000100", "path": "rel", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
+        {"offset": 40, "length": 32, "bits": "00000100000000011000001000110111", "path": "rel", "desc": "BER contents octets of 4.1.311", "clause": "25"}
+      ]
+    }
+  ]
+}

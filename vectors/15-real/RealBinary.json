@@ -1,0 +1,738 @@
+{
+  "format": "asn1-test-material/1",
+  "encodingRules": "BASIC-PER UNALIGNED",
+  "module": "RealBinary",
+  "schema": "schemas/15-real/RealBinary.asn",
+  "title": "REAL: base 2 values and special values",
+  "vectors": [
+    {
+      "id": "RealBinary.Number.000",
+      "type": "Number",
+      "kind": "roundtrip",
+      "note": "zero: length 0, no contents",
+      "value": 0.0,
+      "asn1": "0",
+      "hex": "00",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["15.2"],
+      "tags": ["real", "real-base2"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "length determinant: 0 octets", "clause": "11.9.3.6"}
+      ]
+    },
+    {
+      "id": "RealBinary.Number.001",
+      "type": "Number",
+      "kind": "roundtrip",
+      "note": "mantissa 1, exponent 0: 80 00 01",
+      "value": 1.0,
+      "asn1": "{ mantissa 1, base 2, exponent 0 }",
+      "hex": "03800001",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["15.2"],
+      "tags": ["real", "real-base2"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 24, "bits": "100000000000000000000001", "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
+      ]
+    },
+    {
+      "id": "RealBinary.Number.002",
+      "type": "Number",
+      "kind": "roundtrip",
+      "value": -1.0,
+      "asn1": "{ mantissa -1, base 2, exponent 0 }",
+      "hex": "03C00001",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["15.2"],
+      "tags": ["real", "real-base2"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 24, "bits": "110000000000000000000001", "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
+      ]
+    },
+    {
+      "id": "RealBinary.Number.003",
+      "type": "Number",
+      "kind": "roundtrip",
+      "value": 2.0,
+      "asn1": "{ mantissa 1, base 2, exponent 1 }",
+      "hex": "03800101",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["15.2"],
+      "tags": ["real", "real-base2"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 24, "bits": "100000000000000100000001", "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
+      ]
+    },
+    {
+      "id": "RealBinary.Number.004",
+      "type": "Number",
+      "kind": "roundtrip",
+      "value": 0.5,
+      "asn1": "{ mantissa 1, base 2, exponent -1 }",
+      "hex": "0380FF01",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["15.2"],
+      "tags": ["real", "real-base2"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 24, "bits": "100000001111111100000001", "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
+      ]
+    },
+    {
+      "id": "RealBinary.Number.005",
+      "type": "Number",
+      "kind": "roundtrip",
+      "value": -0.5,
+      "asn1": "{ mantissa -1, base 2, exponent -1 }",
+      "hex": "03C0FF01",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["15.2"],
+      "tags": ["real", "real-base2"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 24, "bits": "110000001111111100000001", "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
+      ]
+    },
+    {
+      "id": "RealBinary.Number.006",
+      "type": "Number",
+      "kind": "roundtrip",
+      "value": 3.0,
+      "asn1": "{ mantissa 3, base 2, exponent 0 }",
+      "hex": "03800003",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["15.2"],
+      "tags": ["real", "real-base2"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 24, "bits": "100000000000000000000011", "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
+      ]
+    },
+    {
+      "id": "RealBinary.Number.007",
+      "type": "Number",
+      "kind": "roundtrip",
+      "value": 10.0,
+      "asn1": "{ mantissa 5, base 2, exponent 1 }",
+      "hex": "03800105",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["15.2"],
+      "tags": ["real", "real-base2"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 24, "bits": "100000000000000100000101", "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
+      ]
+    },
+    {
+      "id": "RealBinary.Number.008",
+      "type": "Number",
+      "kind": "roundtrip",
+      "value": 100.0,
+      "asn1": "{ mantissa 25, base 2, exponent 2 }",
+      "hex": "03800219",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["15.2"],
+      "tags": ["real", "real-base2"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 24, "bits": "100000000000001000011001", "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
+      ]
+    },
+    {
+      "id": "RealBinary.Number.009",
+      "type": "Number",
+      "kind": "roundtrip",
+      "value": 0.25,
+      "asn1": "{ mantissa 1, base 2, exponent -2 }",
+      "hex": "0380FE01",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["15.2"],
+      "tags": ["real", "real-base2"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 24, "bits": "100000001111111000000001", "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
+      ]
+    },
+    {
+      "id": "RealBinary.Number.010",
+      "type": "Number",
+      "kind": "roundtrip",
+      "value": 1.5,
+      "asn1": "{ mantissa 3, base 2, exponent -1 }",
+      "hex": "0380FF03",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["15.2"],
+      "tags": ["real", "real-base2"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 24, "bits": "100000001111111100000011", "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
+      ]
+    },
+    {
+      "id": "RealBinary.Number.011",
+      "type": "Number",
+      "kind": "roundtrip",
+      "value": -1.5,
+      "asn1": "{ mantissa -3, base 2, exponent -1 }",
+      "hex": "03C0FF03",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["15.2"],
+      "tags": ["real", "real-base2"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 24, "bits": "110000001111111100000011", "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
+      ]
+    },
+    {
+      "id": "RealBinary.Number.012",
+      "type": "Number",
+      "kind": "roundtrip",
+      "value": 0.1,
+      "asn1": "{ mantissa 3602879701896397, base 2, exponent -55 }",
+      "hex": "0980C90CCCCCCCCCCCCD",
+      "bits": 80,
+      "canonical": true,
+      "clauses": ["15.2"],
+      "tags": ["real", "real-base2"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00001001", "path": "", "desc": "length determinant: 9 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 72, "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
+      ]
+    },
+    {
+      "id": "RealBinary.Number.013",
+      "type": "Number",
+      "kind": "roundtrip",
+      "value": 3.141592653589793,
+      "asn1": "{ mantissa 884279719003555, base 2, exponent -48 }",
+      "hex": "0980D003243F6A8885A3",
+      "bits": 80,
+      "canonical": true,
+      "clauses": ["15.2"],
+      "tags": ["real", "real-base2"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00001001", "path": "", "desc": "length determinant: 9 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 72, "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
+      ]
+    },
+    {
+      "id": "RealBinary.Number.014",
+      "type": "Number",
+      "kind": "roundtrip",
+      "value": 2.718281828459045,
+      "asn1": "{ mantissa 6121026514868073, base 2, exponent -51 }",
+      "hex": "0980CD15BF0A8B145769",
+      "bits": 80,
+      "canonical": true,
+      "clauses": ["15.2"],
+      "tags": ["real", "real-base2"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00001001", "path": "", "desc": "length determinant: 9 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 72, "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
+      ]
+    },
+    {
+      "id": "RealBinary.Number.015",
+      "type": "Number",
+      "kind": "roundtrip",
+      "value": 10000000000.0,
+      "asn1": "{ mantissa 9765625, base 2, exponent 10 }",
+      "hex": "05800A9502F9",
+      "bits": 48,
+      "canonical": true,
+      "clauses": ["15.2"],
+      "tags": ["real", "real-base2"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000101", "path": "", "desc": "length determinant: 5 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 40, "bits": "1000000000001010100101010000001011111001", "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
+      ]
+    },
+    {
+      "id": "RealBinary.Number.016",
+      "type": "Number",
+      "kind": "roundtrip",
+      "value": 1e-10,
+      "asn1": "{ mantissa 7737125245533627, base 2, exponent -86 }",
+      "hex": "0980AA1B7CDFD9D7BDBB",
+      "bits": 80,
+      "canonical": true,
+      "clauses": ["15.2"],
+      "tags": ["real", "real-base2"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00001001", "path": "", "desc": "length determinant: 9 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 72, "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
+      ]
+    },
+    {
+      "id": "RealBinary.Number.017",
+      "type": "Number",
+      "kind": "roundtrip",
+      "value": 123456789.0,
+      "asn1": "{ mantissa 123456789, base 2, exponent 0 }",
+      "hex": "068000075BCD15",
+      "bits": 56,
+      "canonical": true,
+      "clauses": ["15.2"],
+      "tags": ["real", "real-base2"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000110", "path": "", "desc": "length determinant: 6 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 48, "bits": "100000000000000000000111010110111100110100010101", "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
+      ]
+    },
+    {
+      "id": "RealBinary.Number.018",
+      "type": "Number",
+      "kind": "roundtrip",
+      "value": 0.3333333333333333,
+      "asn1": "{ mantissa 6004799503160661, base 2, exponent -54 }",
+      "hex": "0980CA15555555555555",
+      "bits": 80,
+      "canonical": true,
+      "clauses": ["15.2"],
+      "tags": ["real", "real-base2"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00001001", "path": "", "desc": "length determinant: 9 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 72, "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
+      ]
+    },
+    {
+      "id": "RealBinary.Number.019",
+      "type": "Number",
+      "kind": "roundtrip",
+      "value": 255.0,
+      "asn1": "{ mantissa 255, base 2, exponent 0 }",
+      "hex": "038000FF",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["15.2"],
+      "tags": ["real", "real-base2"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 24, "bits": "100000000000000011111111", "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
+      ]
+    },
+    {
+      "id": "RealBinary.Number.020",
+      "type": "Number",
+      "kind": "roundtrip",
+      "value": 256.0,
+      "asn1": "{ mantissa 1, base 2, exponent 8 }",
+      "hex": "03800801",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["15.2"],
+      "tags": ["real", "real-base2"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 24, "bits": "100000000000100000000001", "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
+      ]
+    },
+    {
+      "id": "RealBinary.Number.021",
+      "type": "Number",
+      "kind": "roundtrip",
+      "value": 65536.0,
+      "asn1": "{ mantissa 1, base 2, exponent 16 }",
+      "hex": "03801001",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["15.2"],
+      "tags": ["real", "real-base2"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 24, "bits": "100000000001000000000001", "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
+      ]
+    },
+    {
+      "id": "RealBinary.Number.022",
+      "type": "Number",
+      "kind": "roundtrip",
+      "value": 4294967296.0,
+      "asn1": "{ mantissa 1, base 2, exponent 32 }",
+      "hex": "03802001",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["15.2"],
+      "tags": ["real", "real-base2"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 24, "bits": "100000000010000000000001", "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
+      ]
+    },
+    {
+      "id": "RealBinary.Number.023",
+      "type": "Number",
+      "kind": "roundtrip",
+      "value": 9007199254740992.0,
+      "asn1": "{ mantissa 1, base 2, exponent 53 }",
+      "hex": "03803501",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["15.2"],
+      "tags": ["real", "real-base2"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 24, "bits": "100000000011010100000001", "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
+      ]
+    },
+    {
+      "id": "RealBinary.Number.024",
+      "type": "Number",
+      "kind": "roundtrip",
+      "note": "exponent needs two octets",
+      "value": 1e+300,
+      "asn1": "{ mantissa 1681218273811815, base 2, exponent 946 }",
+      "hex": "0A8103B205F90F22001D67",
+      "bits": 88,
+      "canonical": true,
+      "clauses": ["15.2"],
+      "tags": ["real", "real-base2"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00001010", "path": "", "desc": "length determinant: 10 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 80, "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
+      ]
+    },
+    {
+      "id": "RealBinary.Number.025",
+      "type": "Number",
+      "kind": "roundtrip",
+      "note": "exponent needs two octets",
+      "value": 1e-300,
+      "asn1": "{ mantissa 6032057205060441, base 2, exponent -1049 }",
+      "hex": "0A81FBE7156E1FC2F8F359",
+      "bits": 88,
+      "canonical": true,
+      "clauses": ["15.2"],
+      "tags": ["real", "real-base2"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00001010", "path": "", "desc": "length determinant: 10 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 80, "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
+      ]
+    },
+    {
+      "id": "RealBinary.Number.026",
+      "type": "Number",
+      "kind": "roundtrip",
+      "note": "largest double",
+      "value": 1.7976931348623157e+308,
+      "asn1": "{ mantissa 9007199254740991, base 2, exponent 971 }",
+      "hex": "0A8103CB1FFFFFFFFFFFFF",
+      "bits": 88,
+      "canonical": true,
+      "clauses": ["15.2"],
+      "tags": ["real", "real-base2"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00001010", "path": "", "desc": "length determinant: 10 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 80, "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
+      ]
+    },
+    {
+      "id": "RealBinary.Number.027",
+      "type": "Number",
+      "kind": "roundtrip",
+      "note": "smallest subnormal double",
+      "value": 5e-324,
+      "asn1": "{ mantissa 1, base 2, exponent -1074 }",
+      "hex": "0481FBCE01",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["15.2"],
+      "tags": ["real", "real-base2"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 32, "bits": "10000001111110111100111000000001", "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
+      ]
+    },
+    {
+      "id": "RealBinary.Number.028",
+      "type": "Number",
+      "kind": "roundtrip",
+      "note": "smallest normal double",
+      "value": 2.2250738585072014e-308,
+      "asn1": "{ mantissa 1, base 2, exponent -1022 }",
+      "hex": "0481FC0201",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["15.2"],
+      "tags": ["real", "real-base2"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 32, "bits": "10000001111111000000001000000001", "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
+      ]
+    },
+    {
+      "id": "RealBinary.Number.029",
+      "type": "Number",
+      "kind": "roundtrip",
+      "note": "most negative double",
+      "value": -1.7976931348623157e+308,
+      "asn1": "{ mantissa -9007199254740991, base 2, exponent 971 }",
+      "hex": "0AC103CB1FFFFFFFFFFFFF",
+      "bits": 88,
+      "canonical": true,
+      "clauses": ["15.2"],
+      "tags": ["real", "real-base2"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00001010", "path": "", "desc": "length determinant: 10 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 80, "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
+      ]
+    },
+    {
+      "id": "RealBinary.Special.000",
+      "type": "Special",
+      "kind": "roundtrip",
+      "note": "PLUS-INFINITY: one octet 40",
+      "value": "INF",
+      "asn1": "PLUS-INFINITY",
+      "hex": "0140",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["15.2"],
+      "tags": ["real", "real-base2", "real-special"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "01000000", "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
+      ]
+    },
+    {
+      "id": "RealBinary.Special.001",
+      "type": "Special",
+      "kind": "roundtrip",
+      "note": "MINUS-INFINITY: one octet 41",
+      "value": "-INF",
+      "asn1": "MINUS-INFINITY",
+      "hex": "0141",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["15.2"],
+      "tags": ["real", "real-base2", "real-special"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "01000001", "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
+      ]
+    },
+    {
+      "id": "RealBinary.Special.002",
+      "type": "Special",
+      "kind": "roundtrip",
+      "note": "NOT-A-NUMBER: one octet 42",
+      "value": "NaN",
+      "asn1": "NOT-A-NUMBER",
+      "hex": "0142",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["15.2"],
+      "tags": ["real", "real-base2", "real-special", "real-nan"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "01000010", "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
+      ]
+    },
+    {
+      "id": "RealBinary.Special.003",
+      "type": "Special",
+      "kind": "roundtrip",
+      "note": "minus zero: one octet 43",
+      "value": "-0",
+      "asn1": "-0.0",
+      "hex": "0143",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["15.2"],
+      "tags": ["real", "real-base2", "real-special", "real-minus-zero"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "01000011", "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
+      ]
+    },
+    {
+      "id": "RealBinary.InSequence.000",
+      "type": "InSequence",
+      "kind": "roundtrip",
+      "value": {"flag": true, "x": 0.0, "y": 1.0},
+      "asn1": "{ flag TRUE, x 0, y { mantissa 1, base 2, exponent 0 } }",
+      "hex": "8001C0000080",
+      "bits": 41,
+      "canonical": true,
+      "clauses": ["15.2"],
+      "tags": ["real", "real-base2"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "flag", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 1, "length": 8, "bits": "00000000", "path": "x", "desc": "length determinant: 0 octets", "clause": "11.9.3.6"},
+        {"offset": 9, "length": 8, "bits": "00000011", "path": "y", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 17, "length": 24, "bits": "100000000000000000000001", "path": "y", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"},
+        {"offset": 41, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "RealBinary.InSequence.001",
+      "type": "InSequence",
+      "kind": "roundtrip",
+      "value": {"flag": false, "x": -2.5, "y": 1024.0},
+      "asn1": "{ flag FALSE, x { mantissa -5, base 2, exponent -1 }, y { mantissa 1, base 2, exponent 10 } }",
+      "hex": "01E07F8281C0050080",
+      "bits": 65,
+      "canonical": true,
+      "clauses": ["15.2"],
+      "tags": ["real", "real-base2"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "flag", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 1, "length": 8, "bits": "00000011", "path": "x", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 9, "length": 24, "bits": "110000001111111100000101", "path": "x", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"},
+        {"offset": 33, "length": 8, "bits": "00000011", "path": "y", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 41, "length": 24, "bits": "100000000000101000000001", "path": "y", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"},
+        {"offset": 65, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "RealBinary.Exact.000",
+      "type": "Exact",
+      "kind": "roundtrip",
+      "note": "mantissa 1, exponent 200: exponent in two octets",
+      "value": {"base2Value": {"mantissa": 1, "exponent": 200}},
+      "asn1": "{ mantissa 1, base 2, exponent 200 }",
+      "hex": "048100C801",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["15.2"],
+      "tags": ["real", "real-base2", "real-exact"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 32, "bits": "10000001000000001100100000000001", "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
+      ]
+    },
+    {
+      "id": "RealBinary.Exact.001",
+      "type": "Exact",
+      "kind": "roundtrip",
+      "note": "negative two-octet exponent",
+      "value": {"base2Value": {"mantissa": 1, "exponent": -200}},
+      "asn1": "{ mantissa 1, base 2, exponent -200 }",
+      "hex": "0481FF3801",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["15.2"],
+      "tags": ["real", "real-base2", "real-exact"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 32, "bits": "10000001111111110011100000000001", "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
+      ]
+    },
+    {
+      "id": "RealBinary.Exact.002",
+      "type": "Exact",
+      "kind": "roundtrip",
+      "note": "exponent in three octets",
+      "value": {"base2Value": {"mantissa": 1, "exponent": 40000}},
+      "asn1": "{ mantissa 1, base 2, exponent 40000 }",
+      "hex": "0582009C4001",
+      "bits": 48,
+      "canonical": true,
+      "clauses": ["15.2"],
+      "tags": ["real", "real-base2", "real-exact", "real-big-exponent"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000101", "path": "", "desc": "length determinant: 5 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 40, "bits": "1000001000000000100111000100000000000001", "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
+      ]
+    },
+    {
+      "id": "RealBinary.Exact.003",
+      "type": "Exact",
+      "kind": "roundtrip",
+      "note": "exponent in three octets",
+      "value": {"base2Value": {"mantissa": 1, "exponent": -40000}},
+      "asn1": "{ mantissa 1, base 2, exponent -40000 }",
+      "hex": "0582FF63C001",
+      "bits": 48,
+      "canonical": true,
+      "clauses": ["15.2"],
+      "tags": ["real", "real-base2", "real-exact", "real-big-exponent"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000101", "path": "", "desc": "length determinant: 5 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 40, "bits": "1000001011111111011000111100000000000001", "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
+      ]
+    },
+    {
+      "id": "RealBinary.Exact.004",
+      "type": "Exact",
+      "kind": "roundtrip",
+      "note": "exponent in four octets: first octet 83, then the exponent length",
+      "value": {"base2Value": {"mantissa": 1, "exponent": 10000000}},
+      "asn1": "{ mantissa 1, base 2, exponent 10000000 }",
+      "hex": "0783040098968001",
+      "bits": 64,
+      "canonical": true,
+      "clauses": ["15.2"],
+      "tags": ["real", "real-base2", "real-exact", "real-big-exponent"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000111", "path": "", "desc": "length determinant: 7 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 56, "bits": "10000011000001000000000010011000100101101000000000000001", "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
+      ]
+    },
+    {
+      "id": "RealBinary.Exact.005",
+      "type": "Exact",
+      "kind": "roundtrip",
+      "note": "mantissa of nine octets, more than a double holds",
+      "value": {"base2Value": {"mantissa": "1180591620717411303425", "exponent": 0}},
+      "asn1": "{ mantissa 1180591620717411303425, base 2, exponent 0 }",
+      "hex": "0B8000400000000000000001",
+      "bits": 96,
+      "canonical": true,
+      "clauses": ["15.2"],
+      "tags": ["real", "real-base2", "real-exact", "real-big-mantissa"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00001011", "path": "", "desc": "length determinant: 11 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 88, "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
+      ]
+    },
+    {
+      "id": "RealBinary.Exact.006",
+      "type": "Exact",
+      "kind": "roundtrip",
+      "value": {"base2Value": {"mantissa": "-1180591620717411303425", "exponent": -5}},
+      "asn1": "{ mantissa -1180591620717411303425, base 2, exponent -5 }",
+      "hex": "0BC0FB400000000000000001",
+      "bits": 96,
+      "canonical": true,
+      "clauses": ["15.2"],
+      "tags": ["real", "real-base2", "real-exact", "real-big-mantissa"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00001011", "path": "", "desc": "length determinant: 11 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 88, "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
+      ]
+    },
+    {
+      "id": "RealBinary.Exact.007",
+      "type": "Exact",
+      "kind": "roundtrip",
+      "note": "the value 3",
+      "value": {"base2Value": {"mantissa": 3, "exponent": 0}},
+      "asn1": "{ mantissa 3, base 2, exponent 0 }",
+      "hex": "03800003",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["15.2"],
+      "tags": ["real", "real-base2", "real-exact"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 24, "bits": "100000000000000000000011", "path": "", "desc": "REAL contents octets (CER/DER form)", "clause": "15.2"}
+      ]
+    }
+  ]
+}

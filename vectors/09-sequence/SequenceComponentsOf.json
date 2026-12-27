@@ -1,0 +1,82 @@
+{
+  "format": "asn1-test-material/1",
+  "encodingRules": "BASIC-PER UNALIGNED",
+  "module": "SequenceComponentsOf",
+  "schema": "schemas/09-sequence/SequenceComponentsOf.asn",
+  "title": "SEQUENCE with COMPONENTS OF",
+  "vectors": [
+    {
+      "id": "SequenceComponentsOf.Base.000",
+      "type": "Base",
+      "kind": "roundtrip",
+      "value": {"a": 1},
+      "asn1": "{ a 1 }",
+      "hex": "10",
+      "bits": 4,
+      "canonical": true,
+      "clauses": ["19.2", "19.4"],
+      "tags": ["sequence", "components-of"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "preamble: presence of b", "clause": "19.2"},
+        {"offset": 1, "length": 3, "bits": "001", "path": "a", "desc": "constrained whole number 1, as 1-(0)=1 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceComponentsOf.Base.001",
+      "type": "Base",
+      "kind": "roundtrip",
+      "value": {"a": 2, "b": true},
+      "asn1": "{ a 2, b TRUE }",
+      "hex": "A8",
+      "bits": 5,
+      "canonical": true,
+      "clauses": ["19.2", "19.4"],
+      "tags": ["sequence", "components-of"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "preamble: presence of b", "clause": "19.2"},
+        {"offset": 1, "length": 3, "bits": "010", "path": "a", "desc": "constrained whole number 2, as 2-(0)=2 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 4, "length": 1, "bits": "1", "path": "b", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 5, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceComponentsOf.Derived.000",
+      "type": "Derived",
+      "kind": "roundtrip",
+      "value": {"pre": true, "a": 5, "post": 2},
+      "asn1": "{ pre TRUE, a 5, post 2 }",
+      "hex": "6C",
+      "bits": 7,
+      "canonical": true,
+      "clauses": ["19.2", "19.4"],
+      "tags": ["sequence", "components-of"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "preamble: presence of b", "clause": "19.2"},
+        {"offset": 1, "length": 1, "bits": "1", "path": "pre", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 2, "length": 3, "bits": "101", "path": "a", "desc": "constrained whole number 5, as 5-(0)=5 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 5, "length": 2, "bits": "10", "path": "post", "desc": "constrained whole number 2, as 2-(0)=2 in 2 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceComponentsOf.Derived.001",
+      "type": "Derived",
+      "kind": "roundtrip",
+      "value": {"pre": false, "a": 7, "b": false, "post": 0},
+      "asn1": "{ pre FALSE, a 7, b FALSE, post 0 }",
+      "hex": "B8",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["19.2", "19.4"],
+      "tags": ["sequence", "components-of"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "preamble: presence of b", "clause": "19.2"},
+        {"offset": 1, "length": 1, "bits": "0", "path": "pre", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 2, "length": 3, "bits": "111", "path": "a", "desc": "constrained whole number 7, as 7-(0)=7 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 5, "length": 1, "bits": "0", "path": "b", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 6, "length": 2, "bits": "00", "path": "post", "desc": "constrained whole number 0, as 0-(0)=0 in 2 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    }
+  ]
+}

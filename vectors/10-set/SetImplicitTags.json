@@ -1,0 +1,121 @@
+{
+  "format": "asn1-test-material/1",
+  "encodingRules": "BASIC-PER UNALIGNED",
+  "module": "SetImplicitTags",
+  "schema": "schemas/10-set/SetImplicitTags.asn",
+  "title": "SET in an IMPLICIT TAGS module with untagged CHOICE components",
+  "vectors": [
+    {
+      "id": "SetImplicitTags.A.000",
+      "type": "A",
+      "kind": "roundtrip",
+      "note": "order e, b, a as stated in clause 21",
+      "value": {"a": 1, "b": {"c": 2}, "e": {"f": {"g": 3}}},
+      "asn1": "{ a 1, b c : 2, e f : g : 3 }",
+      "hex": "8040C020402020",
+      "bits": 51,
+      "canonical": true,
+      "clauses": ["21", "23.3"],
+      "tags": ["set", "tag-order", "untagged-choice"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "e", "desc": "choice index of f = 1 in 1 bits (2 root alternatives)", "clause": "23.6"},
+        {"offset": 1, "length": 1, "bits": "0", "path": "e.f", "desc": "choice index of g = 0 in 1 bits (2 root alternatives)", "clause": "23.6"},
+        {"offset": 2, "length": 8, "bits": "00000001", "path": "e.f.g", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 10, "length": 8, "bits": "00000011", "path": "e.f.g", "desc": "unconstrained whole number 3, 2's complement", "clause": "11.8.3"},
+        {"offset": 18, "length": 1, "bits": "0", "path": "b", "desc": "choice index of c = 0 in 1 bits (2 root alternatives)", "clause": "23.6"},
+        {"offset": 19, "length": 8, "bits": "00000001", "path": "b.c", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 27, "length": 8, "bits": "00000010", "path": "b.c", "desc": "unconstrained whole number 2, 2's complement", "clause": "11.8.3"},
+        {"offset": 35, "length": 8, "bits": "00000001", "path": "a", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 43, "length": 8, "bits": "00000001", "path": "a", "desc": "unconstrained whole number 1, 2's complement", "clause": "11.8.3"},
+        {"offset": 51, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SetImplicitTags.A.001",
+      "type": "A",
+      "kind": "roundtrip",
+      "value": {"a": -1, "b": {"d": 300}, "e": {"i": {"j": 0}}},
+      "asn1": "{ a -1, b d : 300, e i : j : 0 }",
+      "hex": "008040804B007FC0",
+      "bits": 58,
+      "canonical": true,
+      "clauses": ["21", "23.3"],
+      "tags": ["set", "tag-order", "untagged-choice"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "e", "desc": "choice index of i = 0 in 1 bits (2 root alternatives)", "clause": "23.6"},
+        {"offset": 1, "length": 0, "bits": "", "path": "e.i", "desc": "single root alternative: no index", "clause": "23.4"},
+        {"offset": 1, "length": 8, "bits": "00000001", "path": "e.i.j", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 9, "length": 8, "bits": "00000000", "path": "e.i.j", "desc": "unconstrained whole number 0, 2's complement", "clause": "11.8.3"},
+        {"offset": 17, "length": 1, "bits": "1", "path": "b", "desc": "choice index of d = 1 in 1 bits (2 root alternatives)", "clause": "23.6"},
+        {"offset": 18, "length": 8, "bits": "00000010", "path": "b.d", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 26, "length": 16, "bits": "0000000100101100", "path": "b.d", "desc": "unconstrained whole number 300, 2's complement", "clause": "11.8.3"},
+        {"offset": 42, "length": 8, "bits": "00000001", "path": "a", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 50, "length": 8, "bits": "11111111", "path": "a", "desc": "unconstrained whole number -1, 2's complement", "clause": "11.8.3"},
+        {"offset": 58, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SetImplicitTags.A.002",
+      "type": "A",
+      "kind": "roundtrip",
+      "value": {"a": 0, "b": {"c": 0}, "e": {"f": {"h": 127}}},
+      "asn1": "{ a 0, b c : 0, e f : h : 127 }",
+      "hex": "C05FC020002000",
+      "bits": 51,
+      "canonical": true,
+      "clauses": ["21", "23.3"],
+      "tags": ["set", "tag-order", "untagged-choice"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "e", "desc": "choice index of f = 1 in 1 bits (2 root alternatives)", "clause": "23.6"},
+        {"offset": 1, "length": 1, "bits": "1", "path": "e.f", "desc": "choice index of h = 1 in 1 bits (2 root alternatives)", "clause": "23.6"},
+        {"offset": 2, "length": 8, "bits": "00000001", "path": "e.f.h", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 10, "length": 8, "bits": "01111111", "path": "e.f.h", "desc": "unconstrained whole number 127, 2's complement", "clause": "11.8.3"},
+        {"offset": 18, "length": 1, "bits": "0", "path": "b", "desc": "choice index of c = 0 in 1 bits (2 root alternatives)", "clause": "23.6"},
+        {"offset": 19, "length": 8, "bits": "00000001", "path": "b.c", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 27, "length": 8, "bits": "00000000", "path": "b.c", "desc": "unconstrained whole number 0, 2's complement", "clause": "11.8.3"},
+        {"offset": 35, "length": 8, "bits": "00000001", "path": "a", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 43, "length": 8, "bits": "00000000", "path": "a", "desc": "unconstrained whole number 0, 2's complement", "clause": "11.8.3"},
+        {"offset": 51, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SetImplicitTags.Small.000",
+      "type": "Small",
+      "kind": "roundtrip",
+      "note": "pick sorts as [4]: order pick, flag, n",
+      "value": {"n": 1, "pick": {"x": 2}, "flag": true},
+      "asn1": "{ n 1, pick x : 2, flag TRUE }",
+      "hex": "9440",
+      "bits": 10,
+      "canonical": true,
+      "clauses": ["21", "23.3"],
+      "tags": ["set", "tag-order", "untagged-choice"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "pick", "desc": "choice index of x = 1 in 1 bits (2 root alternatives)", "clause": "23.6"},
+        {"offset": 1, "length": 4, "bits": "0010", "path": "pick.x", "desc": "constrained whole number 2, as 2-(0)=2 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 5, "length": 1, "bits": "1", "path": "flag", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 6, "length": 4, "bits": "0001", "path": "n", "desc": "constrained whole number 1, as 1-(0)=1 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 10, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SetImplicitTags.Small.001",
+      "type": "Small",
+      "kind": "roundtrip",
+      "value": {"n": 15, "pick": {"y": 0}, "flag": false},
+      "asn1": "{ n 15, pick y : 0, flag FALSE }",
+      "hex": "03C0",
+      "bits": 10,
+      "canonical": true,
+      "clauses": ["21", "23.3"],
+      "tags": ["set", "tag-order", "untagged-choice"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "pick", "desc": "choice index of y = 0 in 1 bits (2 root alternatives)", "clause": "23.6"},
+        {"offset": 1, "length": 4, "bits": "0000", "path": "pick.y", "desc": "constrained whole number 0, as 0-(0)=0 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 5, "length": 1, "bits": "0", "path": "flag", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 6, "length": 4, "bits": "1111", "path": "n", "desc": "constrained whole number 15, as 15-(0)=15 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 10, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    }
+  ]
+}

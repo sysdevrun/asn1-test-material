@@ -1,0 +1,588 @@
+{
+  "format": "asn1-test-material/1",
+  "encodingRules": "BASIC-PER UNALIGNED",
+  "module": "CompleteEncoding",
+  "schema": "schemas/21-complete-encoding/CompleteEncoding.asn",
+  "title": "Production of the complete encoding",
+  "vectors": [
+    {
+      "id": "CompleteEncoding.SingleValue.000",
+      "type": "SingleValue",
+      "kind": "roundtrip",
+      "note": "INTEGER (5): no bits -> 00",
+      "value": 5,
+      "asn1": "5",
+      "hex": "00",
+      "bits": 0,
+      "canonical": true,
+      "clauses": ["11.1.3.1", "13.2.1"],
+      "tags": ["complete-encoding"],
+      "breakdown": [
+        {"offset": 0, "length": 0, "bits": "", "path": "", "desc": "single value 5: no bits", "clause": "13.2.1"},
+        {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "empty encoding replaced by a single zero octet", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "CompleteEncoding.EmptySequence.000",
+      "type": "EmptySequence",
+      "kind": "roundtrip",
+      "note": "no components: no bits -> 00",
+      "value": {},
+      "asn1": "{ }",
+      "hex": "00",
+      "bits": 0,
+      "canonical": true,
+      "clauses": ["11.1.3.1"],
+      "tags": ["complete-encoding"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "empty encoding replaced by a single zero octet", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "CompleteEncoding.EmptyList.000",
+      "type": "EmptyList",
+      "kind": "roundtrip",
+      "note": "SIZE (0): no length, no components -> 00",
+      "value": [],
+      "asn1": "{ }",
+      "hex": "00",
+      "bits": 0,
+      "canonical": true,
+      "clauses": ["11.1.3.1"],
+      "tags": ["complete-encoding"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "empty encoding replaced by a single zero octet", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "CompleteEncoding.ZeroSizeOctets.000",
+      "type": "ZeroSizeOctets",
+      "kind": "roundtrip",
+      "note": "SIZE (0) -> 00",
+      "value": "",
+      "asn1": "''H",
+      "hex": "00",
+      "bits": 0,
+      "canonical": true,
+      "clauses": ["11.1.3.1", "17.5"],
+      "tags": ["complete-encoding"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "empty encoding replaced by a single zero octet", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "CompleteEncoding.ZeroSizeBits.000",
+      "type": "ZeroSizeBits",
+      "kind": "roundtrip",
+      "note": "SIZE (0) -> 00",
+      "value": {"value": "", "length": 0},
+      "asn1": "''B",
+      "hex": "00",
+      "bits": 0,
+      "canonical": true,
+      "clauses": ["11.1.3.1", "16.8"],
+      "tags": ["complete-encoding"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "empty encoding replaced by a single zero octet", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "CompleteEncoding.OneAlternative.000",
+      "type": "OneAlternative",
+      "kind": "roundtrip",
+      "note": "no index, no value -> 00",
+      "value": {"only": null},
+      "asn1": "only : NULL",
+      "hex": "00",
+      "bits": 0,
+      "canonical": true,
+      "clauses": ["11.1.3.1", "23.4"],
+      "tags": ["complete-encoding"],
+      "breakdown": [
+        {"offset": 0, "length": 0, "bits": "", "path": "", "desc": "single root alternative: no index", "clause": "23.4"},
+        {"offset": 0, "length": 0, "bits": "", "path": "only", "desc": "NULL: no bits", "clause": "18"},
+        {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "empty encoding replaced by a single zero octet", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "CompleteEncoding.OneEnumeration.000",
+      "type": "OneEnumeration",
+      "kind": "roundtrip",
+      "note": "index in zero bits -> 00",
+      "value": "single",
+      "asn1": "single",
+      "hex": "00",
+      "bits": 0,
+      "canonical": true,
+      "clauses": ["11.1.3.1", "14.2"],
+      "tags": ["complete-encoding"],
+      "breakdown": [
+        {"offset": 0, "length": 0, "bits": "", "path": "", "desc": "enumeration index of single = 0 in 0 bits (1 root enumerations)", "clause": "14.2"},
+        {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "empty encoding replaced by a single zero octet", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "CompleteEncoding.Bits1.000",
+      "type": "Bits1",
+      "kind": "roundtrip",
+      "value": 0,
+      "asn1": "0",
+      "hex": "00",
+      "bits": 1,
+      "canonical": true,
+      "clauses": ["11.1.3.1"],
+      "tags": ["complete-encoding"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "constrained whole number 0, as 0-(0)=0 in 1 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 1, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "CompleteEncoding.Bits1.001",
+      "type": "Bits1",
+      "kind": "roundtrip",
+      "value": 1,
+      "asn1": "1",
+      "hex": "80",
+      "bits": 1,
+      "canonical": true,
+      "clauses": ["11.1.3.1"],
+      "tags": ["complete-encoding"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "constrained whole number 1, as 1-(0)=1 in 1 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 1, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "CompleteEncoding.Bits1.002",
+      "type": "Bits1",
+      "kind": "roundtrip",
+      "value": 1,
+      "asn1": "1",
+      "hex": "80",
+      "bits": 1,
+      "canonical": true,
+      "clauses": ["11.1.3.1"],
+      "tags": ["complete-encoding"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "constrained whole number 1, as 1-(0)=1 in 1 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 1, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "CompleteEncoding.Bits2.000",
+      "type": "Bits2",
+      "kind": "roundtrip",
+      "value": 0,
+      "asn1": "0",
+      "hex": "00",
+      "bits": 2,
+      "canonical": true,
+      "clauses": ["11.1.3.1"],
+      "tags": ["complete-encoding"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "00", "path": "", "desc": "constrained whole number 0, as 0-(0)=0 in 2 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 2, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "CompleteEncoding.Bits2.001",
+      "type": "Bits2",
+      "kind": "roundtrip",
+      "value": 3,
+      "asn1": "3",
+      "hex": "C0",
+      "bits": 2,
+      "canonical": true,
+      "clauses": ["11.1.3.1"],
+      "tags": ["complete-encoding"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "11", "path": "", "desc": "constrained whole number 3, as 3-(0)=3 in 2 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 2, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "CompleteEncoding.Bits2.002",
+      "type": "Bits2",
+      "kind": "roundtrip",
+      "value": 2,
+      "asn1": "2",
+      "hex": "80",
+      "bits": 2,
+      "canonical": true,
+      "clauses": ["11.1.3.1"],
+      "tags": ["complete-encoding"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "10", "path": "", "desc": "constrained whole number 2, as 2-(0)=2 in 2 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 2, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "CompleteEncoding.Bits3.000",
+      "type": "Bits3",
+      "kind": "roundtrip",
+      "value": 0,
+      "asn1": "0",
+      "hex": "00",
+      "bits": 3,
+      "canonical": true,
+      "clauses": ["11.1.3.1"],
+      "tags": ["complete-encoding"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "000", "path": "", "desc": "constrained whole number 0, as 0-(0)=0 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 3, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "CompleteEncoding.Bits3.001",
+      "type": "Bits3",
+      "kind": "roundtrip",
+      "value": 7,
+      "asn1": "7",
+      "hex": "E0",
+      "bits": 3,
+      "canonical": true,
+      "clauses": ["11.1.3.1"],
+      "tags": ["complete-encoding"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "111", "path": "", "desc": "constrained whole number 7, as 7-(0)=7 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 3, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "CompleteEncoding.Bits3.002",
+      "type": "Bits3",
+      "kind": "roundtrip",
+      "value": 4,
+      "asn1": "4",
+      "hex": "80",
+      "bits": 3,
+      "canonical": true,
+      "clauses": ["11.1.3.1"],
+      "tags": ["complete-encoding"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "100", "path": "", "desc": "constrained whole number 4, as 4-(0)=4 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 3, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "CompleteEncoding.Bits4.000",
+      "type": "Bits4",
+      "kind": "roundtrip",
+      "value": 0,
+      "asn1": "0",
+      "hex": "00",
+      "bits": 4,
+      "canonical": true,
+      "clauses": ["11.1.3.1"],
+      "tags": ["complete-encoding"],
+      "breakdown": [
+        {"offset": 0, "length": 4, "bits": "0000", "path": "", "desc": "constrained whole number 0, as 0-(0)=0 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "CompleteEncoding.Bits4.001",
+      "type": "Bits4",
+      "kind": "roundtrip",
+      "value": 15,
+      "asn1": "15",
+      "hex": "F0",
+      "bits": 4,
+      "canonical": true,
+      "clauses": ["11.1.3.1"],
+      "tags": ["complete-encoding"],
+      "breakdown": [
+        {"offset": 0, "length": 4, "bits": "1111", "path": "", "desc": "constrained whole number 15, as 15-(0)=15 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "CompleteEncoding.Bits4.002",
+      "type": "Bits4",
+      "kind": "roundtrip",
+      "value": 8,
+      "asn1": "8",
+      "hex": "80",
+      "bits": 4,
+      "canonical": true,
+      "clauses": ["11.1.3.1"],
+      "tags": ["complete-encoding"],
+      "breakdown": [
+        {"offset": 0, "length": 4, "bits": "1000", "path": "", "desc": "constrained whole number 8, as 8-(0)=8 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "CompleteEncoding.Bits5.000",
+      "type": "Bits5",
+      "kind": "roundtrip",
+      "value": 0,
+      "asn1": "0",
+      "hex": "00",
+      "bits": 5,
+      "canonical": true,
+      "clauses": ["11.1.3.1"],
+      "tags": ["complete-encoding"],
+      "breakdown": [
+        {"offset": 0, "length": 5, "bits": "00000", "path": "", "desc": "constrained whole number 0, as 0-(0)=0 in 5 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 5, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "CompleteEncoding.Bits5.001",
+      "type": "Bits5",
+      "kind": "roundtrip",
+      "value": 31,
+      "asn1": "31",
+      "hex": "F8",
+      "bits": 5,
+      "canonical": true,
+      "clauses": ["11.1.3.1"],
+      "tags": ["complete-encoding"],
+      "breakdown": [
+        {"offset": 0, "length": 5, "bits": "11111", "path": "", "desc": "constrained whole number 31, as 31-(0)=31 in 5 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 5, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "CompleteEncoding.Bits5.002",
+      "type": "Bits5",
+      "kind": "roundtrip",
+      "value": 16,
+      "asn1": "16",
+      "hex": "80",
+      "bits": 5,
+      "canonical": true,
+      "clauses": ["11.1.3.1"],
+      "tags": ["complete-encoding"],
+      "breakdown": [
+        {"offset": 0, "length": 5, "bits": "10000", "path": "", "desc": "constrained whole number 16, as 16-(0)=16 in 5 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 5, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "CompleteEncoding.Bits6.000",
+      "type": "Bits6",
+      "kind": "roundtrip",
+      "value": 0,
+      "asn1": "0",
+      "hex": "00",
+      "bits": 6,
+      "canonical": true,
+      "clauses": ["11.1.3.1"],
+      "tags": ["complete-encoding"],
+      "breakdown": [
+        {"offset": 0, "length": 6, "bits": "000000", "path": "", "desc": "constrained whole number 0, as 0-(0)=0 in 6 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 6, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "CompleteEncoding.Bits6.001",
+      "type": "Bits6",
+      "kind": "roundtrip",
+      "value": 63,
+      "asn1": "63",
+      "hex": "FC",
+      "bits": 6,
+      "canonical": true,
+      "clauses": ["11.1.3.1"],
+      "tags": ["complete-encoding"],
+      "breakdown": [
+        {"offset": 0, "length": 6, "bits": "111111", "path": "", "desc": "constrained whole number 63, as 63-(0)=63 in 6 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 6, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "CompleteEncoding.Bits6.002",
+      "type": "Bits6",
+      "kind": "roundtrip",
+      "value": 32,
+      "asn1": "32",
+      "hex": "80",
+      "bits": 6,
+      "canonical": true,
+      "clauses": ["11.1.3.1"],
+      "tags": ["complete-encoding"],
+      "breakdown": [
+        {"offset": 0, "length": 6, "bits": "100000", "path": "", "desc": "constrained whole number 32, as 32-(0)=32 in 6 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 6, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "CompleteEncoding.Bits7.000",
+      "type": "Bits7",
+      "kind": "roundtrip",
+      "value": 0,
+      "asn1": "0",
+      "hex": "00",
+      "bits": 7,
+      "canonical": true,
+      "clauses": ["11.1.3.1"],
+      "tags": ["complete-encoding"],
+      "breakdown": [
+        {"offset": 0, "length": 7, "bits": "0000000", "path": "", "desc": "constrained whole number 0, as 0-(0)=0 in 7 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "CompleteEncoding.Bits7.001",
+      "type": "Bits7",
+      "kind": "roundtrip",
+      "value": 127,
+      "asn1": "127",
+      "hex": "FE",
+      "bits": 7,
+      "canonical": true,
+      "clauses": ["11.1.3.1"],
+      "tags": ["complete-encoding"],
+      "breakdown": [
+        {"offset": 0, "length": 7, "bits": "1111111", "path": "", "desc": "constrained whole number 127, as 127-(0)=127 in 7 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "CompleteEncoding.Bits7.002",
+      "type": "Bits7",
+      "kind": "roundtrip",
+      "value": 64,
+      "asn1": "64",
+      "hex": "80",
+      "bits": 7,
+      "canonical": true,
+      "clauses": ["11.1.3.1"],
+      "tags": ["complete-encoding"],
+      "breakdown": [
+        {"offset": 0, "length": 7, "bits": "1000000", "path": "", "desc": "constrained whole number 64, as 64-(0)=64 in 7 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "CompleteEncoding.Bits8.000",
+      "type": "Bits8",
+      "kind": "roundtrip",
+      "value": 0,
+      "asn1": "0",
+      "hex": "00",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["11.1.3.1"],
+      "tags": ["complete-encoding"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "constrained whole number 0, as 0-(0)=0 in 8 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "CompleteEncoding.Bits8.001",
+      "type": "Bits8",
+      "kind": "roundtrip",
+      "value": 255,
+      "asn1": "255",
+      "hex": "FF",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["11.1.3.1"],
+      "tags": ["complete-encoding"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "11111111", "path": "", "desc": "constrained whole number 255, as 255-(0)=255 in 8 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "CompleteEncoding.Bits8.002",
+      "type": "Bits8",
+      "kind": "roundtrip",
+      "value": 128,
+      "asn1": "128",
+      "hex": "80",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["11.1.3.1"],
+      "tags": ["complete-encoding"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "10000000", "path": "", "desc": "constrained whole number 128, as 128-(0)=128 in 8 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "CompleteEncoding.Bits9.000",
+      "type": "Bits9",
+      "kind": "roundtrip",
+      "value": 0,
+      "asn1": "0",
+      "hex": "0000",
+      "bits": 9,
+      "canonical": true,
+      "clauses": ["11.1.3.1"],
+      "tags": ["complete-encoding"],
+      "breakdown": [
+        {"offset": 0, "length": 9, "bits": "000000000", "path": "", "desc": "constrained whole number 0, as 0-(0)=0 in 9 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "CompleteEncoding.Bits9.001",
+      "type": "Bits9",
+      "kind": "roundtrip",
+      "value": 511,
+      "asn1": "511",
+      "hex": "FF80",
+      "bits": 9,
+      "canonical": true,
+      "clauses": ["11.1.3.1"],
+      "tags": ["complete-encoding"],
+      "breakdown": [
+        {"offset": 0, "length": 9, "bits": "111111111", "path": "", "desc": "constrained whole number 511, as 511-(0)=511 in 9 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "CompleteEncoding.Bits9.002",
+      "type": "Bits9",
+      "kind": "roundtrip",
+      "value": 256,
+      "asn1": "256",
+      "hex": "8000",
+      "bits": 9,
+      "canonical": true,
+      "clauses": ["11.1.3.1"],
+      "tags": ["complete-encoding"],
+      "breakdown": [
+        {"offset": 0, "length": 9, "bits": "100000000", "path": "", "desc": "constrained whole number 256, as 256-(0)=256 in 9 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "CompleteEncoding.ListOfNull.000",
+      "type": "ListOfNull",
+      "kind": "roundtrip",
+      "note": "only the length determinant contributes bits",
+      "value": [null, null, null],
+      "asn1": "{ NULL, NULL, NULL }",
+      "hex": "03",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["11.1.3.1"],
+      "tags": ["complete-encoding"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 components", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 0, "bits": "", "path": "[0]", "desc": "NULL: no bits", "clause": "18"},
+        {"offset": 8, "length": 0, "bits": "", "path": "[1]", "desc": "NULL: no bits", "clause": "18"},
+        {"offset": 8, "length": 0, "bits": "", "path": "[2]", "desc": "NULL: no bits", "clause": "18"}
+      ]
+    },
+    {
+      "id": "CompleteEncoding.ListOfNull.001",
+      "type": "ListOfNull",
+      "kind": "roundtrip",
+      "value": [],
+      "asn1": "{ }",
+      "hex": "00",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["11.1.3.1"],
+      "tags": ["complete-encoding"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "length determinant: 0 components", "clause": "11.9.3.6"}
+      ]
+    }
+  ]
+}

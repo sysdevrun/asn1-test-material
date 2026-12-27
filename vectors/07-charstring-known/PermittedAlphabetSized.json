@@ -1,0 +1,340 @@
+{
+  "format": "asn1-test-material/1",
+  "encodingRules": "BASIC-PER UNALIGNED",
+  "module": "PermittedAlphabetSized",
+  "schema": "schemas/07-charstring-known/PermittedAlphabetSized.asn",
+  "title": "Permitted alphabet combined with a size constraint",
+  "vectors": [
+    {
+      "id": "PermittedAlphabetSized.Digits8.000",
+      "type": "Digits8",
+      "kind": "roundtrip",
+      "value": "19710917",
+      "asn1": "\"19710917\"",
+      "hex": "19710917",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4", "30.5.6", "30.5.7", "30.4"],
+      "tags": ["charstring", "permitted-alphabet", "size"],
+      "breakdown": [
+        {"offset": 0, "length": 32, "bits": "00011001011100010000100100010111", "path": "", "desc": "8 characters x 4 bits; N=10 characters, b=4, characters re-indexed in canonical order (30.5.4 b)", "clause": "30.5"}
+      ]
+    },
+    {
+      "id": "PermittedAlphabetSized.Digits8.001",
+      "type": "Digits8",
+      "kind": "roundtrip",
+      "value": "00000000",
+      "asn1": "\"00000000\"",
+      "hex": "00000000",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4", "30.5.6", "30.5.7", "30.4"],
+      "tags": ["charstring", "permitted-alphabet", "size"],
+      "breakdown": [
+        {"offset": 0, "length": 32, "bits": "00000000000000000000000000000000", "path": "", "desc": "8 characters x 4 bits; N=10 characters, b=4, characters re-indexed in canonical order (30.5.4 b)", "clause": "30.5"}
+      ]
+    },
+    {
+      "id": "PermittedAlphabetSized.Digits8.002",
+      "type": "Digits8",
+      "kind": "roundtrip",
+      "value": "99999999",
+      "asn1": "\"99999999\"",
+      "hex": "99999999",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4", "30.5.6", "30.5.7", "30.4"],
+      "tags": ["charstring", "permitted-alphabet", "size"],
+      "breakdown": [
+        {"offset": 0, "length": 32, "bits": "10011001100110011001100110011001", "path": "", "desc": "8 characters x 4 bits; N=10 characters, b=4, characters re-indexed in canonical order (30.5.4 b)", "clause": "30.5"}
+      ]
+    },
+    {
+      "id": "PermittedAlphabetSized.Dna1To20.000",
+      "type": "Dna1To20",
+      "kind": "roundtrip",
+      "value": "A",
+      "asn1": "\"A\"",
+      "hex": "00",
+      "bits": 7,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4", "30.5.6", "30.5.7", "30.4"],
+      "tags": ["charstring", "permitted-alphabet", "size"],
+      "breakdown": [
+        {"offset": 0, "length": 5, "bits": "00000", "path": "", "desc": "length determinant: 1 characters, as 1-1=0 in 5 bits (range 1..20)", "clause": "11.9.4.1"},
+        {"offset": 5, "length": 2, "bits": "00", "path": "", "desc": "1 characters x 2 bits; N=4 characters, b=2, characters re-indexed in canonical order (30.5.4 b)", "clause": "30.5"},
+        {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "PermittedAlphabetSized.Dna1To20.001",
+      "type": "Dna1To20",
+      "kind": "roundtrip",
+      "value": "GATTACA",
+      "asn1": "\"GATTACA\"",
+      "hex": "347880",
+      "bits": 19,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4", "30.5.6", "30.5.7", "30.4"],
+      "tags": ["charstring", "permitted-alphabet", "size"],
+      "breakdown": [
+        {"offset": 0, "length": 5, "bits": "00110", "path": "", "desc": "length determinant: 7 characters, as 7-1=6 in 5 bits (range 1..20)", "clause": "11.9.4.1"},
+        {"offset": 5, "length": 14, "bits": "10001111000100", "path": "", "desc": "7 characters x 2 bits; N=4 characters, b=2, characters re-indexed in canonical order (30.5.4 b)", "clause": "30.5"},
+        {"offset": 19, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "PermittedAlphabetSized.Dna1To20.002",
+      "type": "Dna1To20",
+      "kind": "roundtrip",
+      "value": "ACGTACGTACGTACGTACGT",
+      "asn1": "\"ACGTACGTACGTACGTACGT\"",
+      "hex": "98D8D8D8D8D8",
+      "bits": 45,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4", "30.5.6", "30.5.7", "30.4"],
+      "tags": ["charstring", "permitted-alphabet", "size"],
+      "breakdown": [
+        {"offset": 0, "length": 5, "bits": "10011", "path": "", "desc": "length determinant: 20 characters, as 20-1=19 in 5 bits (range 1..20)", "clause": "11.9.4.1"},
+        {"offset": 5, "length": 40, "bits": "0001101100011011000110110001101100011011", "path": "", "desc": "20 characters x 2 bits; N=4 characters, b=2, characters re-indexed in canonical order (30.5.4 b)", "clause": "30.5"},
+        {"offset": 45, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "PermittedAlphabetSized.Name.000",
+      "type": "Name",
+      "kind": "roundtrip",
+      "value": "J",
+      "asn1": "\"J\"",
+      "hex": "00B0",
+      "bits": 12,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4", "30.5.6", "30.5.7", "30.4"],
+      "tags": ["charstring", "permitted-alphabet", "size"],
+      "breakdown": [
+        {"offset": 0, "length": 6, "bits": "000000", "path": "", "desc": "length determinant: 1 characters, as 1-1=0 in 6 bits (range 1..64)", "clause": "11.9.4.1"},
+        {"offset": 6, "length": 6, "bits": "001011", "path": "", "desc": "1 characters x 6 bits; N=54 characters, b=6, characters re-indexed in canonical order (30.5.4 b)", "clause": "30.5"},
+        {"offset": 12, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "PermittedAlphabetSized.Name.001",
+      "type": "Name",
+      "kind": "roundtrip",
+      "value": "John",
+      "asn1": "\"John\"",
+      "hex": "0CBAA3A4",
+      "bits": 30,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4", "30.5.6", "30.5.7", "30.4"],
+      "tags": ["charstring", "permitted-alphabet", "size"],
+      "breakdown": [
+        {"offset": 0, "length": 6, "bits": "000011", "path": "", "desc": "length determinant: 4 characters, as 4-1=3 in 6 bits (range 1..64)", "clause": "11.9.4.1"},
+        {"offset": 6, "length": 24, "bits": "001011101010100011101001", "path": "", "desc": "4 characters x 6 bits; N=54 characters, b=6, characters re-indexed in canonical order (30.5.4 b)", "clause": "30.5"},
+        {"offset": 30, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "PermittedAlphabetSized.Name.002",
+      "type": "Name",
+      "kind": "roundtrip",
+      "value": "Smith-Jones",
+      "asn1": "\"Smith-Jones\"",
+      "hex": "294A24BE300BAA982E",
+      "bits": 72,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4", "30.5.6", "30.5.7", "30.4"],
+      "tags": ["charstring", "permitted-alphabet", "size"],
+      "breakdown": [
+        {"offset": 0, "length": 6, "bits": "001010", "path": "", "desc": "length determinant: 11 characters, as 11-1=10 in 6 bits (range 1..64)", "clause": "11.9.4.1"},
+        {"offset": 6, "length": 66, "path": "", "desc": "11 characters x 6 bits; N=54 characters, b=6, characters re-indexed in canonical order (30.5.4 b)", "clause": "30.5"}
+      ]
+    },
+    {
+      "id": "PermittedAlphabetSized.Name.003",
+      "type": "Name",
+      "kind": "roundtrip",
+      "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "asn1": "\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\"",
+      "hex": "FF3CF3CF3CF3CF3CF3CF3CF3CF3CF3CF3CF3CF3CF3CF3CF3CF3CF3CF3CF3CF3CF3CF3CF3CF3CF3CF3CF3CF3CF3CF3CF3CC",
+      "bits": 390,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4", "30.5.6", "30.5.7", "30.4"],
+      "tags": ["charstring", "permitted-alphabet", "size"],
+      "breakdown": [
+        {"offset": 0, "length": 6, "bits": "111111", "path": "", "desc": "length determinant: 64 characters, as 64-1=63 in 6 bits (range 1..64)", "clause": "11.9.4.1"},
+        {"offset": 6, "length": 384, "path": "", "desc": "64 characters x 6 bits; N=54 characters, b=6, characters re-indexed in canonical order (30.5.4 b)", "clause": "30.5"},
+        {"offset": 390, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "PermittedAlphabetSized.Bit1Fixed16.000",
+      "type": "Bit1Fixed16",
+      "kind": "roundtrip",
+      "value": "0101010101010101",
+      "asn1": "\"0101010101010101\"",
+      "hex": "5555",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4", "30.5.6", "30.5.7", "30.4"],
+      "tags": ["charstring", "permitted-alphabet", "size"],
+      "breakdown": [
+        {"offset": 0, "length": 16, "bits": "0101010101010101", "path": "", "desc": "16 characters x 1 bits; N=2 characters, b=1, characters re-indexed in canonical order (30.5.4 b)", "clause": "30.5"}
+      ]
+    },
+    {
+      "id": "PermittedAlphabetSized.Bit1Fixed16.001",
+      "type": "Bit1Fixed16",
+      "kind": "roundtrip",
+      "value": "1111111100000000",
+      "asn1": "\"1111111100000000\"",
+      "hex": "FF00",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4", "30.5.6", "30.5.7", "30.4"],
+      "tags": ["charstring", "permitted-alphabet", "size"],
+      "breakdown": [
+        {"offset": 0, "length": 16, "bits": "1111111100000000", "path": "", "desc": "16 characters x 1 bits; N=2 characters, b=1, characters re-indexed in canonical order (30.5.4 b)", "clause": "30.5"}
+      ]
+    },
+    {
+      "id": "PermittedAlphabetSized.OneCharFixed.000",
+      "type": "OneCharFixed",
+      "kind": "roundtrip",
+      "note": "no length and no character bits -> 00",
+      "value": "XXXXX",
+      "asn1": "\"XXXXX\"",
+      "hex": "00",
+      "bits": 0,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4", "30.5.6", "30.5.7", "30.4"],
+      "tags": ["charstring", "permitted-alphabet", "size", "zero-bits"],
+      "breakdown": [
+        {"offset": 0, "length": 0, "bits": "", "path": "", "desc": "5 characters x 0 bits; N=1 characters, b=0, characters re-indexed in canonical order (30.5.4 b)", "clause": "30.5"},
+        {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "empty encoding replaced by a single zero octet", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "PermittedAlphabetSized.UpperExt.000",
+      "type": "UpperExt",
+      "kind": "roundtrip",
+      "value": "A",
+      "asn1": "\"A\"",
+      "hex": "00",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4", "30.5.6", "30.5.7", "30.4"],
+      "tags": ["charstring", "permitted-alphabet", "size", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 1 is within the extension root", "clause": "30.4"},
+        {"offset": 1, "length": 2, "bits": "00", "path": "", "desc": "length determinant: 1 characters, as 1-1=0 in 2 bits (range 1..4)", "clause": "11.9.4.1"},
+        {"offset": 3, "length": 5, "bits": "00000", "path": "", "desc": "1 characters x 5 bits; N=26 characters, b=5, characters re-indexed in canonical order (30.5.4 b)", "clause": "30.5"}
+      ]
+    },
+    {
+      "id": "PermittedAlphabetSized.UpperExt.001",
+      "type": "UpperExt",
+      "kind": "roundtrip",
+      "value": "ABCD",
+      "asn1": "\"ABCD\"",
+      "hex": "600886",
+      "bits": 23,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4", "30.5.6", "30.5.7", "30.4"],
+      "tags": ["charstring", "permitted-alphabet", "size", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 4 is within the extension root", "clause": "30.4"},
+        {"offset": 1, "length": 2, "bits": "11", "path": "", "desc": "length determinant: 4 characters, as 4-1=3 in 2 bits (range 1..4)", "clause": "11.9.4.1"},
+        {"offset": 3, "length": 20, "bits": "00000000010001000011", "path": "", "desc": "4 characters x 5 bits; N=26 characters, b=5, characters re-indexed in canonical order (30.5.4 b)", "clause": "30.5"},
+        {"offset": 23, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "PermittedAlphabetSized.UpperExt.002",
+      "type": "UpperExt",
+      "kind": "roundtrip",
+      "note": "size outside the root: general length, same 5-bit alphabet",
+      "value": "ABCDE",
+      "asn1": "\"ABCDE\"",
+      "hex": "8280221900",
+      "bits": 34,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4", "30.5.6", "30.5.7", "30.4"],
+      "tags": ["charstring", "permitted-alphabet", "size", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: size 5 is outside the extension root", "clause": "30.4"},
+        {"offset": 1, "length": 8, "bits": "00000101", "path": "", "desc": "length determinant: 5 characters", "clause": "11.9.3.6"},
+        {"offset": 9, "length": 25, "bits": "0000000001000100001100100", "path": "", "desc": "5 characters x 5 bits; N=26 characters, b=5, characters re-indexed in canonical order (30.5.4 b)", "clause": "30.5"},
+        {"offset": 34, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "PermittedAlphabetSized.UpperExt.003",
+      "type": "UpperExt",
+      "kind": "roundtrip",
+      "note": "size 0",
+      "value": "",
+      "asn1": "\"\"",
+      "hex": "8000",
+      "bits": 9,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4", "30.5.6", "30.5.7", "30.4"],
+      "tags": ["charstring", "permitted-alphabet", "size", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: size 0 is outside the extension root", "clause": "30.4"},
+        {"offset": 1, "length": 8, "bits": "00000000", "path": "", "desc": "length determinant: 0 characters", "clause": "11.9.3.6"},
+        {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "PermittedAlphabetSized.DigitsSemi.000",
+      "type": "DigitsSemi",
+      "kind": "roundtrip",
+      "value": "7",
+      "asn1": "\"7\"",
+      "hex": "0170",
+      "bits": 12,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4", "30.5.6", "30.5.7", "30.4"],
+      "tags": ["charstring", "permitted-alphabet", "size"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 4, "bits": "0111", "path": "", "desc": "1 characters x 4 bits; N=10 characters, b=4, characters re-indexed in canonical order (30.5.4 b)", "clause": "30.5"},
+        {"offset": 12, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "PermittedAlphabetSized.DigitsSemi.001",
+      "type": "DigitsSemi",
+      "kind": "roundtrip",
+      "value": "1234567890",
+      "asn1": "\"1234567890\"",
+      "hex": "0A1234567890",
+      "bits": 48,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4", "30.5.6", "30.5.7", "30.4"],
+      "tags": ["charstring", "permitted-alphabet", "size"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00001010", "path": "", "desc": "length determinant: 10 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 40, "bits": "0001001000110100010101100111100010010000", "path": "", "desc": "10 characters x 4 bits; N=10 characters, b=4, characters re-indexed in canonical order (30.5.4 b)", "clause": "30.5"}
+      ]
+    },
+    {
+      "id": "PermittedAlphabetSized.DigitsSemi.002",
+      "type": "DigitsSemi",
+      "kind": "roundtrip",
+      "value": "5555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555",
+      "asn1": "\"5555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555\"",
+      "hex": "80825555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555",
+      "bits": 536,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4", "30.5.6", "30.5.7", "30.4"],
+      "tags": ["charstring", "permitted-alphabet", "size"],
+      "breakdown": [
+        {"offset": 0, "length": 16, "bits": "1000000010000010", "path": "", "desc": "length determinant: 130 characters", "clause": "11.9.3.7"},
+        {"offset": 16, "length": 520, "path": "", "desc": "130 characters x 4 bits; N=10 characters, b=4, characters re-indexed in canonical order (30.5.4 b)", "clause": "30.5"}
+      ]
+    }
+  ]
+}

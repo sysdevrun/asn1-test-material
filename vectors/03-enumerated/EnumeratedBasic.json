@@ -1,0 +1,1245 @@
+{
+  "format": "asn1-test-material/1",
+  "encodingRules": "BASIC-PER UNALIGNED",
+  "module": "EnumeratedBasic",
+  "schema": "schemas/03-enumerated/EnumeratedBasic.asn",
+  "title": "ENUMERATED without extension marker",
+  "vectors": [
+    {
+      "id": "EnumeratedBasic.Enum1.000",
+      "type": "Enum1",
+      "kind": "roundtrip",
+      "value": "e0",
+      "asn1": "e0",
+      "hex": "00",
+      "bits": 0,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 0, "bits": "", "path": "", "desc": "enumeration index of e0 = 0 in 0 bits (1 root enumerations)", "clause": "14.2"},
+        {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "empty encoding replaced by a single zero octet", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum2.000",
+      "type": "Enum2",
+      "kind": "roundtrip",
+      "value": "e0",
+      "asn1": "e0",
+      "hex": "00",
+      "bits": 1,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "enumeration index of e0 = 0 in 1 bits (2 root enumerations)", "clause": "14.2"},
+        {"offset": 1, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum2.001",
+      "type": "Enum2",
+      "kind": "roundtrip",
+      "value": "e1",
+      "asn1": "e1",
+      "hex": "80",
+      "bits": 1,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "enumeration index of e1 = 1 in 1 bits (2 root enumerations)", "clause": "14.2"},
+        {"offset": 1, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum3.000",
+      "type": "Enum3",
+      "kind": "roundtrip",
+      "value": "e0",
+      "asn1": "e0",
+      "hex": "00",
+      "bits": 2,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "00", "path": "", "desc": "enumeration index of e0 = 0 in 2 bits (3 root enumerations)", "clause": "14.2"},
+        {"offset": 2, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum3.001",
+      "type": "Enum3",
+      "kind": "roundtrip",
+      "value": "e1",
+      "asn1": "e1",
+      "hex": "40",
+      "bits": 2,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "01", "path": "", "desc": "enumeration index of e1 = 1 in 2 bits (3 root enumerations)", "clause": "14.2"},
+        {"offset": 2, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum3.002",
+      "type": "Enum3",
+      "kind": "roundtrip",
+      "value": "e2",
+      "asn1": "e2",
+      "hex": "80",
+      "bits": 2,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "10", "path": "", "desc": "enumeration index of e2 = 2 in 2 bits (3 root enumerations)", "clause": "14.2"},
+        {"offset": 2, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum4.000",
+      "type": "Enum4",
+      "kind": "roundtrip",
+      "value": "e0",
+      "asn1": "e0",
+      "hex": "00",
+      "bits": 2,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "00", "path": "", "desc": "enumeration index of e0 = 0 in 2 bits (4 root enumerations)", "clause": "14.2"},
+        {"offset": 2, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum4.001",
+      "type": "Enum4",
+      "kind": "roundtrip",
+      "value": "e1",
+      "asn1": "e1",
+      "hex": "40",
+      "bits": 2,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "01", "path": "", "desc": "enumeration index of e1 = 1 in 2 bits (4 root enumerations)", "clause": "14.2"},
+        {"offset": 2, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum4.002",
+      "type": "Enum4",
+      "kind": "roundtrip",
+      "value": "e2",
+      "asn1": "e2",
+      "hex": "80",
+      "bits": 2,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "10", "path": "", "desc": "enumeration index of e2 = 2 in 2 bits (4 root enumerations)", "clause": "14.2"},
+        {"offset": 2, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum4.003",
+      "type": "Enum4",
+      "kind": "roundtrip",
+      "value": "e3",
+      "asn1": "e3",
+      "hex": "C0",
+      "bits": 2,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "11", "path": "", "desc": "enumeration index of e3 = 3 in 2 bits (4 root enumerations)", "clause": "14.2"},
+        {"offset": 2, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum5.000",
+      "type": "Enum5",
+      "kind": "roundtrip",
+      "value": "e0",
+      "asn1": "e0",
+      "hex": "00",
+      "bits": 3,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "000", "path": "", "desc": "enumeration index of e0 = 0 in 3 bits (5 root enumerations)", "clause": "14.2"},
+        {"offset": 3, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum5.001",
+      "type": "Enum5",
+      "kind": "roundtrip",
+      "value": "e1",
+      "asn1": "e1",
+      "hex": "20",
+      "bits": 3,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "001", "path": "", "desc": "enumeration index of e1 = 1 in 3 bits (5 root enumerations)", "clause": "14.2"},
+        {"offset": 3, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum5.002",
+      "type": "Enum5",
+      "kind": "roundtrip",
+      "value": "e2",
+      "asn1": "e2",
+      "hex": "40",
+      "bits": 3,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "010", "path": "", "desc": "enumeration index of e2 = 2 in 3 bits (5 root enumerations)", "clause": "14.2"},
+        {"offset": 3, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum5.003",
+      "type": "Enum5",
+      "kind": "roundtrip",
+      "value": "e4",
+      "asn1": "e4",
+      "hex": "80",
+      "bits": 3,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "100", "path": "", "desc": "enumeration index of e4 = 4 in 3 bits (5 root enumerations)", "clause": "14.2"},
+        {"offset": 3, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum7.000",
+      "type": "Enum7",
+      "kind": "roundtrip",
+      "value": "e0",
+      "asn1": "e0",
+      "hex": "00",
+      "bits": 3,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "000", "path": "", "desc": "enumeration index of e0 = 0 in 3 bits (7 root enumerations)", "clause": "14.2"},
+        {"offset": 3, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum7.001",
+      "type": "Enum7",
+      "kind": "roundtrip",
+      "value": "e1",
+      "asn1": "e1",
+      "hex": "20",
+      "bits": 3,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "001", "path": "", "desc": "enumeration index of e1 = 1 in 3 bits (7 root enumerations)", "clause": "14.2"},
+        {"offset": 3, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum7.002",
+      "type": "Enum7",
+      "kind": "roundtrip",
+      "value": "e3",
+      "asn1": "e3",
+      "hex": "60",
+      "bits": 3,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "011", "path": "", "desc": "enumeration index of e3 = 3 in 3 bits (7 root enumerations)", "clause": "14.2"},
+        {"offset": 3, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum7.003",
+      "type": "Enum7",
+      "kind": "roundtrip",
+      "value": "e6",
+      "asn1": "e6",
+      "hex": "C0",
+      "bits": 3,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "110", "path": "", "desc": "enumeration index of e6 = 6 in 3 bits (7 root enumerations)", "clause": "14.2"},
+        {"offset": 3, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum8.000",
+      "type": "Enum8",
+      "kind": "roundtrip",
+      "value": "e0",
+      "asn1": "e0",
+      "hex": "00",
+      "bits": 3,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "000", "path": "", "desc": "enumeration index of e0 = 0 in 3 bits (8 root enumerations)", "clause": "14.2"},
+        {"offset": 3, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum8.001",
+      "type": "Enum8",
+      "kind": "roundtrip",
+      "value": "e1",
+      "asn1": "e1",
+      "hex": "20",
+      "bits": 3,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "001", "path": "", "desc": "enumeration index of e1 = 1 in 3 bits (8 root enumerations)", "clause": "14.2"},
+        {"offset": 3, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum8.002",
+      "type": "Enum8",
+      "kind": "roundtrip",
+      "value": "e4",
+      "asn1": "e4",
+      "hex": "80",
+      "bits": 3,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "100", "path": "", "desc": "enumeration index of e4 = 4 in 3 bits (8 root enumerations)", "clause": "14.2"},
+        {"offset": 3, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum8.003",
+      "type": "Enum8",
+      "kind": "roundtrip",
+      "value": "e7",
+      "asn1": "e7",
+      "hex": "E0",
+      "bits": 3,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "111", "path": "", "desc": "enumeration index of e7 = 7 in 3 bits (8 root enumerations)", "clause": "14.2"},
+        {"offset": 3, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum9.000",
+      "type": "Enum9",
+      "kind": "roundtrip",
+      "value": "e0",
+      "asn1": "e0",
+      "hex": "00",
+      "bits": 4,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 4, "bits": "0000", "path": "", "desc": "enumeration index of e0 = 0 in 4 bits (9 root enumerations)", "clause": "14.2"},
+        {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum9.001",
+      "type": "Enum9",
+      "kind": "roundtrip",
+      "value": "e1",
+      "asn1": "e1",
+      "hex": "10",
+      "bits": 4,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 4, "bits": "0001", "path": "", "desc": "enumeration index of e1 = 1 in 4 bits (9 root enumerations)", "clause": "14.2"},
+        {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum9.002",
+      "type": "Enum9",
+      "kind": "roundtrip",
+      "value": "e4",
+      "asn1": "e4",
+      "hex": "40",
+      "bits": 4,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 4, "bits": "0100", "path": "", "desc": "enumeration index of e4 = 4 in 4 bits (9 root enumerations)", "clause": "14.2"},
+        {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum9.003",
+      "type": "Enum9",
+      "kind": "roundtrip",
+      "value": "e8",
+      "asn1": "e8",
+      "hex": "80",
+      "bits": 4,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 4, "bits": "1000", "path": "", "desc": "enumeration index of e8 = 8 in 4 bits (9 root enumerations)", "clause": "14.2"},
+        {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum15.000",
+      "type": "Enum15",
+      "kind": "roundtrip",
+      "value": "e0",
+      "asn1": "e0",
+      "hex": "00",
+      "bits": 4,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 4, "bits": "0000", "path": "", "desc": "enumeration index of e0 = 0 in 4 bits (15 root enumerations)", "clause": "14.2"},
+        {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum15.001",
+      "type": "Enum15",
+      "kind": "roundtrip",
+      "value": "e1",
+      "asn1": "e1",
+      "hex": "10",
+      "bits": 4,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 4, "bits": "0001", "path": "", "desc": "enumeration index of e1 = 1 in 4 bits (15 root enumerations)", "clause": "14.2"},
+        {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum15.002",
+      "type": "Enum15",
+      "kind": "roundtrip",
+      "value": "e7",
+      "asn1": "e7",
+      "hex": "70",
+      "bits": 4,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 4, "bits": "0111", "path": "", "desc": "enumeration index of e7 = 7 in 4 bits (15 root enumerations)", "clause": "14.2"},
+        {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum15.003",
+      "type": "Enum15",
+      "kind": "roundtrip",
+      "value": "e14",
+      "asn1": "e14",
+      "hex": "E0",
+      "bits": 4,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 4, "bits": "1110", "path": "", "desc": "enumeration index of e14 = 14 in 4 bits (15 root enumerations)", "clause": "14.2"},
+        {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum16.000",
+      "type": "Enum16",
+      "kind": "roundtrip",
+      "value": "e0",
+      "asn1": "e0",
+      "hex": "00",
+      "bits": 4,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 4, "bits": "0000", "path": "", "desc": "enumeration index of e0 = 0 in 4 bits (16 root enumerations)", "clause": "14.2"},
+        {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum16.001",
+      "type": "Enum16",
+      "kind": "roundtrip",
+      "value": "e1",
+      "asn1": "e1",
+      "hex": "10",
+      "bits": 4,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 4, "bits": "0001", "path": "", "desc": "enumeration index of e1 = 1 in 4 bits (16 root enumerations)", "clause": "14.2"},
+        {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum16.002",
+      "type": "Enum16",
+      "kind": "roundtrip",
+      "value": "e8",
+      "asn1": "e8",
+      "hex": "80",
+      "bits": 4,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 4, "bits": "1000", "path": "", "desc": "enumeration index of e8 = 8 in 4 bits (16 root enumerations)", "clause": "14.2"},
+        {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum16.003",
+      "type": "Enum16",
+      "kind": "roundtrip",
+      "value": "e15",
+      "asn1": "e15",
+      "hex": "F0",
+      "bits": 4,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 4, "bits": "1111", "path": "", "desc": "enumeration index of e15 = 15 in 4 bits (16 root enumerations)", "clause": "14.2"},
+        {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum17.000",
+      "type": "Enum17",
+      "kind": "roundtrip",
+      "value": "e0",
+      "asn1": "e0",
+      "hex": "00",
+      "bits": 5,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 5, "bits": "00000", "path": "", "desc": "enumeration index of e0 = 0 in 5 bits (17 root enumerations)", "clause": "14.2"},
+        {"offset": 5, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum17.001",
+      "type": "Enum17",
+      "kind": "roundtrip",
+      "value": "e1",
+      "asn1": "e1",
+      "hex": "08",
+      "bits": 5,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 5, "bits": "00001", "path": "", "desc": "enumeration index of e1 = 1 in 5 bits (17 root enumerations)", "clause": "14.2"},
+        {"offset": 5, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum17.002",
+      "type": "Enum17",
+      "kind": "roundtrip",
+      "value": "e8",
+      "asn1": "e8",
+      "hex": "40",
+      "bits": 5,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 5, "bits": "01000", "path": "", "desc": "enumeration index of e8 = 8 in 5 bits (17 root enumerations)", "clause": "14.2"},
+        {"offset": 5, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum17.003",
+      "type": "Enum17",
+      "kind": "roundtrip",
+      "value": "e16",
+      "asn1": "e16",
+      "hex": "80",
+      "bits": 5,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 5, "bits": "10000", "path": "", "desc": "enumeration index of e16 = 16 in 5 bits (17 root enumerations)", "clause": "14.2"},
+        {"offset": 5, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum32.000",
+      "type": "Enum32",
+      "kind": "roundtrip",
+      "value": "e0",
+      "asn1": "e0",
+      "hex": "00",
+      "bits": 5,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 5, "bits": "00000", "path": "", "desc": "enumeration index of e0 = 0 in 5 bits (32 root enumerations)", "clause": "14.2"},
+        {"offset": 5, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum32.001",
+      "type": "Enum32",
+      "kind": "roundtrip",
+      "value": "e1",
+      "asn1": "e1",
+      "hex": "08",
+      "bits": 5,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 5, "bits": "00001", "path": "", "desc": "enumeration index of e1 = 1 in 5 bits (32 root enumerations)", "clause": "14.2"},
+        {"offset": 5, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum32.002",
+      "type": "Enum32",
+      "kind": "roundtrip",
+      "value": "e16",
+      "asn1": "e16",
+      "hex": "80",
+      "bits": 5,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 5, "bits": "10000", "path": "", "desc": "enumeration index of e16 = 16 in 5 bits (32 root enumerations)", "clause": "14.2"},
+        {"offset": 5, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum32.003",
+      "type": "Enum32",
+      "kind": "roundtrip",
+      "value": "e31",
+      "asn1": "e31",
+      "hex": "F8",
+      "bits": 5,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 5, "bits": "11111", "path": "", "desc": "enumeration index of e31 = 31 in 5 bits (32 root enumerations)", "clause": "14.2"},
+        {"offset": 5, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum33.000",
+      "type": "Enum33",
+      "kind": "roundtrip",
+      "value": "e0",
+      "asn1": "e0",
+      "hex": "00",
+      "bits": 6,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 6, "bits": "000000", "path": "", "desc": "enumeration index of e0 = 0 in 6 bits (33 root enumerations)", "clause": "14.2"},
+        {"offset": 6, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum33.001",
+      "type": "Enum33",
+      "kind": "roundtrip",
+      "value": "e1",
+      "asn1": "e1",
+      "hex": "04",
+      "bits": 6,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 6, "bits": "000001", "path": "", "desc": "enumeration index of e1 = 1 in 6 bits (33 root enumerations)", "clause": "14.2"},
+        {"offset": 6, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum33.002",
+      "type": "Enum33",
+      "kind": "roundtrip",
+      "value": "e16",
+      "asn1": "e16",
+      "hex": "40",
+      "bits": 6,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 6, "bits": "010000", "path": "", "desc": "enumeration index of e16 = 16 in 6 bits (33 root enumerations)", "clause": "14.2"},
+        {"offset": 6, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum33.003",
+      "type": "Enum33",
+      "kind": "roundtrip",
+      "value": "e32",
+      "asn1": "e32",
+      "hex": "80",
+      "bits": 6,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 6, "bits": "100000", "path": "", "desc": "enumeration index of e32 = 32 in 6 bits (33 root enumerations)", "clause": "14.2"},
+        {"offset": 6, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum64.000",
+      "type": "Enum64",
+      "kind": "roundtrip",
+      "value": "e0",
+      "asn1": "e0",
+      "hex": "00",
+      "bits": 6,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 6, "bits": "000000", "path": "", "desc": "enumeration index of e0 = 0 in 6 bits (64 root enumerations)", "clause": "14.2"},
+        {"offset": 6, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum64.001",
+      "type": "Enum64",
+      "kind": "roundtrip",
+      "value": "e1",
+      "asn1": "e1",
+      "hex": "04",
+      "bits": 6,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 6, "bits": "000001", "path": "", "desc": "enumeration index of e1 = 1 in 6 bits (64 root enumerations)", "clause": "14.2"},
+        {"offset": 6, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum64.002",
+      "type": "Enum64",
+      "kind": "roundtrip",
+      "value": "e32",
+      "asn1": "e32",
+      "hex": "80",
+      "bits": 6,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 6, "bits": "100000", "path": "", "desc": "enumeration index of e32 = 32 in 6 bits (64 root enumerations)", "clause": "14.2"},
+        {"offset": 6, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum64.003",
+      "type": "Enum64",
+      "kind": "roundtrip",
+      "value": "e63",
+      "asn1": "e63",
+      "hex": "FC",
+      "bits": 6,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 6, "bits": "111111", "path": "", "desc": "enumeration index of e63 = 63 in 6 bits (64 root enumerations)", "clause": "14.2"},
+        {"offset": 6, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum65.000",
+      "type": "Enum65",
+      "kind": "roundtrip",
+      "value": "e0",
+      "asn1": "e0",
+      "hex": "00",
+      "bits": 7,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 7, "bits": "0000000", "path": "", "desc": "enumeration index of e0 = 0 in 7 bits (65 root enumerations)", "clause": "14.2"},
+        {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum65.001",
+      "type": "Enum65",
+      "kind": "roundtrip",
+      "value": "e1",
+      "asn1": "e1",
+      "hex": "02",
+      "bits": 7,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 7, "bits": "0000001", "path": "", "desc": "enumeration index of e1 = 1 in 7 bits (65 root enumerations)", "clause": "14.2"},
+        {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum65.002",
+      "type": "Enum65",
+      "kind": "roundtrip",
+      "value": "e32",
+      "asn1": "e32",
+      "hex": "40",
+      "bits": 7,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 7, "bits": "0100000", "path": "", "desc": "enumeration index of e32 = 32 in 7 bits (65 root enumerations)", "clause": "14.2"},
+        {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum65.003",
+      "type": "Enum65",
+      "kind": "roundtrip",
+      "value": "e64",
+      "asn1": "e64",
+      "hex": "80",
+      "bits": 7,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 7, "bits": "1000000", "path": "", "desc": "enumeration index of e64 = 64 in 7 bits (65 root enumerations)", "clause": "14.2"},
+        {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum127.000",
+      "type": "Enum127",
+      "kind": "roundtrip",
+      "value": "e0",
+      "asn1": "e0",
+      "hex": "00",
+      "bits": 7,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 7, "bits": "0000000", "path": "", "desc": "enumeration index of e0 = 0 in 7 bits (127 root enumerations)", "clause": "14.2"},
+        {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum127.001",
+      "type": "Enum127",
+      "kind": "roundtrip",
+      "value": "e1",
+      "asn1": "e1",
+      "hex": "02",
+      "bits": 7,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 7, "bits": "0000001", "path": "", "desc": "enumeration index of e1 = 1 in 7 bits (127 root enumerations)", "clause": "14.2"},
+        {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum127.002",
+      "type": "Enum127",
+      "kind": "roundtrip",
+      "value": "e63",
+      "asn1": "e63",
+      "hex": "7E",
+      "bits": 7,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 7, "bits": "0111111", "path": "", "desc": "enumeration index of e63 = 63 in 7 bits (127 root enumerations)", "clause": "14.2"},
+        {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum127.003",
+      "type": "Enum127",
+      "kind": "roundtrip",
+      "value": "e126",
+      "asn1": "e126",
+      "hex": "FC",
+      "bits": 7,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 7, "bits": "1111110", "path": "", "desc": "enumeration index of e126 = 126 in 7 bits (127 root enumerations)", "clause": "14.2"},
+        {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum128.000",
+      "type": "Enum128",
+      "kind": "roundtrip",
+      "value": "e0",
+      "asn1": "e0",
+      "hex": "00",
+      "bits": 7,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 7, "bits": "0000000", "path": "", "desc": "enumeration index of e0 = 0 in 7 bits (128 root enumerations)", "clause": "14.2"},
+        {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum128.001",
+      "type": "Enum128",
+      "kind": "roundtrip",
+      "value": "e1",
+      "asn1": "e1",
+      "hex": "02",
+      "bits": 7,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 7, "bits": "0000001", "path": "", "desc": "enumeration index of e1 = 1 in 7 bits (128 root enumerations)", "clause": "14.2"},
+        {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum128.002",
+      "type": "Enum128",
+      "kind": "roundtrip",
+      "value": "e64",
+      "asn1": "e64",
+      "hex": "80",
+      "bits": 7,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 7, "bits": "1000000", "path": "", "desc": "enumeration index of e64 = 64 in 7 bits (128 root enumerations)", "clause": "14.2"},
+        {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum128.003",
+      "type": "Enum128",
+      "kind": "roundtrip",
+      "value": "e127",
+      "asn1": "e127",
+      "hex": "FE",
+      "bits": 7,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 7, "bits": "1111111", "path": "", "desc": "enumeration index of e127 = 127 in 7 bits (128 root enumerations)", "clause": "14.2"},
+        {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum129.000",
+      "type": "Enum129",
+      "kind": "roundtrip",
+      "value": "e0",
+      "asn1": "e0",
+      "hex": "00",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "enumeration index of e0 = 0 in 8 bits (129 root enumerations)", "clause": "14.2"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum129.001",
+      "type": "Enum129",
+      "kind": "roundtrip",
+      "value": "e1",
+      "asn1": "e1",
+      "hex": "01",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "enumeration index of e1 = 1 in 8 bits (129 root enumerations)", "clause": "14.2"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum129.002",
+      "type": "Enum129",
+      "kind": "roundtrip",
+      "value": "e64",
+      "asn1": "e64",
+      "hex": "40",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "01000000", "path": "", "desc": "enumeration index of e64 = 64 in 8 bits (129 root enumerations)", "clause": "14.2"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum129.003",
+      "type": "Enum129",
+      "kind": "roundtrip",
+      "value": "e128",
+      "asn1": "e128",
+      "hex": "80",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "10000000", "path": "", "desc": "enumeration index of e128 = 128 in 8 bits (129 root enumerations)", "clause": "14.2"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum255.000",
+      "type": "Enum255",
+      "kind": "roundtrip",
+      "value": "e0",
+      "asn1": "e0",
+      "hex": "00",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "enumeration index of e0 = 0 in 8 bits (255 root enumerations)", "clause": "14.2"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum255.001",
+      "type": "Enum255",
+      "kind": "roundtrip",
+      "value": "e1",
+      "asn1": "e1",
+      "hex": "01",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "enumeration index of e1 = 1 in 8 bits (255 root enumerations)", "clause": "14.2"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum255.002",
+      "type": "Enum255",
+      "kind": "roundtrip",
+      "value": "e127",
+      "asn1": "e127",
+      "hex": "7F",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "01111111", "path": "", "desc": "enumeration index of e127 = 127 in 8 bits (255 root enumerations)", "clause": "14.2"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum255.003",
+      "type": "Enum255",
+      "kind": "roundtrip",
+      "value": "e254",
+      "asn1": "e254",
+      "hex": "FE",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "11111110", "path": "", "desc": "enumeration index of e254 = 254 in 8 bits (255 root enumerations)", "clause": "14.2"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum256.000",
+      "type": "Enum256",
+      "kind": "roundtrip",
+      "value": "e0",
+      "asn1": "e0",
+      "hex": "00",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "enumeration index of e0 = 0 in 8 bits (256 root enumerations)", "clause": "14.2"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum256.001",
+      "type": "Enum256",
+      "kind": "roundtrip",
+      "value": "e1",
+      "asn1": "e1",
+      "hex": "01",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "enumeration index of e1 = 1 in 8 bits (256 root enumerations)", "clause": "14.2"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum256.002",
+      "type": "Enum256",
+      "kind": "roundtrip",
+      "value": "e128",
+      "asn1": "e128",
+      "hex": "80",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "10000000", "path": "", "desc": "enumeration index of e128 = 128 in 8 bits (256 root enumerations)", "clause": "14.2"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum256.003",
+      "type": "Enum256",
+      "kind": "roundtrip",
+      "value": "e255",
+      "asn1": "e255",
+      "hex": "FF",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "11111111", "path": "", "desc": "enumeration index of e255 = 255 in 8 bits (256 root enumerations)", "clause": "14.2"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum257.000",
+      "type": "Enum257",
+      "kind": "roundtrip",
+      "value": "e0",
+      "asn1": "e0",
+      "hex": "0000",
+      "bits": 9,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 9, "bits": "000000000", "path": "", "desc": "enumeration index of e0 = 0 in 9 bits (257 root enumerations)", "clause": "14.2"},
+        {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum257.001",
+      "type": "Enum257",
+      "kind": "roundtrip",
+      "value": "e1",
+      "asn1": "e1",
+      "hex": "0080",
+      "bits": 9,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 9, "bits": "000000001", "path": "", "desc": "enumeration index of e1 = 1 in 9 bits (257 root enumerations)", "clause": "14.2"},
+        {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum257.002",
+      "type": "Enum257",
+      "kind": "roundtrip",
+      "value": "e128",
+      "asn1": "e128",
+      "hex": "4000",
+      "bits": 9,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 9, "bits": "010000000", "path": "", "desc": "enumeration index of e128 = 128 in 9 bits (257 root enumerations)", "clause": "14.2"},
+        {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedBasic.Enum257.003",
+      "type": "Enum257",
+      "kind": "roundtrip",
+      "value": "e256",
+      "asn1": "e256",
+      "hex": "8000",
+      "bits": 9,
+      "canonical": true,
+      "clauses": ["14.1", "14.2"],
+      "tags": ["enumerated"],
+      "breakdown": [
+        {"offset": 0, "length": 9, "bits": "100000000", "path": "", "desc": "enumeration index of e256 = 256 in 9 bits (257 root enumerations)", "clause": "14.2"},
+        {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    }
+  ]
+}

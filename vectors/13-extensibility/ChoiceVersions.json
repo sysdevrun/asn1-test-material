@@ -1,0 +1,87 @@
+{
+  "format": "asn1-test-material/1",
+  "encodingRules": "BASIC-PER UNALIGNED",
+  "module": "ChoiceVersions",
+  "schema": "schemas/13-extensibility/ChoiceVersions.asn",
+  "title": "Encodings exchanged between versions of a CHOICE and ENUMERATED",
+  "vectors": [
+    {
+      "id": "ChoiceVersions.C1.000",
+      "type": "C1",
+      "kind": "roundtrip",
+      "value": {"a": 3},
+      "asn1": "a : 3",
+      "hex": "0C",
+      "bits": 6,
+      "canonical": true,
+      "clauses": ["23.8", "14.3"],
+      "tags": ["choice", "extensible", "version-compat"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: alternative a is in the extension root", "clause": "23.5"},
+        {"offset": 1, "length": 1, "bits": "0", "path": "", "desc": "choice index of a = 0 in 1 bits (2 root alternatives)", "clause": "23.6"},
+        {"offset": 2, "length": 4, "bits": "0011", "path": "a", "desc": "constrained whole number 3, as 3-(0)=3 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 6, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceVersions.C2.000",
+      "type": "C2",
+      "kind": "roundtrip",
+      "value": {"c": "new"},
+      "asn1": "c : \"new\"",
+      "hex": "800403DD97B8",
+      "bits": 48,
+      "canonical": true,
+      "clauses": ["23.8", "14.3"],
+      "tags": ["choice", "extensible", "version-compat"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: alternative c is not in the extension root", "clause": "23.5"},
+        {"offset": 1, "length": 7, "bits": "0000000", "path": "", "desc": "index of extension alternative c = 0 as a normally small non-negative whole number", "clause": "11.6.1"},
+        {"offset": 8, "length": 8, "bits": "00000100", "path": "c", "desc": "length determinant: 4 octets of open type (extension alternative c)", "clause": "11.9.3.6"},
+        {"offset": 16, "length": 8, "bits": "00000011", "path": "c", "desc": "length determinant: 3 characters", "clause": "11.9.3.6"},
+        {"offset": 24, "length": 21, "bits": "110111011001011110111", "path": "c", "desc": "3 characters x 7 bits; N=128 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 45, "length": 3, "bits": "000", "path": "c", "desc": "open type: padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceVersions.C2.001",
+      "type": "C2",
+      "kind": "decode-only",
+      "note": "sent by version 1",
+      "value": {"a": 3},
+      "asn1": "a : 3",
+      "hex": "0C",
+      "bits": 6,
+      "canonical": false,
+      "canonicalHex": "0C",
+      "clauses": ["23.8", "14.3"],
+      "tags": ["choice", "extensible", "version-compat", "older-version"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: alternative a is in the extension root", "clause": "23.5"},
+        {"offset": 1, "length": 1, "bits": "0", "path": "", "desc": "choice index of a = 0 in 1 bits (2 root alternatives)", "clause": "23.6"},
+        {"offset": 2, "length": 4, "bits": "0011", "path": "a", "desc": "constrained whole number 3, as 3-(0)=3 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 6, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceVersions.C1.001",
+      "type": "C1",
+      "kind": "decode-only",
+      "note": "sent by version 2, root alternative",
+      "value": {"b": true},
+      "asn1": "b : TRUE",
+      "hex": "60",
+      "bits": 3,
+      "canonical": false,
+      "canonicalHex": "60",
+      "clauses": ["23.8", "14.3"],
+      "tags": ["choice", "extensible", "version-compat", "newer-version"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: alternative b is in the extension root", "clause": "23.5"},
+        {"offset": 1, "length": 1, "bits": "1", "path": "", "desc": "choice index of b = 1 in 1 bits (2 root alternatives)", "clause": "23.6"},
+        {"offset": 2, "length": 1, "bits": "1", "path": "b", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 3, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,355 @@
+{
+  "format": "asn1-test-material/1",
+  "encodingRules": "BASIC-PER UNALIGNED",
+  "module": "BMPStringBasic",
+  "schema": "schemas/07-charstring-known/BMPStringBasic.asn",
+  "title": "BMPString",
+  "vectors": [
+    {
+      "id": "BMPStringBasic.Text.000",
+      "type": "Text",
+      "kind": "roundtrip",
+      "value": "",
+      "asn1": "\"\"",
+      "hex": "00",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.3"],
+      "tags": ["charstring", "bmpstring", "non-ascii"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "length determinant: 0 characters", "clause": "11.9.3.6"}
+      ]
+    },
+    {
+      "id": "BMPStringBasic.Text.001",
+      "type": "Text",
+      "kind": "roundtrip",
+      "value": "A",
+      "asn1": "\"A\"",
+      "hex": "010041",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.3"],
+      "tags": ["charstring", "bmpstring", "non-ascii"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 16, "bits": "0000000001000001", "path": "", "desc": "1 characters x 16 bits; N=65536 characters, b=16, character values used directly (30.5.4 a)", "clause": "30.5"}
+      ]
+    },
+    {
+      "id": "BMPStringBasic.Text.002",
+      "type": "Text",
+      "kind": "roundtrip",
+      "value": "hello",
+      "asn1": "\"hello\"",
+      "hex": "0500680065006C006C006F",
+      "bits": 88,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.3"],
+      "tags": ["charstring", "bmpstring", "non-ascii"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000101", "path": "", "desc": "length determinant: 5 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 80, "path": "", "desc": "5 characters x 16 bits; N=65536 characters, b=16, character values used directly (30.5.4 a)", "clause": "30.5"}
+      ]
+    },
+    {
+      "id": "BMPStringBasic.Text.003",
+      "type": "Text",
+      "kind": "roundtrip",
+      "note": "Latin-1 character",
+      "value": "caf\u00e9",
+      "asn1": "{ \"caf\", {0, 0, 0, 233} }",
+      "hex": "0400630061006600E9",
+      "bits": 72,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.3"],
+      "tags": ["charstring", "bmpstring", "non-ascii"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 64, "bits": "0000000001100011000000000110000100000000011001100000000011101001", "path": "", "desc": "4 characters x 16 bits; N=65536 characters, b=16, character values used directly (30.5.4 a)", "clause": "30.5"}
+      ]
+    },
+    {
+      "id": "BMPStringBasic.Text.004",
+      "type": "Text",
+      "kind": "roundtrip",
+      "note": "Greek",
+      "value": "\u03a9\u03bc\u03ad\u03b3\u03b1",
+      "asn1": "{ {0, 0, 3, 169}, {0, 0, 3, 188}, {0, 0, 3, 173}, {0, 0, 3, 179}, {0, 0, 3, 177} }",
+      "hex": "0503A903BC03AD03B303B1",
+      "bits": 88,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.3"],
+      "tags": ["charstring", "bmpstring", "non-ascii"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000101", "path": "", "desc": "length determinant: 5 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 80, "path": "", "desc": "5 characters x 16 bits; N=65536 characters, b=16, character values used directly (30.5.4 a)", "clause": "30.5"}
+      ]
+    },
+    {
+      "id": "BMPStringBasic.Text.005",
+      "type": "Text",
+      "kind": "roundtrip",
+      "note": "CJK",
+      "value": "\u4e2d\u6587",
+      "asn1": "{ {0, 0, 78, 45}, {0, 0, 101, 135} }",
+      "hex": "024E2D6587",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.3"],
+      "tags": ["charstring", "bmpstring", "non-ascii"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 32, "bits": "01001110001011010110010110000111", "path": "", "desc": "2 characters x 16 bits; N=65536 characters, b=16, character values used directly (30.5.4 a)", "clause": "30.5"}
+      ]
+    },
+    {
+      "id": "BMPStringBasic.Text.006",
+      "type": "Text",
+      "kind": "roundtrip",
+      "note": "last BMP character",
+      "value": "\uffff",
+      "asn1": "{ {0, 0, 255, 255} }",
+      "hex": "01FFFF",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.3"],
+      "tags": ["charstring", "bmpstring", "non-ascii", "noncharacter"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 16, "bits": "1111111111111111", "path": "", "desc": "1 characters x 16 bits; N=65536 characters, b=16, character values used directly (30.5.4 a)", "clause": "30.5"}
+      ]
+    },
+    {
+      "id": "BMPStringBasic.Text.007",
+      "type": "Text",
+      "kind": "roundtrip",
+      "note": "euro sign",
+      "value": "\u20ac100",
+      "asn1": "{ {0, 0, 32, 172}, \"100\" }",
+      "hex": "0420AC003100300030",
+      "bits": 72,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.3"],
+      "tags": ["charstring", "bmpstring", "non-ascii"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 64, "bits": "0010000010101100000000000011000100000000001100000000000000110000", "path": "", "desc": "4 characters x 16 bits; N=65536 characters, b=16, character values used directly (30.5.4 a)", "clause": "30.5"}
+      ]
+    },
+    {
+      "id": "BMPStringBasic.Text.008",
+      "type": "Text",
+      "kind": "roundtrip",
+      "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "asn1": "\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\"",
+      "hex": "808000780078007800780078007800780078007800780078007800780078007800780078007800780078007800780078007800780078007800780078007800780078007800780078007800780078007800780078007800780078007800780078007800780078007800780078007800780078007800780078007800780078007800780078007800780078007800780078007800780078007800780078007800780078007800780078007800780078007800780078007800780078007800780078007800780078007800780078007800780078007800780078007800780078007800780078007800780078007800780078007800780078007800780078007800780078",
+      "bits": 2064,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.3"],
+      "tags": ["charstring", "bmpstring", "non-ascii"],
+      "breakdown": [
+        {"offset": 0, "length": 16, "bits": "1000000010000000", "path": "", "desc": "length determinant: 128 characters", "clause": "11.9.3.7"},
+        {"offset": 16, "length": 2048, "path": "", "desc": "128 characters x 16 bits; N=65536 characters, b=16, character values used directly (30.5.4 a)", "clause": "30.5"}
+      ]
+    },
+    {
+      "id": "BMPStringBasic.Fixed2.000",
+      "type": "Fixed2",
+      "kind": "roundtrip",
+      "value": "AB",
+      "asn1": "\"AB\"",
+      "hex": "00410042",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.3"],
+      "tags": ["charstring", "bmpstring", "non-ascii"],
+      "breakdown": [
+        {"offset": 0, "length": 32, "bits": "00000000010000010000000001000010", "path": "", "desc": "2 characters x 16 bits; N=65536 characters, b=16, character values used directly (30.5.4 a)", "clause": "30.5"}
+      ]
+    },
+    {
+      "id": "BMPStringBasic.Fixed2.001",
+      "type": "Fixed2",
+      "kind": "roundtrip",
+      "value": "\u00e9\u00e8",
+      "asn1": "{ {0, 0, 0, 233}, {0, 0, 0, 232} }",
+      "hex": "00E900E8",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.3"],
+      "tags": ["charstring", "bmpstring", "non-ascii"],
+      "breakdown": [
+        {"offset": 0, "length": 32, "bits": "00000000111010010000000011101000", "path": "", "desc": "2 characters x 16 bits; N=65536 characters, b=16, character values used directly (30.5.4 a)", "clause": "30.5"}
+      ]
+    },
+    {
+      "id": "BMPStringBasic.Max10.000",
+      "type": "Max10",
+      "kind": "roundtrip",
+      "value": "",
+      "asn1": "\"\"",
+      "hex": "00",
+      "bits": 4,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.3"],
+      "tags": ["charstring", "bmpstring", "non-ascii"],
+      "breakdown": [
+        {"offset": 0, "length": 4, "bits": "0000", "path": "", "desc": "length determinant: 0 characters, as 0-0=0 in 4 bits (range 0..10)", "clause": "11.9.4.1"},
+        {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BMPStringBasic.Max10.001",
+      "type": "Max10",
+      "kind": "roundtrip",
+      "value": "abc",
+      "asn1": "\"abc\"",
+      "hex": "30061006200630",
+      "bits": 52,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.3"],
+      "tags": ["charstring", "bmpstring", "non-ascii"],
+      "breakdown": [
+        {"offset": 0, "length": 4, "bits": "0011", "path": "", "desc": "length determinant: 3 characters, as 3-0=3 in 4 bits (range 0..10)", "clause": "11.9.4.1"},
+        {"offset": 4, "length": 48, "bits": "000000000110000100000000011000100000000001100011", "path": "", "desc": "3 characters x 16 bits; N=65536 characters, b=16, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 52, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BMPStringBasic.Max10.002",
+      "type": "Max10",
+      "kind": "roundtrip",
+      "value": "\u0416\u0416\u0416\u0416\u0416\u0416\u0416\u0416\u0416\u0416",
+      "asn1": "{ {0, 0, 4, 22}, {0, 0, 4, 22}, {0, 0, 4, 22}, {0, 0, 4, 22}, {0, 0, 4, 22}, {0, 0, 4, 22}, {0, 0, 4, 22}, {0, 0, 4, 22}, {0, 0, 4, 22}, {0, 0, 4, 22} }",
+      "hex": "A04160416041604160416041604160416041604160",
+      "bits": 164,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.3"],
+      "tags": ["charstring", "bmpstring", "non-ascii"],
+      "breakdown": [
+        {"offset": 0, "length": 4, "bits": "1010", "path": "", "desc": "length determinant: 10 characters, as 10-0=10 in 4 bits (range 0..10)", "clause": "11.9.4.1"},
+        {"offset": 4, "length": 160, "path": "", "desc": "10 characters x 16 bits; N=65536 characters, b=16, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 164, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BMPStringBasic.From1To4Ext.000",
+      "type": "From1To4Ext",
+      "kind": "roundtrip",
+      "value": "a",
+      "asn1": "\"a\"",
+      "hex": "000C20",
+      "bits": 19,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.3"],
+      "tags": ["charstring", "bmpstring", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 1 is within the extension root", "clause": "30.4"},
+        {"offset": 1, "length": 2, "bits": "00", "path": "", "desc": "length determinant: 1 characters, as 1-1=0 in 2 bits (range 1..4)", "clause": "11.9.4.1"},
+        {"offset": 3, "length": 16, "bits": "0000000001100001", "path": "", "desc": "1 characters x 16 bits; N=65536 characters, b=16, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 19, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BMPStringBasic.From1To4Ext.001",
+      "type": "From1To4Ext",
+      "kind": "roundtrip",
+      "value": "abcd",
+      "asn1": "\"abcd\"",
+      "hex": "600C200C400C600C80",
+      "bits": 67,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.3"],
+      "tags": ["charstring", "bmpstring", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 4 is within the extension root", "clause": "30.4"},
+        {"offset": 1, "length": 2, "bits": "11", "path": "", "desc": "length determinant: 4 characters, as 4-1=3 in 2 bits (range 1..4)", "clause": "11.9.4.1"},
+        {"offset": 3, "length": 64, "bits": "0000000001100001000000000110001000000000011000110000000001100100", "path": "", "desc": "4 characters x 16 bits; N=65536 characters, b=16, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 67, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BMPStringBasic.From1To4Ext.002",
+      "type": "From1To4Ext",
+      "kind": "roundtrip",
+      "value": "",
+      "asn1": "\"\"",
+      "hex": "8000",
+      "bits": 9,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.3"],
+      "tags": ["charstring", "bmpstring", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: size 0 is outside the extension root", "clause": "30.4"},
+        {"offset": 1, "length": 8, "bits": "00000000", "path": "", "desc": "length determinant: 0 characters", "clause": "11.9.3.6"},
+        {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BMPStringBasic.From1To4Ext.003",
+      "type": "From1To4Ext",
+      "kind": "roundtrip",
+      "value": "abcde",
+      "asn1": "\"abcde\"",
+      "hex": "828030803100318032003280",
+      "bits": 89,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.3"],
+      "tags": ["charstring", "bmpstring", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: size 5 is outside the extension root", "clause": "30.4"},
+        {"offset": 1, "length": 8, "bits": "00000101", "path": "", "desc": "length determinant: 5 characters", "clause": "11.9.3.6"},
+        {"offset": 9, "length": 80, "path": "", "desc": "5 characters x 16 bits; N=65536 characters, b=16, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 89, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BMPStringBasic.Ascii.000",
+      "type": "Ascii",
+      "kind": "roundtrip",
+      "value": "",
+      "asn1": "\"\"",
+      "hex": "00",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.3"],
+      "tags": ["charstring", "bmpstring"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "length determinant: 0 characters", "clause": "11.9.3.6"}
+      ]
+    },
+    {
+      "id": "BMPStringBasic.Ascii.001",
+      "type": "Ascii",
+      "kind": "roundtrip",
+      "value": "plain ASCII text",
+      "asn1": "\"plain ASCII text\"",
+      "hex": "100070006C00610069006E00200041005300430049004900200074006500780074",
+      "bits": 264,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.3"],
+      "tags": ["charstring", "bmpstring"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00010000", "path": "", "desc": "length determinant: 16 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 256, "path": "", "desc": "16 characters x 16 bits; N=65536 characters, b=16, character values used directly (30.5.4 a)", "clause": "30.5"}
+      ]
+    },
+    {
+      "id": "BMPStringBasic.Ascii.002",
+      "type": "Ascii",
+      "kind": "roundtrip",
+      "value": "0123456789",
+      "asn1": "\"0123456789\"",
+      "hex": "0A0030003100320033003400350036003700380039",
+      "bits": 168,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.3"],
+      "tags": ["charstring", "bmpstring"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00001010", "path": "", "desc": "length determinant: 10 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 160, "path": "", "desc": "10 characters x 16 bits; N=65536 characters, b=16, character values used directly (30.5.4 a)", "clause": "30.5"}
+      ]
+    }
+  ]
+}

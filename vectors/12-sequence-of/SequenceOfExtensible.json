@@ -1,0 +1,292 @@
+{
+  "format": "asn1-test-material/1",
+  "encodingRules": "BASIC-PER UNALIGNED",
+  "module": "SequenceOfExtensible",
+  "schema": "schemas/12-sequence-of/SequenceOfExtensible.asn",
+  "title": "SEQUENCE OF with an extensible size constraint",
+  "vectors": [
+    {
+      "id": "SequenceOfExtensible.Fixed2Ext.000",
+      "type": "Fixed2Ext",
+      "kind": "roundtrip",
+      "value": [1, 2],
+      "asn1": "{ 1, 2 }",
+      "hex": "14",
+      "bits": 7,
+      "canonical": true,
+      "clauses": ["20.4"],
+      "tags": ["sequence-of", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 2 is within the extension root", "clause": "20.4"},
+        {"offset": 1, "length": 3, "bits": "001", "path": "[0]", "desc": "constrained whole number 1, as 1-(0)=1 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 4, "length": 3, "bits": "010", "path": "[1]", "desc": "constrained whole number 2, as 2-(0)=2 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceOfExtensible.Fixed2Ext.001",
+      "type": "Fixed2Ext",
+      "kind": "roundtrip",
+      "note": "outside the root",
+      "value": [1],
+      "asn1": "{ 1 }",
+      "hex": "8090",
+      "bits": 12,
+      "canonical": true,
+      "clauses": ["20.4"],
+      "tags": ["sequence-of", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: size 1 is outside the extension root", "clause": "20.4"},
+        {"offset": 1, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 components", "clause": "11.9.3.6"},
+        {"offset": 9, "length": 3, "bits": "001", "path": "[0]", "desc": "constrained whole number 1, as 1-(0)=1 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 12, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceOfExtensible.Fixed2Ext.002",
+      "type": "Fixed2Ext",
+      "kind": "roundtrip",
+      "value": [1, 2, 3],
+      "asn1": "{ 1, 2, 3 }",
+      "hex": "8194C0",
+      "bits": 18,
+      "canonical": true,
+      "clauses": ["20.4"],
+      "tags": ["sequence-of", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: size 3 is outside the extension root", "clause": "20.4"},
+        {"offset": 1, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 components", "clause": "11.9.3.6"},
+        {"offset": 9, "length": 3, "bits": "001", "path": "[0]", "desc": "constrained whole number 1, as 1-(0)=1 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 12, "length": 3, "bits": "010", "path": "[1]", "desc": "constrained whole number 2, as 2-(0)=2 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 15, "length": 3, "bits": "011", "path": "[2]", "desc": "constrained whole number 3, as 3-(0)=3 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 18, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceOfExtensible.Fixed2Ext.003",
+      "type": "Fixed2Ext",
+      "kind": "roundtrip",
+      "value": [],
+      "asn1": "{ }",
+      "hex": "8000",
+      "bits": 9,
+      "canonical": true,
+      "clauses": ["20.4"],
+      "tags": ["sequence-of", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: size 0 is outside the extension root", "clause": "20.4"},
+        {"offset": 1, "length": 8, "bits": "00000000", "path": "", "desc": "length determinant: 0 components", "clause": "11.9.3.6"},
+        {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceOfExtensible.Max3Ext.000",
+      "type": "Max3Ext",
+      "kind": "roundtrip",
+      "value": [],
+      "asn1": "{ }",
+      "hex": "00",
+      "bits": 3,
+      "canonical": true,
+      "clauses": ["20.4"],
+      "tags": ["sequence-of", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 0 is within the extension root", "clause": "20.4"},
+        {"offset": 1, "length": 2, "bits": "00", "path": "", "desc": "length determinant: 0 components, as 0-0=0 in 2 bits (range 0..3)", "clause": "11.9.4.1"},
+        {"offset": 3, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceOfExtensible.Max3Ext.001",
+      "type": "Max3Ext",
+      "kind": "roundtrip",
+      "value": [1, 2, 3],
+      "asn1": "{ 1, 2, 3 }",
+      "hex": "6530",
+      "bits": 12,
+      "canonical": true,
+      "clauses": ["20.4"],
+      "tags": ["sequence-of", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 3 is within the extension root", "clause": "20.4"},
+        {"offset": 1, "length": 2, "bits": "11", "path": "", "desc": "length determinant: 3 components, as 3-0=3 in 2 bits (range 0..3)", "clause": "11.9.4.1"},
+        {"offset": 3, "length": 3, "bits": "001", "path": "[0]", "desc": "constrained whole number 1, as 1-(0)=1 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 6, "length": 3, "bits": "010", "path": "[1]", "desc": "constrained whole number 2, as 2-(0)=2 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 9, "length": 3, "bits": "011", "path": "[2]", "desc": "constrained whole number 3, as 3-(0)=3 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 12, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceOfExtensible.Max3Ext.002",
+      "type": "Max3Ext",
+      "kind": "roundtrip",
+      "value": [1, 2, 3, 4],
+      "asn1": "{ 1, 2, 3, 4 }",
+      "hex": "8214E0",
+      "bits": 21,
+      "canonical": true,
+      "clauses": ["20.4"],
+      "tags": ["sequence-of", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: size 4 is outside the extension root", "clause": "20.4"},
+        {"offset": 1, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 components", "clause": "11.9.3.6"},
+        {"offset": 9, "length": 3, "bits": "001", "path": "[0]", "desc": "constrained whole number 1, as 1-(0)=1 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 12, "length": 3, "bits": "010", "path": "[1]", "desc": "constrained whole number 2, as 2-(0)=2 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 15, "length": 3, "bits": "011", "path": "[2]", "desc": "constrained whole number 3, as 3-(0)=3 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 18, "length": 3, "bits": "100", "path": "[3]", "desc": "constrained whole number 4, as 4-(0)=4 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 21, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceOfExtensible.Max3Ext.003",
+      "type": "Max3Ext",
+      "kind": "roundtrip",
+      "value": [7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7],
+      "asn1": "{ 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7 }",
+      "hex": "C0417FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFE",
+      "bits": 407,
+      "canonical": true,
+      "clauses": ["20.4"],
+      "tags": ["sequence-of", "extensible"]
+    },
+    {
+      "id": "SequenceOfExtensible.From1To4Ext.000",
+      "type": "From1To4Ext",
+      "kind": "roundtrip",
+      "value": [true],
+      "asn1": "{ TRUE }",
+      "hex": "10",
+      "bits": 4,
+      "canonical": true,
+      "clauses": ["20.4"],
+      "tags": ["sequence-of", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 1 is within the extension root", "clause": "20.4"},
+        {"offset": 1, "length": 2, "bits": "00", "path": "", "desc": "length determinant: 1 components, as 1-1=0 in 2 bits (range 1..4)", "clause": "11.9.4.1"},
+        {"offset": 3, "length": 1, "bits": "1", "path": "[0]", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceOfExtensible.From1To4Ext.001",
+      "type": "From1To4Ext",
+      "kind": "roundtrip",
+      "value": [true, true, true, true],
+      "asn1": "{ TRUE, TRUE, TRUE, TRUE }",
+      "hex": "7E",
+      "bits": 7,
+      "canonical": true,
+      "clauses": ["20.4"],
+      "tags": ["sequence-of", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 4 is within the extension root", "clause": "20.4"},
+        {"offset": 1, "length": 2, "bits": "11", "path": "", "desc": "length determinant: 4 components, as 4-1=3 in 2 bits (range 1..4)", "clause": "11.9.4.1"},
+        {"offset": 3, "length": 1, "bits": "1", "path": "[0]", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 4, "length": 1, "bits": "1", "path": "[1]", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 5, "length": 1, "bits": "1", "path": "[2]", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 6, "length": 1, "bits": "1", "path": "[3]", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceOfExtensible.From1To4Ext.002",
+      "type": "From1To4Ext",
+      "kind": "roundtrip",
+      "note": "size 0",
+      "value": [],
+      "asn1": "{ }",
+      "hex": "8000",
+      "bits": 9,
+      "canonical": true,
+      "clauses": ["20.4"],
+      "tags": ["sequence-of", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: size 0 is outside the extension root", "clause": "20.4"},
+        {"offset": 1, "length": 8, "bits": "00000000", "path": "", "desc": "length determinant: 0 components", "clause": "11.9.3.6"},
+        {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceOfExtensible.From1To4Ext.003",
+      "type": "From1To4Ext",
+      "kind": "roundtrip",
+      "value": [false, false, false, false, false, false, false, false],
+      "asn1": "{ FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE }",
+      "hex": "840000",
+      "bits": 17,
+      "canonical": true,
+      "clauses": ["20.4"],
+      "tags": ["sequence-of", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: size 8 is outside the extension root", "clause": "20.4"},
+        {"offset": 1, "length": 8, "bits": "00001000", "path": "", "desc": "length determinant: 8 components", "clause": "11.9.3.6"},
+        {"offset": 9, "length": 1, "bits": "0", "path": "[0]", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 10, "length": 1, "bits": "0", "path": "[1]", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 11, "length": 1, "bits": "0", "path": "[2]", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 12, "length": 1, "bits": "0", "path": "[3]", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 13, "length": 1, "bits": "0", "path": "[4]", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 14, "length": 1, "bits": "0", "path": "[5]", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 15, "length": 1, "bits": "0", "path": "[6]", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 16, "length": 1, "bits": "0", "path": "[7]", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 17, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceOfExtensible.From1To4Ext.004",
+      "type": "From1To4Ext",
+      "kind": "roundtrip",
+      "value": [true, true, true, true, true],
+      "asn1": "{ TRUE, TRUE, TRUE, TRUE, TRUE }",
+      "hex": "82FC",
+      "bits": 14,
+      "canonical": true,
+      "clauses": ["20.4"],
+      "tags": ["sequence-of", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: size 5 is outside the extension root", "clause": "20.4"},
+        {"offset": 1, "length": 8, "bits": "00000101", "path": "", "desc": "length determinant: 5 components", "clause": "11.9.3.6"},
+        {"offset": 9, "length": 1, "bits": "1", "path": "[0]", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 10, "length": 1, "bits": "1", "path": "[1]", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 11, "length": 1, "bits": "1", "path": "[2]", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 12, "length": 1, "bits": "1", "path": "[3]", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 13, "length": 1, "bits": "1", "path": "[4]", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 14, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceOfExtensible.ZeroExt.000",
+      "type": "ZeroExt",
+      "kind": "roundtrip",
+      "note": "extension bit only",
+      "value": [],
+      "asn1": "{ }",
+      "hex": "00",
+      "bits": 1,
+      "canonical": true,
+      "clauses": ["20.4"],
+      "tags": ["sequence-of", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 0 is within the extension root", "clause": "20.4"},
+        {"offset": 1, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceOfExtensible.ZeroExt.001",
+      "type": "ZeroExt",
+      "kind": "roundtrip",
+      "value": [null],
+      "asn1": "{ NULL }",
+      "hex": "8080",
+      "bits": 9,
+      "canonical": true,
+      "clauses": ["20.4"],
+      "tags": ["sequence-of", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: size 1 is outside the extension root", "clause": "20.4"},
+        {"offset": 1, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 components", "clause": "11.9.3.6"},
+        {"offset": 9, "length": 0, "bits": "", "path": "[0]", "desc": "NULL: no bits", "clause": "18"},
+        {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    }
+  ]
+}

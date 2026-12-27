@@ -1,0 +1,595 @@
+{
+  "format": "asn1-test-material/1",
+  "encodingRules": "BASIC-PER UNALIGNED",
+  "module": "SequenceDefault",
+  "schema": "schemas/09-sequence/SequenceDefault.asn",
+  "title": "SEQUENCE with DEFAULT components",
+  "vectors": [
+    {
+      "id": "SequenceDefault.IntDefault.000",
+      "type": "IntDefault",
+      "kind": "roundtrip",
+      "note": "absent: the abstract value is a = 5",
+      "value": {"a": 5},
+      "asn1": "{ a 5 }",
+      "hex": "00",
+      "bits": 1,
+      "canonical": true,
+      "clauses": ["19.2", "19.5"],
+      "tags": ["sequence", "default"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "preamble: presence of a", "clause": "19.2"},
+        {"offset": 1, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceDefault.IntDefault.001",
+      "type": "IntDefault",
+      "kind": "roundtrip",
+      "note": "equal to the default: not encoded",
+      "value": {"a": 5},
+      "asn1": "{ a 5 }",
+      "hex": "00",
+      "bits": 1,
+      "canonical": true,
+      "clauses": ["19.2", "19.5"],
+      "tags": ["sequence", "default"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "preamble: presence of a", "clause": "19.2"},
+        {"offset": 1, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceDefault.IntDefault.002",
+      "type": "IntDefault",
+      "kind": "roundtrip",
+      "value": {"a": 6},
+      "asn1": "{ a 6 }",
+      "hex": "8300",
+      "bits": 9,
+      "canonical": true,
+      "clauses": ["19.2", "19.5"],
+      "tags": ["sequence", "default"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "preamble: presence of a", "clause": "19.2"},
+        {"offset": 1, "length": 8, "bits": "00000110", "path": "a", "desc": "constrained whole number 6, as 6-(0)=6 in 8 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceDefault.IntDefault.003",
+      "type": "IntDefault",
+      "kind": "roundtrip",
+      "value": {"a": 0},
+      "asn1": "{ a 0 }",
+      "hex": "8000",
+      "bits": 9,
+      "canonical": true,
+      "clauses": ["19.2", "19.5"],
+      "tags": ["sequence", "default"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "preamble: presence of a", "clause": "19.2"},
+        {"offset": 1, "length": 8, "bits": "00000000", "path": "a", "desc": "constrained whole number 0, as 0-(0)=0 in 8 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceDefault.IntDefault.004",
+      "type": "IntDefault",
+      "kind": "roundtrip",
+      "value": {"a": 255},
+      "asn1": "{ a 255 }",
+      "hex": "FF80",
+      "bits": 9,
+      "canonical": true,
+      "clauses": ["19.2", "19.5"],
+      "tags": ["sequence", "default"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "preamble: presence of a", "clause": "19.2"},
+        {"offset": 1, "length": 8, "bits": "11111111", "path": "a", "desc": "constrained whole number 255, as 255-(0)=255 in 8 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceDefault.Defaults.000",
+      "type": "Defaults",
+      "kind": "roundtrip",
+      "value": {"flag": true, "level": "mid", "count": 0, "label": "none", "mask": {"value": "A0", "length": 4}, "key": "00FF", "end": true},
+      "asn1": "{ flag TRUE, level mid, count 0, label \"none\", mask '1010'B, key '00FF'H, end TRUE }",
+      "hex": "02",
+      "bits": 7,
+      "canonical": true,
+      "clauses": ["19.2", "19.5"],
+      "tags": ["sequence", "default"],
+      "breakdown": [
+        {"offset": 0, "length": 6, "bits": "000000", "path": "", "desc": "preamble: presence of flag, level, count, label, mask, key", "clause": "19.2"},
+        {"offset": 6, "length": 1, "bits": "1", "path": "end", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceDefault.Defaults.001",
+      "type": "Defaults",
+      "kind": "roundtrip",
+      "value": {"flag": true, "level": "mid", "count": 0, "label": "none", "mask": {"value": "A0", "length": 4}, "key": "00FF", "end": true},
+      "asn1": "{ flag TRUE, level mid, count 0, label \"none\", mask '1010'B, key '00FF'H, end TRUE }",
+      "hex": "02",
+      "bits": 7,
+      "canonical": true,
+      "clauses": ["19.2", "19.5"],
+      "tags": ["sequence", "default"],
+      "breakdown": [
+        {"offset": 0, "length": 6, "bits": "000000", "path": "", "desc": "preamble: presence of flag, level, count, label, mask, key", "clause": "19.2"},
+        {"offset": 6, "length": 1, "bits": "1", "path": "end", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceDefault.Defaults.002",
+      "type": "Defaults",
+      "kind": "roundtrip",
+      "value": {"flag": false, "level": "mid", "count": 0, "label": "none", "mask": {"value": "A0", "length": 4}, "key": "00FF", "end": true},
+      "asn1": "{ flag FALSE, level mid, count 0, label \"none\", mask '1010'B, key '00FF'H, end TRUE }",
+      "hex": "81",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["19.2", "19.5"],
+      "tags": ["sequence", "default"],
+      "breakdown": [
+        {"offset": 0, "length": 6, "bits": "100000", "path": "", "desc": "preamble: presence of flag, level, count, label, mask, key", "clause": "19.2"},
+        {"offset": 6, "length": 1, "bits": "0", "path": "flag", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 7, "length": 1, "bits": "1", "path": "end", "desc": "BOOLEAN TRUE", "clause": "12.2"}
+      ]
+    },
+    {
+      "id": "SequenceDefault.Defaults.003",
+      "type": "Defaults",
+      "kind": "roundtrip",
+      "value": {"flag": true, "level": "high", "count": 0, "label": "none", "mask": {"value": "A0", "length": 4}, "key": "00FF", "end": false},
+      "asn1": "{ flag TRUE, level high, count 0, label \"none\", mask '1010'B, key '00FF'H, end FALSE }",
+      "hex": "4200",
+      "bits": 9,
+      "canonical": true,
+      "clauses": ["19.2", "19.5"],
+      "tags": ["sequence", "default"],
+      "breakdown": [
+        {"offset": 0, "length": 6, "bits": "010000", "path": "", "desc": "preamble: presence of flag, level, count, label, mask, key", "clause": "19.2"},
+        {"offset": 6, "length": 2, "bits": "10", "path": "level", "desc": "enumeration index of high = 2 in 2 bits (3 root enumerations)", "clause": "14.2"},
+        {"offset": 8, "length": 1, "bits": "0", "path": "end", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceDefault.Defaults.004",
+      "type": "Defaults",
+      "kind": "roundtrip",
+      "value": {"flag": true, "level": "mid", "count": -1, "label": "none", "mask": {"value": "A0", "length": 4}, "key": "00FF", "end": true},
+      "asn1": "{ flag TRUE, level mid, count -1, label \"none\", mask '1010'B, key '00FF'H, end TRUE }",
+      "hex": "2007FE",
+      "bits": 23,
+      "canonical": true,
+      "clauses": ["19.2", "19.5"],
+      "tags": ["sequence", "default"],
+      "breakdown": [
+        {"offset": 0, "length": 6, "bits": "001000", "path": "", "desc": "preamble: presence of flag, level, count, label, mask, key", "clause": "19.2"},
+        {"offset": 6, "length": 8, "bits": "00000001", "path": "count", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 14, "length": 8, "bits": "11111111", "path": "count", "desc": "unconstrained whole number -1, 2's complement", "clause": "11.8.3"},
+        {"offset": 22, "length": 1, "bits": "1", "path": "end", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 23, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceDefault.Defaults.005",
+      "type": "Defaults",
+      "kind": "roundtrip",
+      "value": {"flag": true, "level": "mid", "count": 0, "label": "", "mask": {"value": "A0", "length": 4}, "key": "00FF", "end": true},
+      "asn1": "{ flag TRUE, level mid, count 0, label \"\", mask '1010'B, key '00FF'H, end TRUE }",
+      "hex": "1002",
+      "bits": 15,
+      "canonical": true,
+      "clauses": ["19.2", "19.5"],
+      "tags": ["sequence", "default"],
+      "breakdown": [
+        {"offset": 0, "length": 6, "bits": "000100", "path": "", "desc": "preamble: presence of flag, level, count, label, mask, key", "clause": "19.2"},
+        {"offset": 6, "length": 8, "bits": "00000000", "path": "label", "desc": "length determinant: 0 characters", "clause": "11.9.3.6"},
+        {"offset": 14, "length": 1, "bits": "1", "path": "end", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 15, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceDefault.Defaults.006",
+      "type": "Defaults",
+      "kind": "roundtrip",
+      "value": {"flag": true, "level": "mid", "count": 0, "label": "none", "mask": {"value": "50", "length": 4}, "key": "00FF", "end": true},
+      "asn1": "{ flag TRUE, level mid, count 0, label \"none\", mask '0101'B, key '00FF'H, end TRUE }",
+      "hex": "0960",
+      "bits": 11,
+      "canonical": true,
+      "clauses": ["19.2", "19.5"],
+      "tags": ["sequence", "default"],
+      "breakdown": [
+        {"offset": 0, "length": 6, "bits": "000010", "path": "", "desc": "preamble: presence of flag, level, count, label, mask, key", "clause": "19.2"},
+        {"offset": 6, "length": 4, "bits": "0101", "path": "mask", "desc": "bit string value (4 bits)", "clause": "16"},
+        {"offset": 10, "length": 1, "bits": "1", "path": "end", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 11, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceDefault.Defaults.007",
+      "type": "Defaults",
+      "kind": "roundtrip",
+      "value": {"flag": true, "level": "mid", "count": 0, "label": "none", "mask": {"value": "A0", "length": 4}, "key": "", "end": true},
+      "asn1": "{ flag TRUE, level mid, count 0, label \"none\", mask '1010'B, key ''H, end TRUE }",
+      "hex": "0402",
+      "bits": 15,
+      "canonical": true,
+      "clauses": ["19.2", "19.5"],
+      "tags": ["sequence", "default"],
+      "breakdown": [
+        {"offset": 0, "length": 6, "bits": "000001", "path": "", "desc": "preamble: presence of flag, level, count, label, mask, key", "clause": "19.2"},
+        {"offset": 6, "length": 8, "bits": "00000000", "path": "key", "desc": "length determinant: 0 octets", "clause": "11.9.3.6"},
+        {"offset": 14, "length": 1, "bits": "1", "path": "end", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 15, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceDefault.Defaults.008",
+      "type": "Defaults",
+      "kind": "roundtrip",
+      "value": {"flag": false, "level": "low", "count": 1000, "label": "x", "mask": {"value": "F0", "length": 4}, "key": "01", "end": false},
+      "asn1": "{ flag FALSE, level low, count 1000, label \"x\", mask '1111'B, key '01'H, end FALSE }",
+      "hex": "FC0101F400F8F01010",
+      "bits": 69,
+      "canonical": true,
+      "clauses": ["19.2", "19.5"],
+      "tags": ["sequence", "default"],
+      "breakdown": [
+        {"offset": 0, "length": 6, "bits": "111111", "path": "", "desc": "preamble: presence of flag, level, count, label, mask, key", "clause": "19.2"},
+        {"offset": 6, "length": 1, "bits": "0", "path": "flag", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 7, "length": 2, "bits": "00", "path": "level", "desc": "enumeration index of low = 0 in 2 bits (3 root enumerations)", "clause": "14.2"},
+        {"offset": 9, "length": 8, "bits": "00000010", "path": "count", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 17, "length": 16, "bits": "0000001111101000", "path": "count", "desc": "unconstrained whole number 1000, 2's complement", "clause": "11.8.3"},
+        {"offset": 33, "length": 8, "bits": "00000001", "path": "label", "desc": "length determinant: 1 characters", "clause": "11.9.3.6"},
+        {"offset": 41, "length": 7, "bits": "1111000", "path": "label", "desc": "1 characters x 7 bits; N=128 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 48, "length": 4, "bits": "1111", "path": "mask", "desc": "bit string value (4 bits)", "clause": "16"},
+        {"offset": 52, "length": 8, "bits": "00000001", "path": "key", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 60, "length": 8, "bits": "00000001", "path": "key", "desc": "octet string value (1 octets)", "clause": "17"},
+        {"offset": 68, "length": 1, "bits": "0", "path": "end", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 69, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceDefault.NegativeDefault.000",
+      "type": "NegativeDefault",
+      "kind": "roundtrip",
+      "value": {"t": -10, "u": 0},
+      "asn1": "{ t -10, u 0 }",
+      "hex": "00",
+      "bits": 3,
+      "canonical": true,
+      "clauses": ["19.2", "19.5"],
+      "tags": ["sequence", "default"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "preamble: presence of t", "clause": "19.2"},
+        {"offset": 1, "length": 2, "bits": "00", "path": "u", "desc": "constrained whole number 0, as 0-(0)=0 in 2 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 3, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceDefault.NegativeDefault.001",
+      "type": "NegativeDefault",
+      "kind": "roundtrip",
+      "value": {"t": -10, "u": 1},
+      "asn1": "{ t -10, u 1 }",
+      "hex": "20",
+      "bits": 3,
+      "canonical": true,
+      "clauses": ["19.2", "19.5"],
+      "tags": ["sequence", "default"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "preamble: presence of t", "clause": "19.2"},
+        {"offset": 1, "length": 2, "bits": "01", "path": "u", "desc": "constrained whole number 1, as 1-(0)=1 in 2 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 3, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceDefault.NegativeDefault.002",
+      "type": "NegativeDefault",
+      "kind": "roundtrip",
+      "value": {"t": -50, "u": 2},
+      "asn1": "{ t -50, u 2 }",
+      "hex": "8080",
+      "bits": 10,
+      "canonical": true,
+      "clauses": ["19.2", "19.5"],
+      "tags": ["sequence", "default"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "preamble: presence of t", "clause": "19.2"},
+        {"offset": 1, "length": 7, "bits": "0000000", "path": "t", "desc": "constrained whole number -50, as -50-(-50)=0 in 7 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 8, "length": 2, "bits": "10", "path": "u", "desc": "constrained whole number 2, as 2-(0)=2 in 2 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 10, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceDefault.NegativeDefault.003",
+      "type": "NegativeDefault",
+      "kind": "roundtrip",
+      "value": {"t": 50, "u": 3},
+      "asn1": "{ t 50, u 3 }",
+      "hex": "E4C0",
+      "bits": 10,
+      "canonical": true,
+      "clauses": ["19.2", "19.5"],
+      "tags": ["sequence", "default"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "preamble: presence of t", "clause": "19.2"},
+        {"offset": 1, "length": 7, "bits": "1100100", "path": "t", "desc": "constrained whole number 50, as 50-(-50)=100 in 7 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 8, "length": 2, "bits": "11", "path": "u", "desc": "constrained whole number 3, as 3-(0)=3 in 2 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 10, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceDefault.OptionalAndDefault.000",
+      "type": "OptionalAndDefault",
+      "kind": "roundtrip",
+      "value": {"d": 3, "m": 1},
+      "asn1": "{ d 3, m 1 }",
+      "hex": "08",
+      "bits": 5,
+      "canonical": true,
+      "clauses": ["19.2", "19.5"],
+      "tags": ["sequence", "default"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "00", "path": "", "desc": "preamble: presence of o, d", "clause": "19.2"},
+        {"offset": 2, "length": 3, "bits": "001", "path": "m", "desc": "constrained whole number 1, as 1-(0)=1 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 5, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceDefault.OptionalAndDefault.001",
+      "type": "OptionalAndDefault",
+      "kind": "roundtrip",
+      "value": {"o": 3, "d": 3, "m": 1},
+      "asn1": "{ o 3, d 3, m 1 }",
+      "hex": "99",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["19.2", "19.5"],
+      "tags": ["sequence", "default"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "10", "path": "", "desc": "preamble: presence of o, d", "clause": "19.2"},
+        {"offset": 2, "length": 3, "bits": "011", "path": "o", "desc": "constrained whole number 3, as 3-(0)=3 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 5, "length": 3, "bits": "001", "path": "m", "desc": "constrained whole number 1, as 1-(0)=1 in 3 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "SequenceDefault.OptionalAndDefault.002",
+      "type": "OptionalAndDefault",
+      "kind": "roundtrip",
+      "value": {"d": 3, "m": 1},
+      "asn1": "{ d 3, m 1 }",
+      "hex": "08",
+      "bits": 5,
+      "canonical": true,
+      "clauses": ["19.2", "19.5"],
+      "tags": ["sequence", "default"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "00", "path": "", "desc": "preamble: presence of o, d", "clause": "19.2"},
+        {"offset": 2, "length": 3, "bits": "001", "path": "m", "desc": "constrained whole number 1, as 1-(0)=1 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 5, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceDefault.OptionalAndDefault.003",
+      "type": "OptionalAndDefault",
+      "kind": "roundtrip",
+      "value": {"d": 4, "m": 1},
+      "asn1": "{ d 4, m 1 }",
+      "hex": "61",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["19.2", "19.5"],
+      "tags": ["sequence", "default"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "01", "path": "", "desc": "preamble: presence of o, d", "clause": "19.2"},
+        {"offset": 2, "length": 3, "bits": "100", "path": "d", "desc": "constrained whole number 4, as 4-(0)=4 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 5, "length": 3, "bits": "001", "path": "m", "desc": "constrained whole number 1, as 1-(0)=1 in 3 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "SequenceDefault.OptionalAndDefault.004",
+      "type": "OptionalAndDefault",
+      "kind": "roundtrip",
+      "value": {"o": 0, "d": 0, "m": 0},
+      "asn1": "{ o 0, d 0, m 0 }",
+      "hex": "C000",
+      "bits": 11,
+      "canonical": true,
+      "clauses": ["19.2", "19.5"],
+      "tags": ["sequence", "default"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "11", "path": "", "desc": "preamble: presence of o, d", "clause": "19.2"},
+        {"offset": 2, "length": 3, "bits": "000", "path": "o", "desc": "constrained whole number 0, as 0-(0)=0 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 5, "length": 3, "bits": "000", "path": "d", "desc": "constrained whole number 0, as 0-(0)=0 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 8, "length": 3, "bits": "000", "path": "m", "desc": "constrained whole number 0, as 0-(0)=0 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 11, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceDefault.StructDefault.000",
+      "type": "StructDefault",
+      "kind": "roundtrip",
+      "value": {"point": {"x": 1, "y": 2}, "list": [], "pick": {"n": 0}},
+      "asn1": "{ point { x 1, y 2 }, list { }, pick n : 0 }",
+      "hex": "00",
+      "bits": 3,
+      "canonical": true,
+      "clauses": ["19.2", "19.5"],
+      "tags": ["sequence", "default", "default-constructed"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "000", "path": "", "desc": "preamble: presence of point, list, pick", "clause": "19.2"},
+        {"offset": 3, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceDefault.StructDefault.001",
+      "type": "StructDefault",
+      "kind": "roundtrip",
+      "value": {"point": {"x": 1, "y": 2}, "list": [], "pick": {"n": 0}},
+      "asn1": "{ point { x 1, y 2 }, list { }, pick n : 0 }",
+      "hex": "00",
+      "bits": 3,
+      "canonical": true,
+      "clauses": ["19.2", "19.5"],
+      "tags": ["sequence", "default", "default-constructed"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "000", "path": "", "desc": "preamble: presence of point, list, pick", "clause": "19.2"},
+        {"offset": 3, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceDefault.StructDefault.002",
+      "type": "StructDefault",
+      "kind": "roundtrip",
+      "value": {"point": {"x": 2, "y": 1}, "list": [], "pick": {"n": 0}},
+      "asn1": "{ point { x 2, y 1 }, list { }, pick n : 0 }",
+      "hex": "8420",
+      "bits": 11,
+      "canonical": true,
+      "clauses": ["19.2", "19.5"],
+      "tags": ["sequence", "default", "default-constructed"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "100", "path": "", "desc": "preamble: presence of point, list, pick", "clause": "19.2"},
+        {"offset": 3, "length": 4, "bits": "0010", "path": "point.x", "desc": "constrained whole number 2, as 2-(0)=2 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 7, "length": 4, "bits": "0001", "path": "point.y", "desc": "constrained whole number 1, as 1-(0)=1 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 11, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceDefault.StructDefault.003",
+      "type": "StructDefault",
+      "kind": "roundtrip",
+      "value": {"point": {"x": 1, "y": 2}, "list": [1, 2, 3], "pick": {"n": 0}},
+      "asn1": "{ point { x 1, y 2 }, list { 1, 2, 3 }, pick n : 0 }",
+      "hex": "406530",
+      "bits": 20,
+      "canonical": true,
+      "clauses": ["19.2", "19.5"],
+      "tags": ["sequence", "default", "default-constructed"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "010", "path": "", "desc": "preamble: presence of point, list, pick", "clause": "19.2"},
+        {"offset": 3, "length": 8, "bits": "00000011", "path": "list", "desc": "length determinant: 3 components", "clause": "11.9.3.6"},
+        {"offset": 11, "length": 3, "bits": "001", "path": "list[0]", "desc": "constrained whole number 1, as 1-(0)=1 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 14, "length": 3, "bits": "010", "path": "list[1]", "desc": "constrained whole number 2, as 2-(0)=2 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 17, "length": 3, "bits": "011", "path": "list[2]", "desc": "constrained whole number 3, as 3-(0)=3 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 20, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceDefault.StructDefault.004",
+      "type": "StructDefault",
+      "kind": "roundtrip",
+      "value": {"point": {"x": 1, "y": 2}, "list": [], "pick": {"b": true}},
+      "asn1": "{ point { x 1, y 2 }, list { }, pick b : TRUE }",
+      "hex": "38",
+      "bits": 5,
+      "canonical": true,
+      "clauses": ["19.2", "19.5"],
+      "tags": ["sequence", "default", "default-constructed"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "001", "path": "", "desc": "preamble: presence of point, list, pick", "clause": "19.2"},
+        {"offset": 3, "length": 1, "bits": "1", "path": "pick", "desc": "choice index of b = 1 in 1 bits (2 root alternatives)", "clause": "23.6"},
+        {"offset": 4, "length": 1, "bits": "1", "path": "pick.b", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 5, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceDefault.StructDefault.005",
+      "type": "StructDefault",
+      "kind": "roundtrip",
+      "value": {"point": {"x": 1, "y": 2}, "list": [], "pick": {"n": 1}},
+      "asn1": "{ point { x 1, y 2 }, list { }, pick n : 1 }",
+      "hex": "22",
+      "bits": 7,
+      "canonical": true,
+      "clauses": ["19.2", "19.5"],
+      "tags": ["sequence", "default", "default-constructed"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "001", "path": "", "desc": "preamble: presence of point, list, pick", "clause": "19.2"},
+        {"offset": 3, "length": 1, "bits": "0", "path": "pick", "desc": "choice index of n = 0 in 1 bits (2 root alternatives)", "clause": "23.6"},
+        {"offset": 4, "length": 3, "bits": "001", "path": "pick.n", "desc": "constrained whole number 1, as 1-(0)=1 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceDefault.IntDefault.005",
+      "type": "IntDefault",
+      "kind": "decode-only",
+      "note": "default value of a simple type encoded explicitly: forbidden to the sender by 19.5, but decodable",
+      "value": {"a": 5},
+      "asn1": "{ a 5 }",
+      "hex": "8280",
+      "bits": 9,
+      "canonical": false,
+      "canonicalHex": "00",
+      "clauses": ["19.2", "19.5"],
+      "tags": ["sequence", "default", "default-encoded", "lenient"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "preamble: presence of a", "clause": "19.2"},
+        {"offset": 1, "length": 8, "bits": "00000101", "path": "a", "desc": "constrained whole number 5, as 5-(0)=5 in 8 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceDefault.Defaults.009",
+      "type": "Defaults",
+      "kind": "decode-only",
+      "note": "every default value encoded explicitly",
+      "value": {"flag": true, "level": "mid", "count": 0, "label": "none", "mask": {"value": "A0", "length": 4}, "key": "00FF", "end": true},
+      "asn1": "{ flag TRUE, level mid, count 0, label \"none\", mask '1010'B, key '00FF'H, end TRUE }",
+      "hex": "FE8080026EDFBB2D01007FC0",
+      "bits": 90,
+      "canonical": false,
+      "canonicalHex": "02",
+      "clauses": ["19.2", "19.5"],
+      "tags": ["sequence", "default", "default-encoded", "lenient"],
+      "breakdown": [
+        {"offset": 0, "length": 6, "bits": "111111", "path": "", "desc": "preamble: presence of flag, level, count, label, mask, key", "clause": "19.2"},
+        {"offset": 6, "length": 1, "bits": "1", "path": "flag", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 7, "length": 2, "bits": "01", "path": "level", "desc": "enumeration index of mid = 1 in 2 bits (3 root enumerations)", "clause": "14.2"},
+        {"offset": 9, "length": 8, "bits": "00000001", "path": "count", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 17, "length": 8, "bits": "00000000", "path": "count", "desc": "unconstrained whole number 0, 2's complement", "clause": "11.8.3"},
+        {"offset": 25, "length": 8, "bits": "00000100", "path": "label", "desc": "length determinant: 4 characters", "clause": "11.9.3.6"},
+        {"offset": 33, "length": 28, "bits": "1101110110111111011101100101", "path": "label", "desc": "4 characters x 7 bits; N=128 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 61, "length": 4, "bits": "1010", "path": "mask", "desc": "bit string value (4 bits)", "clause": "16"},
+        {"offset": 65, "length": 8, "bits": "00000010", "path": "key", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 73, "length": 16, "bits": "0000000011111111", "path": "key", "desc": "octet string value (2 octets)", "clause": "17"},
+        {"offset": 89, "length": 1, "bits": "1", "path": "end", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 90, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceDefault.StructDefault.006",
+      "type": "StructDefault",
+      "kind": "decode-only",
+      "note": "default values of constructed types encoded explicitly: a sender option in BASIC-PER (19.5)",
+      "value": {"point": {"x": 1, "y": 2}, "list": [], "pick": {"n": 0}},
+      "asn1": "{ point { x 1, y 2 }, list { }, pick n : 0 }",
+      "hex": "E24000",
+      "bits": 23,
+      "canonical": false,
+      "canonicalHex": "00",
+      "clauses": ["19.2", "19.5"],
+      "tags": ["sequence", "default", "default-constructed", "default-encoded"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "111", "path": "", "desc": "preamble: presence of point, list, pick", "clause": "19.2"},
+        {"offset": 3, "length": 4, "bits": "0001", "path": "point.x", "desc": "constrained whole number 1, as 1-(0)=1 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 7, "length": 4, "bits": "0010", "path": "point.y", "desc": "constrained whole number 2, as 2-(0)=2 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 11, "length": 8, "bits": "00000000", "path": "list", "desc": "length determinant: 0 components", "clause": "11.9.3.6"},
+        {"offset": 19, "length": 1, "bits": "0", "path": "pick", "desc": "choice index of n = 0 in 1 bits (2 root alternatives)", "clause": "23.6"},
+        {"offset": 20, "length": 3, "bits": "000", "path": "pick.n", "desc": "constrained whole number 0, as 0-(0)=0 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 23, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    }
+  ]
+}

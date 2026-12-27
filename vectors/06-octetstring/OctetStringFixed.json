@@ -1,0 +1,605 @@
+{
+  "format": "asn1-test-material/1",
+  "encodingRules": "BASIC-PER UNALIGNED",
+  "module": "OctetStringFixed",
+  "schema": "schemas/06-octetstring/OctetStringFixed.asn",
+  "title": "OCTET STRING of fixed size",
+  "vectors": [
+    {
+      "id": "OctetStringFixed.Octets1.000",
+      "type": "Octets1",
+      "kind": "roundtrip",
+      "value": "00",
+      "asn1": "'00'H",
+      "hex": "00",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["17.6", "17.7"],
+      "tags": ["octetstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "octet string value (1 octets)", "clause": "17"}
+      ]
+    },
+    {
+      "id": "OctetStringFixed.Octets1.001",
+      "type": "Octets1",
+      "kind": "roundtrip",
+      "value": "FF",
+      "asn1": "'FF'H",
+      "hex": "FF",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["17.6", "17.7"],
+      "tags": ["octetstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "11111111", "path": "", "desc": "octet string value (1 octets)", "clause": "17"}
+      ]
+    },
+    {
+      "id": "OctetStringFixed.Octets1.002",
+      "type": "Octets1",
+      "kind": "roundtrip",
+      "value": "01",
+      "asn1": "'01'H",
+      "hex": "01",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["17.6", "17.7"],
+      "tags": ["octetstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "octet string value (1 octets)", "clause": "17"}
+      ]
+    },
+    {
+      "id": "OctetStringFixed.Octets2.000",
+      "type": "Octets2",
+      "kind": "roundtrip",
+      "value": "0000",
+      "asn1": "'0000'H",
+      "hex": "0000",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["17.6", "17.7"],
+      "tags": ["octetstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 16, "bits": "0000000000000000", "path": "", "desc": "octet string value (2 octets)", "clause": "17"}
+      ]
+    },
+    {
+      "id": "OctetStringFixed.Octets2.001",
+      "type": "Octets2",
+      "kind": "roundtrip",
+      "value": "FFFF",
+      "asn1": "'FFFF'H",
+      "hex": "FFFF",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["17.6", "17.7"],
+      "tags": ["octetstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 16, "bits": "1111111111111111", "path": "", "desc": "octet string value (2 octets)", "clause": "17"}
+      ]
+    },
+    {
+      "id": "OctetStringFixed.Octets2.002",
+      "type": "Octets2",
+      "kind": "roundtrip",
+      "value": "0108",
+      "asn1": "'0108'H",
+      "hex": "0108",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["17.6", "17.7"],
+      "tags": ["octetstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 16, "bits": "0000000100001000", "path": "", "desc": "octet string value (2 octets)", "clause": "17"}
+      ]
+    },
+    {
+      "id": "OctetStringFixed.Octets3.000",
+      "type": "Octets3",
+      "kind": "roundtrip",
+      "value": "000000",
+      "asn1": "'000000'H",
+      "hex": "000000",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["17.6", "17.7"],
+      "tags": ["octetstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 24, "bits": "000000000000000000000000", "path": "", "desc": "octet string value (3 octets)", "clause": "17"}
+      ]
+    },
+    {
+      "id": "OctetStringFixed.Octets3.001",
+      "type": "Octets3",
+      "kind": "roundtrip",
+      "value": "FFFFFF",
+      "asn1": "'FFFFFF'H",
+      "hex": "FFFFFF",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["17.6", "17.7"],
+      "tags": ["octetstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 24, "bits": "111111111111111111111111", "path": "", "desc": "octet string value (3 octets)", "clause": "17"}
+      ]
+    },
+    {
+      "id": "OctetStringFixed.Octets3.002",
+      "type": "Octets3",
+      "kind": "roundtrip",
+      "value": "01080F",
+      "asn1": "'01080F'H",
+      "hex": "01080F",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["17.6", "17.7"],
+      "tags": ["octetstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 24, "bits": "000000010000100000001111", "path": "", "desc": "octet string value (3 octets)", "clause": "17"}
+      ]
+    },
+    {
+      "id": "OctetStringFixed.Octets4.000",
+      "type": "Octets4",
+      "kind": "roundtrip",
+      "value": "00000000",
+      "asn1": "'00000000'H",
+      "hex": "00000000",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["17.6", "17.7"],
+      "tags": ["octetstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 32, "bits": "00000000000000000000000000000000", "path": "", "desc": "octet string value (4 octets)", "clause": "17"}
+      ]
+    },
+    {
+      "id": "OctetStringFixed.Octets4.001",
+      "type": "Octets4",
+      "kind": "roundtrip",
+      "value": "FFFFFFFF",
+      "asn1": "'FFFFFFFF'H",
+      "hex": "FFFFFFFF",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["17.6", "17.7"],
+      "tags": ["octetstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 32, "bits": "11111111111111111111111111111111", "path": "", "desc": "octet string value (4 octets)", "clause": "17"}
+      ]
+    },
+    {
+      "id": "OctetStringFixed.Octets4.002",
+      "type": "Octets4",
+      "kind": "roundtrip",
+      "value": "01080F16",
+      "asn1": "'01080F16'H",
+      "hex": "01080F16",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["17.6", "17.7"],
+      "tags": ["octetstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 32, "bits": "00000001000010000000111100010110", "path": "", "desc": "octet string value (4 octets)", "clause": "17"}
+      ]
+    },
+    {
+      "id": "OctetStringFixed.Octets8.000",
+      "type": "Octets8",
+      "kind": "roundtrip",
+      "value": "0000000000000000",
+      "asn1": "'0000000000000000'H",
+      "hex": "0000000000000000",
+      "bits": 64,
+      "canonical": true,
+      "clauses": ["17.6", "17.7"],
+      "tags": ["octetstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 64, "bits": "0000000000000000000000000000000000000000000000000000000000000000", "path": "", "desc": "octet string value (8 octets)", "clause": "17"}
+      ]
+    },
+    {
+      "id": "OctetStringFixed.Octets8.001",
+      "type": "Octets8",
+      "kind": "roundtrip",
+      "value": "FFFFFFFFFFFFFFFF",
+      "asn1": "'FFFFFFFFFFFFFFFF'H",
+      "hex": "FFFFFFFFFFFFFFFF",
+      "bits": 64,
+      "canonical": true,
+      "clauses": ["17.6", "17.7"],
+      "tags": ["octetstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 64, "bits": "1111111111111111111111111111111111111111111111111111111111111111", "path": "", "desc": "octet string value (8 octets)", "clause": "17"}
+      ]
+    },
+    {
+      "id": "OctetStringFixed.Octets8.002",
+      "type": "Octets8",
+      "kind": "roundtrip",
+      "value": "01080F161D242B32",
+      "asn1": "'01080F161D242B32'H",
+      "hex": "01080F161D242B32",
+      "bits": 64,
+      "canonical": true,
+      "clauses": ["17.6", "17.7"],
+      "tags": ["octetstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 64, "bits": "0000000100001000000011110001011000011101001001000010101100110010", "path": "", "desc": "octet string value (8 octets)", "clause": "17"}
+      ]
+    },
+    {
+      "id": "OctetStringFixed.Octets16.000",
+      "type": "Octets16",
+      "kind": "roundtrip",
+      "value": "00000000000000000000000000000000",
+      "asn1": "'00000000000000000000000000000000'H",
+      "hex": "00000000000000000000000000000000",
+      "bits": 128,
+      "canonical": true,
+      "clauses": ["17.6", "17.7"],
+      "tags": ["octetstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 128, "path": "", "desc": "octet string value (16 octets)", "clause": "17"}
+      ]
+    },
+    {
+      "id": "OctetStringFixed.Octets16.001",
+      "type": "Octets16",
+      "kind": "roundtrip",
+      "value": "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF",
+      "asn1": "'FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF'H",
+      "hex": "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF",
+      "bits": 128,
+      "canonical": true,
+      "clauses": ["17.6", "17.7"],
+      "tags": ["octetstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 128, "path": "", "desc": "octet string value (16 octets)", "clause": "17"}
+      ]
+    },
+    {
+      "id": "OctetStringFixed.Octets16.002",
+      "type": "Octets16",
+      "kind": "roundtrip",
+      "value": "01080F161D242B323940474E555C636A",
+      "asn1": "'01080F161D242B323940474E555C636A'H",
+      "hex": "01080F161D242B323940474E555C636A",
+      "bits": 128,
+      "canonical": true,
+      "clauses": ["17.6", "17.7"],
+      "tags": ["octetstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 128, "path": "", "desc": "octet string value (16 octets)", "clause": "17"}
+      ]
+    },
+    {
+      "id": "OctetStringFixed.Octets17.000",
+      "type": "Octets17",
+      "kind": "roundtrip",
+      "value": "0000000000000000000000000000000000",
+      "asn1": "'0000000000000000000000000000000000'H",
+      "hex": "0000000000000000000000000000000000",
+      "bits": 136,
+      "canonical": true,
+      "clauses": ["17.6", "17.7"],
+      "tags": ["octetstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 136, "path": "", "desc": "octet string value (17 octets)", "clause": "17"}
+      ]
+    },
+    {
+      "id": "OctetStringFixed.Octets17.001",
+      "type": "Octets17",
+      "kind": "roundtrip",
+      "value": "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF",
+      "asn1": "'FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF'H",
+      "hex": "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF",
+      "bits": 136,
+      "canonical": true,
+      "clauses": ["17.6", "17.7"],
+      "tags": ["octetstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 136, "path": "", "desc": "octet string value (17 octets)", "clause": "17"}
+      ]
+    },
+    {
+      "id": "OctetStringFixed.Octets17.002",
+      "type": "Octets17",
+      "kind": "roundtrip",
+      "value": "01080F161D242B323940474E555C636A71",
+      "asn1": "'01080F161D242B323940474E555C636A71'H",
+      "hex": "01080F161D242B323940474E555C636A71",
+      "bits": 136,
+      "canonical": true,
+      "clauses": ["17.6", "17.7"],
+      "tags": ["octetstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 136, "path": "", "desc": "octet string value (17 octets)", "clause": "17"}
+      ]
+    },
+    {
+      "id": "OctetStringFixed.Octets32.000",
+      "type": "Octets32",
+      "kind": "roundtrip",
+      "value": "0000000000000000000000000000000000000000000000000000000000000000",
+      "asn1": "'0000000000000000000000000000000000000000000000000000000000000000'H",
+      "hex": "0000000000000000000000000000000000000000000000000000000000000000",
+      "bits": 256,
+      "canonical": true,
+      "clauses": ["17.6", "17.7"],
+      "tags": ["octetstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 256, "path": "", "desc": "octet string value (32 octets)", "clause": "17"}
+      ]
+    },
+    {
+      "id": "OctetStringFixed.Octets32.001",
+      "type": "Octets32",
+      "kind": "roundtrip",
+      "value": "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF",
+      "asn1": "'FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF'H",
+      "hex": "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF",
+      "bits": 256,
+      "canonical": true,
+      "clauses": ["17.6", "17.7"],
+      "tags": ["octetstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 256, "path": "", "desc": "octet string value (32 octets)", "clause": "17"}
+      ]
+    },
+    {
+      "id": "OctetStringFixed.Octets32.002",
+      "type": "Octets32",
+      "kind": "roundtrip",
+      "value": "01080F161D242B323940474E555C636A71787F868D949BA2A9B0B7BEC5CCD3DA",
+      "asn1": "'01080F161D242B323940474E555C636A71787F868D949BA2A9B0B7BEC5CCD3DA'H",
+      "hex": "01080F161D242B323940474E555C636A71787F868D949BA2A9B0B7BEC5CCD3DA",
+      "bits": 256,
+      "canonical": true,
+      "clauses": ["17.6", "17.7"],
+      "tags": ["octetstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 256, "path": "", "desc": "octet string value (32 octets)", "clause": "17"}
+      ]
+    },
+    {
+      "id": "OctetStringFixed.Octets127.000",
+      "type": "Octets127",
+      "kind": "roundtrip",
+      "value": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "asn1": "'00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000'H",
+      "hex": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "bits": 1016,
+      "canonical": true,
+      "clauses": ["17.6", "17.7"],
+      "tags": ["octetstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 1016, "path": "", "desc": "octet string value (127 octets)", "clause": "17"}
+      ]
+    },
+    {
+      "id": "OctetStringFixed.Octets127.001",
+      "type": "Octets127",
+      "kind": "roundtrip",
+      "value": "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF",
+      "asn1": "'FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF'H",
+      "hex": "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF",
+      "bits": 1016,
+      "canonical": true,
+      "clauses": ["17.6", "17.7"],
+      "tags": ["octetstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 1016, "path": "", "desc": "octet string value (127 octets)", "clause": "17"}
+      ]
+    },
+    {
+      "id": "OctetStringFixed.Octets127.002",
+      "type": "Octets127",
+      "kind": "roundtrip",
+      "value": "01080F161D242B323940474E555C636A71787F868D949BA2A9B0B7BEC5CCD3DAE1E8EFF6FD040B121920272E353C434A51585F666D747B828990979EA5ACB3BAC1C8CFD6DDE4EBF2F900070E151C232A31383F464D545B626970777E858C939AA1A8AFB6BDC4CBD2D9E0E7EEF5FC030A11181F262D343B424950575E656C73",
+      "asn1": "'01080F161D242B323940474E555C636A71787F868D949BA2A9B0B7BEC5CCD3DAE1E8EFF6FD040B121920272E353C434A51585F666D747B828990979EA5ACB3BAC1C8CFD6DDE4EBF2F900070E151C232A31383F464D545B626970777E858C939AA1A8AFB6BDC4CBD2D9E0E7EEF5FC030A11181F262D343B424950575E656C73'H",
+      "hex": "01080F161D242B323940474E555C636A71787F868D949BA2A9B0B7BEC5CCD3DAE1E8EFF6FD040B121920272E353C434A51585F666D747B828990979EA5ACB3BAC1C8CFD6DDE4EBF2F900070E151C232A31383F464D545B626970777E858C939AA1A8AFB6BDC4CBD2D9E0E7EEF5FC030A11181F262D343B424950575E656C73",
+      "bits": 1016,
+      "canonical": true,
+      "clauses": ["17.6", "17.7"],
+      "tags": ["octetstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 1016, "path": "", "desc": "octet string value (127 octets)", "clause": "17"}
+      ]
+    },
+    {
+      "id": "OctetStringFixed.Octets128.000",
+      "type": "Octets128",
+      "kind": "roundtrip",
+      "value": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "asn1": "'0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000'H",
+      "hex": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "bits": 1024,
+      "canonical": true,
+      "clauses": ["17.6", "17.7"],
+      "tags": ["octetstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 1024, "path": "", "desc": "octet string value (128 octets)", "clause": "17"}
+      ]
+    },
+    {
+      "id": "OctetStringFixed.Octets128.001",
+      "type": "Octets128",
+      "kind": "roundtrip",
+      "value": "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF",
+      "asn1": "'FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF'H",
+      "hex": "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF",
+      "bits": 1024,
+      "canonical": true,
+      "clauses": ["17.6", "17.7"],
+      "tags": ["octetstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 1024, "path": "", "desc": "octet string value (128 octets)", "clause": "17"}
+      ]
+    },
+    {
+      "id": "OctetStringFixed.Octets128.002",
+      "type": "Octets128",
+      "kind": "roundtrip",
+      "value": "01080F161D242B323940474E555C636A71787F868D949BA2A9B0B7BEC5CCD3DAE1E8EFF6FD040B121920272E353C434A51585F666D747B828990979EA5ACB3BAC1C8CFD6DDE4EBF2F900070E151C232A31383F464D545B626970777E858C939AA1A8AFB6BDC4CBD2D9E0E7EEF5FC030A11181F262D343B424950575E656C737A",
+      "asn1": "'01080F161D242B323940474E555C636A71787F868D949BA2A9B0B7BEC5CCD3DAE1E8EFF6FD040B121920272E353C434A51585F666D747B828990979EA5ACB3BAC1C8CFD6DDE4EBF2F900070E151C232A31383F464D545B626970777E858C939AA1A8AFB6BDC4CBD2D9E0E7EEF5FC030A11181F262D343B424950575E656C737A'H",
+      "hex": "01080F161D242B323940474E555C636A71787F868D949BA2A9B0B7BEC5CCD3DAE1E8EFF6FD040B121920272E353C434A51585F666D747B828990979EA5ACB3BAC1C8CFD6DDE4EBF2F900070E151C232A31383F464D545B626970777E858C939AA1A8AFB6BDC4CBD2D9E0E7EEF5FC030A11181F262D343B424950575E656C737A",
+      "bits": 1024,
+      "canonical": true,
+      "clauses": ["17.6", "17.7"],
+      "tags": ["octetstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 1024, "path": "", "desc": "octet string value (128 octets)", "clause": "17"}
+      ]
+    },
+    {
+      "id": "OctetStringFixed.Octets255.000",
+      "type": "Octets255",
+      "kind": "roundtrip",
+      "value": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "asn1": "'000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000'H",
+      "hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "bits": 2040,
+      "canonical": true,
+      "clauses": ["17.6", "17.7"],
+      "tags": ["octetstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 2040, "path": "", "desc": "octet string value (255 octets)", "clause": "17"}
+      ]
+    },
+    {
+      "id": "OctetStringFixed.Octets255.001",
+      "type": "Octets255",
+      "kind": "roundtrip",
+      "value": "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF",
+      "asn1": "'FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF'H",
+      "hex": "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF",
+      "bits": 2040,
+      "canonical": true,
+      "clauses": ["17.6", "17.7"],
+      "tags": ["octetstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 2040, "path": "", "desc": "octet string value (255 octets)", "clause": "17"}
+      ]
+    },
+    {
+      "id": "OctetStringFixed.Octets255.002",
+      "type": "Octets255",
+      "kind": "roundtrip",
+      "value": "01080F161D242B323940474E555C636A71787F868D949BA2A9B0B7BEC5CCD3DAE1E8EFF6FD040B121920272E353C434A51585F666D747B828990979EA5ACB3BAC1C8CFD6DDE4EBF2F900070E151C232A31383F464D545B626970777E858C939AA1A8AFB6BDC4CBD2D9E0E7EEF5FC030A11181F262D343B424950575E656C737A81888F969DA4ABB2B9C0C7CED5DCE3EAF1F8FF060D141B222930373E454C535A61686F767D848B9299A0A7AEB5BCC3CAD1D8DFE6EDF4FB020910171E252C333A41484F565D646B727980878E959CA3AAB1B8BFC6CDD4DBE2E9F0F7FE050C131A21282F363D444B525960676E757C838A91989FA6ADB4BBC2C9D0D7DEE5ECF3",
+      "asn1": "'01080F161D242B323940474E555C636A71787F868D949BA2A9B0B7BEC5CCD3DAE1E8EFF6FD040B121920272E353C434A51585F666D747B828990979EA5ACB3BAC1C8CFD6DDE4EBF2F900070E151C232A31383F464D545B626970777E858C939AA1A8AFB6BDC4CBD2D9E0E7EEF5FC030A11181F262D343B424950575E656C737A81888F969DA4ABB2B9C0C7CED5DCE3EAF1F8FF060D141B222930373E454C535A61686F767D848B9299A0A7AEB5BCC3CAD1D8DFE6EDF4FB020910171E252C333A41484F565D646B727980878E959CA3AAB1B8BFC6CDD4DBE2E9F0F7FE050C131A21282F363D444B525960676E757C838A91989FA6ADB4BBC2C9D0D7DEE5ECF3'H",
+      "hex": "01080F161D242B323940474E555C636A71787F868D949BA2A9B0B7BEC5CCD3DAE1E8EFF6FD040B121920272E353C434A51585F666D747B828990979EA5ACB3BAC1C8CFD6DDE4EBF2F900070E151C232A31383F464D545B626970777E858C939AA1A8AFB6BDC4CBD2D9E0E7EEF5FC030A11181F262D343B424950575E656C737A81888F969DA4ABB2B9C0C7CED5DCE3EAF1F8FF060D141B222930373E454C535A61686F767D848B9299A0A7AEB5BCC3CAD1D8DFE6EDF4FB020910171E252C333A41484F565D646B727980878E959CA3AAB1B8BFC6CDD4DBE2E9F0F7FE050C131A21282F363D444B525960676E757C838A91989FA6ADB4BBC2C9D0D7DEE5ECF3",
+      "bits": 2040,
+      "canonical": true,
+      "clauses": ["17.6", "17.7"],
+      "tags": ["octetstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 2040, "path": "", "desc": "octet string value (255 octets)", "clause": "17"}
+      ]
+    },
+    {
+      "id": "OctetStringFixed.Octets256.000",
+      "type": "Octets256",
+      "kind": "roundtrip",
+      "value": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "asn1": "'00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000'H",
+      "hex": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "bits": 2048,
+      "canonical": true,
+      "clauses": ["17.6", "17.7"],
+      "tags": ["octetstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 2048, "path": "", "desc": "octet string value (256 octets)", "clause": "17"}
+      ]
+    },
+    {
+      "id": "OctetStringFixed.Octets256.001",
+      "type": "Octets256",
+      "kind": "roundtrip",
+      "value": "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF",
+      "asn1": "'FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF'H",
+      "hex": "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF",
+      "bits": 2048,
+      "canonical": true,
+      "clauses": ["17.6", "17.7"],
+      "tags": ["octetstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 2048, "path": "", "desc": "octet string value (256 octets)", "clause": "17"}
+      ]
+    },
+    {
+      "id": "OctetStringFixed.Octets256.002",
+      "type": "Octets256",
+      "kind": "roundtrip",
+      "value": "01080F161D242B323940474E555C636A71787F868D949BA2A9B0B7BEC5CCD3DAE1E8EFF6FD040B121920272E353C434A51585F666D747B828990979EA5ACB3BAC1C8CFD6DDE4EBF2F900070E151C232A31383F464D545B626970777E858C939AA1A8AFB6BDC4CBD2D9E0E7EEF5FC030A11181F262D343B424950575E656C737A81888F969DA4ABB2B9C0C7CED5DCE3EAF1F8FF060D141B222930373E454C535A61686F767D848B9299A0A7AEB5BCC3CAD1D8DFE6EDF4FB020910171E252C333A41484F565D646B727980878E959CA3AAB1B8BFC6CDD4DBE2E9F0F7FE050C131A21282F363D444B525960676E757C838A91989FA6ADB4BBC2C9D0D7DEE5ECF3FA",
+      "asn1": "'01080F161D242B323940474E555C636A71787F868D949BA2A9B0B7BEC5CCD3DAE1E8EFF6FD040B121920272E353C434A51585F666D747B828990979EA5ACB3BAC1C8CFD6DDE4EBF2F900070E151C232A31383F464D545B626970777E858C939AA1A8AFB6BDC4CBD2D9E0E7EEF5FC030A11181F262D343B424950575E656C737A81888F969DA4ABB2B9C0C7CED5DCE3EAF1F8FF060D141B222930373E454C535A61686F767D848B9299A0A7AEB5BCC3CAD1D8DFE6EDF4FB020910171E252C333A41484F565D646B727980878E959CA3AAB1B8BFC6CDD4DBE2E9F0F7FE050C131A21282F363D444B525960676E757C838A91989FA6ADB4BBC2C9D0D7DEE5ECF3FA'H",
+      "hex": "01080F161D242B323940474E555C636A71787F868D949BA2A9B0B7BEC5CCD3DAE1E8EFF6FD040B121920272E353C434A51585F666D747B828990979EA5ACB3BAC1C8CFD6DDE4EBF2F900070E151C232A31383F464D545B626970777E858C939AA1A8AFB6BDC4CBD2D9E0E7EEF5FC030A11181F262D343B424950575E656C737A81888F969DA4ABB2B9C0C7CED5DCE3EAF1F8FF060D141B222930373E454C535A61686F767D848B9299A0A7AEB5BCC3CAD1D8DFE6EDF4FB020910171E252C333A41484F565D646B727980878E959CA3AAB1B8BFC6CDD4DBE2E9F0F7FE050C131A21282F363D444B525960676E757C838A91989FA6ADB4BBC2C9D0D7DEE5ECF3FA",
+      "bits": 2048,
+      "canonical": true,
+      "clauses": ["17.6", "17.7"],
+      "tags": ["octetstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 2048, "path": "", "desc": "octet string value (256 octets)", "clause": "17"}
+      ]
+    },
+    {
+      "id": "OctetStringFixed.InSequence.000",
+      "type": "InSequence",
+      "kind": "roundtrip",
+      "value": {"flag": true, "a": "1234", "b": "56789A"},
+      "asn1": "{ flag TRUE, a '1234'H, b '56789A'H }",
+      "hex": "891A2B3C4D00",
+      "bits": 41,
+      "canonical": true,
+      "clauses": ["17.6", "17.7"],
+      "tags": ["octetstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "flag", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 1, "length": 16, "bits": "0001001000110100", "path": "a", "desc": "octet string value (2 octets)", "clause": "17"},
+        {"offset": 17, "length": 24, "bits": "010101100111100010011010", "path": "b", "desc": "octet string value (3 octets)", "clause": "17"},
+        {"offset": 41, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "OctetStringFixed.InSequence.001",
+      "type": "InSequence",
+      "kind": "roundtrip",
+      "value": {"flag": false, "a": "0000", "b": "FFFFFF"},
+      "asn1": "{ flag FALSE, a '0000'H, b 'FFFFFF'H }",
+      "hex": "00007FFFFF80",
+      "bits": 41,
+      "canonical": true,
+      "clauses": ["17.6", "17.7"],
+      "tags": ["octetstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "flag", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 1, "length": 16, "bits": "0000000000000000", "path": "a", "desc": "octet string value (2 octets)", "clause": "17"},
+        {"offset": 17, "length": 24, "bits": "111111111111111111111111", "path": "b", "desc": "octet string value (3 octets)", "clause": "17"},
+        {"offset": 41, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "OctetStringFixed.Octets4.003",
+      "type": "Octets4",
+      "kind": "encode-reject",
+      "note": "three octets for SIZE (4)",
+      "value": "010203",
+      "asn1": "'010203'H",
+      "clauses": ["17.6", "17.7"],
+      "tags": ["octetstring", "fixed-size"]
+    },
+    {
+      "id": "OctetStringFixed.Octets4.004",
+      "type": "Octets4",
+      "kind": "encode-reject",
+      "note": "five octets for SIZE (4)",
+      "value": "0102030405",
+      "asn1": "'0102030405'H",
+      "clauses": ["17.6", "17.7"],
+      "tags": ["octetstring", "fixed-size"]
+    }
+  ]
+}

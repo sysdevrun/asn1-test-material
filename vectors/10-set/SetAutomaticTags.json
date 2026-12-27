@@ -1,0 +1,149 @@
+{
+  "format": "asn1-test-material/1",
+  "encodingRules": "BASIC-PER UNALIGNED",
+  "module": "SetAutomaticTags",
+  "schema": "schemas/10-set/SetAutomaticTags.asn",
+  "title": "SET in an AUTOMATIC TAGS module",
+  "vectors": [
+    {
+      "id": "SetAutomaticTags.Pair.000",
+      "type": "Pair",
+      "kind": "roundtrip",
+      "value": {"a": 5, "b": true},
+      "asn1": "{ a 5, b TRUE }",
+      "hex": "B0",
+      "bits": 4,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "automatic-tags"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "101", "path": "a", "desc": "constrained whole number 5, as 5-(0)=5 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 3, "length": 1, "bits": "1", "path": "b", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SetAutomaticTags.Pair.001",
+      "type": "Pair",
+      "kind": "roundtrip",
+      "value": {"a": 0, "b": false},
+      "asn1": "{ a 0, b FALSE }",
+      "hex": "00",
+      "bits": 4,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "automatic-tags"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "000", "path": "a", "desc": "constrained whole number 0, as 0-(0)=0 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 3, "length": 1, "bits": "0", "path": "b", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SetAutomaticTags.ReverseTypes.000",
+      "type": "ReverseTypes",
+      "kind": "roundtrip",
+      "value": {"s": "ab", "o": "7F", "i": 200, "b": true},
+      "asn1": "{ s \"ab\", o '7F'H, i 200, b TRUE }",
+      "hex": "70E27FC880",
+      "bits": 33,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "automatic-tags"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "01", "path": "s", "desc": "length determinant: 2 characters, as 2-1=1 in 2 bits (range 1..4)", "clause": "11.9.4.1"},
+        {"offset": 2, "length": 14, "bits": "11000011100010", "path": "s", "desc": "2 characters x 7 bits; N=128 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 16, "length": 8, "bits": "01111111", "path": "o", "desc": "octet string value (1 octets)", "clause": "17"},
+        {"offset": 24, "length": 8, "bits": "11001000", "path": "i", "desc": "constrained whole number 200, as 200-(0)=200 in 8 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 32, "length": 1, "bits": "1", "path": "b", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 33, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SetAutomaticTags.WithOptional.000",
+      "type": "WithOptional",
+      "kind": "roundtrip",
+      "value": {"b": true, "c": 1},
+      "asn1": "{ b TRUE, c 1 }",
+      "hex": "20",
+      "bits": 3,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "automatic-tags"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "00", "path": "", "desc": "preamble: presence of a, c", "clause": "19.2"},
+        {"offset": 2, "length": 1, "bits": "1", "path": "b", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 3, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SetAutomaticTags.WithOptional.001",
+      "type": "WithOptional",
+      "kind": "roundtrip",
+      "value": {"a": 7, "b": false, "c": 1},
+      "asn1": "{ a 7, b FALSE, c 1 }",
+      "hex": "B8",
+      "bits": 6,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "automatic-tags"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "10", "path": "", "desc": "preamble: presence of a, c", "clause": "19.2"},
+        {"offset": 2, "length": 3, "bits": "111", "path": "a", "desc": "constrained whole number 7, as 7-(0)=7 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 5, "length": 1, "bits": "0", "path": "b", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 6, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SetAutomaticTags.WithOptional.002",
+      "type": "WithOptional",
+      "kind": "roundtrip",
+      "value": {"b": true, "c": 2},
+      "asn1": "{ b TRUE, c 2 }",
+      "hex": "68",
+      "bits": 6,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "automatic-tags"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "01", "path": "", "desc": "preamble: presence of a, c", "clause": "19.2"},
+        {"offset": 2, "length": 1, "bits": "1", "path": "b", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 3, "length": 3, "bits": "010", "path": "c", "desc": "constrained whole number 2, as 2-(0)=2 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 6, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SetAutomaticTags.WithOptional.003",
+      "type": "WithOptional",
+      "kind": "roundtrip",
+      "value": {"a": 1, "b": true, "c": 1},
+      "asn1": "{ a 1, b TRUE, c 1 }",
+      "hex": "8C",
+      "bits": 6,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "automatic-tags"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "10", "path": "", "desc": "preamble: presence of a, c", "clause": "19.2"},
+        {"offset": 2, "length": 3, "bits": "001", "path": "a", "desc": "constrained whole number 1, as 1-(0)=1 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 5, "length": 1, "bits": "1", "path": "b", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 6, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SetAutomaticTags.Empty.000",
+      "type": "Empty",
+      "kind": "roundtrip",
+      "value": {},
+      "asn1": "{ }",
+      "hex": "00",
+      "bits": 0,
+      "canonical": true,
+      "clauses": ["21", "10.2"],
+      "tags": ["set", "automatic-tags"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "empty encoding replaced by a single zero octet", "clause": "11.1.3.1"}
+      ]
+    }
+  ]
+}

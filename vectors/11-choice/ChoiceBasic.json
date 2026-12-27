@@ -1,0 +1,868 @@
+{
+  "format": "asn1-test-material/1",
+  "encodingRules": "BASIC-PER UNALIGNED",
+  "module": "ChoiceBasic",
+  "schema": "schemas/11-choice/ChoiceBasic.asn",
+  "title": "CHOICE without extension marker",
+  "vectors": [
+    {
+      "id": "ChoiceBasic.One.000",
+      "type": "One",
+      "kind": "roundtrip",
+      "note": "single alternative: no index",
+      "value": {"only": 165},
+      "asn1": "only : 165",
+      "hex": "A5",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["23.6", "23.2", "23.4"],
+      "tags": ["choice"],
+      "breakdown": [
+        {"offset": 0, "length": 0, "bits": "", "path": "", "desc": "single root alternative: no index", "clause": "23.4"},
+        {"offset": 0, "length": 8, "bits": "10100101", "path": "only", "desc": "constrained whole number 165, as 165-(0)=165 in 8 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "ChoiceBasic.Alts2.000",
+      "type": "Alts2",
+      "kind": "roundtrip",
+      "value": {"a0": 1},
+      "asn1": "a0 : 1",
+      "hex": "08",
+      "bits": 5,
+      "canonical": true,
+      "clauses": ["23.6", "23.2"],
+      "tags": ["choice"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "choice index of a0 = 0 in 1 bits (2 root alternatives)", "clause": "23.6"},
+        {"offset": 1, "length": 4, "bits": "0001", "path": "a0", "desc": "constrained whole number 1, as 1-(0)=1 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 5, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceBasic.Alts2.001",
+      "type": "Alts2",
+      "kind": "roundtrip",
+      "value": {"a1": 2},
+      "asn1": "a1 : 2",
+      "hex": "90",
+      "bits": 5,
+      "canonical": true,
+      "clauses": ["23.6", "23.2"],
+      "tags": ["choice"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "choice index of a1 = 1 in 1 bits (2 root alternatives)", "clause": "23.6"},
+        {"offset": 1, "length": 4, "bits": "0010", "path": "a1", "desc": "constrained whole number 2, as 2-(0)=2 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 5, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceBasic.Alts3.000",
+      "type": "Alts3",
+      "kind": "roundtrip",
+      "value": {"a0": 1},
+      "asn1": "a0 : 1",
+      "hex": "04",
+      "bits": 6,
+      "canonical": true,
+      "clauses": ["23.6", "23.2"],
+      "tags": ["choice"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "00", "path": "", "desc": "choice index of a0 = 0 in 2 bits (3 root alternatives)", "clause": "23.6"},
+        {"offset": 2, "length": 4, "bits": "0001", "path": "a0", "desc": "constrained whole number 1, as 1-(0)=1 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 6, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceBasic.Alts3.001",
+      "type": "Alts3",
+      "kind": "roundtrip",
+      "value": {"a1": 2},
+      "asn1": "a1 : 2",
+      "hex": "48",
+      "bits": 6,
+      "canonical": true,
+      "clauses": ["23.6", "23.2"],
+      "tags": ["choice"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "01", "path": "", "desc": "choice index of a1 = 1 in 2 bits (3 root alternatives)", "clause": "23.6"},
+        {"offset": 2, "length": 4, "bits": "0010", "path": "a1", "desc": "constrained whole number 2, as 2-(0)=2 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 6, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceBasic.Alts3.002",
+      "type": "Alts3",
+      "kind": "roundtrip",
+      "value": {"a2": 3},
+      "asn1": "a2 : 3",
+      "hex": "8C",
+      "bits": 6,
+      "canonical": true,
+      "clauses": ["23.6", "23.2"],
+      "tags": ["choice"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "10", "path": "", "desc": "choice index of a2 = 2 in 2 bits (3 root alternatives)", "clause": "23.6"},
+        {"offset": 2, "length": 4, "bits": "0011", "path": "a2", "desc": "constrained whole number 3, as 3-(0)=3 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 6, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceBasic.Alts4.000",
+      "type": "Alts4",
+      "kind": "roundtrip",
+      "value": {"a0": 1},
+      "asn1": "a0 : 1",
+      "hex": "04",
+      "bits": 6,
+      "canonical": true,
+      "clauses": ["23.6", "23.2"],
+      "tags": ["choice"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "00", "path": "", "desc": "choice index of a0 = 0 in 2 bits (4 root alternatives)", "clause": "23.6"},
+        {"offset": 2, "length": 4, "bits": "0001", "path": "a0", "desc": "constrained whole number 1, as 1-(0)=1 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 6, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceBasic.Alts4.001",
+      "type": "Alts4",
+      "kind": "roundtrip",
+      "value": {"a1": 2},
+      "asn1": "a1 : 2",
+      "hex": "48",
+      "bits": 6,
+      "canonical": true,
+      "clauses": ["23.6", "23.2"],
+      "tags": ["choice"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "01", "path": "", "desc": "choice index of a1 = 1 in 2 bits (4 root alternatives)", "clause": "23.6"},
+        {"offset": 2, "length": 4, "bits": "0010", "path": "a1", "desc": "constrained whole number 2, as 2-(0)=2 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 6, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceBasic.Alts4.002",
+      "type": "Alts4",
+      "kind": "roundtrip",
+      "value": {"a2": 3},
+      "asn1": "a2 : 3",
+      "hex": "8C",
+      "bits": 6,
+      "canonical": true,
+      "clauses": ["23.6", "23.2"],
+      "tags": ["choice"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "10", "path": "", "desc": "choice index of a2 = 2 in 2 bits (4 root alternatives)", "clause": "23.6"},
+        {"offset": 2, "length": 4, "bits": "0011", "path": "a2", "desc": "constrained whole number 3, as 3-(0)=3 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 6, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceBasic.Alts4.003",
+      "type": "Alts4",
+      "kind": "roundtrip",
+      "value": {"a3": 4},
+      "asn1": "a3 : 4",
+      "hex": "D0",
+      "bits": 6,
+      "canonical": true,
+      "clauses": ["23.6", "23.2"],
+      "tags": ["choice"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "11", "path": "", "desc": "choice index of a3 = 3 in 2 bits (4 root alternatives)", "clause": "23.6"},
+        {"offset": 2, "length": 4, "bits": "0100", "path": "a3", "desc": "constrained whole number 4, as 4-(0)=4 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 6, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceBasic.Alts5.000",
+      "type": "Alts5",
+      "kind": "roundtrip",
+      "value": {"a0": 1},
+      "asn1": "a0 : 1",
+      "hex": "02",
+      "bits": 7,
+      "canonical": true,
+      "clauses": ["23.6", "23.2"],
+      "tags": ["choice"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "000", "path": "", "desc": "choice index of a0 = 0 in 3 bits (5 root alternatives)", "clause": "23.6"},
+        {"offset": 3, "length": 4, "bits": "0001", "path": "a0", "desc": "constrained whole number 1, as 1-(0)=1 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceBasic.Alts5.001",
+      "type": "Alts5",
+      "kind": "roundtrip",
+      "value": {"a1": 2},
+      "asn1": "a1 : 2",
+      "hex": "24",
+      "bits": 7,
+      "canonical": true,
+      "clauses": ["23.6", "23.2"],
+      "tags": ["choice"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "001", "path": "", "desc": "choice index of a1 = 1 in 3 bits (5 root alternatives)", "clause": "23.6"},
+        {"offset": 3, "length": 4, "bits": "0010", "path": "a1", "desc": "constrained whole number 2, as 2-(0)=2 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceBasic.Alts5.002",
+      "type": "Alts5",
+      "kind": "roundtrip",
+      "value": {"a2": 3},
+      "asn1": "a2 : 3",
+      "hex": "46",
+      "bits": 7,
+      "canonical": true,
+      "clauses": ["23.6", "23.2"],
+      "tags": ["choice"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "010", "path": "", "desc": "choice index of a2 = 2 in 3 bits (5 root alternatives)", "clause": "23.6"},
+        {"offset": 3, "length": 4, "bits": "0011", "path": "a2", "desc": "constrained whole number 3, as 3-(0)=3 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceBasic.Alts5.003",
+      "type": "Alts5",
+      "kind": "roundtrip",
+      "value": {"a4": 5},
+      "asn1": "a4 : 5",
+      "hex": "8A",
+      "bits": 7,
+      "canonical": true,
+      "clauses": ["23.6", "23.2"],
+      "tags": ["choice"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "100", "path": "", "desc": "choice index of a4 = 4 in 3 bits (5 root alternatives)", "clause": "23.6"},
+        {"offset": 3, "length": 4, "bits": "0101", "path": "a4", "desc": "constrained whole number 5, as 5-(0)=5 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceBasic.Alts8.000",
+      "type": "Alts8",
+      "kind": "roundtrip",
+      "value": {"a0": 1},
+      "asn1": "a0 : 1",
+      "hex": "02",
+      "bits": 7,
+      "canonical": true,
+      "clauses": ["23.6", "23.2"],
+      "tags": ["choice"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "000", "path": "", "desc": "choice index of a0 = 0 in 3 bits (8 root alternatives)", "clause": "23.6"},
+        {"offset": 3, "length": 4, "bits": "0001", "path": "a0", "desc": "constrained whole number 1, as 1-(0)=1 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceBasic.Alts8.001",
+      "type": "Alts8",
+      "kind": "roundtrip",
+      "value": {"a1": 2},
+      "asn1": "a1 : 2",
+      "hex": "24",
+      "bits": 7,
+      "canonical": true,
+      "clauses": ["23.6", "23.2"],
+      "tags": ["choice"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "001", "path": "", "desc": "choice index of a1 = 1 in 3 bits (8 root alternatives)", "clause": "23.6"},
+        {"offset": 3, "length": 4, "bits": "0010", "path": "a1", "desc": "constrained whole number 2, as 2-(0)=2 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceBasic.Alts8.002",
+      "type": "Alts8",
+      "kind": "roundtrip",
+      "value": {"a4": 5},
+      "asn1": "a4 : 5",
+      "hex": "8A",
+      "bits": 7,
+      "canonical": true,
+      "clauses": ["23.6", "23.2"],
+      "tags": ["choice"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "100", "path": "", "desc": "choice index of a4 = 4 in 3 bits (8 root alternatives)", "clause": "23.6"},
+        {"offset": 3, "length": 4, "bits": "0101", "path": "a4", "desc": "constrained whole number 5, as 5-(0)=5 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceBasic.Alts8.003",
+      "type": "Alts8",
+      "kind": "roundtrip",
+      "value": {"a7": 8},
+      "asn1": "a7 : 8",
+      "hex": "F0",
+      "bits": 7,
+      "canonical": true,
+      "clauses": ["23.6", "23.2"],
+      "tags": ["choice"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "111", "path": "", "desc": "choice index of a7 = 7 in 3 bits (8 root alternatives)", "clause": "23.6"},
+        {"offset": 3, "length": 4, "bits": "1000", "path": "a7", "desc": "constrained whole number 8, as 8-(0)=8 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceBasic.Alts9.000",
+      "type": "Alts9",
+      "kind": "roundtrip",
+      "value": {"a0": 1},
+      "asn1": "a0 : 1",
+      "hex": "01",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["23.6", "23.2"],
+      "tags": ["choice"],
+      "breakdown": [
+        {"offset": 0, "length": 4, "bits": "0000", "path": "", "desc": "choice index of a0 = 0 in 4 bits (9 root alternatives)", "clause": "23.6"},
+        {"offset": 4, "length": 4, "bits": "0001", "path": "a0", "desc": "constrained whole number 1, as 1-(0)=1 in 4 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "ChoiceBasic.Alts9.001",
+      "type": "Alts9",
+      "kind": "roundtrip",
+      "value": {"a1": 2},
+      "asn1": "a1 : 2",
+      "hex": "12",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["23.6", "23.2"],
+      "tags": ["choice"],
+      "breakdown": [
+        {"offset": 0, "length": 4, "bits": "0001", "path": "", "desc": "choice index of a1 = 1 in 4 bits (9 root alternatives)", "clause": "23.6"},
+        {"offset": 4, "length": 4, "bits": "0010", "path": "a1", "desc": "constrained whole number 2, as 2-(0)=2 in 4 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "ChoiceBasic.Alts9.002",
+      "type": "Alts9",
+      "kind": "roundtrip",
+      "value": {"a4": 5},
+      "asn1": "a4 : 5",
+      "hex": "45",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["23.6", "23.2"],
+      "tags": ["choice"],
+      "breakdown": [
+        {"offset": 0, "length": 4, "bits": "0100", "path": "", "desc": "choice index of a4 = 4 in 4 bits (9 root alternatives)", "clause": "23.6"},
+        {"offset": 4, "length": 4, "bits": "0101", "path": "a4", "desc": "constrained whole number 5, as 5-(0)=5 in 4 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "ChoiceBasic.Alts9.003",
+      "type": "Alts9",
+      "kind": "roundtrip",
+      "value": {"a8": 9},
+      "asn1": "a8 : 9",
+      "hex": "89",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["23.6", "23.2"],
+      "tags": ["choice"],
+      "breakdown": [
+        {"offset": 0, "length": 4, "bits": "1000", "path": "", "desc": "choice index of a8 = 8 in 4 bits (9 root alternatives)", "clause": "23.6"},
+        {"offset": 4, "length": 4, "bits": "1001", "path": "a8", "desc": "constrained whole number 9, as 9-(0)=9 in 4 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "ChoiceBasic.Alts16.000",
+      "type": "Alts16",
+      "kind": "roundtrip",
+      "value": {"a0": 1},
+      "asn1": "a0 : 1",
+      "hex": "01",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["23.6", "23.2"],
+      "tags": ["choice"],
+      "breakdown": [
+        {"offset": 0, "length": 4, "bits": "0000", "path": "", "desc": "choice index of a0 = 0 in 4 bits (16 root alternatives)", "clause": "23.6"},
+        {"offset": 4, "length": 4, "bits": "0001", "path": "a0", "desc": "constrained whole number 1, as 1-(0)=1 in 4 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "ChoiceBasic.Alts16.001",
+      "type": "Alts16",
+      "kind": "roundtrip",
+      "value": {"a1": 2},
+      "asn1": "a1 : 2",
+      "hex": "12",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["23.6", "23.2"],
+      "tags": ["choice"],
+      "breakdown": [
+        {"offset": 0, "length": 4, "bits": "0001", "path": "", "desc": "choice index of a1 = 1 in 4 bits (16 root alternatives)", "clause": "23.6"},
+        {"offset": 4, "length": 4, "bits": "0010", "path": "a1", "desc": "constrained whole number 2, as 2-(0)=2 in 4 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "ChoiceBasic.Alts16.002",
+      "type": "Alts16",
+      "kind": "roundtrip",
+      "value": {"a8": 9},
+      "asn1": "a8 : 9",
+      "hex": "89",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["23.6", "23.2"],
+      "tags": ["choice"],
+      "breakdown": [
+        {"offset": 0, "length": 4, "bits": "1000", "path": "", "desc": "choice index of a8 = 8 in 4 bits (16 root alternatives)", "clause": "23.6"},
+        {"offset": 4, "length": 4, "bits": "1001", "path": "a8", "desc": "constrained whole number 9, as 9-(0)=9 in 4 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "ChoiceBasic.Alts16.003",
+      "type": "Alts16",
+      "kind": "roundtrip",
+      "value": {"a15": 0},
+      "asn1": "a15 : 0",
+      "hex": "F0",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["23.6", "23.2"],
+      "tags": ["choice"],
+      "breakdown": [
+        {"offset": 0, "length": 4, "bits": "1111", "path": "", "desc": "choice index of a15 = 15 in 4 bits (16 root alternatives)", "clause": "23.6"},
+        {"offset": 4, "length": 4, "bits": "0000", "path": "a15", "desc": "constrained whole number 0, as 0-(0)=0 in 4 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "ChoiceBasic.Alts17.000",
+      "type": "Alts17",
+      "kind": "roundtrip",
+      "value": {"a0": 1},
+      "asn1": "a0 : 1",
+      "hex": "0080",
+      "bits": 9,
+      "canonical": true,
+      "clauses": ["23.6", "23.2"],
+      "tags": ["choice"],
+      "breakdown": [
+        {"offset": 0, "length": 5, "bits": "00000", "path": "", "desc": "choice index of a0 = 0 in 5 bits (17 root alternatives)", "clause": "23.6"},
+        {"offset": 5, "length": 4, "bits": "0001", "path": "a0", "desc": "constrained whole number 1, as 1-(0)=1 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceBasic.Alts17.001",
+      "type": "Alts17",
+      "kind": "roundtrip",
+      "value": {"a1": 2},
+      "asn1": "a1 : 2",
+      "hex": "0900",
+      "bits": 9,
+      "canonical": true,
+      "clauses": ["23.6", "23.2"],
+      "tags": ["choice"],
+      "breakdown": [
+        {"offset": 0, "length": 5, "bits": "00001", "path": "", "desc": "choice index of a1 = 1 in 5 bits (17 root alternatives)", "clause": "23.6"},
+        {"offset": 5, "length": 4, "bits": "0010", "path": "a1", "desc": "constrained whole number 2, as 2-(0)=2 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceBasic.Alts17.002",
+      "type": "Alts17",
+      "kind": "roundtrip",
+      "value": {"a8": 9},
+      "asn1": "a8 : 9",
+      "hex": "4480",
+      "bits": 9,
+      "canonical": true,
+      "clauses": ["23.6", "23.2"],
+      "tags": ["choice"],
+      "breakdown": [
+        {"offset": 0, "length": 5, "bits": "01000", "path": "", "desc": "choice index of a8 = 8 in 5 bits (17 root alternatives)", "clause": "23.6"},
+        {"offset": 5, "length": 4, "bits": "1001", "path": "a8", "desc": "constrained whole number 9, as 9-(0)=9 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceBasic.Alts17.003",
+      "type": "Alts17",
+      "kind": "roundtrip",
+      "value": {"a16": 1},
+      "asn1": "a16 : 1",
+      "hex": "8080",
+      "bits": 9,
+      "canonical": true,
+      "clauses": ["23.6", "23.2"],
+      "tags": ["choice"],
+      "breakdown": [
+        {"offset": 0, "length": 5, "bits": "10000", "path": "", "desc": "choice index of a16 = 16 in 5 bits (17 root alternatives)", "clause": "23.6"},
+        {"offset": 5, "length": 4, "bits": "0001", "path": "a16", "desc": "constrained whole number 1, as 1-(0)=1 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceBasic.Alts33.000",
+      "type": "Alts33",
+      "kind": "roundtrip",
+      "value": {"a0": 1},
+      "asn1": "a0 : 1",
+      "hex": "0040",
+      "bits": 10,
+      "canonical": true,
+      "clauses": ["23.6", "23.2"],
+      "tags": ["choice"],
+      "breakdown": [
+        {"offset": 0, "length": 6, "bits": "000000", "path": "", "desc": "choice index of a0 = 0 in 6 bits (33 root alternatives)", "clause": "23.6"},
+        {"offset": 6, "length": 4, "bits": "0001", "path": "a0", "desc": "constrained whole number 1, as 1-(0)=1 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 10, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceBasic.Alts33.001",
+      "type": "Alts33",
+      "kind": "roundtrip",
+      "value": {"a1": 2},
+      "asn1": "a1 : 2",
+      "hex": "0480",
+      "bits": 10,
+      "canonical": true,
+      "clauses": ["23.6", "23.2"],
+      "tags": ["choice"],
+      "breakdown": [
+        {"offset": 0, "length": 6, "bits": "000001", "path": "", "desc": "choice index of a1 = 1 in 6 bits (33 root alternatives)", "clause": "23.6"},
+        {"offset": 6, "length": 4, "bits": "0010", "path": "a1", "desc": "constrained whole number 2, as 2-(0)=2 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 10, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceBasic.Alts33.002",
+      "type": "Alts33",
+      "kind": "roundtrip",
+      "value": {"a16": 1},
+      "asn1": "a16 : 1",
+      "hex": "4040",
+      "bits": 10,
+      "canonical": true,
+      "clauses": ["23.6", "23.2"],
+      "tags": ["choice"],
+      "breakdown": [
+        {"offset": 0, "length": 6, "bits": "010000", "path": "", "desc": "choice index of a16 = 16 in 6 bits (33 root alternatives)", "clause": "23.6"},
+        {"offset": 6, "length": 4, "bits": "0001", "path": "a16", "desc": "constrained whole number 1, as 1-(0)=1 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 10, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceBasic.Alts33.003",
+      "type": "Alts33",
+      "kind": "roundtrip",
+      "value": {"a32": 1},
+      "asn1": "a32 : 1",
+      "hex": "8040",
+      "bits": 10,
+      "canonical": true,
+      "clauses": ["23.6", "23.2"],
+      "tags": ["choice"],
+      "breakdown": [
+        {"offset": 0, "length": 6, "bits": "100000", "path": "", "desc": "choice index of a32 = 32 in 6 bits (33 root alternatives)", "clause": "23.6"},
+        {"offset": 6, "length": 4, "bits": "0001", "path": "a32", "desc": "constrained whole number 1, as 1-(0)=1 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 10, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceBasic.Kinds.000",
+      "type": "Kinds",
+      "kind": "roundtrip",
+      "value": {"flag": true},
+      "asn1": "flag : TRUE",
+      "hex": "10",
+      "bits": 4,
+      "canonical": true,
+      "clauses": ["23.6", "23.2"],
+      "tags": ["choice"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "000", "path": "", "desc": "choice index of flag = 0 in 3 bits (7 root alternatives)", "clause": "23.6"},
+        {"offset": 3, "length": 1, "bits": "1", "path": "flag", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceBasic.Kinds.001",
+      "type": "Kinds",
+      "kind": "roundtrip",
+      "value": {"flag": false},
+      "asn1": "flag : FALSE",
+      "hex": "00",
+      "bits": 4,
+      "canonical": true,
+      "clauses": ["23.6", "23.2"],
+      "tags": ["choice"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "000", "path": "", "desc": "choice index of flag = 0 in 3 bits (7 root alternatives)", "clause": "23.6"},
+        {"offset": 3, "length": 1, "bits": "0", "path": "flag", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceBasic.Kinds.002",
+      "type": "Kinds",
+      "kind": "roundtrip",
+      "value": {"number": -1},
+      "asn1": "number : -1",
+      "hex": "203FE0",
+      "bits": 19,
+      "canonical": true,
+      "clauses": ["23.6", "23.2"],
+      "tags": ["choice"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "001", "path": "", "desc": "choice index of number = 1 in 3 bits (7 root alternatives)", "clause": "23.6"},
+        {"offset": 3, "length": 8, "bits": "00000001", "path": "number", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 11, "length": 8, "bits": "11111111", "path": "number", "desc": "unconstrained whole number -1, 2's complement", "clause": "11.8.3"},
+        {"offset": 19, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceBasic.Kinds.003",
+      "type": "Kinds",
+      "kind": "roundtrip",
+      "value": {"number": 70000},
+      "asn1": "number : 70000",
+      "hex": "2060222E00",
+      "bits": 35,
+      "canonical": true,
+      "clauses": ["23.6", "23.2"],
+      "tags": ["choice"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "001", "path": "", "desc": "choice index of number = 1 in 3 bits (7 root alternatives)", "clause": "23.6"},
+        {"offset": 3, "length": 8, "bits": "00000011", "path": "number", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 11, "length": 24, "bits": "000000010001000101110000", "path": "number", "desc": "unconstrained whole number 70000, 2's complement", "clause": "11.8.3"},
+        {"offset": 35, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceBasic.Kinds.004",
+      "type": "Kinds",
+      "kind": "roundtrip",
+      "value": {"text": "hi"},
+      "asn1": "text : \"hi\"",
+      "hex": "405A3480",
+      "bits": 25,
+      "canonical": true,
+      "clauses": ["23.6", "23.2"],
+      "tags": ["choice"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "010", "path": "", "desc": "choice index of text = 2 in 3 bits (7 root alternatives)", "clause": "23.6"},
+        {"offset": 3, "length": 8, "bits": "00000010", "path": "text", "desc": "length determinant: 2 characters", "clause": "11.9.3.6"},
+        {"offset": 11, "length": 14, "bits": "11010001101001", "path": "text", "desc": "2 characters x 7 bits; N=128 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 25, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceBasic.Kinds.005",
+      "type": "Kinds",
+      "kind": "roundtrip",
+      "value": {"text": ""},
+      "asn1": "text : \"\"",
+      "hex": "4000",
+      "bits": 11,
+      "canonical": true,
+      "clauses": ["23.6", "23.2"],
+      "tags": ["choice"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "010", "path": "", "desc": "choice index of text = 2 in 3 bits (7 root alternatives)", "clause": "23.6"},
+        {"offset": 3, "length": 8, "bits": "00000000", "path": "text", "desc": "length determinant: 0 characters", "clause": "11.9.3.6"},
+        {"offset": 11, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceBasic.Kinds.006",
+      "type": "Kinds",
+      "kind": "roundtrip",
+      "value": {"raw": "DEAD"},
+      "asn1": "raw : 'DEAD'H",
+      "hex": "605BD5A0",
+      "bits": 27,
+      "canonical": true,
+      "clauses": ["23.6", "23.2"],
+      "tags": ["choice"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "011", "path": "", "desc": "choice index of raw = 3 in 3 bits (7 root alternatives)", "clause": "23.6"},
+        {"offset": 3, "length": 8, "bits": "00000010", "path": "raw", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 11, "length": 16, "bits": "1101111010101101", "path": "raw", "desc": "octet string value (2 octets)", "clause": "17"},
+        {"offset": 27, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceBasic.Kinds.007",
+      "type": "Kinds",
+      "kind": "roundtrip",
+      "note": "index only",
+      "value": {"nothing": null},
+      "asn1": "nothing : NULL",
+      "hex": "80",
+      "bits": 3,
+      "canonical": true,
+      "clauses": ["23.6", "23.2"],
+      "tags": ["choice"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "100", "path": "", "desc": "choice index of nothing = 4 in 3 bits (7 root alternatives)", "clause": "23.6"},
+        {"offset": 3, "length": 0, "bits": "", "path": "nothing", "desc": "NULL: no bits", "clause": "18"},
+        {"offset": 3, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceBasic.Kinds.008",
+      "type": "Kinds",
+      "kind": "roundtrip",
+      "value": {"pair": {"x": 1, "y": 2}},
+      "asn1": "pair : { x 1, y 2 }",
+      "hex": "A500",
+      "bits": 9,
+      "canonical": true,
+      "clauses": ["23.6", "23.2"],
+      "tags": ["choice"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "101", "path": "", "desc": "choice index of pair = 5 in 3 bits (7 root alternatives)", "clause": "23.6"},
+        {"offset": 3, "length": 3, "bits": "001", "path": "pair.x", "desc": "constrained whole number 1, as 1-(0)=1 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 6, "length": 3, "bits": "010", "path": "pair.y", "desc": "constrained whole number 2, as 2-(0)=2 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceBasic.Kinds.009",
+      "type": "Kinds",
+      "kind": "roundtrip",
+      "value": {"list": [1, 2, 3]},
+      "asn1": "list : { 1, 2, 3 }",
+      "hex": "C060204060",
+      "bits": 35,
+      "canonical": true,
+      "clauses": ["23.6", "23.2"],
+      "tags": ["choice"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "110", "path": "", "desc": "choice index of list = 6 in 3 bits (7 root alternatives)", "clause": "23.6"},
+        {"offset": 3, "length": 8, "bits": "00000011", "path": "list", "desc": "length determinant: 3 components", "clause": "11.9.3.6"},
+        {"offset": 11, "length": 8, "bits": "00000001", "path": "list[0]", "desc": "constrained whole number 1, as 1-(0)=1 in 8 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 19, "length": 8, "bits": "00000010", "path": "list[1]", "desc": "constrained whole number 2, as 2-(0)=2 in 8 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 27, "length": 8, "bits": "00000011", "path": "list[2]", "desc": "constrained whole number 3, as 3-(0)=3 in 8 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 35, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceBasic.Nested.000",
+      "type": "Nested",
+      "kind": "roundtrip",
+      "value": {"inner": {"p": 3}},
+      "asn1": "inner : p : 3",
+      "hex": "18",
+      "bits": 5,
+      "canonical": true,
+      "clauses": ["23.6", "23.2"],
+      "tags": ["choice"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "choice index of inner = 0 in 1 bits (2 root alternatives)", "clause": "23.6"},
+        {"offset": 1, "length": 2, "bits": "00", "path": "inner", "desc": "choice index of p = 0 in 2 bits (3 root alternatives)", "clause": "23.6"},
+        {"offset": 3, "length": 2, "bits": "11", "path": "inner.p", "desc": "constrained whole number 3, as 3-(0)=3 in 2 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 5, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceBasic.Nested.001",
+      "type": "Nested",
+      "kind": "roundtrip",
+      "value": {"inner": {"q": true}},
+      "asn1": "inner : q : TRUE",
+      "hex": "30",
+      "bits": 4,
+      "canonical": true,
+      "clauses": ["23.6", "23.2"],
+      "tags": ["choice"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "choice index of inner = 0 in 1 bits (2 root alternatives)", "clause": "23.6"},
+        {"offset": 1, "length": 2, "bits": "01", "path": "inner", "desc": "choice index of q = 1 in 2 bits (3 root alternatives)", "clause": "23.6"},
+        {"offset": 3, "length": 1, "bits": "1", "path": "inner.q", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceBasic.Nested.002",
+      "type": "Nested",
+      "kind": "roundtrip",
+      "value": {"inner": {"r": null}},
+      "asn1": "inner : r : NULL",
+      "hex": "40",
+      "bits": 3,
+      "canonical": true,
+      "clauses": ["23.6", "23.2"],
+      "tags": ["choice"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "choice index of inner = 0 in 1 bits (2 root alternatives)", "clause": "23.6"},
+        {"offset": 1, "length": 2, "bits": "10", "path": "inner", "desc": "choice index of r = 2 in 2 bits (3 root alternatives)", "clause": "23.6"},
+        {"offset": 3, "length": 0, "bits": "", "path": "inner.r", "desc": "NULL: no bits", "clause": "18"},
+        {"offset": 3, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceBasic.Nested.003",
+      "type": "Nested",
+      "kind": "roundtrip",
+      "value": {"leaf": 2},
+      "asn1": "leaf : 2",
+      "hex": "C0",
+      "bits": 3,
+      "canonical": true,
+      "clauses": ["23.6", "23.2"],
+      "tags": ["choice"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "choice index of leaf = 1 in 1 bits (2 root alternatives)", "clause": "23.6"},
+        {"offset": 1, "length": 2, "bits": "10", "path": "leaf", "desc": "constrained whole number 2, as 2-(0)=2 in 2 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 3, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceBasic.InSequence.000",
+      "type": "InSequence",
+      "kind": "roundtrip",
+      "value": {"before": true, "c": {"leaf": 1}, "after": true},
+      "asn1": "{ before TRUE, c leaf : 1, after TRUE }",
+      "hex": "D8",
+      "bits": 5,
+      "canonical": true,
+      "clauses": ["23.6", "23.2"],
+      "tags": ["choice"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "before", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 1, "length": 1, "bits": "1", "path": "c", "desc": "choice index of leaf = 1 in 1 bits (2 root alternatives)", "clause": "23.6"},
+        {"offset": 2, "length": 2, "bits": "01", "path": "c.leaf", "desc": "constrained whole number 1, as 1-(0)=1 in 2 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 4, "length": 1, "bits": "1", "path": "after", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 5, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceBasic.InSequence.001",
+      "type": "InSequence",
+      "kind": "roundtrip",
+      "value": {"before": false, "c": {"inner": {"q": false}}, "after": true},
+      "asn1": "{ before FALSE, c inner : q : FALSE, after TRUE }",
+      "hex": "14",
+      "bits": 6,
+      "canonical": true,
+      "clauses": ["23.6", "23.2"],
+      "tags": ["choice"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "before", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 1, "length": 1, "bits": "0", "path": "c", "desc": "choice index of inner = 0 in 1 bits (2 root alternatives)", "clause": "23.6"},
+        {"offset": 2, "length": 2, "bits": "01", "path": "c.inner", "desc": "choice index of q = 1 in 2 bits (3 root alternatives)", "clause": "23.6"},
+        {"offset": 4, "length": 1, "bits": "0", "path": "c.inner.q", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 5, "length": 1, "bits": "1", "path": "after", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 6, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    }
+  ]
+}

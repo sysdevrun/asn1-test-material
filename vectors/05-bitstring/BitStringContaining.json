@@ -1,0 +1,79 @@
+{
+  "format": "asn1-test-material/1",
+  "encodingRules": "BASIC-PER UNALIGNED",
+  "module": "BitStringContaining",
+  "schema": "schemas/05-bitstring/BitStringContaining.asn",
+  "title": "BIT STRING with a contents constraint",
+  "vectors": [
+    {
+      "id": "BitStringContaining.Inner.000",
+      "type": "Inner",
+      "kind": "roundtrip",
+      "value": 5,
+      "asn1": "5",
+      "hex": "A0",
+      "bits": 3,
+      "canonical": true,
+      "clauses": ["11.1.3.2", "16.11"],
+      "tags": ["bitstring", "containing"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "101", "path": "", "desc": "constrained whole number 5, as 5-(0)=5 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 3, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringContaining.Wrapped.000",
+      "type": "Wrapped",
+      "kind": "roundtrip",
+      "note": "contains Inner value 5 (three bits, no padding)",
+      "value": {"value": "A0", "length": 3},
+      "asn1": "'101'B",
+      "hex": "03A0",
+      "bits": 11,
+      "canonical": true,
+      "clauses": ["11.1.3.2", "16.11"],
+      "tags": ["bitstring", "containing"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 bits", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 3, "bits": "101", "path": "", "desc": "bit string value (3 bits)", "clause": "16"},
+        {"offset": 11, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringContaining.Wrapped.001",
+      "type": "Wrapped",
+      "kind": "roundtrip",
+      "note": "contains Inner value 0",
+      "value": {"value": "00", "length": 3},
+      "asn1": "'000'B",
+      "hex": "0300",
+      "bits": 11,
+      "canonical": true,
+      "clauses": ["11.1.3.2", "16.11"],
+      "tags": ["bitstring", "containing"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 bits", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 3, "bits": "000", "path": "", "desc": "bit string value (3 bits)", "clause": "16"},
+        {"offset": 11, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringContaining.WrappedNull.000",
+      "type": "WrappedNull",
+      "kind": "roundtrip",
+      "note": "contains NULL: the empty encoding is replaced by a single zero bit",
+      "value": {"value": "00", "length": 1},
+      "asn1": "'0'B",
+      "hex": "0100",
+      "bits": 9,
+      "canonical": true,
+      "clauses": ["11.1.3.2", "16.11"],
+      "tags": ["bitstring", "containing"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 bits", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 1, "bits": "0", "path": "", "desc": "bit string value (1 bits)", "clause": "16"},
+        {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    }
+  ]
+}

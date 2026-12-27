@@ -1,0 +1,355 @@
+{
+  "format": "asn1-test-material/1",
+  "encodingRules": "BASIC-PER UNALIGNED",
+  "module": "VisibleStringBasic",
+  "schema": "schemas/07-charstring-known/VisibleStringBasic.asn",
+  "title": "VisibleString / ISO646String",
+  "vectors": [
+    {
+      "id": "VisibleStringBasic.Text.000",
+      "type": "Text",
+      "kind": "roundtrip",
+      "value": "",
+      "asn1": "\"\"",
+      "hex": "00",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4"],
+      "tags": ["charstring", "visiblestring"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "length determinant: 0 characters", "clause": "11.9.3.6"}
+      ]
+    },
+    {
+      "id": "VisibleStringBasic.Text.001",
+      "type": "Text",
+      "kind": "roundtrip",
+      "value": "A",
+      "asn1": "\"A\"",
+      "hex": "0182",
+      "bits": 15,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4"],
+      "tags": ["charstring", "visiblestring"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 7, "bits": "1000001", "path": "", "desc": "1 characters x 7 bits; N=95 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 15, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "VisibleStringBasic.Text.002",
+      "type": "Text",
+      "kind": "roundtrip",
+      "value": "Director",
+      "asn1": "\"Director\"",
+      "hex": "0889A7965C7D37F2",
+      "bits": 64,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4"],
+      "tags": ["charstring", "visiblestring"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00001000", "path": "", "desc": "length determinant: 8 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 56, "bits": "10001001101001111001011001011100011111010011011111110010", "path": "", "desc": "8 characters x 7 bits; N=95 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"}
+      ]
+    },
+    {
+      "id": "VisibleStringBasic.Text.003",
+      "type": "Text",
+      "kind": "roundtrip",
+      "value": " !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~",
+      "asn1": "\" !\"\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~\"",
+      "hex": "5F4085123489532750A552B58B572F60C593368D5B3770E5D3B78F5F3F81061438916347912654B993674FA146953A956B57B166D5BB976F5FC187163C997367D1A756BD9B776FE1C7973E9D7B77F1E7D7BF9F7F00",
+      "bits": 673,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4"],
+      "tags": ["charstring", "visiblestring"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "01011111", "path": "", "desc": "length determinant: 95 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 665, "path": "", "desc": "95 characters x 7 bits; N=95 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 673, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "VisibleStringBasic.Text.004",
+      "type": "Text",
+      "kind": "roundtrip",
+      "value": " ",
+      "asn1": "\" \"",
+      "hex": "0140",
+      "bits": 15,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4"],
+      "tags": ["charstring", "visiblestring"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 7, "bits": "0100000", "path": "", "desc": "1 characters x 7 bits; N=95 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 15, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "VisibleStringBasic.Text.005",
+      "type": "Text",
+      "kind": "roundtrip",
+      "value": "~",
+      "asn1": "\"~\"",
+      "hex": "01FC",
+      "bits": 15,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4"],
+      "tags": ["charstring", "visiblestring"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 7, "bits": "1111110", "path": "", "desc": "1 characters x 7 bits; N=95 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 15, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "VisibleStringBasic.Text.006",
+      "type": "Text",
+      "kind": "roundtrip",
+      "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "asn1": "\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\"",
+      "hex": "8080F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78",
+      "bits": 912,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4"],
+      "tags": ["charstring", "visiblestring"],
+      "breakdown": [
+        {"offset": 0, "length": 16, "bits": "1000000010000000", "path": "", "desc": "length determinant: 128 characters", "clause": "11.9.3.7"},
+        {"offset": 16, "length": 896, "path": "", "desc": "128 characters x 7 bits; N=95 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"}
+      ]
+    },
+    {
+      "id": "VisibleStringBasic.Iso646.000",
+      "type": "Iso646",
+      "kind": "roundtrip",
+      "value": "",
+      "asn1": "\"\"",
+      "hex": "00",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4"],
+      "tags": ["charstring", "visiblestring"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "length determinant: 0 characters", "clause": "11.9.3.6"}
+      ]
+    },
+    {
+      "id": "VisibleStringBasic.Iso646.001",
+      "type": "Iso646",
+      "kind": "roundtrip",
+      "value": "ISO 646",
+      "asn1": "\"ISO 646\"",
+      "hex": "07934E7A06CD1B00",
+      "bits": 57,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4"],
+      "tags": ["charstring", "visiblestring"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000111", "path": "", "desc": "length determinant: 7 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 49, "bits": "1001001101001110011110100000011011001101000110110", "path": "", "desc": "7 characters x 7 bits; N=95 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 57, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "VisibleStringBasic.Iso646.002",
+      "type": "Iso646",
+      "kind": "roundtrip",
+      "value": "~~~",
+      "asn1": "\"~~~\"",
+      "hex": "03FDFBF0",
+      "bits": 29,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4"],
+      "tags": ["charstring", "visiblestring"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 21, "bits": "111111011111101111110", "path": "", "desc": "3 characters x 7 bits; N=95 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 29, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "VisibleStringBasic.Fixed4.000",
+      "type": "Fixed4",
+      "kind": "roundtrip",
+      "value": "John",
+      "asn1": "\"John\"",
+      "hex": "95BF46E0",
+      "bits": 28,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4"],
+      "tags": ["charstring", "visiblestring"],
+      "breakdown": [
+        {"offset": 0, "length": 28, "bits": "1001010110111111010001101110", "path": "", "desc": "4 characters x 7 bits; N=95 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 28, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "VisibleStringBasic.Fixed4.001",
+      "type": "Fixed4",
+      "kind": "roundtrip",
+      "value": "1971",
+      "asn1": "\"1971\"",
+      "hex": "62E5BB10",
+      "bits": 28,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4"],
+      "tags": ["charstring", "visiblestring"],
+      "breakdown": [
+        {"offset": 0, "length": 28, "bits": "0110001011100101101110110001", "path": "", "desc": "4 characters x 7 bits; N=95 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 28, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "VisibleStringBasic.From1To64.000",
+      "type": "From1To64",
+      "kind": "roundtrip",
+      "value": "a",
+      "asn1": "\"a\"",
+      "hex": "0308",
+      "bits": 13,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4"],
+      "tags": ["charstring", "visiblestring"],
+      "breakdown": [
+        {"offset": 0, "length": 6, "bits": "000000", "path": "", "desc": "length determinant: 1 characters, as 1-1=0 in 6 bits (range 1..64)", "clause": "11.9.4.1"},
+        {"offset": 6, "length": 7, "bits": "1100001", "path": "", "desc": "1 characters x 7 bits; N=95 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 13, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "VisibleStringBasic.From1To64.001",
+      "type": "From1To64",
+      "kind": "roundtrip",
+      "value": "Smith",
+      "asn1": "\"Smith\"",
+      "hex": "129EDD3D3400",
+      "bits": 41,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4"],
+      "tags": ["charstring", "visiblestring"],
+      "breakdown": [
+        {"offset": 0, "length": 6, "bits": "000100", "path": "", "desc": "length determinant: 5 characters, as 5-1=4 in 6 bits (range 1..64)", "clause": "11.9.4.1"},
+        {"offset": 6, "length": 35, "bits": "10100111101101110100111101001101000", "path": "", "desc": "5 characters x 7 bits; N=95 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 41, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "VisibleStringBasic.From1To64.002",
+      "type": "From1To64",
+      "kind": "roundtrip",
+      "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "asn1": "\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\"",
+      "hex": "FFC78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E0",
+      "bits": 454,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4"],
+      "tags": ["charstring", "visiblestring"],
+      "breakdown": [
+        {"offset": 0, "length": 6, "bits": "111111", "path": "", "desc": "length determinant: 64 characters, as 64-1=63 in 6 bits (range 1..64)", "clause": "11.9.4.1"},
+        {"offset": 6, "length": 448, "path": "", "desc": "64 characters x 7 bits; N=95 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 454, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "VisibleStringBasic.Max15Ext.000",
+      "type": "Max15Ext",
+      "kind": "roundtrip",
+      "value": "",
+      "asn1": "\"\"",
+      "hex": "00",
+      "bits": 5,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4", "30.4"],
+      "tags": ["charstring", "visiblestring", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 0 is within the extension root", "clause": "30.4"},
+        {"offset": 1, "length": 4, "bits": "0000", "path": "", "desc": "length determinant: 0 characters, as 0-0=0 in 4 bits (range 0..15)", "clause": "11.9.4.1"},
+        {"offset": 5, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "VisibleStringBasic.Max15Ext.001",
+      "type": "Max15Ext",
+      "kind": "roundtrip",
+      "value": "abc",
+      "asn1": "\"abc\"",
+      "hex": "1E1C58C0",
+      "bits": 26,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4", "30.4"],
+      "tags": ["charstring", "visiblestring", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 3 is within the extension root", "clause": "30.4"},
+        {"offset": 1, "length": 4, "bits": "0011", "path": "", "desc": "length determinant: 3 characters, as 3-0=3 in 4 bits (range 0..15)", "clause": "11.9.4.1"},
+        {"offset": 5, "length": 21, "bits": "110000111000101100011", "path": "", "desc": "3 characters x 7 bits; N=95 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 26, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "VisibleStringBasic.Max15Ext.002",
+      "type": "Max15Ext",
+      "kind": "roundtrip",
+      "value": "xxxxxxxxxxxxxxx",
+      "asn1": "\"xxxxxxxxxxxxxxx\"",
+      "hex": "7F8F1E3C78F1E3C78F1E3C78F1E0",
+      "bits": 110,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4", "30.4"],
+      "tags": ["charstring", "visiblestring", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 15 is within the extension root", "clause": "30.4"},
+        {"offset": 1, "length": 4, "bits": "1111", "path": "", "desc": "length determinant: 15 characters, as 15-0=15 in 4 bits (range 0..15)", "clause": "11.9.4.1"},
+        {"offset": 5, "length": 105, "path": "", "desc": "15 characters x 7 bits; N=95 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 110, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "VisibleStringBasic.Max15Ext.003",
+      "type": "Max15Ext",
+      "kind": "roundtrip",
+      "value": "xxxxxxxxxxxxxxxx",
+      "asn1": "\"xxxxxxxxxxxxxxxx\"",
+      "hex": "8878F1E3C78F1E3C78F1E3C78F1E3C00",
+      "bits": 121,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4", "30.4"],
+      "tags": ["charstring", "visiblestring", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: size 16 is outside the extension root", "clause": "30.4"},
+        {"offset": 1, "length": 8, "bits": "00010000", "path": "", "desc": "length determinant: 16 characters", "clause": "11.9.3.6"},
+        {"offset": 9, "length": 112, "path": "", "desc": "16 characters x 7 bits; N=95 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 121, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "VisibleStringBasic.Max15Ext.004",
+      "type": "Max15Ext",
+      "kind": "roundtrip",
+      "value": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+      "asn1": "\"yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy\"",
+      "hex": "C06479F3E7CF9F3E7CF9F3E7CF9F3E7CF9F3E7CF9F3E7CF9F3E7CF9F3E7CF9F3E7CF9F3E7CF9F3E7CF9F3E7CF9F3E7CF9F3E7CF9F3E7CF9F3E7CF9F3E7CF9F3E7CF9F3E7CF9F3E7CF9F3E7CF9F3E7CF9F3E7CF9F3E7CF9F3E7CF9F3E7CF9F3E7CF9F3E7CF9F3E7CF9F3E7CF9F3E7CF9F3E7CF9F3E7CF9F3E7CF9F3E7CF9F3E7CF9F3E7CF9F3E7CF9F3E7CF9F3E7CF9F3E7CF9F3E7CF9F3E7CF9F3E7CF9F3E7CF9F3E7CF9F3E7CF9F3E7CF9F3E7CF9F3E7C80",
+      "bits": 1417,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4", "30.4"],
+      "tags": ["charstring", "visiblestring", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: size 200 is outside the extension root", "clause": "30.4"},
+        {"offset": 1, "length": 16, "bits": "1000000011001000", "path": "", "desc": "length determinant: 200 characters", "clause": "11.9.3.7"},
+        {"offset": 17, "length": 1400, "path": "", "desc": "200 characters x 7 bits; N=95 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 1417, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "VisibleStringBasic.Text.007",
+      "type": "Text",
+      "kind": "encode-reject",
+      "note": "control character outside VisibleString",
+      "value": "tab\there",
+      "asn1": "{ \"tab\", {0, 9}, \"here\" }",
+      "clauses": ["30.5.2", "30.5.4"],
+      "tags": ["charstring", "visiblestring", "alphabet"]
+    }
+  ]
+}

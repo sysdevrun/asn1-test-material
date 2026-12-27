@@ -1,0 +1,318 @@
+{
+  "format": "asn1-test-material/1",
+  "encodingRules": "BASIC-PER UNALIGNED",
+  "module": "ChoiceTagOrder",
+  "schema": "schemas/11-choice/ChoiceTagOrder.asn",
+  "title": "CHOICE index and canonical tag order",
+  "vectors": [
+    {
+      "id": "ChoiceTagOrder.ContextShuffled.000",
+      "type": "ContextShuffled",
+      "kind": "roundtrip",
+      "note": "index 0",
+      "value": {"a": 1},
+      "asn1": "a : 1",
+      "hex": "04",
+      "bits": 6,
+      "canonical": true,
+      "clauses": ["23.2", "10.2"],
+      "tags": ["choice", "tag-order"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "00", "path": "", "desc": "choice index of a = 0 in 2 bits (3 root alternatives)", "clause": "23.6"},
+        {"offset": 2, "length": 4, "bits": "0001", "path": "a", "desc": "constrained whole number 1, as 1-(0)=1 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 6, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceTagOrder.ContextShuffled.001",
+      "type": "ContextShuffled",
+      "kind": "roundtrip",
+      "note": "index 1",
+      "value": {"b": 2},
+      "asn1": "b : 2",
+      "hex": "48",
+      "bits": 6,
+      "canonical": true,
+      "clauses": ["23.2", "10.2"],
+      "tags": ["choice", "tag-order"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "01", "path": "", "desc": "choice index of b = 1 in 2 bits (3 root alternatives)", "clause": "23.6"},
+        {"offset": 2, "length": 4, "bits": "0010", "path": "b", "desc": "constrained whole number 2, as 2-(0)=2 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 6, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceTagOrder.ContextShuffled.002",
+      "type": "ContextShuffled",
+      "kind": "roundtrip",
+      "note": "index 2",
+      "value": {"c": 3},
+      "asn1": "c : 3",
+      "hex": "8C",
+      "bits": 6,
+      "canonical": true,
+      "clauses": ["23.2", "10.2"],
+      "tags": ["choice", "tag-order"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "10", "path": "", "desc": "choice index of c = 2 in 2 bits (3 root alternatives)", "clause": "23.6"},
+        {"offset": 2, "length": 4, "bits": "0011", "path": "c", "desc": "constrained whole number 3, as 3-(0)=3 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 6, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceTagOrder.UniversalOrder.000",
+      "type": "UniversalOrder",
+      "kind": "roundtrip",
+      "note": "BOOLEAN (1): index 0",
+      "value": {"b": true},
+      "asn1": "b : TRUE",
+      "hex": "20",
+      "bits": 3,
+      "canonical": true,
+      "clauses": ["23.2", "10.2"],
+      "tags": ["choice", "tag-order"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "00", "path": "", "desc": "choice index of b = 0 in 2 bits (4 root alternatives)", "clause": "23.6"},
+        {"offset": 2, "length": 1, "bits": "1", "path": "b", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 3, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceTagOrder.UniversalOrder.001",
+      "type": "UniversalOrder",
+      "kind": "roundtrip",
+      "note": "INTEGER (2): index 1",
+      "value": {"i": 7},
+      "asn1": "i : 7",
+      "hex": "41C0",
+      "bits": 10,
+      "canonical": true,
+      "clauses": ["23.2", "10.2"],
+      "tags": ["choice", "tag-order"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "01", "path": "", "desc": "choice index of i = 1 in 2 bits (4 root alternatives)", "clause": "23.6"},
+        {"offset": 2, "length": 8, "bits": "00000111", "path": "i", "desc": "constrained whole number 7, as 7-(0)=7 in 8 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 10, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceTagOrder.UniversalOrder.002",
+      "type": "UniversalOrder",
+      "kind": "roundtrip",
+      "note": "OCTET STRING (4): index 2",
+      "value": {"o": "55"},
+      "asn1": "o : '55'H",
+      "hex": "9540",
+      "bits": 10,
+      "canonical": true,
+      "clauses": ["23.2", "10.2"],
+      "tags": ["choice", "tag-order"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "10", "path": "", "desc": "choice index of o = 2 in 2 bits (4 root alternatives)", "clause": "23.6"},
+        {"offset": 2, "length": 8, "bits": "01010101", "path": "o", "desc": "octet string value (1 octets)", "clause": "17"},
+        {"offset": 10, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceTagOrder.UniversalOrder.003",
+      "type": "UniversalOrder",
+      "kind": "roundtrip",
+      "note": "IA5String (22): index 3",
+      "value": {"s": "ab"},
+      "asn1": "s : \"ab\"",
+      "hex": "DC3880",
+      "bits": 18,
+      "canonical": true,
+      "clauses": ["23.2", "10.2"],
+      "tags": ["choice", "tag-order"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "11", "path": "", "desc": "choice index of s = 3 in 2 bits (4 root alternatives)", "clause": "23.6"},
+        {"offset": 2, "length": 2, "bits": "01", "path": "s", "desc": "length determinant: 2 characters, as 2-1=1 in 2 bits (range 1..4)", "clause": "11.9.4.1"},
+        {"offset": 4, "length": 14, "bits": "11000011100010", "path": "s", "desc": "2 characters x 7 bits; N=128 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 18, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceTagOrder.ClassOrder.000",
+      "type": "ClassOrder",
+      "kind": "roundtrip",
+      "note": "index 0",
+      "value": {"u": null},
+      "asn1": "u : NULL",
+      "hex": "00",
+      "bits": 2,
+      "canonical": true,
+      "clauses": ["23.2", "10.2"],
+      "tags": ["choice", "tag-order"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "00", "path": "", "desc": "choice index of u = 0 in 2 bits (4 root alternatives)", "clause": "23.6"},
+        {"offset": 2, "length": 0, "bits": "", "path": "u", "desc": "NULL: no bits", "clause": "18"},
+        {"offset": 2, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceTagOrder.ClassOrder.001",
+      "type": "ClassOrder",
+      "kind": "roundtrip",
+      "note": "index 1",
+      "value": {"a": null},
+      "asn1": "a : NULL",
+      "hex": "40",
+      "bits": 2,
+      "canonical": true,
+      "clauses": ["23.2", "10.2"],
+      "tags": ["choice", "tag-order"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "01", "path": "", "desc": "choice index of a = 1 in 2 bits (4 root alternatives)", "clause": "23.6"},
+        {"offset": 2, "length": 0, "bits": "", "path": "a", "desc": "NULL: no bits", "clause": "18"},
+        {"offset": 2, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceTagOrder.ClassOrder.002",
+      "type": "ClassOrder",
+      "kind": "roundtrip",
+      "note": "index 2",
+      "value": {"c": null},
+      "asn1": "c : NULL",
+      "hex": "80",
+      "bits": 2,
+      "canonical": true,
+      "clauses": ["23.2", "10.2"],
+      "tags": ["choice", "tag-order"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "10", "path": "", "desc": "choice index of c = 2 in 2 bits (4 root alternatives)", "clause": "23.6"},
+        {"offset": 2, "length": 0, "bits": "", "path": "c", "desc": "NULL: no bits", "clause": "18"},
+        {"offset": 2, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceTagOrder.ClassOrder.003",
+      "type": "ClassOrder",
+      "kind": "roundtrip",
+      "note": "index 3",
+      "value": {"p": null},
+      "asn1": "p : NULL",
+      "hex": "C0",
+      "bits": 2,
+      "canonical": true,
+      "clauses": ["23.2", "10.2"],
+      "tags": ["choice", "tag-order"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "11", "path": "", "desc": "choice index of p = 3 in 2 bits (4 root alternatives)", "clause": "23.6"},
+        {"offset": 2, "length": 0, "bits": "", "path": "p", "desc": "NULL: no bits", "clause": "18"},
+        {"offset": 2, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceTagOrder.NestedUntagged.000",
+      "type": "NestedUntagged",
+      "kind": "roundtrip",
+      "note": "sub sorts as [1]: index 0; inside, n [1] is index 0",
+      "value": {"sub": {"n": 1}},
+      "asn1": "sub : n : 1",
+      "hex": "02",
+      "bits": 7,
+      "canonical": true,
+      "clauses": ["23.2", "10.2", "23.3"],
+      "tags": ["choice", "tag-order", "untagged-choice"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "00", "path": "", "desc": "choice index of sub = 0 in 2 bits (3 root alternatives)", "clause": "23.6"},
+        {"offset": 2, "length": 1, "bits": "0", "path": "sub", "desc": "choice index of n = 0 in 1 bits (2 root alternatives)", "clause": "23.6"},
+        {"offset": 3, "length": 4, "bits": "0001", "path": "sub.n", "desc": "constrained whole number 1, as 1-(0)=1 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceTagOrder.NestedUntagged.001",
+      "type": "NestedUntagged",
+      "kind": "roundtrip",
+      "note": "outer index 0, inner index 1",
+      "value": {"sub": {"m": 2}},
+      "asn1": "sub : m : 2",
+      "hex": "24",
+      "bits": 7,
+      "canonical": true,
+      "clauses": ["23.2", "10.2", "23.3"],
+      "tags": ["choice", "tag-order", "untagged-choice"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "00", "path": "", "desc": "choice index of sub = 0 in 2 bits (3 root alternatives)", "clause": "23.6"},
+        {"offset": 2, "length": 1, "bits": "1", "path": "sub", "desc": "choice index of m = 1 in 1 bits (2 root alternatives)", "clause": "23.6"},
+        {"offset": 3, "length": 4, "bits": "0010", "path": "sub.m", "desc": "constrained whole number 2, as 2-(0)=2 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceTagOrder.NestedUntagged.002",
+      "type": "NestedUntagged",
+      "kind": "roundtrip",
+      "note": "[2]: index 1",
+      "value": {"y": 3},
+      "asn1": "y : 3",
+      "hex": "4C",
+      "bits": 6,
+      "canonical": true,
+      "clauses": ["23.2", "10.2", "23.3"],
+      "tags": ["choice", "tag-order", "untagged-choice"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "01", "path": "", "desc": "choice index of y = 1 in 2 bits (3 root alternatives)", "clause": "23.6"},
+        {"offset": 2, "length": 4, "bits": "0011", "path": "y", "desc": "constrained whole number 3, as 3-(0)=3 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 6, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceTagOrder.NestedUntagged.003",
+      "type": "NestedUntagged",
+      "kind": "roundtrip",
+      "note": "[3]: index 2",
+      "value": {"x": 4},
+      "asn1": "x : 4",
+      "hex": "90",
+      "bits": 6,
+      "canonical": true,
+      "clauses": ["23.2", "10.2", "23.3"],
+      "tags": ["choice", "tag-order", "untagged-choice"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "10", "path": "", "desc": "choice index of x = 2 in 2 bits (3 root alternatives)", "clause": "23.6"},
+        {"offset": 2, "length": 4, "bits": "0100", "path": "x", "desc": "constrained whole number 4, as 4-(0)=4 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 6, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceTagOrder.Named.000",
+      "type": "Named",
+      "kind": "roundtrip",
+      "note": "[APPLICATION 1]: index 0",
+      "value": {"second": 1},
+      "asn1": "second : 1",
+      "hex": "08",
+      "bits": 5,
+      "canonical": true,
+      "clauses": ["23.2", "10.2"],
+      "tags": ["choice", "tag-order"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "choice index of second = 0 in 1 bits (2 root alternatives)", "clause": "23.6"},
+        {"offset": 1, "length": 4, "bits": "0001", "path": "second", "desc": "constrained whole number 1, as 1-(0)=1 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 5, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "ChoiceTagOrder.Named.001",
+      "type": "Named",
+      "kind": "roundtrip",
+      "note": "[APPLICATION 2]: index 1",
+      "value": {"first": 2},
+      "asn1": "first : 2",
+      "hex": "90",
+      "bits": 5,
+      "canonical": true,
+      "clauses": ["23.2", "10.2"],
+      "tags": ["choice", "tag-order"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "choice index of first = 1 in 1 bits (2 root alternatives)", "clause": "23.6"},
+        {"offset": 1, "length": 4, "bits": "0010", "path": "first", "desc": "constrained whole number 2, as 2-(0)=2 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 5, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    }
+  ]
+}

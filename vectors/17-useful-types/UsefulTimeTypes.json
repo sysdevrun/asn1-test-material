@@ -1,0 +1,199 @@
+{
+  "format": "asn1-test-material/1",
+  "encodingRules": "BASIC-PER UNALIGNED",
+  "module": "UsefulTimeTypes",
+  "schema": "schemas/17-useful-types/UsefulTimeTypes.asn",
+  "title": "UTCTime and GeneralizedTime",
+  "vectors": [
+    {
+      "id": "UsefulTimeTypes.Utc.000",
+      "type": "Utc",
+      "kind": "roundtrip",
+      "value": "991231235959Z",
+      "asn1": "\"991231235959Z\"",
+      "hex": "0D72E58B266C59336AE5AB9B40",
+      "bits": 99,
+      "canonical": true,
+      "clauses": ["10.6.5"],
+      "tags": ["useful-types", "utctime"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00001101", "path": "", "desc": "length determinant: 13 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 91, "path": "", "desc": "13 characters x 7 bits; N=95 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 99, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "UsefulTimeTypes.Utc.001",
+      "type": "Utc",
+      "kind": "roundtrip",
+      "value": "000101000000Z",
+      "asn1": "\"000101000000Z\"",
+      "hex": "0D60C183160C583060C1830B40",
+      "bits": 99,
+      "canonical": true,
+      "clauses": ["10.6.5"],
+      "tags": ["useful-types", "utctime"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00001101", "path": "", "desc": "length determinant: 13 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 91, "path": "", "desc": "13 characters x 7 bits; N=95 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 99, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "UsefulTimeTypes.Utc.002",
+      "type": "Utc",
+      "kind": "roundtrip",
+      "value": "850106210627Z",
+      "asn1": "\"850106210627Z\"",
+      "hex": "0D70D583160D993160D9937B40",
+      "bits": 99,
+      "canonical": true,
+      "clauses": ["10.6.5"],
+      "tags": ["useful-types", "utctime"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00001101", "path": "", "desc": "length determinant: 13 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 91, "path": "", "desc": "13 characters x 7 bits; N=95 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 99, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "UsefulTimeTypes.Utc.003",
+      "type": "Utc",
+      "kind": "roundtrip",
+      "value": "240229120000Z",
+      "asn1": "\"240229120000Z\"",
+      "hex": "0D64D183264E58B260C1830B40",
+      "bits": 99,
+      "canonical": true,
+      "clauses": ["10.6.5"],
+      "tags": ["useful-types", "utctime"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00001101", "path": "", "desc": "length determinant: 13 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 91, "path": "", "desc": "13 characters x 7 bits; N=95 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 99, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "UsefulTimeTypes.Gen.000",
+      "type": "Gen",
+      "kind": "roundtrip",
+      "value": "19851106210627Z",
+      "asn1": "\"19851106210627Z\"",
+      "hex": "0F62E5C3562C583664C583664DED00",
+      "bits": 113,
+      "canonical": true,
+      "clauses": ["10.6.5"],
+      "tags": ["useful-types", "generalizedtime"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00001111", "path": "", "desc": "length determinant: 15 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 105, "path": "", "desc": "15 characters x 7 bits; N=95 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 113, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "UsefulTimeTypes.Gen.001",
+      "type": "Gen",
+      "kind": "roundtrip",
+      "value": "20231225120000Z",
+      "asn1": "\"20231225120000Z\"",
+      "hex": "0F64C193362C993562C983060C2D00",
+      "bits": 113,
+      "canonical": true,
+      "clauses": ["10.6.5"],
+      "tags": ["useful-types", "generalizedtime"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00001111", "path": "", "desc": "length determinant: 15 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 105, "path": "", "desc": "15 characters x 7 bits; N=95 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 113, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "UsefulTimeTypes.Gen.002",
+      "type": "Gen",
+      "kind": "roundtrip",
+      "value": "19851106210627.3Z",
+      "asn1": "\"19851106210627.3Z\"",
+      "hex": "1162E5C3562C583664C583664DD733B4",
+      "bits": 127,
+      "canonical": true,
+      "clauses": ["10.6.5"],
+      "tags": ["useful-types", "generalizedtime"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00010001", "path": "", "desc": "length determinant: 17 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 119, "path": "", "desc": "17 characters x 7 bits; N=95 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 127, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "UsefulTimeTypes.Gen.003",
+      "type": "Gen",
+      "kind": "roundtrip",
+      "value": "20000229000000.123Z",
+      "asn1": "\"20000229000000.123Z\"",
+      "hex": "1364C183060C993960C183060C173164CED0",
+      "bits": 141,
+      "canonical": true,
+      "clauses": ["10.6.5"],
+      "tags": ["useful-types", "generalizedtime"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00010011", "path": "", "desc": "length determinant: 19 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 133, "path": "", "desc": "19 characters x 7 bits; N=95 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 141, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "UsefulTimeTypes.Gen.004",
+      "type": "Gen",
+      "kind": "roundtrip",
+      "value": "99991231235959Z",
+      "asn1": "\"99991231235959Z\"",
+      "hex": "0F72E5CB962C99B164CDAB96AE6D00",
+      "bits": 113,
+      "canonical": true,
+      "clauses": ["10.6.5"],
+      "tags": ["useful-types", "generalizedtime"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00001111", "path": "", "desc": "length determinant: 15 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 105, "path": "", "desc": "15 characters x 7 bits; N=95 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 113, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "UsefulTimeTypes.InSequence.000",
+      "type": "InSequence",
+      "kind": "roundtrip",
+      "value": {"created": "230101000000Z", "expires": "20330101000000Z", "valid": true},
+      "asn1": "{ created \"230101000000Z\", expires \"20330101000000Z\", valid TRUE }",
+      "hex": "0D64CD83160C583060C1830B41EC983366C18B062C183060C185A8",
+      "bits": 213,
+      "canonical": true,
+      "clauses": ["10.6.5"],
+      "tags": ["useful-types", "utctime", "generalizedtime"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00001101", "path": "created", "desc": "length determinant: 13 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 91, "path": "created", "desc": "13 characters x 7 bits; N=95 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 99, "length": 8, "bits": "00001111", "path": "expires", "desc": "length determinant: 15 characters", "clause": "11.9.3.6"},
+        {"offset": 107, "length": 105, "path": "expires", "desc": "15 characters x 7 bits; N=95 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 212, "length": 1, "bits": "1", "path": "valid", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 213, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "UsefulTimeTypes.UtcSized.000",
+      "type": "UtcSized",
+      "kind": "roundtrip",
+      "value": "991231235959Z",
+      "asn1": "\"991231235959Z\"",
+      "hex": "0D72E58B266C59336AE5AB9B40",
+      "bits": 99,
+      "canonical": true,
+      "clauses": ["10.6.5", "10.3.16"],
+      "tags": ["useful-types", "utctime", "per-invisible"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00001101", "path": "", "desc": "length determinant: 13 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 91, "path": "", "desc": "13 characters x 7 bits; N=95 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 99, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    }
+  ]
+}

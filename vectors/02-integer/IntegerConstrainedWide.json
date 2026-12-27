@@ -1,0 +1,934 @@
+{
+  "format": "asn1-test-material/1",
+  "encodingRules": "BASIC-PER UNALIGNED",
+  "module": "IntegerConstrainedWide",
+  "schema": "schemas/02-integer/IntegerConstrainedWide.asn",
+  "title": "Constrained INTEGER: ranges of 33 to 64 bits",
+  "vectors": [
+    {
+      "id": "IntegerConstrainedWide.U33.000",
+      "type": "U33",
+      "kind": "roundtrip",
+      "value": 0,
+      "asn1": "0",
+      "hex": "0000000000",
+      "bits": 33,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range"],
+      "breakdown": [
+        {"offset": 0, "length": 33, "bits": "000000000000000000000000000000000", "path": "", "desc": "constrained whole number 0, as 0-(0)=0 in 33 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 33, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.U33.001",
+      "type": "U33",
+      "kind": "roundtrip",
+      "value": 1,
+      "asn1": "1",
+      "hex": "0000000080",
+      "bits": 33,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range"],
+      "breakdown": [
+        {"offset": 0, "length": 33, "bits": "000000000000000000000000000000001", "path": "", "desc": "constrained whole number 1, as 1-(0)=1 in 33 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 33, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.U33.002",
+      "type": "U33",
+      "kind": "roundtrip",
+      "value": 2147483648,
+      "asn1": "2147483648",
+      "hex": "4000000000",
+      "bits": 33,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range"],
+      "breakdown": [
+        {"offset": 0, "length": 33, "bits": "010000000000000000000000000000000", "path": "", "desc": "constrained whole number 2147483648, as 2147483648-(0)=2147483648 in 33 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 33, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.U33.003",
+      "type": "U33",
+      "kind": "roundtrip",
+      "value": 4294967295,
+      "asn1": "4294967295",
+      "hex": "7FFFFFFF80",
+      "bits": 33,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range"],
+      "breakdown": [
+        {"offset": 0, "length": 33, "bits": "011111111111111111111111111111111", "path": "", "desc": "constrained whole number 4294967295, as 4294967295-(0)=4294967295 in 33 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 33, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.U33.004",
+      "type": "U33",
+      "kind": "roundtrip",
+      "value": 4294967296,
+      "asn1": "4294967296",
+      "hex": "8000000000",
+      "bits": 33,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range"],
+      "breakdown": [
+        {"offset": 0, "length": 33, "bits": "100000000000000000000000000000000", "path": "", "desc": "constrained whole number 4294967296, as 4294967296-(0)=4294967296 in 33 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 33, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.U40.000",
+      "type": "U40",
+      "kind": "roundtrip",
+      "value": 0,
+      "asn1": "0",
+      "hex": "0000000000",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range"],
+      "breakdown": [
+        {"offset": 0, "length": 40, "bits": "0000000000000000000000000000000000000000", "path": "", "desc": "constrained whole number 0, as 0-(0)=0 in 40 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.U40.001",
+      "type": "U40",
+      "kind": "roundtrip",
+      "value": 1,
+      "asn1": "1",
+      "hex": "0000000001",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range"],
+      "breakdown": [
+        {"offset": 0, "length": 40, "bits": "0000000000000000000000000000000000000001", "path": "", "desc": "constrained whole number 1, as 1-(0)=1 in 40 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.U40.002",
+      "type": "U40",
+      "kind": "roundtrip",
+      "value": 549755813887,
+      "asn1": "549755813887",
+      "hex": "7FFFFFFFFF",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range"],
+      "breakdown": [
+        {"offset": 0, "length": 40, "bits": "0111111111111111111111111111111111111111", "path": "", "desc": "constrained whole number 549755813887, as 549755813887-(0)=549755813887 in 40 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.U40.003",
+      "type": "U40",
+      "kind": "roundtrip",
+      "value": 1099511627774,
+      "asn1": "1099511627774",
+      "hex": "FFFFFFFFFE",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range"],
+      "breakdown": [
+        {"offset": 0, "length": 40, "bits": "1111111111111111111111111111111111111110", "path": "", "desc": "constrained whole number 1099511627774, as 1099511627774-(0)=1099511627774 in 40 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.U40.004",
+      "type": "U40",
+      "kind": "roundtrip",
+      "value": 1099511627775,
+      "asn1": "1099511627775",
+      "hex": "FFFFFFFFFF",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range"],
+      "breakdown": [
+        {"offset": 0, "length": 40, "bits": "1111111111111111111111111111111111111111", "path": "", "desc": "constrained whole number 1099511627775, as 1099511627775-(0)=1099511627775 in 40 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.U48.000",
+      "type": "U48",
+      "kind": "roundtrip",
+      "value": 0,
+      "asn1": "0",
+      "hex": "000000000000",
+      "bits": 48,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range"],
+      "breakdown": [
+        {"offset": 0, "length": 48, "bits": "000000000000000000000000000000000000000000000000", "path": "", "desc": "constrained whole number 0, as 0-(0)=0 in 48 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.U48.001",
+      "type": "U48",
+      "kind": "roundtrip",
+      "value": 1,
+      "asn1": "1",
+      "hex": "000000000001",
+      "bits": 48,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range"],
+      "breakdown": [
+        {"offset": 0, "length": 48, "bits": "000000000000000000000000000000000000000000000001", "path": "", "desc": "constrained whole number 1, as 1-(0)=1 in 48 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.U48.002",
+      "type": "U48",
+      "kind": "roundtrip",
+      "value": 140737488355327,
+      "asn1": "140737488355327",
+      "hex": "7FFFFFFFFFFF",
+      "bits": 48,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range"],
+      "breakdown": [
+        {"offset": 0, "length": 48, "bits": "011111111111111111111111111111111111111111111111", "path": "", "desc": "constrained whole number 140737488355327, as 140737488355327-(0)=140737488355327 in 48 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.U48.003",
+      "type": "U48",
+      "kind": "roundtrip",
+      "value": 281474976710654,
+      "asn1": "281474976710654",
+      "hex": "FFFFFFFFFFFE",
+      "bits": 48,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range"],
+      "breakdown": [
+        {"offset": 0, "length": 48, "bits": "111111111111111111111111111111111111111111111110", "path": "", "desc": "constrained whole number 281474976710654, as 281474976710654-(0)=281474976710654 in 48 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.U48.004",
+      "type": "U48",
+      "kind": "roundtrip",
+      "value": 281474976710655,
+      "asn1": "281474976710655",
+      "hex": "FFFFFFFFFFFF",
+      "bits": 48,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range"],
+      "breakdown": [
+        {"offset": 0, "length": 48, "bits": "111111111111111111111111111111111111111111111111", "path": "", "desc": "constrained whole number 281474976710655, as 281474976710655-(0)=281474976710655 in 48 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.U53.000",
+      "type": "U53",
+      "kind": "roundtrip",
+      "value": 0,
+      "asn1": "0",
+      "hex": "00000000000000",
+      "bits": 53,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range"],
+      "breakdown": [
+        {"offset": 0, "length": 53, "bits": "00000000000000000000000000000000000000000000000000000", "path": "", "desc": "constrained whole number 0, as 0-(0)=0 in 53 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 53, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.U53.001",
+      "type": "U53",
+      "kind": "roundtrip",
+      "value": 1,
+      "asn1": "1",
+      "hex": "00000000000008",
+      "bits": 53,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range"],
+      "breakdown": [
+        {"offset": 0, "length": 53, "bits": "00000000000000000000000000000000000000000000000000001", "path": "", "desc": "constrained whole number 1, as 1-(0)=1 in 53 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 53, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.U53.002",
+      "type": "U53",
+      "kind": "roundtrip",
+      "value": 4503599627370495,
+      "asn1": "4503599627370495",
+      "hex": "7FFFFFFFFFFFF8",
+      "bits": 53,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range"],
+      "breakdown": [
+        {"offset": 0, "length": 53, "bits": "01111111111111111111111111111111111111111111111111111", "path": "", "desc": "constrained whole number 4503599627370495, as 4503599627370495-(0)=4503599627370495 in 53 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 53, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.U53.003",
+      "type": "U53",
+      "kind": "roundtrip",
+      "value": 9007199254740990,
+      "asn1": "9007199254740990",
+      "hex": "FFFFFFFFFFFFF0",
+      "bits": 53,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range"],
+      "breakdown": [
+        {"offset": 0, "length": 53, "bits": "11111111111111111111111111111111111111111111111111110", "path": "", "desc": "constrained whole number 9007199254740990, as 9007199254740990-(0)=9007199254740990 in 53 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 53, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.U53.004",
+      "type": "U53",
+      "kind": "roundtrip",
+      "value": 9007199254740991,
+      "asn1": "9007199254740991",
+      "hex": "FFFFFFFFFFFFF8",
+      "bits": 53,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range"],
+      "breakdown": [
+        {"offset": 0, "length": 53, "bits": "11111111111111111111111111111111111111111111111111111", "path": "", "desc": "constrained whole number 9007199254740991, as 9007199254740991-(0)=9007199254740991 in 53 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 53, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.U53plus1.000",
+      "type": "U53plus1",
+      "kind": "roundtrip",
+      "value": 0,
+      "asn1": "0",
+      "hex": "00000000000000",
+      "bits": 54,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range", "big-integer"],
+      "breakdown": [
+        {"offset": 0, "length": 54, "bits": "000000000000000000000000000000000000000000000000000000", "path": "", "desc": "constrained whole number 0, as 0-(0)=0 in 54 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 54, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.U53plus1.001",
+      "type": "U53plus1",
+      "kind": "roundtrip",
+      "value": 1,
+      "asn1": "1",
+      "hex": "00000000000004",
+      "bits": 54,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range", "big-integer"],
+      "breakdown": [
+        {"offset": 0, "length": 54, "bits": "000000000000000000000000000000000000000000000000000001", "path": "", "desc": "constrained whole number 1, as 1-(0)=1 in 54 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 54, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.U53plus1.002",
+      "type": "U53plus1",
+      "kind": "roundtrip",
+      "value": 4503599627370496,
+      "asn1": "4503599627370496",
+      "hex": "40000000000000",
+      "bits": 54,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range", "big-integer"],
+      "breakdown": [
+        {"offset": 0, "length": 54, "bits": "010000000000000000000000000000000000000000000000000000", "path": "", "desc": "constrained whole number 4503599627370496, as 4503599627370496-(0)=4503599627370496 in 54 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 54, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.U53plus1.003",
+      "type": "U53plus1",
+      "kind": "roundtrip",
+      "value": 9007199254740991,
+      "asn1": "9007199254740991",
+      "hex": "7FFFFFFFFFFFFC",
+      "bits": 54,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range", "big-integer"],
+      "breakdown": [
+        {"offset": 0, "length": 54, "bits": "011111111111111111111111111111111111111111111111111111", "path": "", "desc": "constrained whole number 9007199254740991, as 9007199254740991-(0)=9007199254740991 in 54 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 54, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.U53plus1.004",
+      "type": "U53plus1",
+      "kind": "roundtrip",
+      "value": "9007199254740992",
+      "asn1": "9007199254740992",
+      "hex": "80000000000000",
+      "bits": 54,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range", "big-integer"],
+      "breakdown": [
+        {"offset": 0, "length": 54, "bits": "100000000000000000000000000000000000000000000000000000", "path": "", "desc": "constrained whole number 9007199254740992, as 9007199254740992-(0)=9007199254740992 in 54 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 54, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.U56.000",
+      "type": "U56",
+      "kind": "roundtrip",
+      "value": 0,
+      "asn1": "0",
+      "hex": "00000000000000",
+      "bits": 56,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range", "big-integer"],
+      "breakdown": [
+        {"offset": 0, "length": 56, "bits": "00000000000000000000000000000000000000000000000000000000", "path": "", "desc": "constrained whole number 0, as 0-(0)=0 in 56 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.U56.001",
+      "type": "U56",
+      "kind": "roundtrip",
+      "value": 1,
+      "asn1": "1",
+      "hex": "00000000000001",
+      "bits": 56,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range", "big-integer"],
+      "breakdown": [
+        {"offset": 0, "length": 56, "bits": "00000000000000000000000000000000000000000000000000000001", "path": "", "desc": "constrained whole number 1, as 1-(0)=1 in 56 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.U56.002",
+      "type": "U56",
+      "kind": "roundtrip",
+      "value": "36028797018963967",
+      "asn1": "36028797018963967",
+      "hex": "7FFFFFFFFFFFFF",
+      "bits": 56,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range", "big-integer"],
+      "breakdown": [
+        {"offset": 0, "length": 56, "bits": "01111111111111111111111111111111111111111111111111111111", "path": "", "desc": "constrained whole number 36028797018963967, as 36028797018963967-(0)=36028797018963967 in 56 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.U56.003",
+      "type": "U56",
+      "kind": "roundtrip",
+      "value": "72057594037927934",
+      "asn1": "72057594037927934",
+      "hex": "FFFFFFFFFFFFFE",
+      "bits": 56,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range", "big-integer"],
+      "breakdown": [
+        {"offset": 0, "length": 56, "bits": "11111111111111111111111111111111111111111111111111111110", "path": "", "desc": "constrained whole number 72057594037927934, as 72057594037927934-(0)=72057594037927934 in 56 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.U56.004",
+      "type": "U56",
+      "kind": "roundtrip",
+      "value": "72057594037927935",
+      "asn1": "72057594037927935",
+      "hex": "FFFFFFFFFFFFFF",
+      "bits": 56,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range", "big-integer"],
+      "breakdown": [
+        {"offset": 0, "length": 56, "bits": "11111111111111111111111111111111111111111111111111111111", "path": "", "desc": "constrained whole number 72057594037927935, as 72057594037927935-(0)=72057594037927935 in 56 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.U63.000",
+      "type": "U63",
+      "kind": "roundtrip",
+      "value": 0,
+      "asn1": "0",
+      "hex": "0000000000000000",
+      "bits": 63,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range", "big-integer"],
+      "breakdown": [
+        {"offset": 0, "length": 63, "bits": "000000000000000000000000000000000000000000000000000000000000000", "path": "", "desc": "constrained whole number 0, as 0-(0)=0 in 63 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 63, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.U63.001",
+      "type": "U63",
+      "kind": "roundtrip",
+      "value": 1,
+      "asn1": "1",
+      "hex": "0000000000000002",
+      "bits": 63,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range", "big-integer"],
+      "breakdown": [
+        {"offset": 0, "length": 63, "bits": "000000000000000000000000000000000000000000000000000000000000001", "path": "", "desc": "constrained whole number 1, as 1-(0)=1 in 63 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 63, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.U63.002",
+      "type": "U63",
+      "kind": "roundtrip",
+      "value": "4611686018427387903",
+      "asn1": "4611686018427387903",
+      "hex": "7FFFFFFFFFFFFFFE",
+      "bits": 63,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range", "big-integer"],
+      "breakdown": [
+        {"offset": 0, "length": 63, "bits": "011111111111111111111111111111111111111111111111111111111111111", "path": "", "desc": "constrained whole number 4611686018427387903, as 4611686018427387903-(0)=4611686018427387903 in 63 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 63, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.U63.003",
+      "type": "U63",
+      "kind": "roundtrip",
+      "value": "9223372036854775806",
+      "asn1": "9223372036854775806",
+      "hex": "FFFFFFFFFFFFFFFC",
+      "bits": 63,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range", "big-integer"],
+      "breakdown": [
+        {"offset": 0, "length": 63, "bits": "111111111111111111111111111111111111111111111111111111111111110", "path": "", "desc": "constrained whole number 9223372036854775806, as 9223372036854775806-(0)=9223372036854775806 in 63 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 63, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.U63.004",
+      "type": "U63",
+      "kind": "roundtrip",
+      "value": "9223372036854775807",
+      "asn1": "9223372036854775807",
+      "hex": "FFFFFFFFFFFFFFFE",
+      "bits": 63,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range", "big-integer"],
+      "breakdown": [
+        {"offset": 0, "length": 63, "bits": "111111111111111111111111111111111111111111111111111111111111111", "path": "", "desc": "constrained whole number 9223372036854775807, as 9223372036854775807-(0)=9223372036854775807 in 63 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 63, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.U64.000",
+      "type": "U64",
+      "kind": "roundtrip",
+      "value": 0,
+      "asn1": "0",
+      "hex": "0000000000000000",
+      "bits": 64,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range", "big-integer"],
+      "breakdown": [
+        {"offset": 0, "length": 64, "bits": "0000000000000000000000000000000000000000000000000000000000000000", "path": "", "desc": "constrained whole number 0, as 0-(0)=0 in 64 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.U64.001",
+      "type": "U64",
+      "kind": "roundtrip",
+      "value": 1,
+      "asn1": "1",
+      "hex": "0000000000000001",
+      "bits": 64,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range", "big-integer"],
+      "breakdown": [
+        {"offset": 0, "length": 64, "bits": "0000000000000000000000000000000000000000000000000000000000000001", "path": "", "desc": "constrained whole number 1, as 1-(0)=1 in 64 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.U64.002",
+      "type": "U64",
+      "kind": "roundtrip",
+      "value": "9223372036854775807",
+      "asn1": "9223372036854775807",
+      "hex": "7FFFFFFFFFFFFFFF",
+      "bits": 64,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range", "big-integer"],
+      "breakdown": [
+        {"offset": 0, "length": 64, "bits": "0111111111111111111111111111111111111111111111111111111111111111", "path": "", "desc": "constrained whole number 9223372036854775807, as 9223372036854775807-(0)=9223372036854775807 in 64 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.U64.003",
+      "type": "U64",
+      "kind": "roundtrip",
+      "value": "18446744073709551614",
+      "asn1": "18446744073709551614",
+      "hex": "FFFFFFFFFFFFFFFE",
+      "bits": 64,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range", "big-integer"],
+      "breakdown": [
+        {"offset": 0, "length": 64, "bits": "1111111111111111111111111111111111111111111111111111111111111110", "path": "", "desc": "constrained whole number 18446744073709551614, as 18446744073709551614-(0)=18446744073709551614 in 64 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.U64.004",
+      "type": "U64",
+      "kind": "roundtrip",
+      "value": "18446744073709551615",
+      "asn1": "18446744073709551615",
+      "hex": "FFFFFFFFFFFFFFFF",
+      "bits": 64,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range", "big-integer"],
+      "breakdown": [
+        {"offset": 0, "length": 64, "bits": "1111111111111111111111111111111111111111111111111111111111111111", "path": "", "desc": "constrained whole number 18446744073709551615, as 18446744073709551615-(0)=18446744073709551615 in 64 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.S64.000",
+      "type": "S64",
+      "kind": "roundtrip",
+      "value": "-9223372036854775808",
+      "asn1": "-9223372036854775808",
+      "hex": "0000000000000000",
+      "bits": 64,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range", "big-integer"],
+      "breakdown": [
+        {"offset": 0, "length": 64, "bits": "0000000000000000000000000000000000000000000000000000000000000000", "path": "", "desc": "constrained whole number -9223372036854775808, as -9223372036854775808-(-9223372036854775808)=0 in 64 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.S64.001",
+      "type": "S64",
+      "kind": "roundtrip",
+      "value": "-9223372036854775807",
+      "asn1": "-9223372036854775807",
+      "hex": "0000000000000001",
+      "bits": 64,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range", "big-integer"],
+      "breakdown": [
+        {"offset": 0, "length": 64, "bits": "0000000000000000000000000000000000000000000000000000000000000001", "path": "", "desc": "constrained whole number -9223372036854775807, as -9223372036854775807-(-9223372036854775808)=1 in 64 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.S64.002",
+      "type": "S64",
+      "kind": "roundtrip",
+      "value": -1,
+      "asn1": "-1",
+      "hex": "7FFFFFFFFFFFFFFF",
+      "bits": 64,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range", "big-integer"],
+      "breakdown": [
+        {"offset": 0, "length": 64, "bits": "0111111111111111111111111111111111111111111111111111111111111111", "path": "", "desc": "constrained whole number -1, as -1-(-9223372036854775808)=9223372036854775807 in 64 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.S64.003",
+      "type": "S64",
+      "kind": "roundtrip",
+      "value": "9223372036854775806",
+      "asn1": "9223372036854775806",
+      "hex": "FFFFFFFFFFFFFFFE",
+      "bits": 64,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range", "big-integer"],
+      "breakdown": [
+        {"offset": 0, "length": 64, "bits": "1111111111111111111111111111111111111111111111111111111111111110", "path": "", "desc": "constrained whole number 9223372036854775806, as 9223372036854775806-(-9223372036854775808)=18446744073709551614 in 64 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.S64.004",
+      "type": "S64",
+      "kind": "roundtrip",
+      "value": "9223372036854775807",
+      "asn1": "9223372036854775807",
+      "hex": "FFFFFFFFFFFFFFFF",
+      "bits": 64,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range", "big-integer"],
+      "breakdown": [
+        {"offset": 0, "length": 64, "bits": "1111111111111111111111111111111111111111111111111111111111111111", "path": "", "desc": "constrained whole number 9223372036854775807, as 9223372036854775807-(-9223372036854775808)=18446744073709551615 in 64 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.S48.000",
+      "type": "S48",
+      "kind": "roundtrip",
+      "value": -140737488355328,
+      "asn1": "-140737488355328",
+      "hex": "000000000000",
+      "bits": 48,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range"],
+      "breakdown": [
+        {"offset": 0, "length": 48, "bits": "000000000000000000000000000000000000000000000000", "path": "", "desc": "constrained whole number -140737488355328, as -140737488355328-(-140737488355328)=0 in 48 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.S48.001",
+      "type": "S48",
+      "kind": "roundtrip",
+      "value": -140737488355327,
+      "asn1": "-140737488355327",
+      "hex": "000000000001",
+      "bits": 48,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range"],
+      "breakdown": [
+        {"offset": 0, "length": 48, "bits": "000000000000000000000000000000000000000000000001", "path": "", "desc": "constrained whole number -140737488355327, as -140737488355327-(-140737488355328)=1 in 48 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.S48.002",
+      "type": "S48",
+      "kind": "roundtrip",
+      "value": -1,
+      "asn1": "-1",
+      "hex": "7FFFFFFFFFFF",
+      "bits": 48,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range"],
+      "breakdown": [
+        {"offset": 0, "length": 48, "bits": "011111111111111111111111111111111111111111111111", "path": "", "desc": "constrained whole number -1, as -1-(-140737488355328)=140737488355327 in 48 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.S48.003",
+      "type": "S48",
+      "kind": "roundtrip",
+      "value": 140737488355326,
+      "asn1": "140737488355326",
+      "hex": "FFFFFFFFFFFE",
+      "bits": 48,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range"],
+      "breakdown": [
+        {"offset": 0, "length": 48, "bits": "111111111111111111111111111111111111111111111110", "path": "", "desc": "constrained whole number 140737488355326, as 140737488355326-(-140737488355328)=281474976710654 in 48 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.S48.004",
+      "type": "S48",
+      "kind": "roundtrip",
+      "value": 140737488355327,
+      "asn1": "140737488355327",
+      "hex": "FFFFFFFFFFFF",
+      "bits": 48,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range"],
+      "breakdown": [
+        {"offset": 0, "length": 48, "bits": "111111111111111111111111111111111111111111111111", "path": "", "desc": "constrained whole number 140737488355327, as 140737488355327-(-140737488355328)=281474976710655 in 48 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.From1To2pow64.000",
+      "type": "From1To2pow64",
+      "kind": "roundtrip",
+      "value": 1,
+      "asn1": "1",
+      "hex": "0000000000000000",
+      "bits": 64,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range", "big-integer"],
+      "breakdown": [
+        {"offset": 0, "length": 64, "bits": "0000000000000000000000000000000000000000000000000000000000000000", "path": "", "desc": "constrained whole number 1, as 1-(1)=0 in 64 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.From1To2pow64.001",
+      "type": "From1To2pow64",
+      "kind": "roundtrip",
+      "value": 2,
+      "asn1": "2",
+      "hex": "0000000000000001",
+      "bits": 64,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range", "big-integer"],
+      "breakdown": [
+        {"offset": 0, "length": 64, "bits": "0000000000000000000000000000000000000000000000000000000000000001", "path": "", "desc": "constrained whole number 2, as 2-(1)=1 in 64 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.From1To2pow64.002",
+      "type": "From1To2pow64",
+      "kind": "roundtrip",
+      "value": "9223372036854775808",
+      "asn1": "9223372036854775808",
+      "hex": "7FFFFFFFFFFFFFFF",
+      "bits": 64,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range", "big-integer"],
+      "breakdown": [
+        {"offset": 0, "length": 64, "bits": "0111111111111111111111111111111111111111111111111111111111111111", "path": "", "desc": "constrained whole number 9223372036854775808, as 9223372036854775808-(1)=9223372036854775807 in 64 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.From1To2pow64.003",
+      "type": "From1To2pow64",
+      "kind": "roundtrip",
+      "value": "18446744073709551615",
+      "asn1": "18446744073709551615",
+      "hex": "FFFFFFFFFFFFFFFE",
+      "bits": 64,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range", "big-integer"],
+      "breakdown": [
+        {"offset": 0, "length": 64, "bits": "1111111111111111111111111111111111111111111111111111111111111110", "path": "", "desc": "constrained whole number 18446744073709551615, as 18446744073709551615-(1)=18446744073709551614 in 64 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.From1To2pow64.004",
+      "type": "From1To2pow64",
+      "kind": "roundtrip",
+      "value": "18446744073709551616",
+      "asn1": "18446744073709551616",
+      "hex": "FFFFFFFFFFFFFFFF",
+      "bits": 64,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range", "big-integer"],
+      "breakdown": [
+        {"offset": 0, "length": 64, "bits": "1111111111111111111111111111111111111111111111111111111111111111", "path": "", "desc": "constrained whole number 18446744073709551616, as 18446744073709551616-(1)=18446744073709551615 in 64 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.UpperHalfU64.000",
+      "type": "UpperHalfU64",
+      "kind": "roundtrip",
+      "value": "9223372036854775808",
+      "asn1": "9223372036854775808",
+      "hex": "0000000000000000",
+      "bits": 63,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range", "big-integer"],
+      "breakdown": [
+        {"offset": 0, "length": 63, "bits": "000000000000000000000000000000000000000000000000000000000000000", "path": "", "desc": "constrained whole number 9223372036854775808, as 9223372036854775808-(9223372036854775808)=0 in 63 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 63, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.UpperHalfU64.001",
+      "type": "UpperHalfU64",
+      "kind": "roundtrip",
+      "value": "9223372036854775809",
+      "asn1": "9223372036854775809",
+      "hex": "0000000000000002",
+      "bits": 63,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range", "big-integer"],
+      "breakdown": [
+        {"offset": 0, "length": 63, "bits": "000000000000000000000000000000000000000000000000000000000000001", "path": "", "desc": "constrained whole number 9223372036854775809, as 9223372036854775809-(9223372036854775808)=1 in 63 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 63, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.UpperHalfU64.002",
+      "type": "UpperHalfU64",
+      "kind": "roundtrip",
+      "value": "13835058055282163711",
+      "asn1": "13835058055282163711",
+      "hex": "7FFFFFFFFFFFFFFE",
+      "bits": 63,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range", "big-integer"],
+      "breakdown": [
+        {"offset": 0, "length": 63, "bits": "011111111111111111111111111111111111111111111111111111111111111", "path": "", "desc": "constrained whole number 13835058055282163711, as 13835058055282163711-(9223372036854775808)=4611686018427387903 in 63 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 63, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.UpperHalfU64.003",
+      "type": "UpperHalfU64",
+      "kind": "roundtrip",
+      "value": "18446744073709551614",
+      "asn1": "18446744073709551614",
+      "hex": "FFFFFFFFFFFFFFFC",
+      "bits": 63,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range", "big-integer"],
+      "breakdown": [
+        {"offset": 0, "length": 63, "bits": "111111111111111111111111111111111111111111111111111111111111110", "path": "", "desc": "constrained whole number 18446744073709551614, as 18446744073709551614-(9223372036854775808)=9223372036854775806 in 63 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 63, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "IntegerConstrainedWide.UpperHalfU64.004",
+      "type": "UpperHalfU64",
+      "kind": "roundtrip",
+      "value": "18446744073709551615",
+      "asn1": "18446744073709551615",
+      "hex": "FFFFFFFFFFFFFFFE",
+      "bits": 63,
+      "canonical": true,
+      "clauses": ["13.2.2", "11.5.6"],
+      "tags": ["integer", "constrained", "wide-range", "big-integer"],
+      "breakdown": [
+        {"offset": 0, "length": 63, "bits": "111111111111111111111111111111111111111111111111111111111111111", "path": "", "desc": "constrained whole number 18446744073709551615, as 18446744073709551615-(9223372036854775808)=9223372036854775807 in 63 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 63, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    }
+  ]
+}

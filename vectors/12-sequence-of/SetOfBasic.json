@@ -1,0 +1,392 @@
+{
+  "format": "asn1-test-material/1",
+  "encodingRules": "BASIC-PER UNALIGNED",
+  "module": "SetOfBasic",
+  "schema": "schemas/12-sequence-of/SetOfBasic.asn",
+  "title": "SET OF",
+  "vectors": [
+    {
+      "id": "SetOfBasic.Bytes.000",
+      "type": "Bytes",
+      "kind": "roundtrip",
+      "value": [],
+      "asn1": "{ }",
+      "hex": "00",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["22.2", "22.1"],
+      "tags": ["set-of"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "length determinant: 0 components", "clause": "11.9.3.6"}
+      ]
+    },
+    {
+      "id": "SetOfBasic.Bytes.001",
+      "type": "Bytes",
+      "kind": "roundtrip",
+      "value": [1],
+      "asn1": "{ 1 }",
+      "hex": "0101",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["22.2", "22.1"],
+      "tags": ["set-of"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 components", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "00000001", "path": "[0]", "desc": "constrained whole number 1, as 1-(0)=1 in 8 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "SetOfBasic.Bytes.002",
+      "type": "Bytes",
+      "kind": "roundtrip",
+      "value": [1, 2, 3],
+      "asn1": "{ 1, 2, 3 }",
+      "hex": "03010203",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["22.2", "22.1"],
+      "tags": ["set-of"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 components", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "00000001", "path": "[0]", "desc": "constrained whole number 1, as 1-(0)=1 in 8 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 16, "length": 8, "bits": "00000010", "path": "[1]", "desc": "constrained whole number 2, as 2-(0)=2 in 8 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 24, "length": 8, "bits": "00000011", "path": "[2]", "desc": "constrained whole number 3, as 3-(0)=3 in 8 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "SetOfBasic.Bytes.003",
+      "type": "Bytes",
+      "kind": "roundtrip",
+      "note": "not in canonical order",
+      "value": [3, 1, 2],
+      "asn1": "{ 3, 1, 2 }",
+      "hex": "03030102",
+      "bits": 32,
+      "canonical": false,
+      "clauses": ["22.2", "22.1"],
+      "tags": ["set-of"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 components", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "00000011", "path": "[0]", "desc": "constrained whole number 3, as 3-(0)=3 in 8 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 16, "length": 8, "bits": "00000001", "path": "[1]", "desc": "constrained whole number 1, as 1-(0)=1 in 8 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 24, "length": 8, "bits": "00000010", "path": "[2]", "desc": "constrained whole number 2, as 2-(0)=2 in 8 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "SetOfBasic.Bytes.004",
+      "type": "Bytes",
+      "kind": "roundtrip",
+      "value": [5, 5, 5],
+      "asn1": "{ 5, 5, 5 }",
+      "hex": "03050505",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["22.2", "22.1"],
+      "tags": ["set-of"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 components", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "00000101", "path": "[0]", "desc": "constrained whole number 5, as 5-(0)=5 in 8 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 16, "length": 8, "bits": "00000101", "path": "[1]", "desc": "constrained whole number 5, as 5-(0)=5 in 8 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 24, "length": 8, "bits": "00000101", "path": "[2]", "desc": "constrained whole number 5, as 5-(0)=5 in 8 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "SetOfBasic.Max4.000",
+      "type": "Max4",
+      "kind": "roundtrip",
+      "value": [],
+      "asn1": "{ }",
+      "hex": "00",
+      "bits": 3,
+      "canonical": true,
+      "clauses": ["22.2", "22.1"],
+      "tags": ["set-of"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "000", "path": "", "desc": "length determinant: 0 components, as 0-0=0 in 3 bits (range 0..4)", "clause": "11.9.4.1"},
+        {"offset": 3, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SetOfBasic.Max4.001",
+      "type": "Max4",
+      "kind": "roundtrip",
+      "value": [0, 1, 2, 3],
+      "asn1": "{ 0, 1, 2, 3 }",
+      "hex": "80A6",
+      "bits": 15,
+      "canonical": true,
+      "clauses": ["22.2", "22.1"],
+      "tags": ["set-of"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "100", "path": "", "desc": "length determinant: 4 components, as 4-0=4 in 3 bits (range 0..4)", "clause": "11.9.4.1"},
+        {"offset": 3, "length": 3, "bits": "000", "path": "[0]", "desc": "constrained whole number 0, as 0-(0)=0 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 6, "length": 3, "bits": "001", "path": "[1]", "desc": "constrained whole number 1, as 1-(0)=1 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 9, "length": 3, "bits": "010", "path": "[2]", "desc": "constrained whole number 2, as 2-(0)=2 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 12, "length": 3, "bits": "011", "path": "[3]", "desc": "constrained whole number 3, as 3-(0)=3 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 15, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SetOfBasic.Max4.002",
+      "type": "Max4",
+      "kind": "roundtrip",
+      "note": "not in canonical order",
+      "value": [3, 2, 1, 0],
+      "asn1": "{ 3, 2, 1, 0 }",
+      "hex": "8D10",
+      "bits": 15,
+      "canonical": false,
+      "clauses": ["22.2", "22.1"],
+      "tags": ["set-of"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "100", "path": "", "desc": "length determinant: 4 components, as 4-0=4 in 3 bits (range 0..4)", "clause": "11.9.4.1"},
+        {"offset": 3, "length": 3, "bits": "011", "path": "[0]", "desc": "constrained whole number 3, as 3-(0)=3 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 6, "length": 3, "bits": "010", "path": "[1]", "desc": "constrained whole number 2, as 2-(0)=2 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 9, "length": 3, "bits": "001", "path": "[2]", "desc": "constrained whole number 1, as 1-(0)=1 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 12, "length": 3, "bits": "000", "path": "[3]", "desc": "constrained whole number 0, as 0-(0)=0 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 15, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SetOfBasic.Fixed3.000",
+      "type": "Fixed3",
+      "kind": "roundtrip",
+      "value": [false, false, true],
+      "asn1": "{ FALSE, FALSE, TRUE }",
+      "hex": "20",
+      "bits": 3,
+      "canonical": true,
+      "clauses": ["22.2", "22.1"],
+      "tags": ["set-of"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "[0]", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 1, "length": 1, "bits": "0", "path": "[1]", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 2, "length": 1, "bits": "1", "path": "[2]", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 3, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SetOfBasic.Fixed3.001",
+      "type": "Fixed3",
+      "kind": "roundtrip",
+      "note": "not in canonical order",
+      "value": [true, false, false],
+      "asn1": "{ TRUE, FALSE, FALSE }",
+      "hex": "80",
+      "bits": 3,
+      "canonical": false,
+      "clauses": ["22.2", "22.1"],
+      "tags": ["set-of"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "[0]", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 1, "length": 1, "bits": "0", "path": "[1]", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 2, "length": 1, "bits": "0", "path": "[2]", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 3, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SetOfBasic.Strings.000",
+      "type": "Strings",
+      "kind": "roundtrip",
+      "value": [],
+      "asn1": "{ }",
+      "hex": "00",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["22.2", "22.1"],
+      "tags": ["set-of"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "length determinant: 0 components", "clause": "11.9.3.6"}
+      ]
+    },
+    {
+      "id": "SetOfBasic.Strings.001",
+      "type": "Strings",
+      "kind": "roundtrip",
+      "value": ["a", "ab", "b"],
+      "asn1": "{ \"a\", \"ab\", \"b\" }",
+      "hex": "0338561C4710",
+      "bits": 45,
+      "canonical": false,
+      "clauses": ["22.2", "22.1"],
+      "tags": ["set-of"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 components", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 3, "bits": "001", "path": "[0]", "desc": "length determinant: 1 characters, as 1-0=1 in 3 bits (range 0..7)", "clause": "11.9.4.1"},
+        {"offset": 11, "length": 7, "bits": "1100001", "path": "[0]", "desc": "1 characters x 7 bits; N=128 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 18, "length": 3, "bits": "010", "path": "[1]", "desc": "length determinant: 2 characters, as 2-0=2 in 3 bits (range 0..7)", "clause": "11.9.4.1"},
+        {"offset": 21, "length": 14, "bits": "11000011100010", "path": "[1]", "desc": "2 characters x 7 bits; N=128 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 35, "length": 3, "bits": "001", "path": "[2]", "desc": "length determinant: 1 characters, as 1-0=1 in 3 bits (range 0..7)", "clause": "11.9.4.1"},
+        {"offset": 38, "length": 7, "bits": "1100010", "path": "[2]", "desc": "1 characters x 7 bits; N=128 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 45, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SetOfBasic.Strings.002",
+      "type": "Strings",
+      "kind": "roundtrip",
+      "note": "not in canonical order",
+      "value": ["b", "a"],
+      "asn1": "{ \"b\", \"a\" }",
+      "hex": "02388E10",
+      "bits": 28,
+      "canonical": false,
+      "clauses": ["22.2", "22.1"],
+      "tags": ["set-of"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 components", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 3, "bits": "001", "path": "[0]", "desc": "length determinant: 1 characters, as 1-0=1 in 3 bits (range 0..7)", "clause": "11.9.4.1"},
+        {"offset": 11, "length": 7, "bits": "1100010", "path": "[0]", "desc": "1 characters x 7 bits; N=128 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 18, "length": 3, "bits": "001", "path": "[1]", "desc": "length determinant: 1 characters, as 1-0=1 in 3 bits (range 0..7)", "clause": "11.9.4.1"},
+        {"offset": 21, "length": 7, "bits": "1100001", "path": "[1]", "desc": "1 characters x 7 bits; N=128 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 28, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SetOfBasic.Ext.000",
+      "type": "Ext",
+      "kind": "roundtrip",
+      "value": [1],
+      "asn1": "{ 1 }",
+      "hex": "08",
+      "bits": 5,
+      "canonical": true,
+      "clauses": ["22.2", "22.1"],
+      "tags": ["set-of", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 1 is within the extension root", "clause": "20.4"},
+        {"offset": 1, "length": 1, "bits": "0", "path": "", "desc": "length determinant: 1 components, as 1-1=0 in 1 bits (range 1..2)", "clause": "11.9.4.1"},
+        {"offset": 2, "length": 3, "bits": "001", "path": "[0]", "desc": "constrained whole number 1, as 1-(0)=1 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 5, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SetOfBasic.Ext.001",
+      "type": "Ext",
+      "kind": "roundtrip",
+      "value": [1, 2],
+      "asn1": "{ 1, 2 }",
+      "hex": "4A",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["22.2", "22.1"],
+      "tags": ["set-of", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 2 is within the extension root", "clause": "20.4"},
+        {"offset": 1, "length": 1, "bits": "1", "path": "", "desc": "length determinant: 2 components, as 2-1=1 in 1 bits (range 1..2)", "clause": "11.9.4.1"},
+        {"offset": 2, "length": 3, "bits": "001", "path": "[0]", "desc": "constrained whole number 1, as 1-(0)=1 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 5, "length": 3, "bits": "010", "path": "[1]", "desc": "constrained whole number 2, as 2-(0)=2 in 3 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "SetOfBasic.Ext.002",
+      "type": "Ext",
+      "kind": "roundtrip",
+      "value": [1, 2, 3],
+      "asn1": "{ 1, 2, 3 }",
+      "hex": "8194C0",
+      "bits": 18,
+      "canonical": true,
+      "clauses": ["22.2", "22.1"],
+      "tags": ["set-of", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: size 3 is outside the extension root", "clause": "20.4"},
+        {"offset": 1, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 components", "clause": "11.9.3.6"},
+        {"offset": 9, "length": 3, "bits": "001", "path": "[0]", "desc": "constrained whole number 1, as 1-(0)=1 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 12, "length": 3, "bits": "010", "path": "[1]", "desc": "constrained whole number 2, as 2-(0)=2 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 15, "length": 3, "bits": "011", "path": "[2]", "desc": "constrained whole number 3, as 3-(0)=3 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 18, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SetOfBasic.Ext.003",
+      "type": "Ext",
+      "kind": "roundtrip",
+      "value": [],
+      "asn1": "{ }",
+      "hex": "8000",
+      "bits": 9,
+      "canonical": true,
+      "clauses": ["22.2", "22.1"],
+      "tags": ["set-of", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: size 0 is outside the extension root", "clause": "20.4"},
+        {"offset": 1, "length": 8, "bits": "00000000", "path": "", "desc": "length determinant: 0 components", "clause": "11.9.3.6"},
+        {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SetOfBasic.Records.000",
+      "type": "Records",
+      "kind": "roundtrip",
+      "value": [],
+      "asn1": "{ }",
+      "hex": "00",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["22.2", "22.1"],
+      "tags": ["set-of"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "length determinant: 0 components", "clause": "11.9.3.6"}
+      ]
+    },
+    {
+      "id": "SetOfBasic.Records.001",
+      "type": "Records",
+      "kind": "roundtrip",
+      "value": [{"k": 1}, {"k": 2, "v": true}],
+      "asn1": "{ { k 1 }, { k 2, v TRUE } }",
+      "hex": "020CA0",
+      "bits": 19,
+      "canonical": true,
+      "clauses": ["22.2", "22.1"],
+      "tags": ["set-of"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 components", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 1, "bits": "0", "path": "[0]", "desc": "preamble: presence of v", "clause": "19.2"},
+        {"offset": 9, "length": 4, "bits": "0001", "path": "[0].k", "desc": "constrained whole number 1, as 1-(0)=1 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 13, "length": 1, "bits": "1", "path": "[1]", "desc": "preamble: presence of v", "clause": "19.2"},
+        {"offset": 14, "length": 4, "bits": "0010", "path": "[1].k", "desc": "constrained whole number 2, as 2-(0)=2 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 18, "length": 1, "bits": "1", "path": "[1].v", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 19, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SetOfBasic.SizeSyntax.000",
+      "type": "SizeSyntax",
+      "kind": "roundtrip",
+      "value": [1],
+      "asn1": "{ 1 }",
+      "hex": "08",
+      "bits": 5,
+      "canonical": true,
+      "clauses": ["22.2", "22.1"],
+      "tags": ["set-of"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "00", "path": "", "desc": "length determinant: 1 components, as 1-1=0 in 2 bits (range 1..3)", "clause": "11.9.4.1"},
+        {"offset": 2, "length": 3, "bits": "001", "path": "[0]", "desc": "constrained whole number 1, as 1-(0)=1 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 5, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SetOfBasic.SizeSyntax.001",
+      "type": "SizeSyntax",
+      "kind": "roundtrip",
+      "value": [1, 2, 3],
+      "asn1": "{ 1, 2, 3 }",
+      "hex": "8A60",
+      "bits": 11,
+      "canonical": true,
+      "clauses": ["22.2", "22.1"],
+      "tags": ["set-of"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "10", "path": "", "desc": "length determinant: 3 components, as 3-1=2 in 2 bits (range 1..3)", "clause": "11.9.4.1"},
+        {"offset": 2, "length": 3, "bits": "001", "path": "[0]", "desc": "constrained whole number 1, as 1-(0)=1 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 5, "length": 3, "bits": "010", "path": "[1]", "desc": "constrained whole number 2, as 2-(0)=2 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 8, "length": 3, "bits": "011", "path": "[2]", "desc": "constrained whole number 3, as 3-(0)=3 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 11, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    }
+  ]
+}

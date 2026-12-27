@@ -1,0 +1,940 @@
+{
+  "format": "asn1-test-material/1",
+  "encodingRules": "BASIC-PER UNALIGNED",
+  "module": "IntegerUnconstrained",
+  "schema": "schemas/02-integer/IntegerUnconstrained.asn",
+  "title": "Unconstrained INTEGER",
+  "vectors": [
+    {
+      "id": "IntegerUnconstrained.Int.000",
+      "type": "Int",
+      "kind": "roundtrip",
+      "value": 0,
+      "asn1": "0",
+      "hex": "0100",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "00000000", "path": "", "desc": "unconstrained whole number 0, 2's complement", "clause": "11.8.3"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.Int.001",
+      "type": "Int",
+      "kind": "roundtrip",
+      "value": 1,
+      "asn1": "1",
+      "hex": "0101",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "00000001", "path": "", "desc": "unconstrained whole number 1, 2's complement", "clause": "11.8.3"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.Int.002",
+      "type": "Int",
+      "kind": "roundtrip",
+      "value": -1,
+      "asn1": "-1",
+      "hex": "01FF",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "11111111", "path": "", "desc": "unconstrained whole number -1, 2's complement", "clause": "11.8.3"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.Int.003",
+      "type": "Int",
+      "kind": "roundtrip",
+      "value": 2,
+      "asn1": "2",
+      "hex": "0102",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "00000010", "path": "", "desc": "unconstrained whole number 2, 2's complement", "clause": "11.8.3"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.Int.004",
+      "type": "Int",
+      "kind": "roundtrip",
+      "value": -2,
+      "asn1": "-2",
+      "hex": "01FE",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "11111110", "path": "", "desc": "unconstrained whole number -2, 2's complement", "clause": "11.8.3"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.Int.005",
+      "type": "Int",
+      "kind": "roundtrip",
+      "value": 127,
+      "asn1": "127",
+      "hex": "017F",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "01111111", "path": "", "desc": "unconstrained whole number 127, 2's complement", "clause": "11.8.3"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.Int.006",
+      "type": "Int",
+      "kind": "roundtrip",
+      "value": 128,
+      "asn1": "128",
+      "hex": "020080",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 16, "bits": "0000000010000000", "path": "", "desc": "unconstrained whole number 128, 2's complement", "clause": "11.8.3"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.Int.007",
+      "type": "Int",
+      "kind": "roundtrip",
+      "value": -128,
+      "asn1": "-128",
+      "hex": "0180",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "10000000", "path": "", "desc": "unconstrained whole number -128, 2's complement", "clause": "11.8.3"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.Int.008",
+      "type": "Int",
+      "kind": "roundtrip",
+      "value": -129,
+      "asn1": "-129",
+      "hex": "02FF7F",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 16, "bits": "1111111101111111", "path": "", "desc": "unconstrained whole number -129, 2's complement", "clause": "11.8.3"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.Int.009",
+      "type": "Int",
+      "kind": "roundtrip",
+      "value": 255,
+      "asn1": "255",
+      "hex": "0200FF",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 16, "bits": "0000000011111111", "path": "", "desc": "unconstrained whole number 255, 2's complement", "clause": "11.8.3"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.Int.010",
+      "type": "Int",
+      "kind": "roundtrip",
+      "value": 256,
+      "asn1": "256",
+      "hex": "020100",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 16, "bits": "0000000100000000", "path": "", "desc": "unconstrained whole number 256, 2's complement", "clause": "11.8.3"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.Int.011",
+      "type": "Int",
+      "kind": "roundtrip",
+      "value": -255,
+      "asn1": "-255",
+      "hex": "02FF01",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 16, "bits": "1111111100000001", "path": "", "desc": "unconstrained whole number -255, 2's complement", "clause": "11.8.3"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.Int.012",
+      "type": "Int",
+      "kind": "roundtrip",
+      "value": -256,
+      "asn1": "-256",
+      "hex": "02FF00",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 16, "bits": "1111111100000000", "path": "", "desc": "unconstrained whole number -256, 2's complement", "clause": "11.8.3"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.Int.013",
+      "type": "Int",
+      "kind": "roundtrip",
+      "value": 32767,
+      "asn1": "32767",
+      "hex": "027FFF",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 16, "bits": "0111111111111111", "path": "", "desc": "unconstrained whole number 32767, 2's complement", "clause": "11.8.3"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.Int.014",
+      "type": "Int",
+      "kind": "roundtrip",
+      "value": 32768,
+      "asn1": "32768",
+      "hex": "03008000",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 24, "bits": "000000001000000000000000", "path": "", "desc": "unconstrained whole number 32768, 2's complement", "clause": "11.8.3"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.Int.015",
+      "type": "Int",
+      "kind": "roundtrip",
+      "value": -32768,
+      "asn1": "-32768",
+      "hex": "028000",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 16, "bits": "1000000000000000", "path": "", "desc": "unconstrained whole number -32768, 2's complement", "clause": "11.8.3"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.Int.016",
+      "type": "Int",
+      "kind": "roundtrip",
+      "value": -32769,
+      "asn1": "-32769",
+      "hex": "03FF7FFF",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 24, "bits": "111111110111111111111111", "path": "", "desc": "unconstrained whole number -32769, 2's complement", "clause": "11.8.3"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.Int.017",
+      "type": "Int",
+      "kind": "roundtrip",
+      "value": 65535,
+      "asn1": "65535",
+      "hex": "0300FFFF",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 24, "bits": "000000001111111111111111", "path": "", "desc": "unconstrained whole number 65535, 2's complement", "clause": "11.8.3"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.Int.018",
+      "type": "Int",
+      "kind": "roundtrip",
+      "value": 65536,
+      "asn1": "65536",
+      "hex": "03010000",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 24, "bits": "000000010000000000000000", "path": "", "desc": "unconstrained whole number 65536, 2's complement", "clause": "11.8.3"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.Int.019",
+      "type": "Int",
+      "kind": "roundtrip",
+      "value": 8388607,
+      "asn1": "8388607",
+      "hex": "037FFFFF",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 24, "bits": "011111111111111111111111", "path": "", "desc": "unconstrained whole number 8388607, 2's complement", "clause": "11.8.3"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.Int.020",
+      "type": "Int",
+      "kind": "roundtrip",
+      "value": 8388608,
+      "asn1": "8388608",
+      "hex": "0400800000",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 32, "bits": "00000000100000000000000000000000", "path": "", "desc": "unconstrained whole number 8388608, 2's complement", "clause": "11.8.3"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.Int.021",
+      "type": "Int",
+      "kind": "roundtrip",
+      "value": -8388608,
+      "asn1": "-8388608",
+      "hex": "03800000",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 24, "bits": "100000000000000000000000", "path": "", "desc": "unconstrained whole number -8388608, 2's complement", "clause": "11.8.3"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.Int.022",
+      "type": "Int",
+      "kind": "roundtrip",
+      "value": -8388609,
+      "asn1": "-8388609",
+      "hex": "04FF7FFFFF",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 32, "bits": "11111111011111111111111111111111", "path": "", "desc": "unconstrained whole number -8388609, 2's complement", "clause": "11.8.3"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.Int.023",
+      "type": "Int",
+      "kind": "roundtrip",
+      "value": 2147483647,
+      "asn1": "2147483647",
+      "hex": "047FFFFFFF",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 32, "bits": "01111111111111111111111111111111", "path": "", "desc": "unconstrained whole number 2147483647, 2's complement", "clause": "11.8.3"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.Int.024",
+      "type": "Int",
+      "kind": "roundtrip",
+      "value": 2147483648,
+      "asn1": "2147483648",
+      "hex": "050080000000",
+      "bits": 48,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000101", "path": "", "desc": "length determinant: 5 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 40, "bits": "0000000010000000000000000000000000000000", "path": "", "desc": "unconstrained whole number 2147483648, 2's complement", "clause": "11.8.3"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.Int.025",
+      "type": "Int",
+      "kind": "roundtrip",
+      "value": -2147483648,
+      "asn1": "-2147483648",
+      "hex": "0480000000",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 32, "bits": "10000000000000000000000000000000", "path": "", "desc": "unconstrained whole number -2147483648, 2's complement", "clause": "11.8.3"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.Int.026",
+      "type": "Int",
+      "kind": "roundtrip",
+      "value": -2147483649,
+      "asn1": "-2147483649",
+      "hex": "05FF7FFFFFFF",
+      "bits": 48,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000101", "path": "", "desc": "length determinant: 5 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 40, "bits": "1111111101111111111111111111111111111111", "path": "", "desc": "unconstrained whole number -2147483649, 2's complement", "clause": "11.8.3"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.Int.027",
+      "type": "Int",
+      "kind": "roundtrip",
+      "value": 4294967295,
+      "asn1": "4294967295",
+      "hex": "0500FFFFFFFF",
+      "bits": 48,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000101", "path": "", "desc": "length determinant: 5 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 40, "bits": "0000000011111111111111111111111111111111", "path": "", "desc": "unconstrained whole number 4294967295, 2's complement", "clause": "11.8.3"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.Int.028",
+      "type": "Int",
+      "kind": "roundtrip",
+      "value": 4294967296,
+      "asn1": "4294967296",
+      "hex": "050100000000",
+      "bits": 48,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000101", "path": "", "desc": "length determinant: 5 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 40, "bits": "0000000100000000000000000000000000000000", "path": "", "desc": "unconstrained whole number 4294967296, 2's complement", "clause": "11.8.3"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.Int.029",
+      "type": "Int",
+      "kind": "roundtrip",
+      "value": 549755813887,
+      "asn1": "549755813887",
+      "hex": "057FFFFFFFFF",
+      "bits": 48,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000101", "path": "", "desc": "length determinant: 5 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 40, "bits": "0111111111111111111111111111111111111111", "path": "", "desc": "unconstrained whole number 549755813887, 2's complement", "clause": "11.8.3"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.Int.030",
+      "type": "Int",
+      "kind": "roundtrip",
+      "value": 549755813888,
+      "asn1": "549755813888",
+      "hex": "06008000000000",
+      "bits": 56,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000110", "path": "", "desc": "length determinant: 6 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 48, "bits": "000000001000000000000000000000000000000000000000", "path": "", "desc": "unconstrained whole number 549755813888, 2's complement", "clause": "11.8.3"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.Int.031",
+      "type": "Int",
+      "kind": "roundtrip",
+      "value": -549755813888,
+      "asn1": "-549755813888",
+      "hex": "058000000000",
+      "bits": 48,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000101", "path": "", "desc": "length determinant: 5 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 40, "bits": "1000000000000000000000000000000000000000", "path": "", "desc": "unconstrained whole number -549755813888, 2's complement", "clause": "11.8.3"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.Int.032",
+      "type": "Int",
+      "kind": "roundtrip",
+      "value": 140737488355327,
+      "asn1": "140737488355327",
+      "hex": "067FFFFFFFFFFF",
+      "bits": 56,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000110", "path": "", "desc": "length determinant: 6 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 48, "bits": "011111111111111111111111111111111111111111111111", "path": "", "desc": "unconstrained whole number 140737488355327, 2's complement", "clause": "11.8.3"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.Int.033",
+      "type": "Int",
+      "kind": "roundtrip",
+      "value": -140737488355328,
+      "asn1": "-140737488355328",
+      "hex": "06800000000000",
+      "bits": 56,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000110", "path": "", "desc": "length determinant: 6 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 48, "bits": "100000000000000000000000000000000000000000000000", "path": "", "desc": "unconstrained whole number -140737488355328, 2's complement", "clause": "11.8.3"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.Int.034",
+      "type": "Int",
+      "kind": "roundtrip",
+      "value": 9007199254740991,
+      "asn1": "9007199254740991",
+      "hex": "071FFFFFFFFFFFFF",
+      "bits": 64,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000111", "path": "", "desc": "length determinant: 7 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 56, "bits": "00011111111111111111111111111111111111111111111111111111", "path": "", "desc": "unconstrained whole number 9007199254740991, 2's complement", "clause": "11.8.3"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.Int.035",
+      "type": "Int",
+      "kind": "roundtrip",
+      "value": -9007199254740991,
+      "asn1": "-9007199254740991",
+      "hex": "07E0000000000001",
+      "bits": 64,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000111", "path": "", "desc": "length determinant: 7 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 56, "bits": "11100000000000000000000000000000000000000000000000000001", "path": "", "desc": "unconstrained whole number -9007199254740991, 2's complement", "clause": "11.8.3"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.IntMinMax.000",
+      "type": "IntMinMax",
+      "kind": "roundtrip",
+      "value": 0,
+      "asn1": "0",
+      "hex": "0100",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "00000000", "path": "", "desc": "unconstrained whole number 0, 2's complement", "clause": "11.8.3"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.IntMinMax.001",
+      "type": "IntMinMax",
+      "kind": "roundtrip",
+      "value": 1,
+      "asn1": "1",
+      "hex": "0101",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "00000001", "path": "", "desc": "unconstrained whole number 1, 2's complement", "clause": "11.8.3"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.IntMinMax.002",
+      "type": "IntMinMax",
+      "kind": "roundtrip",
+      "value": -1,
+      "asn1": "-1",
+      "hex": "01FF",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "11111111", "path": "", "desc": "unconstrained whole number -1, 2's complement", "clause": "11.8.3"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.IntMinMax.003",
+      "type": "IntMinMax",
+      "kind": "roundtrip",
+      "value": 128,
+      "asn1": "128",
+      "hex": "020080",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 16, "bits": "0000000010000000", "path": "", "desc": "unconstrained whole number 128, 2's complement", "clause": "11.8.3"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.IntMinMax.004",
+      "type": "IntMinMax",
+      "kind": "roundtrip",
+      "value": -129,
+      "asn1": "-129",
+      "hex": "02FF7F",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 16, "bits": "1111111101111111", "path": "", "desc": "unconstrained whole number -129, 2's complement", "clause": "11.8.3"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.IntMinMax.005",
+      "type": "IntMinMax",
+      "kind": "roundtrip",
+      "value": 65536,
+      "asn1": "65536",
+      "hex": "03010000",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 24, "bits": "000000010000000000000000", "path": "", "desc": "unconstrained whole number 65536, 2's complement", "clause": "11.8.3"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.UpTo10.000",
+      "type": "UpTo10",
+      "kind": "roundtrip",
+      "value": 10,
+      "asn1": "10",
+      "hex": "010A",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "00001010", "path": "", "desc": "unconstrained whole number 10, 2's complement", "clause": "11.8.3"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.UpTo10.001",
+      "type": "UpTo10",
+      "kind": "roundtrip",
+      "value": 9,
+      "asn1": "9",
+      "hex": "0109",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "00001001", "path": "", "desc": "unconstrained whole number 9, 2's complement", "clause": "11.8.3"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.UpTo10.002",
+      "type": "UpTo10",
+      "kind": "roundtrip",
+      "value": 0,
+      "asn1": "0",
+      "hex": "0100",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "00000000", "path": "", "desc": "unconstrained whole number 0, 2's complement", "clause": "11.8.3"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.UpTo10.003",
+      "type": "UpTo10",
+      "kind": "roundtrip",
+      "value": -1,
+      "asn1": "-1",
+      "hex": "01FF",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "11111111", "path": "", "desc": "unconstrained whole number -1, 2's complement", "clause": "11.8.3"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.UpTo10.004",
+      "type": "UpTo10",
+      "kind": "roundtrip",
+      "value": -128,
+      "asn1": "-128",
+      "hex": "0180",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "10000000", "path": "", "desc": "unconstrained whole number -128, 2's complement", "clause": "11.8.3"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.UpTo10.005",
+      "type": "UpTo10",
+      "kind": "roundtrip",
+      "value": -129,
+      "asn1": "-129",
+      "hex": "02FF7F",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 16, "bits": "1111111101111111", "path": "", "desc": "unconstrained whole number -129, 2's complement", "clause": "11.8.3"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.UpTo10.006",
+      "type": "UpTo10",
+      "kind": "roundtrip",
+      "value": -65536,
+      "asn1": "-65536",
+      "hex": "03FF0000",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 24, "bits": "111111110000000000000000", "path": "", "desc": "unconstrained whole number -65536, 2's complement", "clause": "11.8.3"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.UpToM1.000",
+      "type": "UpToM1",
+      "kind": "roundtrip",
+      "value": -1,
+      "asn1": "-1",
+      "hex": "01FF",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "11111111", "path": "", "desc": "unconstrained whole number -1, 2's complement", "clause": "11.8.3"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.UpToM1.001",
+      "type": "UpToM1",
+      "kind": "roundtrip",
+      "value": -2,
+      "asn1": "-2",
+      "hex": "01FE",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "11111110", "path": "", "desc": "unconstrained whole number -2, 2's complement", "clause": "11.8.3"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.UpToM1.002",
+      "type": "UpToM1",
+      "kind": "roundtrip",
+      "value": -128,
+      "asn1": "-128",
+      "hex": "0180",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "10000000", "path": "", "desc": "unconstrained whole number -128, 2's complement", "clause": "11.8.3"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.UpToM1.003",
+      "type": "UpToM1",
+      "kind": "roundtrip",
+      "value": -129,
+      "asn1": "-129",
+      "hex": "02FF7F",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 16, "bits": "1111111101111111", "path": "", "desc": "unconstrained whole number -129, 2's complement", "clause": "11.8.3"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.UpToM1.004",
+      "type": "UpToM1",
+      "kind": "roundtrip",
+      "value": -32769,
+      "asn1": "-32769",
+      "hex": "03FF7FFF",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 24, "bits": "111111110111111111111111", "path": "", "desc": "unconstrained whole number -32769, 2's complement", "clause": "11.8.3"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.InSequence.000",
+      "type": "InSequence",
+      "kind": "roundtrip",
+      "value": {"flag": true, "n": 0, "tail": true},
+      "asn1": "{ flag TRUE, n 0, tail TRUE }",
+      "hex": "808040",
+      "bits": 18,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "flag", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 1, "length": 8, "bits": "00000001", "path": "n", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 9, "length": 8, "bits": "00000000", "path": "n", "desc": "unconstrained whole number 0, 2's complement", "clause": "11.8.3"},
+        {"offset": 17, "length": 1, "bits": "1", "path": "tail", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 18, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.InSequence.001",
+      "type": "InSequence",
+      "kind": "roundtrip",
+      "value": {"flag": false, "n": -1, "tail": false},
+      "asn1": "{ flag FALSE, n -1, tail FALSE }",
+      "hex": "00FF80",
+      "bits": 18,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "flag", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 1, "length": 8, "bits": "00000001", "path": "n", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 9, "length": 8, "bits": "11111111", "path": "n", "desc": "unconstrained whole number -1, 2's complement", "clause": "11.8.3"},
+        {"offset": 17, "length": 1, "bits": "0", "path": "tail", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 18, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.InSequence.002",
+      "type": "InSequence",
+      "kind": "roundtrip",
+      "value": {"flag": true, "n": 300, "tail": false},
+      "asn1": "{ flag TRUE, n 300, tail FALSE }",
+      "hex": "81009600",
+      "bits": 26,
+      "canonical": true,
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "flag", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 1, "length": 8, "bits": "00000010", "path": "n", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 9, "length": 16, "bits": "0000000100101100", "path": "n", "desc": "unconstrained whole number 300, 2's complement", "clause": "11.8.3"},
+        {"offset": 25, "length": 1, "bits": "0", "path": "tail", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 26, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "IntegerUnconstrained.UpTo10.007",
+      "type": "UpTo10",
+      "kind": "encode-reject",
+      "note": "value above the upper bound",
+      "value": 11,
+      "asn1": "11",
+      "clauses": ["13.2.4", "11.8.3", "11.4.6", "11.9.3.6"],
+      "tags": ["integer", "unconstrained"]
+    }
+  ]
+}

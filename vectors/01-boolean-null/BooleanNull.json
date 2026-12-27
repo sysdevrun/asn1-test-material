@@ -1,0 +1,430 @@
+{
+  "format": "asn1-test-material/1",
+  "encodingRules": "BASIC-PER UNALIGNED",
+  "module": "BooleanNull",
+  "schema": "schemas/01-boolean-null/BooleanNull.asn",
+  "title": "BOOLEAN and NULL",
+  "vectors": [
+    {
+      "id": "BooleanNull.Flag.000",
+      "type": "Flag",
+      "kind": "roundtrip",
+      "value": true,
+      "asn1": "TRUE",
+      "hex": "80",
+      "bits": 1,
+      "canonical": true,
+      "clauses": ["12", "18", "12.2"],
+      "tags": ["boolean", "null"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 1, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BooleanNull.Flag.001",
+      "type": "Flag",
+      "kind": "roundtrip",
+      "value": false,
+      "asn1": "FALSE",
+      "hex": "00",
+      "bits": 1,
+      "canonical": true,
+      "clauses": ["12", "18", "12.2"],
+      "tags": ["boolean", "null"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 1, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BooleanNull.Nothing.000",
+      "type": "Nothing",
+      "kind": "roundtrip",
+      "note": "empty field-list replaced by one zero octet",
+      "value": null,
+      "asn1": "NULL",
+      "hex": "00",
+      "bits": 0,
+      "canonical": true,
+      "clauses": ["12", "18", "11.1.3.1"],
+      "tags": ["boolean", "null"],
+      "breakdown": [
+        {"offset": 0, "length": 0, "bits": "", "path": "", "desc": "NULL: no bits", "clause": "18"},
+        {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "empty encoding replaced by a single zero octet", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BooleanNull.TwoFlags.000",
+      "type": "TwoFlags",
+      "kind": "roundtrip",
+      "value": {"a": false, "b": false},
+      "asn1": "{ a FALSE, b FALSE }",
+      "hex": "00",
+      "bits": 2,
+      "canonical": true,
+      "clauses": ["12", "18"],
+      "tags": ["boolean", "null"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "a", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 1, "length": 1, "bits": "0", "path": "b", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 2, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BooleanNull.TwoFlags.001",
+      "type": "TwoFlags",
+      "kind": "roundtrip",
+      "value": {"a": false, "b": true},
+      "asn1": "{ a FALSE, b TRUE }",
+      "hex": "40",
+      "bits": 2,
+      "canonical": true,
+      "clauses": ["12", "18"],
+      "tags": ["boolean", "null"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "a", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 1, "length": 1, "bits": "1", "path": "b", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 2, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BooleanNull.TwoFlags.002",
+      "type": "TwoFlags",
+      "kind": "roundtrip",
+      "value": {"a": true, "b": false},
+      "asn1": "{ a TRUE, b FALSE }",
+      "hex": "80",
+      "bits": 2,
+      "canonical": true,
+      "clauses": ["12", "18"],
+      "tags": ["boolean", "null"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "a", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 1, "length": 1, "bits": "0", "path": "b", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 2, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BooleanNull.TwoFlags.003",
+      "type": "TwoFlags",
+      "kind": "roundtrip",
+      "value": {"a": true, "b": true},
+      "asn1": "{ a TRUE, b TRUE }",
+      "hex": "C0",
+      "bits": 2,
+      "canonical": true,
+      "clauses": ["12", "18"],
+      "tags": ["boolean", "null"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "a", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 1, "length": 1, "bits": "1", "path": "b", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 2, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BooleanNull.EightFlags.000",
+      "type": "EightFlags",
+      "kind": "roundtrip",
+      "value": {"b0": false, "b1": false, "b2": false, "b3": false, "b4": false, "b5": false, "b6": false, "b7": false},
+      "asn1": "{ b0 FALSE, b1 FALSE, b2 FALSE, b3 FALSE, b4 FALSE, b5 FALSE, b6 FALSE, b7 FALSE }",
+      "hex": "00",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["12", "18"],
+      "tags": ["boolean", "null"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "b0", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 1, "length": 1, "bits": "0", "path": "b1", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 2, "length": 1, "bits": "0", "path": "b2", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 3, "length": 1, "bits": "0", "path": "b3", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 4, "length": 1, "bits": "0", "path": "b4", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 5, "length": 1, "bits": "0", "path": "b5", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 6, "length": 1, "bits": "0", "path": "b6", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 7, "length": 1, "bits": "0", "path": "b7", "desc": "BOOLEAN FALSE", "clause": "12.2"}
+      ]
+    },
+    {
+      "id": "BooleanNull.EightFlags.001",
+      "type": "EightFlags",
+      "kind": "roundtrip",
+      "value": {"b0": true, "b1": true, "b2": true, "b3": true, "b4": true, "b5": true, "b6": true, "b7": true},
+      "asn1": "{ b0 TRUE, b1 TRUE, b2 TRUE, b3 TRUE, b4 TRUE, b5 TRUE, b6 TRUE, b7 TRUE }",
+      "hex": "FF",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["12", "18"],
+      "tags": ["boolean", "null"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "b0", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 1, "length": 1, "bits": "1", "path": "b1", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 2, "length": 1, "bits": "1", "path": "b2", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 3, "length": 1, "bits": "1", "path": "b3", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 4, "length": 1, "bits": "1", "path": "b4", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 5, "length": 1, "bits": "1", "path": "b5", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 6, "length": 1, "bits": "1", "path": "b6", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 7, "length": 1, "bits": "1", "path": "b7", "desc": "BOOLEAN TRUE", "clause": "12.2"}
+      ]
+    },
+    {
+      "id": "BooleanNull.EightFlags.002",
+      "type": "EightFlags",
+      "kind": "roundtrip",
+      "value": {"b0": true, "b1": false, "b2": true, "b3": false, "b4": false, "b5": true, "b6": false, "b7": true},
+      "asn1": "{ b0 TRUE, b1 FALSE, b2 TRUE, b3 FALSE, b4 FALSE, b5 TRUE, b6 FALSE, b7 TRUE }",
+      "hex": "A5",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["12", "18"],
+      "tags": ["boolean", "null"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "b0", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 1, "length": 1, "bits": "0", "path": "b1", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 2, "length": 1, "bits": "1", "path": "b2", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 3, "length": 1, "bits": "0", "path": "b3", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 4, "length": 1, "bits": "0", "path": "b4", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 5, "length": 1, "bits": "1", "path": "b5", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 6, "length": 1, "bits": "0", "path": "b6", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 7, "length": 1, "bits": "1", "path": "b7", "desc": "BOOLEAN TRUE", "clause": "12.2"}
+      ]
+    },
+    {
+      "id": "BooleanNull.EightFlags.003",
+      "type": "EightFlags",
+      "kind": "roundtrip",
+      "value": {"b0": false, "b1": false, "b2": false, "b3": false, "b4": false, "b5": false, "b6": false, "b7": true},
+      "asn1": "{ b0 FALSE, b1 FALSE, b2 FALSE, b3 FALSE, b4 FALSE, b5 FALSE, b6 FALSE, b7 TRUE }",
+      "hex": "01",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["12", "18"],
+      "tags": ["boolean", "null"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "b0", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 1, "length": 1, "bits": "0", "path": "b1", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 2, "length": 1, "bits": "0", "path": "b2", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 3, "length": 1, "bits": "0", "path": "b3", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 4, "length": 1, "bits": "0", "path": "b4", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 5, "length": 1, "bits": "0", "path": "b5", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 6, "length": 1, "bits": "0", "path": "b6", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 7, "length": 1, "bits": "1", "path": "b7", "desc": "BOOLEAN TRUE", "clause": "12.2"}
+      ]
+    },
+    {
+      "id": "BooleanNull.EightFlags.004",
+      "type": "EightFlags",
+      "kind": "roundtrip",
+      "value": {"b0": true, "b1": false, "b2": false, "b3": false, "b4": false, "b5": false, "b6": false, "b7": false},
+      "asn1": "{ b0 TRUE, b1 FALSE, b2 FALSE, b3 FALSE, b4 FALSE, b5 FALSE, b6 FALSE, b7 FALSE }",
+      "hex": "80",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["12", "18"],
+      "tags": ["boolean", "null"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "b0", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 1, "length": 1, "bits": "0", "path": "b1", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 2, "length": 1, "bits": "0", "path": "b2", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 3, "length": 1, "bits": "0", "path": "b3", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 4, "length": 1, "bits": "0", "path": "b4", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 5, "length": 1, "bits": "0", "path": "b5", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 6, "length": 1, "bits": "0", "path": "b6", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 7, "length": 1, "bits": "0", "path": "b7", "desc": "BOOLEAN FALSE", "clause": "12.2"}
+      ]
+    },
+    {
+      "id": "BooleanNull.NineFlags.000",
+      "type": "NineFlags",
+      "kind": "roundtrip",
+      "value": {"b0": false, "b1": false, "b2": false, "b3": false, "b4": false, "b5": false, "b6": false, "b7": false, "b8": false},
+      "asn1": "{ b0 FALSE, b1 FALSE, b2 FALSE, b3 FALSE, b4 FALSE, b5 FALSE, b6 FALSE, b7 FALSE, b8 FALSE }",
+      "hex": "0000",
+      "bits": 9,
+      "canonical": true,
+      "clauses": ["12", "18"],
+      "tags": ["boolean", "null"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "b0", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 1, "length": 1, "bits": "0", "path": "b1", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 2, "length": 1, "bits": "0", "path": "b2", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 3, "length": 1, "bits": "0", "path": "b3", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 4, "length": 1, "bits": "0", "path": "b4", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 5, "length": 1, "bits": "0", "path": "b5", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 6, "length": 1, "bits": "0", "path": "b6", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 7, "length": 1, "bits": "0", "path": "b7", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 8, "length": 1, "bits": "0", "path": "b8", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BooleanNull.NineFlags.001",
+      "type": "NineFlags",
+      "kind": "roundtrip",
+      "value": {"b0": true, "b1": true, "b2": true, "b3": true, "b4": true, "b5": true, "b6": true, "b7": true, "b8": true},
+      "asn1": "{ b0 TRUE, b1 TRUE, b2 TRUE, b3 TRUE, b4 TRUE, b5 TRUE, b6 TRUE, b7 TRUE, b8 TRUE }",
+      "hex": "FF80",
+      "bits": 9,
+      "canonical": true,
+      "clauses": ["12", "18"],
+      "tags": ["boolean", "null"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "b0", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 1, "length": 1, "bits": "1", "path": "b1", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 2, "length": 1, "bits": "1", "path": "b2", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 3, "length": 1, "bits": "1", "path": "b3", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 4, "length": 1, "bits": "1", "path": "b4", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 5, "length": 1, "bits": "1", "path": "b5", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 6, "length": 1, "bits": "1", "path": "b6", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 7, "length": 1, "bits": "1", "path": "b7", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 8, "length": 1, "bits": "1", "path": "b8", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BooleanNull.NineFlags.002",
+      "type": "NineFlags",
+      "kind": "roundtrip",
+      "value": {"b0": false, "b1": false, "b2": false, "b3": false, "b4": false, "b5": false, "b6": false, "b7": false, "b8": true},
+      "asn1": "{ b0 FALSE, b1 FALSE, b2 FALSE, b3 FALSE, b4 FALSE, b5 FALSE, b6 FALSE, b7 FALSE, b8 TRUE }",
+      "hex": "0080",
+      "bits": 9,
+      "canonical": true,
+      "clauses": ["12", "18"],
+      "tags": ["boolean", "null"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "b0", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 1, "length": 1, "bits": "0", "path": "b1", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 2, "length": 1, "bits": "0", "path": "b2", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 3, "length": 1, "bits": "0", "path": "b3", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 4, "length": 1, "bits": "0", "path": "b4", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 5, "length": 1, "bits": "0", "path": "b5", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 6, "length": 1, "bits": "0", "path": "b6", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 7, "length": 1, "bits": "0", "path": "b7", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 8, "length": 1, "bits": "1", "path": "b8", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BooleanNull.NineFlags.003",
+      "type": "NineFlags",
+      "kind": "roundtrip",
+      "value": {"b0": true, "b1": false, "b2": false, "b3": false, "b4": false, "b5": false, "b6": false, "b7": false, "b8": false},
+      "asn1": "{ b0 TRUE, b1 FALSE, b2 FALSE, b3 FALSE, b4 FALSE, b5 FALSE, b6 FALSE, b7 FALSE, b8 FALSE }",
+      "hex": "8000",
+      "bits": 9,
+      "canonical": true,
+      "clauses": ["12", "18"],
+      "tags": ["boolean", "null"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "b0", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 1, "length": 1, "bits": "0", "path": "b1", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 2, "length": 1, "bits": "0", "path": "b2", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 3, "length": 1, "bits": "0", "path": "b3", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 4, "length": 1, "bits": "0", "path": "b4", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 5, "length": 1, "bits": "0", "path": "b5", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 6, "length": 1, "bits": "0", "path": "b6", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 7, "length": 1, "bits": "0", "path": "b7", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 8, "length": 1, "bits": "0", "path": "b8", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BooleanNull.NineFlags.004",
+      "type": "NineFlags",
+      "kind": "roundtrip",
+      "value": {"b0": false, "b1": true, "b2": false, "b3": true, "b4": false, "b5": true, "b6": false, "b7": true, "b8": false},
+      "asn1": "{ b0 FALSE, b1 TRUE, b2 FALSE, b3 TRUE, b4 FALSE, b5 TRUE, b6 FALSE, b7 TRUE, b8 FALSE }",
+      "hex": "5500",
+      "bits": 9,
+      "canonical": true,
+      "clauses": ["12", "18"],
+      "tags": ["boolean", "null"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "b0", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 1, "length": 1, "bits": "1", "path": "b1", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 2, "length": 1, "bits": "0", "path": "b2", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 3, "length": 1, "bits": "1", "path": "b3", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 4, "length": 1, "bits": "0", "path": "b4", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 5, "length": 1, "bits": "1", "path": "b5", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 6, "length": 1, "bits": "0", "path": "b6", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 7, "length": 1, "bits": "1", "path": "b7", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 8, "length": 1, "bits": "0", "path": "b8", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BooleanNull.FlagAndNull.000",
+      "type": "FlagAndNull",
+      "kind": "roundtrip",
+      "value": {"a": null, "b": true, "c": null},
+      "asn1": "{ a NULL, b TRUE, c NULL }",
+      "hex": "80",
+      "bits": 1,
+      "canonical": true,
+      "clauses": ["12", "18"],
+      "tags": ["boolean", "null"],
+      "breakdown": [
+        {"offset": 0, "length": 0, "bits": "", "path": "a", "desc": "NULL: no bits", "clause": "18"},
+        {"offset": 0, "length": 1, "bits": "1", "path": "b", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 1, "length": 0, "bits": "", "path": "c", "desc": "NULL: no bits", "clause": "18"},
+        {"offset": 1, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BooleanNull.FlagAndNull.001",
+      "type": "FlagAndNull",
+      "kind": "roundtrip",
+      "value": {"a": null, "b": false, "c": null},
+      "asn1": "{ a NULL, b FALSE, c NULL }",
+      "hex": "00",
+      "bits": 1,
+      "canonical": true,
+      "clauses": ["12", "18"],
+      "tags": ["boolean", "null"],
+      "breakdown": [
+        {"offset": 0, "length": 0, "bits": "", "path": "a", "desc": "NULL: no bits", "clause": "18"},
+        {"offset": 0, "length": 1, "bits": "0", "path": "b", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 1, "length": 0, "bits": "", "path": "c", "desc": "NULL: no bits", "clause": "18"},
+        {"offset": 1, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BooleanNull.NullOnly.000",
+      "type": "NullOnly",
+      "kind": "roundtrip",
+      "note": "no bits -> 00",
+      "value": {"a": null, "b": null},
+      "asn1": "{ a NULL, b NULL }",
+      "hex": "00",
+      "bits": 0,
+      "canonical": true,
+      "clauses": ["12", "18", "11.1.3.1"],
+      "tags": ["boolean", "null"],
+      "breakdown": [
+        {"offset": 0, "length": 0, "bits": "", "path": "a", "desc": "NULL: no bits", "clause": "18"},
+        {"offset": 0, "length": 0, "bits": "", "path": "b", "desc": "NULL: no bits", "clause": "18"},
+        {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "empty encoding replaced by a single zero octet", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BooleanNull.Flag.002",
+      "type": "Flag",
+      "kind": "reject",
+      "note": "empty input: a BOOLEAN needs one bit",
+      "hex": "",
+      "bits": 0,
+      "clauses": ["12", "18", "12.2"],
+      "tags": ["boolean", "null", "truncated"]
+    },
+    {
+      "id": "BooleanNull.NineFlags.005",
+      "type": "NineFlags",
+      "kind": "reject",
+      "note": "only eight of the nine bits are available",
+      "hex": "FF",
+      "bits": 8,
+      "clauses": ["12", "18"],
+      "tags": ["boolean", "null", "truncated"]
+    }
+  ]
+}

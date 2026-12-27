@@ -1,0 +1,277 @@
+{
+  "format": "asn1-test-material/1",
+  "encodingRules": "BASIC-PER UNALIGNED",
+  "module": "UTF8StringBasic",
+  "schema": "schemas/08-charstring-other/UTF8StringBasic.asn",
+  "title": "UTF8String",
+  "vectors": [
+    {
+      "id": "UTF8StringBasic.Text.000",
+      "type": "Text",
+      "kind": "roundtrip",
+      "value": "",
+      "asn1": "\"\"",
+      "hex": "00",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["30.6"],
+      "tags": ["charstring", "utf8string"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "length determinant: 0 octets", "clause": "11.9.3.6"}
+      ]
+    },
+    {
+      "id": "UTF8StringBasic.Text.001",
+      "type": "Text",
+      "kind": "roundtrip",
+      "value": "A",
+      "asn1": "\"A\"",
+      "hex": "0141",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["30.6"],
+      "tags": ["charstring", "utf8string"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "01000001", "path": "", "desc": "UTF8String contents octets", "clause": "30.6"}
+      ]
+    },
+    {
+      "id": "UTF8StringBasic.Text.002",
+      "type": "Text",
+      "kind": "roundtrip",
+      "value": "hello",
+      "asn1": "\"hello\"",
+      "hex": "0568656C6C6F",
+      "bits": 48,
+      "canonical": true,
+      "clauses": ["30.6"],
+      "tags": ["charstring", "utf8string"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000101", "path": "", "desc": "length determinant: 5 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 40, "bits": "0110100001100101011011000110110001101111", "path": "", "desc": "UTF8String contents octets", "clause": "30.6"}
+      ]
+    },
+    {
+      "id": "UTF8StringBasic.Text.003",
+      "type": "Text",
+      "kind": "roundtrip",
+      "note": "two-octet sequence",
+      "value": "caf\u00e9",
+      "asn1": "{ \"caf\", {0, 0, 0, 233} }",
+      "hex": "05636166C3A9",
+      "bits": 48,
+      "canonical": true,
+      "clauses": ["30.6"],
+      "tags": ["charstring", "utf8string", "non-ascii"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000101", "path": "", "desc": "length determinant: 5 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 40, "bits": "0110001101100001011001101100001110101001", "path": "", "desc": "UTF8String contents octets", "clause": "30.6"}
+      ]
+    },
+    {
+      "id": "UTF8StringBasic.Text.004",
+      "type": "Text",
+      "kind": "roundtrip",
+      "note": "three-octet sequence",
+      "value": "\u20ac",
+      "asn1": "{ {0, 0, 32, 172} }",
+      "hex": "03E282AC",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["30.6"],
+      "tags": ["charstring", "utf8string", "non-ascii"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 24, "bits": "111000101000001010101100", "path": "", "desc": "UTF8String contents octets", "clause": "30.6"}
+      ]
+    },
+    {
+      "id": "UTF8StringBasic.Text.005",
+      "type": "Text",
+      "kind": "roundtrip",
+      "note": "four-octet sequence",
+      "value": "\ud83d\ude00",
+      "asn1": "{ {0, 1, 246, 0} }",
+      "hex": "04F09F9880",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["30.6"],
+      "tags": ["charstring", "utf8string", "non-ascii", "astral"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 32, "bits": "11110000100111111001100010000000", "path": "", "desc": "UTF8String contents octets", "clause": "30.6"}
+      ]
+    },
+    {
+      "id": "UTF8StringBasic.Text.006",
+      "type": "Text",
+      "kind": "roundtrip",
+      "value": "\u4e2d\u6587\u5b57\u7b26",
+      "asn1": "{ {0, 0, 78, 45}, {0, 0, 101, 135}, {0, 0, 91, 87}, {0, 0, 123, 38} }",
+      "hex": "0CE4B8ADE69687E5AD97E7ACA6",
+      "bits": 104,
+      "canonical": true,
+      "clauses": ["30.6"],
+      "tags": ["charstring", "utf8string", "non-ascii"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00001100", "path": "", "desc": "length determinant: 12 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 96, "path": "", "desc": "UTF8String contents octets", "clause": "30.6"}
+      ]
+    },
+    {
+      "id": "UTF8StringBasic.Text.007",
+      "type": "Text",
+      "kind": "roundtrip",
+      "value": "na\u00efve \u2603 \ud83d\ude80",
+      "asn1": "{ \"na\", {0, 0, 0, 239}, \"ve \", {0, 0, 38, 3}, \" \", {0, 1, 246, 128} }",
+      "hex": "0F6E61C3AF766520E2988320F09F9A80",
+      "bits": 128,
+      "canonical": true,
+      "clauses": ["30.6"],
+      "tags": ["charstring", "utf8string", "non-ascii", "astral"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00001111", "path": "", "desc": "length determinant: 15 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 120, "path": "", "desc": "UTF8String contents octets", "clause": "30.6"}
+      ]
+    },
+    {
+      "id": "UTF8StringBasic.Text.008",
+      "type": "Text",
+      "kind": "roundtrip",
+      "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "asn1": "\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\"",
+      "hex": "7F78787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878",
+      "bits": 1024,
+      "canonical": true,
+      "clauses": ["30.6"],
+      "tags": ["charstring", "utf8string"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "01111111", "path": "", "desc": "length determinant: 127 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 1016, "path": "", "desc": "UTF8String contents octets", "clause": "30.6"}
+      ]
+    },
+    {
+      "id": "UTF8StringBasic.Text.009",
+      "type": "Text",
+      "kind": "roundtrip",
+      "note": "two-octet length determinant",
+      "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "asn1": "\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\"",
+      "hex": "80807878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878",
+      "bits": 1040,
+      "canonical": true,
+      "clauses": ["30.6"],
+      "tags": ["charstring", "utf8string"],
+      "breakdown": [
+        {"offset": 0, "length": 16, "bits": "1000000010000000", "path": "", "desc": "length determinant: 128 octets", "clause": "11.9.3.7"},
+        {"offset": 16, "length": 1024, "path": "", "desc": "UTF8String contents octets", "clause": "30.6"}
+      ]
+    },
+    {
+      "id": "UTF8StringBasic.Text.010",
+      "type": "Text",
+      "kind": "roundtrip",
+      "note": "64 characters but 128 octets: the length counts octets",
+      "value": "\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9",
+      "asn1": "{ {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233}, {0, 0, 0, 233} }",
+      "hex": "8080C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9C3A9",
+      "bits": 1040,
+      "canonical": true,
+      "clauses": ["30.6"],
+      "tags": ["charstring", "utf8string", "non-ascii"],
+      "breakdown": [
+        {"offset": 0, "length": 16, "bits": "1000000010000000", "path": "", "desc": "length determinant: 128 octets", "clause": "11.9.3.7"},
+        {"offset": 16, "length": 1024, "path": "", "desc": "UTF8String contents octets", "clause": "30.6"}
+      ]
+    },
+    {
+      "id": "UTF8StringBasic.Text.011",
+      "type": "Text",
+      "kind": "roundtrip",
+      "value": "line1\nline2\ttab",
+      "asn1": "{ \"line1\", {0, 10}, \"line2\", {0, 9}, \"tab\" }",
+      "hex": "0F6C696E65310A6C696E653209746162",
+      "bits": 128,
+      "canonical": true,
+      "clauses": ["30.6"],
+      "tags": ["charstring", "utf8string"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00001111", "path": "", "desc": "length determinant: 15 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 120, "path": "", "desc": "UTF8String contents octets", "clause": "30.6"}
+      ]
+    },
+    {
+      "id": "UTF8StringBasic.Text.012",
+      "type": "Text",
+      "kind": "roundtrip",
+      "value": "nul\u0000inside",
+      "asn1": "{ \"nul\", {0, 0}, \"inside\" }",
+      "hex": "0A6E756C00696E73696465",
+      "bits": 88,
+      "canonical": true,
+      "clauses": ["30.6"],
+      "tags": ["charstring", "utf8string", "control-characters"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00001010", "path": "", "desc": "length determinant: 10 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 80, "path": "", "desc": "UTF8String contents octets", "clause": "30.6"}
+      ]
+    },
+    {
+      "id": "UTF8StringBasic.InSequence.000",
+      "type": "InSequence",
+      "kind": "roundtrip",
+      "value": {"flag": true, "text": "abc", "n": 5},
+      "asn1": "{ flag TRUE, text \"abc\", n 5 }",
+      "hex": "81B0B131D0",
+      "bits": 36,
+      "canonical": true,
+      "clauses": ["30.6"],
+      "tags": ["charstring", "utf8string"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "flag", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 1, "length": 8, "bits": "00000011", "path": "text", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 9, "length": 24, "bits": "011000010110001001100011", "path": "text", "desc": "UTF8String contents octets", "clause": "30.6"},
+        {"offset": 33, "length": 3, "bits": "101", "path": "n", "desc": "constrained whole number 5, as 5-(0)=5 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 36, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "UTF8StringBasic.InSequence.001",
+      "type": "InSequence",
+      "kind": "roundtrip",
+      "value": {"flag": false, "text": "", "n": 0},
+      "asn1": "{ flag FALSE, text \"\", n 0 }",
+      "hex": "0000",
+      "bits": 12,
+      "canonical": true,
+      "clauses": ["30.6"],
+      "tags": ["charstring", "utf8string"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "flag", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 1, "length": 8, "bits": "00000000", "path": "text", "desc": "length determinant: 0 octets", "clause": "11.9.3.6"},
+        {"offset": 9, "length": 3, "bits": "000", "path": "n", "desc": "constrained whole number 0, as 0-(0)=0 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 12, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "UTF8StringBasic.InSequence.002",
+      "type": "InSequence",
+      "kind": "roundtrip",
+      "value": {"flag": true, "text": "\u00fc", "n": 7},
+      "asn1": "{ flag TRUE, text { {0, 0, 0, 252} }, n 7 }",
+      "hex": "8161DE70",
+      "bits": 28,
+      "canonical": true,
+      "clauses": ["30.6"],
+      "tags": ["charstring", "utf8string", "non-ascii"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "flag", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 1, "length": 8, "bits": "00000010", "path": "text", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 9, "length": 16, "bits": "1100001110111100", "path": "text", "desc": "UTF8String contents octets", "clause": "30.6"},
+        {"offset": 25, "length": 3, "bits": "111", "path": "n", "desc": "constrained whole number 7, as 7-(0)=7 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 28, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    }
+  ]
+}

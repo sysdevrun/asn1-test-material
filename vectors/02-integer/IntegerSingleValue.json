@@ -1,0 +1,173 @@
+{
+  "format": "asn1-test-material/1",
+  "encodingRules": "BASIC-PER UNALIGNED",
+  "module": "IntegerSingleValue",
+  "schema": "schemas/02-integer/IntegerSingleValue.asn",
+  "title": "INTEGER restricted to a single value",
+  "vectors": [
+    {
+      "id": "IntegerSingleValue.Only0.000",
+      "type": "Only0",
+      "kind": "roundtrip",
+      "value": 0,
+      "asn1": "0",
+      "hex": "00",
+      "bits": 0,
+      "canonical": true,
+      "clauses": ["13.2.1", "11.5.4"],
+      "tags": ["integer", "constrained", "zero-bits"],
+      "breakdown": [
+        {"offset": 0, "length": 0, "bits": "", "path": "", "desc": "single value 0: no bits", "clause": "13.2.1"},
+        {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "empty encoding replaced by a single zero octet", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "IntegerSingleValue.Only1.000",
+      "type": "Only1",
+      "kind": "roundtrip",
+      "value": 1,
+      "asn1": "1",
+      "hex": "00",
+      "bits": 0,
+      "canonical": true,
+      "clauses": ["13.2.1", "11.5.4"],
+      "tags": ["integer", "constrained", "zero-bits"],
+      "breakdown": [
+        {"offset": 0, "length": 0, "bits": "", "path": "", "desc": "single value 1: no bits", "clause": "13.2.1"},
+        {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "empty encoding replaced by a single zero octet", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "IntegerSingleValue.Only5.000",
+      "type": "Only5",
+      "kind": "roundtrip",
+      "value": 5,
+      "asn1": "5",
+      "hex": "00",
+      "bits": 0,
+      "canonical": true,
+      "clauses": ["13.2.1", "11.5.4"],
+      "tags": ["integer", "constrained", "zero-bits"],
+      "breakdown": [
+        {"offset": 0, "length": 0, "bits": "", "path": "", "desc": "single value 5: no bits", "clause": "13.2.1"},
+        {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "empty encoding replaced by a single zero octet", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "IntegerSingleValue.OnlyM1.000",
+      "type": "OnlyM1",
+      "kind": "roundtrip",
+      "value": -1,
+      "asn1": "-1",
+      "hex": "00",
+      "bits": 0,
+      "canonical": true,
+      "clauses": ["13.2.1", "11.5.4"],
+      "tags": ["integer", "constrained", "zero-bits"],
+      "breakdown": [
+        {"offset": 0, "length": 0, "bits": "", "path": "", "desc": "single value -1: no bits", "clause": "13.2.1"},
+        {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "empty encoding replaced by a single zero octet", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "IntegerSingleValue.Only255.000",
+      "type": "Only255",
+      "kind": "roundtrip",
+      "value": 255,
+      "asn1": "255",
+      "hex": "00",
+      "bits": 0,
+      "canonical": true,
+      "clauses": ["13.2.1", "11.5.4"],
+      "tags": ["integer", "constrained", "zero-bits"],
+      "breakdown": [
+        {"offset": 0, "length": 0, "bits": "", "path": "", "desc": "single value 255: no bits", "clause": "13.2.1"},
+        {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "empty encoding replaced by a single zero octet", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "IntegerSingleValue.Only65536.000",
+      "type": "Only65536",
+      "kind": "roundtrip",
+      "value": 65536,
+      "asn1": "65536",
+      "hex": "00",
+      "bits": 0,
+      "canonical": true,
+      "clauses": ["13.2.1", "11.5.4"],
+      "tags": ["integer", "constrained", "zero-bits"],
+      "breakdown": [
+        {"offset": 0, "length": 0, "bits": "", "path": "", "desc": "single value 65536: no bits", "clause": "13.2.1"},
+        {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "empty encoding replaced by a single zero octet", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "IntegerSingleValue.OnlyM1000000.000",
+      "type": "OnlyM1000000",
+      "kind": "roundtrip",
+      "value": -1000000,
+      "asn1": "-1000000",
+      "hex": "00",
+      "bits": 0,
+      "canonical": true,
+      "clauses": ["13.2.1", "11.5.4"],
+      "tags": ["integer", "constrained", "zero-bits"],
+      "breakdown": [
+        {"offset": 0, "length": 0, "bits": "", "path": "", "desc": "single value -1000000: no bits", "clause": "13.2.1"},
+        {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "empty encoding replaced by a single zero octet", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "IntegerSingleValue.Only1099511627776.000",
+      "type": "Only1099511627776",
+      "kind": "roundtrip",
+      "value": 1099511627776,
+      "asn1": "1099511627776",
+      "hex": "00",
+      "bits": 0,
+      "canonical": true,
+      "clauses": ["13.2.1", "11.5.4"],
+      "tags": ["integer", "constrained", "zero-bits"],
+      "breakdown": [
+        {"offset": 0, "length": 0, "bits": "", "path": "", "desc": "single value 1099511627776: no bits", "clause": "13.2.1"},
+        {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "empty encoding replaced by a single zero octet", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "IntegerSingleValue.InSequence.000",
+      "type": "InSequence",
+      "kind": "roundtrip",
+      "value": {"a": true, "k": 7, "b": true},
+      "asn1": "{ a TRUE, k 7, b TRUE }",
+      "hex": "C0",
+      "bits": 2,
+      "canonical": true,
+      "clauses": ["13.2.1", "11.5.4"],
+      "tags": ["integer", "constrained", "zero-bits"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "a", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 1, "length": 0, "bits": "", "path": "k", "desc": "single value 7: no bits", "clause": "13.2.1"},
+        {"offset": 1, "length": 1, "bits": "1", "path": "b", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 2, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "IntegerSingleValue.InSequence.001",
+      "type": "InSequence",
+      "kind": "roundtrip",
+      "value": {"a": false, "k": 7, "b": true},
+      "asn1": "{ a FALSE, k 7, b TRUE }",
+      "hex": "40",
+      "bits": 2,
+      "canonical": true,
+      "clauses": ["13.2.1", "11.5.4"],
+      "tags": ["integer", "constrained", "zero-bits"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "a", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 1, "length": 0, "bits": "", "path": "k", "desc": "single value 7: no bits", "clause": "13.2.1"},
+        {"offset": 1, "length": 1, "bits": "1", "path": "b", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 2, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    }
+  ]
+}

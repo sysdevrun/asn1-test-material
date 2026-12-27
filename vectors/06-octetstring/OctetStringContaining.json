@@ -1,0 +1,78 @@
+{
+  "format": "asn1-test-material/1",
+  "encodingRules": "BASIC-PER UNALIGNED",
+  "module": "OctetStringContaining",
+  "schema": "schemas/06-octetstring/OctetStringContaining.asn",
+  "title": "OCTET STRING with a contents constraint",
+  "vectors": [
+    {
+      "id": "OctetStringContaining.Inner.000",
+      "type": "Inner",
+      "kind": "roundtrip",
+      "value": {"a": 5, "b": true},
+      "asn1": "{ a 5, b TRUE }",
+      "hex": "B0",
+      "bits": 4,
+      "canonical": true,
+      "clauses": ["11.1.1", "17.8"],
+      "tags": ["octetstring", "containing"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "101", "path": "a", "desc": "constrained whole number 5, as 5-(0)=5 in 3 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 3, "length": 1, "bits": "1", "path": "b", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "OctetStringContaining.Wrapped.000",
+      "type": "Wrapped",
+      "kind": "roundtrip",
+      "note": "contains Inner { a 5, b TRUE }: four bits padded to one octet",
+      "value": "B0",
+      "asn1": "'B0'H",
+      "hex": "01B0",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["11.1.1", "17.8"],
+      "tags": ["octetstring", "containing"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "10110000", "path": "", "desc": "octet string value (1 octets)", "clause": "17"}
+      ]
+    },
+    {
+      "id": "OctetStringContaining.WrappedNull.000",
+      "type": "WrappedNull",
+      "kind": "roundtrip",
+      "note": "contains NULL: the empty encoding becomes one zero octet",
+      "value": "00",
+      "asn1": "'00'H",
+      "hex": "0100",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["11.1.1", "17.8"],
+      "tags": ["octetstring", "containing"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "00000000", "path": "", "desc": "octet string value (1 octets)", "clause": "17"}
+      ]
+    },
+    {
+      "id": "OctetStringContaining.WrappedSized.000",
+      "type": "WrappedSized",
+      "kind": "roundtrip",
+      "note": "the size constraint stays PER-visible",
+      "value": "B0",
+      "asn1": "'B0'H",
+      "hex": "2C00",
+      "bits": 10,
+      "canonical": true,
+      "clauses": ["11.1.1", "17.8"],
+      "tags": ["octetstring", "containing"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "00", "path": "", "desc": "length determinant: 1 octets, as 1-1=0 in 2 bits (range 1..4)", "clause": "11.9.4.1"},
+        {"offset": 2, "length": 8, "bits": "10110000", "path": "", "desc": "octet string value (1 octets)", "clause": "17"},
+        {"offset": 10, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "format": "asn1-test-material/1",
+  "encodingRules": "BASIC-PER UNALIGNED",
+  "module": "UniversalStringBasic",
+  "schema": "schemas/07-charstring-known/UniversalStringBasic.asn",
+  "title": "UniversalString",
+  "vectors": [
+    {
+      "id": "UniversalStringBasic.Text.000",
+      "type": "Text",
+      "kind": "roundtrip",
+      "value": "",
+      "asn1": "\"\"",
+      "hex": "00",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.3"],
+      "tags": ["charstring", "universalstring", "non-ascii"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "length determinant: 0 characters", "clause": "11.9.3.6"}
+      ]
+    },
+    {
+      "id": "UniversalStringBasic.Text.001",
+      "type": "Text",
+      "kind": "roundtrip",
+      "value": "A",
+      "asn1": "\"A\"",
+      "hex": "0100000041",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.3"],
+      "tags": ["charstring", "universalstring", "non-ascii"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 32, "bits": "00000000000000000000000001000001", "path": "", "desc": "1 characters x 32 bits; N=4294967296 characters, b=32, character values used directly (30.5.4 a)", "clause": "30.5"}
+      ]
+    },
+    {
+      "id": "UniversalStringBasic.Text.002",
+      "type": "Text",
+      "kind": "roundtrip",
+      "value": "hello",
+      "asn1": "\"hello\"",
+      "hex": "0500000068000000650000006C0000006C0000006F",
+      "bits": 168,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.3"],
+      "tags": ["charstring", "universalstring", "non-ascii"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000101", "path": "", "desc": "length determinant: 5 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 160, "path": "", "desc": "5 characters x 32 bits; N=4294967296 characters, b=32, character values used directly (30.5.4 a)", "clause": "30.5"}
+      ]
+    },
+    {
+      "id": "UniversalStringBasic.Text.003",
+      "type": "Text",
+      "kind": "roundtrip",
+      "note": "Latin-1 character",
+      "value": "caf\u00e9",
+      "asn1": "{ \"caf\", {0, 0, 0, 233} }",
+      "hex": "04000000630000006100000066000000E9",
+      "bits": 136,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.3"],
+      "tags": ["charstring", "universalstring", "non-ascii"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 128, "path": "", "desc": "4 characters x 32 bits; N=4294967296 characters, b=32, character values used directly (30.5.4 a)", "clause": "30.5"}
+      ]
+    },
+    {
+      "id": "UniversalStringBasic.Text.004",
+      "type": "Text",
+      "kind": "roundtrip",
+      "note": "CJK",
+      "value": "\u4e2d\u6587",
+      "asn1": "{ {0, 0, 78, 45}, {0, 0, 101, 135} }",
+      "hex": "0200004E2D00006587",
+      "bits": 72,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.3"],
+      "tags": ["charstring", "universalstring", "non-ascii"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 64, "bits": "0000000000000000010011100010110100000000000000000110010110000111", "path": "", "desc": "2 characters x 32 bits; N=4294967296 characters, b=32, character values used directly (30.5.4 a)", "clause": "30.5"}
+      ]
+    },
+    {
+      "id": "UniversalStringBasic.Text.005",
+      "type": "Text",
+      "kind": "roundtrip",
+      "note": "character outside the BMP (U+1F600)",
+      "value": "\ud83d\ude00",
+      "asn1": "{ {0, 1, 246, 0} }",
+      "hex": "010001F600",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.3"],
+      "tags": ["charstring", "universalstring", "non-ascii", "astral"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 32, "bits": "00000000000000011111011000000000", "path": "", "desc": "1 characters x 32 bits; N=4294967296 characters, b=32, character values used directly (30.5.4 a)", "clause": "30.5"}
+      ]
+    },
+    {
+      "id": "UniversalStringBasic.Text.006",
+      "type": "Text",
+      "kind": "roundtrip",
+      "value": "a\ud83d\ude00b\ud800\udf48",
+      "asn1": "{ \"a\", {0, 1, 246, 0}, \"b\", {0, 1, 3, 72} }",
+      "hex": "04000000610001F6000000006200010348",
+      "bits": 136,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.3"],
+      "tags": ["charstring", "universalstring", "non-ascii", "astral"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 128, "path": "", "desc": "4 characters x 32 bits; N=4294967296 characters, b=32, character values used directly (30.5.4 a)", "clause": "30.5"}
+      ]
+    },
+    {
+      "id": "UniversalStringBasic.Text.007",
+      "type": "Text",
+      "kind": "roundtrip",
+      "note": "last Unicode code point",
+      "value": "\udbff\udfff",
+      "asn1": "{ {0, 16, 255, 255} }",
+      "hex": "010010FFFF",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.3"],
+      "tags": ["charstring", "universalstring", "non-ascii", "astral", "noncharacter"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 32, "bits": "00000000000100001111111111111111", "path": "", "desc": "1 characters x 32 bits; N=4294967296 characters, b=32, character values used directly (30.5.4 a)", "clause": "30.5"}
+      ]
+    },
+    {
+      "id": "UniversalStringBasic.Fixed1.000",
+      "type": "Fixed1",
+      "kind": "roundtrip",
+      "value": "A",
+      "asn1": "\"A\"",
+      "hex": "00000041",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.3"],
+      "tags": ["charstring", "universalstring"],
+      "breakdown": [
+        {"offset": 0, "length": 32, "bits": "00000000000000000000000001000001", "path": "", "desc": "1 characters x 32 bits; N=4294967296 characters, b=32, character values used directly (30.5.4 a)", "clause": "30.5"}
+      ]
+    },
+    {
+      "id": "UniversalStringBasic.Fixed1.001",
+      "type": "Fixed1",
+      "kind": "roundtrip",
+      "value": "\ud83d\ude00",
+      "asn1": "{ {0, 1, 246, 0} }",
+      "hex": "0001F600",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.3"],
+      "tags": ["charstring", "universalstring", "astral", "non-ascii"],
+      "breakdown": [
+        {"offset": 0, "length": 32, "bits": "00000000000000011111011000000000", "path": "", "desc": "1 characters x 32 bits; N=4294967296 characters, b=32, character values used directly (30.5.4 a)", "clause": "30.5"}
+      ]
+    },
+    {
+      "id": "UniversalStringBasic.Max5.000",
+      "type": "Max5",
+      "kind": "roundtrip",
+      "value": "",
+      "asn1": "\"\"",
+      "hex": "00",
+      "bits": 3,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.3"],
+      "tags": ["charstring", "universalstring"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "000", "path": "", "desc": "length determinant: 0 characters, as 0-0=0 in 3 bits (range 0..5)", "clause": "11.9.4.1"},
+        {"offset": 3, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "UniversalStringBasic.Max5.001",
+      "type": "Max5",
+      "kind": "roundtrip",
+      "value": "abcde",
+      "asn1": "\"abcde\"",
+      "hex": "A000000C2000000C4000000C6000000C8000000CA0",
+      "bits": 163,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.3"],
+      "tags": ["charstring", "universalstring"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "101", "path": "", "desc": "length determinant: 5 characters, as 5-0=5 in 3 bits (range 0..5)", "clause": "11.9.4.1"},
+        {"offset": 3, "length": 160, "path": "", "desc": "5 characters x 32 bits; N=4294967296 characters, b=32, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 163, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "UniversalStringBasic.Ascii.000",
+      "type": "Ascii",
+      "kind": "roundtrip",
+      "value": "",
+      "asn1": "\"\"",
+      "hex": "00",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.3"],
+      "tags": ["charstring", "universalstring"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "length determinant: 0 characters", "clause": "11.9.3.6"}
+      ]
+    },
+    {
+      "id": "UniversalStringBasic.Ascii.001",
+      "type": "Ascii",
+      "kind": "roundtrip",
+      "value": "plain ASCII text",
+      "asn1": "\"plain ASCII text\"",
+      "hex": "10000000700000006C00000061000000690000006E0000002000000041000000530000004300000049000000490000002000000074000000650000007800000074",
+      "bits": 520,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.3"],
+      "tags": ["charstring", "universalstring"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00010000", "path": "", "desc": "length determinant: 16 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 512, "path": "", "desc": "16 characters x 32 bits; N=4294967296 characters, b=32, character values used directly (30.5.4 a)", "clause": "30.5"}
+      ]
+    }
+  ]
+}

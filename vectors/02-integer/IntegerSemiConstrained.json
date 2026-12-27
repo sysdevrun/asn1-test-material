@@ -1,0 +1,2457 @@
+{
+  "format": "asn1-test-material/1",
+  "encodingRules": "BASIC-PER UNALIGNED",
+  "module": "IntegerSemiConstrained",
+  "schema": "schemas/02-integer/IntegerSemiConstrained.asn",
+  "title": "Semi-constrained INTEGER (lower bound only)",
+  "vectors": [
+    {
+      "id": "IntegerSemiConstrained.From0.000",
+      "type": "From0",
+      "kind": "roundtrip",
+      "value": 0,
+      "asn1": "0",
+      "hex": "0100",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "00000000", "path": "", "desc": "semi-constrained whole number 0, as 0-(0)=0", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From0.001",
+      "type": "From0",
+      "kind": "roundtrip",
+      "value": 1,
+      "asn1": "1",
+      "hex": "0101",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "00000001", "path": "", "desc": "semi-constrained whole number 1, as 1-(0)=1", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From0.002",
+      "type": "From0",
+      "kind": "roundtrip",
+      "value": 127,
+      "asn1": "127",
+      "hex": "017F",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "01111111", "path": "", "desc": "semi-constrained whole number 127, as 127-(0)=127", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From0.003",
+      "type": "From0",
+      "kind": "roundtrip",
+      "value": 128,
+      "asn1": "128",
+      "hex": "0180",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "10000000", "path": "", "desc": "semi-constrained whole number 128, as 128-(0)=128", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From0.004",
+      "type": "From0",
+      "kind": "roundtrip",
+      "value": 255,
+      "asn1": "255",
+      "hex": "01FF",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "11111111", "path": "", "desc": "semi-constrained whole number 255, as 255-(0)=255", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From0.005",
+      "type": "From0",
+      "kind": "roundtrip",
+      "value": 256,
+      "asn1": "256",
+      "hex": "020100",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 16, "bits": "0000000100000000", "path": "", "desc": "semi-constrained whole number 256, as 256-(0)=256", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From0.006",
+      "type": "From0",
+      "kind": "roundtrip",
+      "value": 32767,
+      "asn1": "32767",
+      "hex": "027FFF",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 16, "bits": "0111111111111111", "path": "", "desc": "semi-constrained whole number 32767, as 32767-(0)=32767", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From0.007",
+      "type": "From0",
+      "kind": "roundtrip",
+      "value": 32768,
+      "asn1": "32768",
+      "hex": "028000",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 16, "bits": "1000000000000000", "path": "", "desc": "semi-constrained whole number 32768, as 32768-(0)=32768", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From0.008",
+      "type": "From0",
+      "kind": "roundtrip",
+      "value": 65535,
+      "asn1": "65535",
+      "hex": "02FFFF",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 16, "bits": "1111111111111111", "path": "", "desc": "semi-constrained whole number 65535, as 65535-(0)=65535", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From0.009",
+      "type": "From0",
+      "kind": "roundtrip",
+      "value": 65536,
+      "asn1": "65536",
+      "hex": "03010000",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 24, "bits": "000000010000000000000000", "path": "", "desc": "semi-constrained whole number 65536, as 65536-(0)=65536", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From0.010",
+      "type": "From0",
+      "kind": "roundtrip",
+      "value": 16777215,
+      "asn1": "16777215",
+      "hex": "03FFFFFF",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 24, "bits": "111111111111111111111111", "path": "", "desc": "semi-constrained whole number 16777215, as 16777215-(0)=16777215", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From0.011",
+      "type": "From0",
+      "kind": "roundtrip",
+      "value": 16777216,
+      "asn1": "16777216",
+      "hex": "0401000000",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 32, "bits": "00000001000000000000000000000000", "path": "", "desc": "semi-constrained whole number 16777216, as 16777216-(0)=16777216", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From0.012",
+      "type": "From0",
+      "kind": "roundtrip",
+      "value": 2147483647,
+      "asn1": "2147483647",
+      "hex": "047FFFFFFF",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 32, "bits": "01111111111111111111111111111111", "path": "", "desc": "semi-constrained whole number 2147483647, as 2147483647-(0)=2147483647", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From0.013",
+      "type": "From0",
+      "kind": "roundtrip",
+      "value": 2147483648,
+      "asn1": "2147483648",
+      "hex": "0480000000",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 32, "bits": "10000000000000000000000000000000", "path": "", "desc": "semi-constrained whole number 2147483648, as 2147483648-(0)=2147483648", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From0.014",
+      "type": "From0",
+      "kind": "roundtrip",
+      "value": 4294967295,
+      "asn1": "4294967295",
+      "hex": "04FFFFFFFF",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 32, "bits": "11111111111111111111111111111111", "path": "", "desc": "semi-constrained whole number 4294967295, as 4294967295-(0)=4294967295", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From0.015",
+      "type": "From0",
+      "kind": "roundtrip",
+      "value": 4294967296,
+      "asn1": "4294967296",
+      "hex": "050100000000",
+      "bits": 48,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000101", "path": "", "desc": "length determinant: 5 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 40, "bits": "0000000100000000000000000000000000000000", "path": "", "desc": "semi-constrained whole number 4294967296, as 4294967296-(0)=4294967296", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From0.016",
+      "type": "From0",
+      "kind": "roundtrip",
+      "value": 1099511627776,
+      "asn1": "1099511627776",
+      "hex": "06010000000000",
+      "bits": 56,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000110", "path": "", "desc": "length determinant: 6 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 48, "bits": "000000010000000000000000000000000000000000000000", "path": "", "desc": "semi-constrained whole number 1099511627776, as 1099511627776-(0)=1099511627776", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From1.000",
+      "type": "From1",
+      "kind": "roundtrip",
+      "value": 1,
+      "asn1": "1",
+      "hex": "0100",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "00000000", "path": "", "desc": "semi-constrained whole number 1, as 1-(1)=0", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From1.001",
+      "type": "From1",
+      "kind": "roundtrip",
+      "value": 2,
+      "asn1": "2",
+      "hex": "0101",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "00000001", "path": "", "desc": "semi-constrained whole number 2, as 2-(1)=1", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From1.002",
+      "type": "From1",
+      "kind": "roundtrip",
+      "value": 128,
+      "asn1": "128",
+      "hex": "017F",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "01111111", "path": "", "desc": "semi-constrained whole number 128, as 128-(1)=127", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From1.003",
+      "type": "From1",
+      "kind": "roundtrip",
+      "value": 129,
+      "asn1": "129",
+      "hex": "0180",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "10000000", "path": "", "desc": "semi-constrained whole number 129, as 129-(1)=128", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From1.004",
+      "type": "From1",
+      "kind": "roundtrip",
+      "value": 256,
+      "asn1": "256",
+      "hex": "01FF",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "11111111", "path": "", "desc": "semi-constrained whole number 256, as 256-(1)=255", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From1.005",
+      "type": "From1",
+      "kind": "roundtrip",
+      "value": 257,
+      "asn1": "257",
+      "hex": "020100",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 16, "bits": "0000000100000000", "path": "", "desc": "semi-constrained whole number 257, as 257-(1)=256", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From1.006",
+      "type": "From1",
+      "kind": "roundtrip",
+      "value": 32768,
+      "asn1": "32768",
+      "hex": "027FFF",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 16, "bits": "0111111111111111", "path": "", "desc": "semi-constrained whole number 32768, as 32768-(1)=32767", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From1.007",
+      "type": "From1",
+      "kind": "roundtrip",
+      "value": 32769,
+      "asn1": "32769",
+      "hex": "028000",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 16, "bits": "1000000000000000", "path": "", "desc": "semi-constrained whole number 32769, as 32769-(1)=32768", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From1.008",
+      "type": "From1",
+      "kind": "roundtrip",
+      "value": 65536,
+      "asn1": "65536",
+      "hex": "02FFFF",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 16, "bits": "1111111111111111", "path": "", "desc": "semi-constrained whole number 65536, as 65536-(1)=65535", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From1.009",
+      "type": "From1",
+      "kind": "roundtrip",
+      "value": 65537,
+      "asn1": "65537",
+      "hex": "03010000",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 24, "bits": "000000010000000000000000", "path": "", "desc": "semi-constrained whole number 65537, as 65537-(1)=65536", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From1.010",
+      "type": "From1",
+      "kind": "roundtrip",
+      "value": 16777216,
+      "asn1": "16777216",
+      "hex": "03FFFFFF",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 24, "bits": "111111111111111111111111", "path": "", "desc": "semi-constrained whole number 16777216, as 16777216-(1)=16777215", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From1.011",
+      "type": "From1",
+      "kind": "roundtrip",
+      "value": 16777217,
+      "asn1": "16777217",
+      "hex": "0401000000",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 32, "bits": "00000001000000000000000000000000", "path": "", "desc": "semi-constrained whole number 16777217, as 16777217-(1)=16777216", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From1.012",
+      "type": "From1",
+      "kind": "roundtrip",
+      "value": 2147483648,
+      "asn1": "2147483648",
+      "hex": "047FFFFFFF",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 32, "bits": "01111111111111111111111111111111", "path": "", "desc": "semi-constrained whole number 2147483648, as 2147483648-(1)=2147483647", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From1.013",
+      "type": "From1",
+      "kind": "roundtrip",
+      "value": 2147483649,
+      "asn1": "2147483649",
+      "hex": "0480000000",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 32, "bits": "10000000000000000000000000000000", "path": "", "desc": "semi-constrained whole number 2147483649, as 2147483649-(1)=2147483648", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From1.014",
+      "type": "From1",
+      "kind": "roundtrip",
+      "value": 4294967296,
+      "asn1": "4294967296",
+      "hex": "04FFFFFFFF",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 32, "bits": "11111111111111111111111111111111", "path": "", "desc": "semi-constrained whole number 4294967296, as 4294967296-(1)=4294967295", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From1.015",
+      "type": "From1",
+      "kind": "roundtrip",
+      "value": 4294967297,
+      "asn1": "4294967297",
+      "hex": "050100000000",
+      "bits": 48,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000101", "path": "", "desc": "length determinant: 5 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 40, "bits": "0000000100000000000000000000000000000000", "path": "", "desc": "semi-constrained whole number 4294967297, as 4294967297-(1)=4294967296", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From1.016",
+      "type": "From1",
+      "kind": "roundtrip",
+      "value": 1099511627777,
+      "asn1": "1099511627777",
+      "hex": "06010000000000",
+      "bits": 56,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000110", "path": "", "desc": "length determinant: 6 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 48, "bits": "000000010000000000000000000000000000000000000000", "path": "", "desc": "semi-constrained whole number 1099511627777, as 1099511627777-(1)=1099511627776", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM1.000",
+      "type": "FromM1",
+      "kind": "roundtrip",
+      "value": -1,
+      "asn1": "-1",
+      "hex": "0100",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "00000000", "path": "", "desc": "semi-constrained whole number -1, as -1-(-1)=0", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM1.001",
+      "type": "FromM1",
+      "kind": "roundtrip",
+      "value": 0,
+      "asn1": "0",
+      "hex": "0101",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "00000001", "path": "", "desc": "semi-constrained whole number 0, as 0-(-1)=1", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM1.002",
+      "type": "FromM1",
+      "kind": "roundtrip",
+      "value": 126,
+      "asn1": "126",
+      "hex": "017F",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "01111111", "path": "", "desc": "semi-constrained whole number 126, as 126-(-1)=127", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM1.003",
+      "type": "FromM1",
+      "kind": "roundtrip",
+      "value": 127,
+      "asn1": "127",
+      "hex": "0180",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "10000000", "path": "", "desc": "semi-constrained whole number 127, as 127-(-1)=128", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM1.004",
+      "type": "FromM1",
+      "kind": "roundtrip",
+      "value": 254,
+      "asn1": "254",
+      "hex": "01FF",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "11111111", "path": "", "desc": "semi-constrained whole number 254, as 254-(-1)=255", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM1.005",
+      "type": "FromM1",
+      "kind": "roundtrip",
+      "value": 255,
+      "asn1": "255",
+      "hex": "020100",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 16, "bits": "0000000100000000", "path": "", "desc": "semi-constrained whole number 255, as 255-(-1)=256", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM1.006",
+      "type": "FromM1",
+      "kind": "roundtrip",
+      "value": 32766,
+      "asn1": "32766",
+      "hex": "027FFF",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 16, "bits": "0111111111111111", "path": "", "desc": "semi-constrained whole number 32766, as 32766-(-1)=32767", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM1.007",
+      "type": "FromM1",
+      "kind": "roundtrip",
+      "value": 32767,
+      "asn1": "32767",
+      "hex": "028000",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 16, "bits": "1000000000000000", "path": "", "desc": "semi-constrained whole number 32767, as 32767-(-1)=32768", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM1.008",
+      "type": "FromM1",
+      "kind": "roundtrip",
+      "value": 65534,
+      "asn1": "65534",
+      "hex": "02FFFF",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 16, "bits": "1111111111111111", "path": "", "desc": "semi-constrained whole number 65534, as 65534-(-1)=65535", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM1.009",
+      "type": "FromM1",
+      "kind": "roundtrip",
+      "value": 65535,
+      "asn1": "65535",
+      "hex": "03010000",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 24, "bits": "000000010000000000000000", "path": "", "desc": "semi-constrained whole number 65535, as 65535-(-1)=65536", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM1.010",
+      "type": "FromM1",
+      "kind": "roundtrip",
+      "value": 16777214,
+      "asn1": "16777214",
+      "hex": "03FFFFFF",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 24, "bits": "111111111111111111111111", "path": "", "desc": "semi-constrained whole number 16777214, as 16777214-(-1)=16777215", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM1.011",
+      "type": "FromM1",
+      "kind": "roundtrip",
+      "value": 16777215,
+      "asn1": "16777215",
+      "hex": "0401000000",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 32, "bits": "00000001000000000000000000000000", "path": "", "desc": "semi-constrained whole number 16777215, as 16777215-(-1)=16777216", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM1.012",
+      "type": "FromM1",
+      "kind": "roundtrip",
+      "value": 2147483646,
+      "asn1": "2147483646",
+      "hex": "047FFFFFFF",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 32, "bits": "01111111111111111111111111111111", "path": "", "desc": "semi-constrained whole number 2147483646, as 2147483646-(-1)=2147483647", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM1.013",
+      "type": "FromM1",
+      "kind": "roundtrip",
+      "value": 2147483647,
+      "asn1": "2147483647",
+      "hex": "0480000000",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 32, "bits": "10000000000000000000000000000000", "path": "", "desc": "semi-constrained whole number 2147483647, as 2147483647-(-1)=2147483648", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM1.014",
+      "type": "FromM1",
+      "kind": "roundtrip",
+      "value": 4294967294,
+      "asn1": "4294967294",
+      "hex": "04FFFFFFFF",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 32, "bits": "11111111111111111111111111111111", "path": "", "desc": "semi-constrained whole number 4294967294, as 4294967294-(-1)=4294967295", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM1.015",
+      "type": "FromM1",
+      "kind": "roundtrip",
+      "value": 4294967295,
+      "asn1": "4294967295",
+      "hex": "050100000000",
+      "bits": 48,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000101", "path": "", "desc": "length determinant: 5 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 40, "bits": "0000000100000000000000000000000000000000", "path": "", "desc": "semi-constrained whole number 4294967295, as 4294967295-(-1)=4294967296", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM1.016",
+      "type": "FromM1",
+      "kind": "roundtrip",
+      "value": 1099511627775,
+      "asn1": "1099511627775",
+      "hex": "06010000000000",
+      "bits": 56,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000110", "path": "", "desc": "length determinant: 6 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 48, "bits": "000000010000000000000000000000000000000000000000", "path": "", "desc": "semi-constrained whole number 1099511627775, as 1099511627775-(-1)=1099511627776", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From100.000",
+      "type": "From100",
+      "kind": "roundtrip",
+      "value": 100,
+      "asn1": "100",
+      "hex": "0100",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "00000000", "path": "", "desc": "semi-constrained whole number 100, as 100-(100)=0", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From100.001",
+      "type": "From100",
+      "kind": "roundtrip",
+      "value": 101,
+      "asn1": "101",
+      "hex": "0101",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "00000001", "path": "", "desc": "semi-constrained whole number 101, as 101-(100)=1", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From100.002",
+      "type": "From100",
+      "kind": "roundtrip",
+      "value": 227,
+      "asn1": "227",
+      "hex": "017F",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "01111111", "path": "", "desc": "semi-constrained whole number 227, as 227-(100)=127", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From100.003",
+      "type": "From100",
+      "kind": "roundtrip",
+      "value": 228,
+      "asn1": "228",
+      "hex": "0180",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "10000000", "path": "", "desc": "semi-constrained whole number 228, as 228-(100)=128", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From100.004",
+      "type": "From100",
+      "kind": "roundtrip",
+      "value": 355,
+      "asn1": "355",
+      "hex": "01FF",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "11111111", "path": "", "desc": "semi-constrained whole number 355, as 355-(100)=255", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From100.005",
+      "type": "From100",
+      "kind": "roundtrip",
+      "value": 356,
+      "asn1": "356",
+      "hex": "020100",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 16, "bits": "0000000100000000", "path": "", "desc": "semi-constrained whole number 356, as 356-(100)=256", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From100.006",
+      "type": "From100",
+      "kind": "roundtrip",
+      "value": 32867,
+      "asn1": "32867",
+      "hex": "027FFF",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 16, "bits": "0111111111111111", "path": "", "desc": "semi-constrained whole number 32867, as 32867-(100)=32767", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From100.007",
+      "type": "From100",
+      "kind": "roundtrip",
+      "value": 32868,
+      "asn1": "32868",
+      "hex": "028000",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 16, "bits": "1000000000000000", "path": "", "desc": "semi-constrained whole number 32868, as 32868-(100)=32768", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From100.008",
+      "type": "From100",
+      "kind": "roundtrip",
+      "value": 65635,
+      "asn1": "65635",
+      "hex": "02FFFF",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 16, "bits": "1111111111111111", "path": "", "desc": "semi-constrained whole number 65635, as 65635-(100)=65535", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From100.009",
+      "type": "From100",
+      "kind": "roundtrip",
+      "value": 65636,
+      "asn1": "65636",
+      "hex": "03010000",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 24, "bits": "000000010000000000000000", "path": "", "desc": "semi-constrained whole number 65636, as 65636-(100)=65536", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From100.010",
+      "type": "From100",
+      "kind": "roundtrip",
+      "value": 16777315,
+      "asn1": "16777315",
+      "hex": "03FFFFFF",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 24, "bits": "111111111111111111111111", "path": "", "desc": "semi-constrained whole number 16777315, as 16777315-(100)=16777215", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From100.011",
+      "type": "From100",
+      "kind": "roundtrip",
+      "value": 16777316,
+      "asn1": "16777316",
+      "hex": "0401000000",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 32, "bits": "00000001000000000000000000000000", "path": "", "desc": "semi-constrained whole number 16777316, as 16777316-(100)=16777216", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From100.012",
+      "type": "From100",
+      "kind": "roundtrip",
+      "value": 2147483747,
+      "asn1": "2147483747",
+      "hex": "047FFFFFFF",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 32, "bits": "01111111111111111111111111111111", "path": "", "desc": "semi-constrained whole number 2147483747, as 2147483747-(100)=2147483647", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From100.013",
+      "type": "From100",
+      "kind": "roundtrip",
+      "value": 2147483748,
+      "asn1": "2147483748",
+      "hex": "0480000000",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 32, "bits": "10000000000000000000000000000000", "path": "", "desc": "semi-constrained whole number 2147483748, as 2147483748-(100)=2147483648", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From100.014",
+      "type": "From100",
+      "kind": "roundtrip",
+      "value": 4294967395,
+      "asn1": "4294967395",
+      "hex": "04FFFFFFFF",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 32, "bits": "11111111111111111111111111111111", "path": "", "desc": "semi-constrained whole number 4294967395, as 4294967395-(100)=4294967295", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From100.015",
+      "type": "From100",
+      "kind": "roundtrip",
+      "value": 4294967396,
+      "asn1": "4294967396",
+      "hex": "050100000000",
+      "bits": 48,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000101", "path": "", "desc": "length determinant: 5 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 40, "bits": "0000000100000000000000000000000000000000", "path": "", "desc": "semi-constrained whole number 4294967396, as 4294967396-(100)=4294967296", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From100.016",
+      "type": "From100",
+      "kind": "roundtrip",
+      "value": 1099511627876,
+      "asn1": "1099511627876",
+      "hex": "06010000000000",
+      "bits": 56,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000110", "path": "", "desc": "length determinant: 6 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 48, "bits": "000000010000000000000000000000000000000000000000", "path": "", "desc": "semi-constrained whole number 1099511627876, as 1099511627876-(100)=1099511627776", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM100.000",
+      "type": "FromM100",
+      "kind": "roundtrip",
+      "value": -100,
+      "asn1": "-100",
+      "hex": "0100",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "00000000", "path": "", "desc": "semi-constrained whole number -100, as -100-(-100)=0", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM100.001",
+      "type": "FromM100",
+      "kind": "roundtrip",
+      "value": -99,
+      "asn1": "-99",
+      "hex": "0101",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "00000001", "path": "", "desc": "semi-constrained whole number -99, as -99-(-100)=1", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM100.002",
+      "type": "FromM100",
+      "kind": "roundtrip",
+      "value": 27,
+      "asn1": "27",
+      "hex": "017F",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "01111111", "path": "", "desc": "semi-constrained whole number 27, as 27-(-100)=127", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM100.003",
+      "type": "FromM100",
+      "kind": "roundtrip",
+      "value": 28,
+      "asn1": "28",
+      "hex": "0180",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "10000000", "path": "", "desc": "semi-constrained whole number 28, as 28-(-100)=128", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM100.004",
+      "type": "FromM100",
+      "kind": "roundtrip",
+      "value": 155,
+      "asn1": "155",
+      "hex": "01FF",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "11111111", "path": "", "desc": "semi-constrained whole number 155, as 155-(-100)=255", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM100.005",
+      "type": "FromM100",
+      "kind": "roundtrip",
+      "value": 156,
+      "asn1": "156",
+      "hex": "020100",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 16, "bits": "0000000100000000", "path": "", "desc": "semi-constrained whole number 156, as 156-(-100)=256", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM100.006",
+      "type": "FromM100",
+      "kind": "roundtrip",
+      "value": 32667,
+      "asn1": "32667",
+      "hex": "027FFF",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 16, "bits": "0111111111111111", "path": "", "desc": "semi-constrained whole number 32667, as 32667-(-100)=32767", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM100.007",
+      "type": "FromM100",
+      "kind": "roundtrip",
+      "value": 32668,
+      "asn1": "32668",
+      "hex": "028000",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 16, "bits": "1000000000000000", "path": "", "desc": "semi-constrained whole number 32668, as 32668-(-100)=32768", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM100.008",
+      "type": "FromM100",
+      "kind": "roundtrip",
+      "value": 65435,
+      "asn1": "65435",
+      "hex": "02FFFF",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 16, "bits": "1111111111111111", "path": "", "desc": "semi-constrained whole number 65435, as 65435-(-100)=65535", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM100.009",
+      "type": "FromM100",
+      "kind": "roundtrip",
+      "value": 65436,
+      "asn1": "65436",
+      "hex": "03010000",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 24, "bits": "000000010000000000000000", "path": "", "desc": "semi-constrained whole number 65436, as 65436-(-100)=65536", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM100.010",
+      "type": "FromM100",
+      "kind": "roundtrip",
+      "value": 16777115,
+      "asn1": "16777115",
+      "hex": "03FFFFFF",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 24, "bits": "111111111111111111111111", "path": "", "desc": "semi-constrained whole number 16777115, as 16777115-(-100)=16777215", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM100.011",
+      "type": "FromM100",
+      "kind": "roundtrip",
+      "value": 16777116,
+      "asn1": "16777116",
+      "hex": "0401000000",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 32, "bits": "00000001000000000000000000000000", "path": "", "desc": "semi-constrained whole number 16777116, as 16777116-(-100)=16777216", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM100.012",
+      "type": "FromM100",
+      "kind": "roundtrip",
+      "value": 2147483547,
+      "asn1": "2147483547",
+      "hex": "047FFFFFFF",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 32, "bits": "01111111111111111111111111111111", "path": "", "desc": "semi-constrained whole number 2147483547, as 2147483547-(-100)=2147483647", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM100.013",
+      "type": "FromM100",
+      "kind": "roundtrip",
+      "value": 2147483548,
+      "asn1": "2147483548",
+      "hex": "0480000000",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 32, "bits": "10000000000000000000000000000000", "path": "", "desc": "semi-constrained whole number 2147483548, as 2147483548-(-100)=2147483648", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM100.014",
+      "type": "FromM100",
+      "kind": "roundtrip",
+      "value": 4294967195,
+      "asn1": "4294967195",
+      "hex": "04FFFFFFFF",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 32, "bits": "11111111111111111111111111111111", "path": "", "desc": "semi-constrained whole number 4294967195, as 4294967195-(-100)=4294967295", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM100.015",
+      "type": "FromM100",
+      "kind": "roundtrip",
+      "value": 4294967196,
+      "asn1": "4294967196",
+      "hex": "050100000000",
+      "bits": 48,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000101", "path": "", "desc": "length determinant: 5 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 40, "bits": "0000000100000000000000000000000000000000", "path": "", "desc": "semi-constrained whole number 4294967196, as 4294967196-(-100)=4294967296", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM100.016",
+      "type": "FromM100",
+      "kind": "roundtrip",
+      "value": 1099511627676,
+      "asn1": "1099511627676",
+      "hex": "06010000000000",
+      "bits": 56,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000110", "path": "", "desc": "length determinant: 6 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 48, "bits": "000000010000000000000000000000000000000000000000", "path": "", "desc": "semi-constrained whole number 1099511627676, as 1099511627676-(-100)=1099511627776", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From256.000",
+      "type": "From256",
+      "kind": "roundtrip",
+      "value": 256,
+      "asn1": "256",
+      "hex": "0100",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "00000000", "path": "", "desc": "semi-constrained whole number 256, as 256-(256)=0", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From256.001",
+      "type": "From256",
+      "kind": "roundtrip",
+      "value": 257,
+      "asn1": "257",
+      "hex": "0101",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "00000001", "path": "", "desc": "semi-constrained whole number 257, as 257-(256)=1", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From256.002",
+      "type": "From256",
+      "kind": "roundtrip",
+      "value": 383,
+      "asn1": "383",
+      "hex": "017F",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "01111111", "path": "", "desc": "semi-constrained whole number 383, as 383-(256)=127", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From256.003",
+      "type": "From256",
+      "kind": "roundtrip",
+      "value": 384,
+      "asn1": "384",
+      "hex": "0180",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "10000000", "path": "", "desc": "semi-constrained whole number 384, as 384-(256)=128", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From256.004",
+      "type": "From256",
+      "kind": "roundtrip",
+      "value": 511,
+      "asn1": "511",
+      "hex": "01FF",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "11111111", "path": "", "desc": "semi-constrained whole number 511, as 511-(256)=255", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From256.005",
+      "type": "From256",
+      "kind": "roundtrip",
+      "value": 512,
+      "asn1": "512",
+      "hex": "020100",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 16, "bits": "0000000100000000", "path": "", "desc": "semi-constrained whole number 512, as 512-(256)=256", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From256.006",
+      "type": "From256",
+      "kind": "roundtrip",
+      "value": 33023,
+      "asn1": "33023",
+      "hex": "027FFF",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 16, "bits": "0111111111111111", "path": "", "desc": "semi-constrained whole number 33023, as 33023-(256)=32767", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From256.007",
+      "type": "From256",
+      "kind": "roundtrip",
+      "value": 33024,
+      "asn1": "33024",
+      "hex": "028000",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 16, "bits": "1000000000000000", "path": "", "desc": "semi-constrained whole number 33024, as 33024-(256)=32768", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From256.008",
+      "type": "From256",
+      "kind": "roundtrip",
+      "value": 65791,
+      "asn1": "65791",
+      "hex": "02FFFF",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 16, "bits": "1111111111111111", "path": "", "desc": "semi-constrained whole number 65791, as 65791-(256)=65535", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From256.009",
+      "type": "From256",
+      "kind": "roundtrip",
+      "value": 65792,
+      "asn1": "65792",
+      "hex": "03010000",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 24, "bits": "000000010000000000000000", "path": "", "desc": "semi-constrained whole number 65792, as 65792-(256)=65536", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From256.010",
+      "type": "From256",
+      "kind": "roundtrip",
+      "value": 16777471,
+      "asn1": "16777471",
+      "hex": "03FFFFFF",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 24, "bits": "111111111111111111111111", "path": "", "desc": "semi-constrained whole number 16777471, as 16777471-(256)=16777215", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From256.011",
+      "type": "From256",
+      "kind": "roundtrip",
+      "value": 16777472,
+      "asn1": "16777472",
+      "hex": "0401000000",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 32, "bits": "00000001000000000000000000000000", "path": "", "desc": "semi-constrained whole number 16777472, as 16777472-(256)=16777216", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From256.012",
+      "type": "From256",
+      "kind": "roundtrip",
+      "value": 2147483903,
+      "asn1": "2147483903",
+      "hex": "047FFFFFFF",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 32, "bits": "01111111111111111111111111111111", "path": "", "desc": "semi-constrained whole number 2147483903, as 2147483903-(256)=2147483647", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From256.013",
+      "type": "From256",
+      "kind": "roundtrip",
+      "value": 2147483904,
+      "asn1": "2147483904",
+      "hex": "0480000000",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 32, "bits": "10000000000000000000000000000000", "path": "", "desc": "semi-constrained whole number 2147483904, as 2147483904-(256)=2147483648", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From256.014",
+      "type": "From256",
+      "kind": "roundtrip",
+      "value": 4294967551,
+      "asn1": "4294967551",
+      "hex": "04FFFFFFFF",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 32, "bits": "11111111111111111111111111111111", "path": "", "desc": "semi-constrained whole number 4294967551, as 4294967551-(256)=4294967295", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From256.015",
+      "type": "From256",
+      "kind": "roundtrip",
+      "value": 4294967552,
+      "asn1": "4294967552",
+      "hex": "050100000000",
+      "bits": 48,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000101", "path": "", "desc": "length determinant: 5 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 40, "bits": "0000000100000000000000000000000000000000", "path": "", "desc": "semi-constrained whole number 4294967552, as 4294967552-(256)=4294967296", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From256.016",
+      "type": "From256",
+      "kind": "roundtrip",
+      "value": 1099511628032,
+      "asn1": "1099511628032",
+      "hex": "06010000000000",
+      "bits": 56,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000110", "path": "", "desc": "length determinant: 6 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 48, "bits": "000000010000000000000000000000000000000000000000", "path": "", "desc": "semi-constrained whole number 1099511628032, as 1099511628032-(256)=1099511627776", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM256.000",
+      "type": "FromM256",
+      "kind": "roundtrip",
+      "value": -256,
+      "asn1": "-256",
+      "hex": "0100",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "00000000", "path": "", "desc": "semi-constrained whole number -256, as -256-(-256)=0", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM256.001",
+      "type": "FromM256",
+      "kind": "roundtrip",
+      "value": -255,
+      "asn1": "-255",
+      "hex": "0101",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "00000001", "path": "", "desc": "semi-constrained whole number -255, as -255-(-256)=1", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM256.002",
+      "type": "FromM256",
+      "kind": "roundtrip",
+      "value": -129,
+      "asn1": "-129",
+      "hex": "017F",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "01111111", "path": "", "desc": "semi-constrained whole number -129, as -129-(-256)=127", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM256.003",
+      "type": "FromM256",
+      "kind": "roundtrip",
+      "value": -128,
+      "asn1": "-128",
+      "hex": "0180",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "10000000", "path": "", "desc": "semi-constrained whole number -128, as -128-(-256)=128", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM256.004",
+      "type": "FromM256",
+      "kind": "roundtrip",
+      "value": -1,
+      "asn1": "-1",
+      "hex": "01FF",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "11111111", "path": "", "desc": "semi-constrained whole number -1, as -1-(-256)=255", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM256.005",
+      "type": "FromM256",
+      "kind": "roundtrip",
+      "value": 0,
+      "asn1": "0",
+      "hex": "020100",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 16, "bits": "0000000100000000", "path": "", "desc": "semi-constrained whole number 0, as 0-(-256)=256", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM256.006",
+      "type": "FromM256",
+      "kind": "roundtrip",
+      "value": 32511,
+      "asn1": "32511",
+      "hex": "027FFF",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 16, "bits": "0111111111111111", "path": "", "desc": "semi-constrained whole number 32511, as 32511-(-256)=32767", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM256.007",
+      "type": "FromM256",
+      "kind": "roundtrip",
+      "value": 32512,
+      "asn1": "32512",
+      "hex": "028000",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 16, "bits": "1000000000000000", "path": "", "desc": "semi-constrained whole number 32512, as 32512-(-256)=32768", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM256.008",
+      "type": "FromM256",
+      "kind": "roundtrip",
+      "value": 65279,
+      "asn1": "65279",
+      "hex": "02FFFF",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 16, "bits": "1111111111111111", "path": "", "desc": "semi-constrained whole number 65279, as 65279-(-256)=65535", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM256.009",
+      "type": "FromM256",
+      "kind": "roundtrip",
+      "value": 65280,
+      "asn1": "65280",
+      "hex": "03010000",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 24, "bits": "000000010000000000000000", "path": "", "desc": "semi-constrained whole number 65280, as 65280-(-256)=65536", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM256.010",
+      "type": "FromM256",
+      "kind": "roundtrip",
+      "value": 16776959,
+      "asn1": "16776959",
+      "hex": "03FFFFFF",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 24, "bits": "111111111111111111111111", "path": "", "desc": "semi-constrained whole number 16776959, as 16776959-(-256)=16777215", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM256.011",
+      "type": "FromM256",
+      "kind": "roundtrip",
+      "value": 16776960,
+      "asn1": "16776960",
+      "hex": "0401000000",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 32, "bits": "00000001000000000000000000000000", "path": "", "desc": "semi-constrained whole number 16776960, as 16776960-(-256)=16777216", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM256.012",
+      "type": "FromM256",
+      "kind": "roundtrip",
+      "value": 2147483391,
+      "asn1": "2147483391",
+      "hex": "047FFFFFFF",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 32, "bits": "01111111111111111111111111111111", "path": "", "desc": "semi-constrained whole number 2147483391, as 2147483391-(-256)=2147483647", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM256.013",
+      "type": "FromM256",
+      "kind": "roundtrip",
+      "value": 2147483392,
+      "asn1": "2147483392",
+      "hex": "0480000000",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 32, "bits": "10000000000000000000000000000000", "path": "", "desc": "semi-constrained whole number 2147483392, as 2147483392-(-256)=2147483648", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM256.014",
+      "type": "FromM256",
+      "kind": "roundtrip",
+      "value": 4294967039,
+      "asn1": "4294967039",
+      "hex": "04FFFFFFFF",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 32, "bits": "11111111111111111111111111111111", "path": "", "desc": "semi-constrained whole number 4294967039, as 4294967039-(-256)=4294967295", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM256.015",
+      "type": "FromM256",
+      "kind": "roundtrip",
+      "value": 4294967040,
+      "asn1": "4294967040",
+      "hex": "050100000000",
+      "bits": 48,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000101", "path": "", "desc": "length determinant: 5 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 40, "bits": "0000000100000000000000000000000000000000", "path": "", "desc": "semi-constrained whole number 4294967040, as 4294967040-(-256)=4294967296", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM256.016",
+      "type": "FromM256",
+      "kind": "roundtrip",
+      "value": 1099511627520,
+      "asn1": "1099511627520",
+      "hex": "06010000000000",
+      "bits": 56,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000110", "path": "", "desc": "length determinant: 6 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 48, "bits": "000000010000000000000000000000000000000000000000", "path": "", "desc": "semi-constrained whole number 1099511627520, as 1099511627520-(-256)=1099511627776", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From65536.000",
+      "type": "From65536",
+      "kind": "roundtrip",
+      "value": 65536,
+      "asn1": "65536",
+      "hex": "0100",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "00000000", "path": "", "desc": "semi-constrained whole number 65536, as 65536-(65536)=0", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From65536.001",
+      "type": "From65536",
+      "kind": "roundtrip",
+      "value": 65537,
+      "asn1": "65537",
+      "hex": "0101",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "00000001", "path": "", "desc": "semi-constrained whole number 65537, as 65537-(65536)=1", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From65536.002",
+      "type": "From65536",
+      "kind": "roundtrip",
+      "value": 65663,
+      "asn1": "65663",
+      "hex": "017F",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "01111111", "path": "", "desc": "semi-constrained whole number 65663, as 65663-(65536)=127", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From65536.003",
+      "type": "From65536",
+      "kind": "roundtrip",
+      "value": 65664,
+      "asn1": "65664",
+      "hex": "0180",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "10000000", "path": "", "desc": "semi-constrained whole number 65664, as 65664-(65536)=128", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From65536.004",
+      "type": "From65536",
+      "kind": "roundtrip",
+      "value": 65791,
+      "asn1": "65791",
+      "hex": "01FF",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "11111111", "path": "", "desc": "semi-constrained whole number 65791, as 65791-(65536)=255", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From65536.005",
+      "type": "From65536",
+      "kind": "roundtrip",
+      "value": 65792,
+      "asn1": "65792",
+      "hex": "020100",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 16, "bits": "0000000100000000", "path": "", "desc": "semi-constrained whole number 65792, as 65792-(65536)=256", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From65536.006",
+      "type": "From65536",
+      "kind": "roundtrip",
+      "value": 98303,
+      "asn1": "98303",
+      "hex": "027FFF",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 16, "bits": "0111111111111111", "path": "", "desc": "semi-constrained whole number 98303, as 98303-(65536)=32767", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From65536.007",
+      "type": "From65536",
+      "kind": "roundtrip",
+      "value": 98304,
+      "asn1": "98304",
+      "hex": "028000",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 16, "bits": "1000000000000000", "path": "", "desc": "semi-constrained whole number 98304, as 98304-(65536)=32768", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From65536.008",
+      "type": "From65536",
+      "kind": "roundtrip",
+      "value": 131071,
+      "asn1": "131071",
+      "hex": "02FFFF",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 16, "bits": "1111111111111111", "path": "", "desc": "semi-constrained whole number 131071, as 131071-(65536)=65535", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From65536.009",
+      "type": "From65536",
+      "kind": "roundtrip",
+      "value": 131072,
+      "asn1": "131072",
+      "hex": "03010000",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 24, "bits": "000000010000000000000000", "path": "", "desc": "semi-constrained whole number 131072, as 131072-(65536)=65536", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From65536.010",
+      "type": "From65536",
+      "kind": "roundtrip",
+      "value": 16842751,
+      "asn1": "16842751",
+      "hex": "03FFFFFF",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 24, "bits": "111111111111111111111111", "path": "", "desc": "semi-constrained whole number 16842751, as 16842751-(65536)=16777215", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From65536.011",
+      "type": "From65536",
+      "kind": "roundtrip",
+      "value": 16842752,
+      "asn1": "16842752",
+      "hex": "0401000000",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 32, "bits": "00000001000000000000000000000000", "path": "", "desc": "semi-constrained whole number 16842752, as 16842752-(65536)=16777216", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From65536.012",
+      "type": "From65536",
+      "kind": "roundtrip",
+      "value": 2147549183,
+      "asn1": "2147549183",
+      "hex": "047FFFFFFF",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 32, "bits": "01111111111111111111111111111111", "path": "", "desc": "semi-constrained whole number 2147549183, as 2147549183-(65536)=2147483647", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From65536.013",
+      "type": "From65536",
+      "kind": "roundtrip",
+      "value": 2147549184,
+      "asn1": "2147549184",
+      "hex": "0480000000",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 32, "bits": "10000000000000000000000000000000", "path": "", "desc": "semi-constrained whole number 2147549184, as 2147549184-(65536)=2147483648", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From65536.014",
+      "type": "From65536",
+      "kind": "roundtrip",
+      "value": 4295032831,
+      "asn1": "4295032831",
+      "hex": "04FFFFFFFF",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 32, "bits": "11111111111111111111111111111111", "path": "", "desc": "semi-constrained whole number 4295032831, as 4295032831-(65536)=4294967295", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From65536.015",
+      "type": "From65536",
+      "kind": "roundtrip",
+      "value": 4295032832,
+      "asn1": "4295032832",
+      "hex": "050100000000",
+      "bits": 48,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000101", "path": "", "desc": "length determinant: 5 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 40, "bits": "0000000100000000000000000000000000000000", "path": "", "desc": "semi-constrained whole number 4295032832, as 4295032832-(65536)=4294967296", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.From65536.016",
+      "type": "From65536",
+      "kind": "roundtrip",
+      "value": 1099511693312,
+      "asn1": "1099511693312",
+      "hex": "06010000000000",
+      "bits": 56,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000110", "path": "", "desc": "length determinant: 6 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 48, "bits": "000000010000000000000000000000000000000000000000", "path": "", "desc": "semi-constrained whole number 1099511693312, as 1099511693312-(65536)=1099511627776", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM2147483648.000",
+      "type": "FromM2147483648",
+      "kind": "roundtrip",
+      "value": -2147483648,
+      "asn1": "-2147483648",
+      "hex": "0100",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "00000000", "path": "", "desc": "semi-constrained whole number -2147483648, as -2147483648-(-2147483648)=0", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM2147483648.001",
+      "type": "FromM2147483648",
+      "kind": "roundtrip",
+      "value": -2147483647,
+      "asn1": "-2147483647",
+      "hex": "0101",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "00000001", "path": "", "desc": "semi-constrained whole number -2147483647, as -2147483647-(-2147483648)=1", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM2147483648.002",
+      "type": "FromM2147483648",
+      "kind": "roundtrip",
+      "value": -2147483521,
+      "asn1": "-2147483521",
+      "hex": "017F",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "01111111", "path": "", "desc": "semi-constrained whole number -2147483521, as -2147483521-(-2147483648)=127", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM2147483648.003",
+      "type": "FromM2147483648",
+      "kind": "roundtrip",
+      "value": -2147483520,
+      "asn1": "-2147483520",
+      "hex": "0180",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "10000000", "path": "", "desc": "semi-constrained whole number -2147483520, as -2147483520-(-2147483648)=128", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM2147483648.004",
+      "type": "FromM2147483648",
+      "kind": "roundtrip",
+      "value": -2147483393,
+      "asn1": "-2147483393",
+      "hex": "01FF",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 8, "bits": "11111111", "path": "", "desc": "semi-constrained whole number -2147483393, as -2147483393-(-2147483648)=255", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM2147483648.005",
+      "type": "FromM2147483648",
+      "kind": "roundtrip",
+      "value": -2147483392,
+      "asn1": "-2147483392",
+      "hex": "020100",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 16, "bits": "0000000100000000", "path": "", "desc": "semi-constrained whole number -2147483392, as -2147483392-(-2147483648)=256", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM2147483648.006",
+      "type": "FromM2147483648",
+      "kind": "roundtrip",
+      "value": -2147450881,
+      "asn1": "-2147450881",
+      "hex": "027FFF",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 16, "bits": "0111111111111111", "path": "", "desc": "semi-constrained whole number -2147450881, as -2147450881-(-2147483648)=32767", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM2147483648.007",
+      "type": "FromM2147483648",
+      "kind": "roundtrip",
+      "value": -2147450880,
+      "asn1": "-2147450880",
+      "hex": "028000",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 16, "bits": "1000000000000000", "path": "", "desc": "semi-constrained whole number -2147450880, as -2147450880-(-2147483648)=32768", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM2147483648.008",
+      "type": "FromM2147483648",
+      "kind": "roundtrip",
+      "value": -2147418113,
+      "asn1": "-2147418113",
+      "hex": "02FFFF",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 16, "bits": "1111111111111111", "path": "", "desc": "semi-constrained whole number -2147418113, as -2147418113-(-2147483648)=65535", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM2147483648.009",
+      "type": "FromM2147483648",
+      "kind": "roundtrip",
+      "value": -2147418112,
+      "asn1": "-2147418112",
+      "hex": "03010000",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 24, "bits": "000000010000000000000000", "path": "", "desc": "semi-constrained whole number -2147418112, as -2147418112-(-2147483648)=65536", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM2147483648.010",
+      "type": "FromM2147483648",
+      "kind": "roundtrip",
+      "value": -2130706433,
+      "asn1": "-2130706433",
+      "hex": "03FFFFFF",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 24, "bits": "111111111111111111111111", "path": "", "desc": "semi-constrained whole number -2130706433, as -2130706433-(-2147483648)=16777215", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM2147483648.011",
+      "type": "FromM2147483648",
+      "kind": "roundtrip",
+      "value": -2130706432,
+      "asn1": "-2130706432",
+      "hex": "0401000000",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 32, "bits": "00000001000000000000000000000000", "path": "", "desc": "semi-constrained whole number -2130706432, as -2130706432-(-2147483648)=16777216", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM2147483648.012",
+      "type": "FromM2147483648",
+      "kind": "roundtrip",
+      "value": -1,
+      "asn1": "-1",
+      "hex": "047FFFFFFF",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 32, "bits": "01111111111111111111111111111111", "path": "", "desc": "semi-constrained whole number -1, as -1-(-2147483648)=2147483647", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM2147483648.013",
+      "type": "FromM2147483648",
+      "kind": "roundtrip",
+      "value": 0,
+      "asn1": "0",
+      "hex": "0480000000",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 32, "bits": "10000000000000000000000000000000", "path": "", "desc": "semi-constrained whole number 0, as 0-(-2147483648)=2147483648", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM2147483648.014",
+      "type": "FromM2147483648",
+      "kind": "roundtrip",
+      "value": 2147483647,
+      "asn1": "2147483647",
+      "hex": "04FFFFFFFF",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 32, "bits": "11111111111111111111111111111111", "path": "", "desc": "semi-constrained whole number 2147483647, as 2147483647-(-2147483648)=4294967295", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM2147483648.015",
+      "type": "FromM2147483648",
+      "kind": "roundtrip",
+      "value": 2147483648,
+      "asn1": "2147483648",
+      "hex": "050100000000",
+      "bits": 48,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000101", "path": "", "desc": "length determinant: 5 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 40, "bits": "0000000100000000000000000000000000000000", "path": "", "desc": "semi-constrained whole number 2147483648, as 2147483648-(-2147483648)=4294967296", "clause": "13.2.3, 11.7.4"}
+      ]
+    },
+    {
+      "id": "IntegerSemiConstrained.FromM2147483648.016",
+      "type": "FromM2147483648",
+      "kind": "roundtrip",
+      "value": 1097364144128,
+      "asn1": "1097364144128",
+      "hex": "06010000000000",
+      "bits": 56,
+      "canonical": true,
+      "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
+      "tags": ["integer", "semi-constrained"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000110", "path": "", "desc": "length determinant: 6 octets", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 48, "bits": "000000010000000000000000000000000000000000000000", "path": "", "desc": "semi-constrained whole number 1097364144128, as 1097364144128-(-2147483648)=1099511627776", "clause": "13.2.3, 11.7.4"}
+      ]
+    }
+  ]
+}

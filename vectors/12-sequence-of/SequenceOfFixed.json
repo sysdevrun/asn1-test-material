@@ -1,0 +1,307 @@
+{
+  "format": "asn1-test-material/1",
+  "encodingRules": "BASIC-PER UNALIGNED",
+  "module": "SequenceOfFixed",
+  "schema": "schemas/12-sequence-of/SequenceOfFixed.asn",
+  "title": "SEQUENCE OF with a fixed number of components",
+  "vectors": [
+    {
+      "id": "SequenceOfFixed.Zero.000",
+      "type": "Zero",
+      "kind": "roundtrip",
+      "note": "no bits",
+      "value": [],
+      "asn1": "{ }",
+      "hex": "00",
+      "bits": 0,
+      "canonical": true,
+      "clauses": ["20.5"],
+      "tags": ["sequence-of", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "empty encoding replaced by a single zero octet", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceOfFixed.OneBool.000",
+      "type": "OneBool",
+      "kind": "roundtrip",
+      "value": [true],
+      "asn1": "{ TRUE }",
+      "hex": "80",
+      "bits": 1,
+      "canonical": true,
+      "clauses": ["20.5"],
+      "tags": ["sequence-of", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "[0]", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 1, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceOfFixed.OneBool.001",
+      "type": "OneBool",
+      "kind": "roundtrip",
+      "value": [false],
+      "asn1": "{ FALSE }",
+      "hex": "00",
+      "bits": 1,
+      "canonical": true,
+      "clauses": ["20.5"],
+      "tags": ["sequence-of", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "[0]", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 1, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceOfFixed.EightBools.000",
+      "type": "EightBools",
+      "kind": "roundtrip",
+      "value": [true, true, true, true, true, true, true, true],
+      "asn1": "{ TRUE, TRUE, TRUE, TRUE, TRUE, TRUE, TRUE, TRUE }",
+      "hex": "FF",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["20.5"],
+      "tags": ["sequence-of", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "[0]", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 1, "length": 1, "bits": "1", "path": "[1]", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 2, "length": 1, "bits": "1", "path": "[2]", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 3, "length": 1, "bits": "1", "path": "[3]", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 4, "length": 1, "bits": "1", "path": "[4]", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 5, "length": 1, "bits": "1", "path": "[5]", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 6, "length": 1, "bits": "1", "path": "[6]", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 7, "length": 1, "bits": "1", "path": "[7]", "desc": "BOOLEAN TRUE", "clause": "12.2"}
+      ]
+    },
+    {
+      "id": "SequenceOfFixed.EightBools.001",
+      "type": "EightBools",
+      "kind": "roundtrip",
+      "value": [false, false, false, false, false, false, false, false],
+      "asn1": "{ FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE }",
+      "hex": "00",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["20.5"],
+      "tags": ["sequence-of", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "[0]", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 1, "length": 1, "bits": "0", "path": "[1]", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 2, "length": 1, "bits": "0", "path": "[2]", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 3, "length": 1, "bits": "0", "path": "[3]", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 4, "length": 1, "bits": "0", "path": "[4]", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 5, "length": 1, "bits": "0", "path": "[5]", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 6, "length": 1, "bits": "0", "path": "[6]", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 7, "length": 1, "bits": "0", "path": "[7]", "desc": "BOOLEAN FALSE", "clause": "12.2"}
+      ]
+    },
+    {
+      "id": "SequenceOfFixed.EightBools.002",
+      "type": "EightBools",
+      "kind": "roundtrip",
+      "value": [true, false, true, false, true, false, true, false],
+      "asn1": "{ TRUE, FALSE, TRUE, FALSE, TRUE, FALSE, TRUE, FALSE }",
+      "hex": "AA",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["20.5"],
+      "tags": ["sequence-of", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "[0]", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 1, "length": 1, "bits": "0", "path": "[1]", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 2, "length": 1, "bits": "1", "path": "[2]", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 3, "length": 1, "bits": "0", "path": "[3]", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 4, "length": 1, "bits": "1", "path": "[4]", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 5, "length": 1, "bits": "0", "path": "[5]", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 6, "length": 1, "bits": "1", "path": "[6]", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 7, "length": 1, "bits": "0", "path": "[7]", "desc": "BOOLEAN FALSE", "clause": "12.2"}
+      ]
+    },
+    {
+      "id": "SequenceOfFixed.ThreeBytes.000",
+      "type": "ThreeBytes",
+      "kind": "roundtrip",
+      "value": [1, 2, 3],
+      "asn1": "{ 1, 2, 3 }",
+      "hex": "010203",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["20.5"],
+      "tags": ["sequence-of", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "[0]", "desc": "constrained whole number 1, as 1-(0)=1 in 8 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 8, "length": 8, "bits": "00000010", "path": "[1]", "desc": "constrained whole number 2, as 2-(0)=2 in 8 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 16, "length": 8, "bits": "00000011", "path": "[2]", "desc": "constrained whole number 3, as 3-(0)=3 in 8 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "SequenceOfFixed.ThreeBytes.001",
+      "type": "ThreeBytes",
+      "kind": "roundtrip",
+      "value": [0, 0, 0],
+      "asn1": "{ 0, 0, 0 }",
+      "hex": "000000",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["20.5"],
+      "tags": ["sequence-of", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000000", "path": "[0]", "desc": "constrained whole number 0, as 0-(0)=0 in 8 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 8, "length": 8, "bits": "00000000", "path": "[1]", "desc": "constrained whole number 0, as 0-(0)=0 in 8 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 16, "length": 8, "bits": "00000000", "path": "[2]", "desc": "constrained whole number 0, as 0-(0)=0 in 8 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "SequenceOfFixed.ThreeBytes.002",
+      "type": "ThreeBytes",
+      "kind": "roundtrip",
+      "value": [255, 255, 255],
+      "asn1": "{ 255, 255, 255 }",
+      "hex": "FFFFFF",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["20.5"],
+      "tags": ["sequence-of", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "11111111", "path": "[0]", "desc": "constrained whole number 255, as 255-(0)=255 in 8 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 8, "length": 8, "bits": "11111111", "path": "[1]", "desc": "constrained whole number 255, as 255-(0)=255 in 8 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 16, "length": 8, "bits": "11111111", "path": "[2]", "desc": "constrained whole number 255, as 255-(0)=255 in 8 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "SequenceOfFixed.FiveNibbles.000",
+      "type": "FiveNibbles",
+      "kind": "roundtrip",
+      "value": [1, 2, 3, 4, 5],
+      "asn1": "{ 1, 2, 3, 4, 5 }",
+      "hex": "123450",
+      "bits": 20,
+      "canonical": true,
+      "clauses": ["20.5"],
+      "tags": ["sequence-of", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 4, "bits": "0001", "path": "[0]", "desc": "constrained whole number 1, as 1-(0)=1 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 4, "length": 4, "bits": "0010", "path": "[1]", "desc": "constrained whole number 2, as 2-(0)=2 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 8, "length": 4, "bits": "0011", "path": "[2]", "desc": "constrained whole number 3, as 3-(0)=3 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 12, "length": 4, "bits": "0100", "path": "[3]", "desc": "constrained whole number 4, as 4-(0)=4 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 16, "length": 4, "bits": "0101", "path": "[4]", "desc": "constrained whole number 5, as 5-(0)=5 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 20, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceOfFixed.FiveNibbles.001",
+      "type": "FiveNibbles",
+      "kind": "roundtrip",
+      "value": [15, 15, 15, 15, 15],
+      "asn1": "{ 15, 15, 15, 15, 15 }",
+      "hex": "FFFFF0",
+      "bits": 20,
+      "canonical": true,
+      "clauses": ["20.5"],
+      "tags": ["sequence-of", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 4, "bits": "1111", "path": "[0]", "desc": "constrained whole number 15, as 15-(0)=15 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 4, "length": 4, "bits": "1111", "path": "[1]", "desc": "constrained whole number 15, as 15-(0)=15 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 8, "length": 4, "bits": "1111", "path": "[2]", "desc": "constrained whole number 15, as 15-(0)=15 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 12, "length": 4, "bits": "1111", "path": "[3]", "desc": "constrained whole number 15, as 15-(0)=15 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 16, "length": 4, "bits": "1111", "path": "[4]", "desc": "constrained whole number 15, as 15-(0)=15 in 4 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 20, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceOfFixed.TwoStrings.000",
+      "type": "TwoStrings",
+      "kind": "roundtrip",
+      "value": ["", "abc"],
+      "asn1": "{ \"\", \"abc\" }",
+      "hex": "3C38B180",
+      "bits": 25,
+      "canonical": true,
+      "clauses": ["20.5"],
+      "tags": ["sequence-of", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "00", "path": "[0]", "desc": "length determinant: 0 characters, as 0-0=0 in 2 bits (range 0..3)", "clause": "11.9.4.1"},
+        {"offset": 2, "length": 2, "bits": "11", "path": "[1]", "desc": "length determinant: 3 characters, as 3-0=3 in 2 bits (range 0..3)", "clause": "11.9.4.1"},
+        {"offset": 4, "length": 21, "bits": "110000111000101100011", "path": "[1]", "desc": "3 characters x 7 bits; N=128 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 25, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceOfFixed.TwoStrings.001",
+      "type": "TwoStrings",
+      "kind": "roundtrip",
+      "value": ["a", "b"],
+      "asn1": "{ \"a\", \"b\" }",
+      "hex": "70B880",
+      "bits": 18,
+      "canonical": true,
+      "clauses": ["20.5"],
+      "tags": ["sequence-of", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "01", "path": "[0]", "desc": "length determinant: 1 characters, as 1-0=1 in 2 bits (range 0..3)", "clause": "11.9.4.1"},
+        {"offset": 2, "length": 7, "bits": "1100001", "path": "[0]", "desc": "1 characters x 7 bits; N=128 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 9, "length": 2, "bits": "01", "path": "[1]", "desc": "length determinant: 1 characters, as 1-0=1 in 2 bits (range 0..3)", "clause": "11.9.4.1"},
+        {"offset": 11, "length": 7, "bits": "1100010", "path": "[1]", "desc": "1 characters x 7 bits; N=128 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 18, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "SequenceOfFixed.Matrix.000",
+      "type": "Matrix",
+      "kind": "roundtrip",
+      "value": [[0, 1], [2, 3]],
+      "asn1": "{ { 0, 1 }, { 2, 3 } }",
+      "hex": "1B",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["20.5"],
+      "tags": ["sequence-of", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "00", "path": "[0][0]", "desc": "constrained whole number 0, as 0-(0)=0 in 2 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 2, "length": 2, "bits": "01", "path": "[0][1]", "desc": "constrained whole number 1, as 1-(0)=1 in 2 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 4, "length": 2, "bits": "10", "path": "[1][0]", "desc": "constrained whole number 2, as 2-(0)=2 in 2 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 6, "length": 2, "bits": "11", "path": "[1][1]", "desc": "constrained whole number 3, as 3-(0)=3 in 2 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "SequenceOfFixed.Matrix.001",
+      "type": "Matrix",
+      "kind": "roundtrip",
+      "value": [[3, 3], [3, 3]],
+      "asn1": "{ { 3, 3 }, { 3, 3 } }",
+      "hex": "FF",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["20.5"],
+      "tags": ["sequence-of", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "11", "path": "[0][0]", "desc": "constrained whole number 3, as 3-(0)=3 in 2 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 2, "length": 2, "bits": "11", "path": "[0][1]", "desc": "constrained whole number 3, as 3-(0)=3 in 2 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 4, "length": 2, "bits": "11", "path": "[1][0]", "desc": "constrained whole number 3, as 3-(0)=3 in 2 bits", "clause": "13.2.2, 11.5.6"},
+        {"offset": 6, "length": 2, "bits": "11", "path": "[1][1]", "desc": "constrained whole number 3, as 3-(0)=3 in 2 bits", "clause": "13.2.2, 11.5.6"}
+      ]
+    },
+    {
+      "id": "SequenceOfFixed.ThreeBytes.003",
+      "type": "ThreeBytes",
+      "kind": "encode-reject",
+      "note": "two components for SIZE (3)",
+      "value": [1, 2],
+      "asn1": "{ 1, 2 }",
+      "clauses": ["20.5"],
+      "tags": ["sequence-of", "fixed-size"]
+    },
+    {
+      "id": "SequenceOfFixed.ThreeBytes.004",
+      "type": "ThreeBytes",
+      "kind": "encode-reject",
+      "note": "four components for SIZE (3)",
+      "value": [1, 2, 3, 4],
+      "asn1": "{ 1, 2, 3, 4 }",
+      "clauses": ["20.5"],
+      "tags": ["sequence-of", "fixed-size"]
+    }
+  ]
+}

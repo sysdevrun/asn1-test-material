@@ -1,0 +1,566 @@
+{
+  "format": "asn1-test-material/1",
+  "encodingRules": "BASIC-PER UNALIGNED",
+  "module": "EnumeratedExtensible",
+  "schema": "schemas/03-enumerated/EnumeratedExtensible.asn",
+  "title": "ENUMERATED with extension marker",
+  "vectors": [
+    {
+      "id": "EnumeratedExtensible.NoAdditions.000",
+      "type": "NoAdditions",
+      "kind": "roundtrip",
+      "value": "a",
+      "asn1": "a",
+      "hex": "00",
+      "bits": 2,
+      "canonical": true,
+      "clauses": ["14.3", "11.6"],
+      "tags": ["enumerated", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: a is in the extension root", "clause": "14.3"},
+        {"offset": 1, "length": 1, "bits": "0", "path": "", "desc": "enumeration index of a = 0 in 1 bits (2 root enumerations)", "clause": "14.2"},
+        {"offset": 2, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedExtensible.NoAdditions.001",
+      "type": "NoAdditions",
+      "kind": "roundtrip",
+      "value": "b",
+      "asn1": "b",
+      "hex": "40",
+      "bits": 2,
+      "canonical": true,
+      "clauses": ["14.3", "11.6"],
+      "tags": ["enumerated", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: b is in the extension root", "clause": "14.3"},
+        {"offset": 1, "length": 1, "bits": "1", "path": "", "desc": "enumeration index of b = 1 in 1 bits (2 root enumerations)", "clause": "14.2"},
+        {"offset": 2, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedExtensible.OneRoot.000",
+      "type": "OneRoot",
+      "kind": "roundtrip",
+      "note": "extension bit only",
+      "value": "only",
+      "asn1": "only",
+      "hex": "00",
+      "bits": 1,
+      "canonical": true,
+      "clauses": ["14.3", "11.6"],
+      "tags": ["enumerated", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: only is in the extension root", "clause": "14.3"},
+        {"offset": 1, "length": 0, "bits": "", "path": "", "desc": "enumeration index of only = 0 in 0 bits (1 root enumerations)", "clause": "14.2"},
+        {"offset": 1, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedExtensible.OneRootOneExt.000",
+      "type": "OneRootOneExt",
+      "kind": "roundtrip",
+      "value": "a",
+      "asn1": "a",
+      "hex": "00",
+      "bits": 1,
+      "canonical": true,
+      "clauses": ["14.3", "11.6"],
+      "tags": ["enumerated", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: a is in the extension root", "clause": "14.3"},
+        {"offset": 1, "length": 0, "bits": "", "path": "", "desc": "enumeration index of a = 0 in 0 bits (1 root enumerations)", "clause": "14.2"},
+        {"offset": 1, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedExtensible.OneRootOneExt.001",
+      "type": "OneRootOneExt",
+      "kind": "roundtrip",
+      "value": "b",
+      "asn1": "b",
+      "hex": "80",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["14.3", "11.6"],
+      "tags": ["enumerated", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: b is not in the extension root", "clause": "14.3"},
+        {"offset": 1, "length": 7, "bits": "0000000", "path": "", "desc": "index of extension addition b = 0 as a normally small non-negative whole number", "clause": "11.6.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedExtensible.Additions.000",
+      "type": "Additions",
+      "kind": "roundtrip",
+      "value": "a",
+      "asn1": "a",
+      "hex": "00",
+      "bits": 3,
+      "canonical": true,
+      "clauses": ["14.3", "11.6"],
+      "tags": ["enumerated", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: a is in the extension root", "clause": "14.3"},
+        {"offset": 1, "length": 2, "bits": "00", "path": "", "desc": "enumeration index of a = 0 in 2 bits (3 root enumerations)", "clause": "14.2"},
+        {"offset": 3, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedExtensible.Additions.001",
+      "type": "Additions",
+      "kind": "roundtrip",
+      "value": "b",
+      "asn1": "b",
+      "hex": "20",
+      "bits": 3,
+      "canonical": true,
+      "clauses": ["14.3", "11.6"],
+      "tags": ["enumerated", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: b is in the extension root", "clause": "14.3"},
+        {"offset": 1, "length": 2, "bits": "01", "path": "", "desc": "enumeration index of b = 1 in 2 bits (3 root enumerations)", "clause": "14.2"},
+        {"offset": 3, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedExtensible.Additions.002",
+      "type": "Additions",
+      "kind": "roundtrip",
+      "value": "c",
+      "asn1": "c",
+      "hex": "40",
+      "bits": 3,
+      "canonical": true,
+      "clauses": ["14.3", "11.6"],
+      "tags": ["enumerated", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: c is in the extension root", "clause": "14.3"},
+        {"offset": 1, "length": 2, "bits": "10", "path": "", "desc": "enumeration index of c = 2 in 2 bits (3 root enumerations)", "clause": "14.2"},
+        {"offset": 3, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedExtensible.Additions.003",
+      "type": "Additions",
+      "kind": "roundtrip",
+      "value": "d",
+      "asn1": "d",
+      "hex": "80",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["14.3", "11.6"],
+      "tags": ["enumerated", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: d is not in the extension root", "clause": "14.3"},
+        {"offset": 1, "length": 7, "bits": "0000000", "path": "", "desc": "index of extension addition d = 0 as a normally small non-negative whole number", "clause": "11.6.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedExtensible.Additions.004",
+      "type": "Additions",
+      "kind": "roundtrip",
+      "value": "e",
+      "asn1": "e",
+      "hex": "81",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["14.3", "11.6"],
+      "tags": ["enumerated", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: e is not in the extension root", "clause": "14.3"},
+        {"offset": 1, "length": 7, "bits": "0000001", "path": "", "desc": "index of extension addition e = 1 as a normally small non-negative whole number", "clause": "11.6.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedExtensible.NumberedExt.000",
+      "type": "NumberedExt",
+      "kind": "roundtrip",
+      "note": "root index 0",
+      "value": "a",
+      "asn1": "a",
+      "hex": "00",
+      "bits": 2,
+      "canonical": true,
+      "clauses": ["14.3", "11.6"],
+      "tags": ["enumerated", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: a is in the extension root", "clause": "14.3"},
+        {"offset": 1, "length": 1, "bits": "0", "path": "", "desc": "enumeration index of a = 0 in 1 bits (2 root enumerations)", "clause": "14.2"},
+        {"offset": 2, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedExtensible.NumberedExt.001",
+      "type": "NumberedExt",
+      "kind": "roundtrip",
+      "note": "root index 1",
+      "value": "b",
+      "asn1": "b",
+      "hex": "40",
+      "bits": 2,
+      "canonical": true,
+      "clauses": ["14.3", "11.6"],
+      "tags": ["enumerated", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: b is in the extension root", "clause": "14.3"},
+        {"offset": 1, "length": 1, "bits": "1", "path": "", "desc": "enumeration index of b = 1 in 1 bits (2 root enumerations)", "clause": "14.2"},
+        {"offset": 2, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedExtensible.NumberedExt.002",
+      "type": "NumberedExt",
+      "kind": "roundtrip",
+      "note": "addition index 0",
+      "value": "c",
+      "asn1": "c",
+      "hex": "80",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["14.3", "11.6"],
+      "tags": ["enumerated", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: c is not in the extension root", "clause": "14.3"},
+        {"offset": 1, "length": 7, "bits": "0000000", "path": "", "desc": "index of extension addition c = 0 as a normally small non-negative whole number", "clause": "11.6.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedExtensible.NumberedExt.003",
+      "type": "NumberedExt",
+      "kind": "roundtrip",
+      "note": "addition index 1",
+      "value": "d",
+      "asn1": "d",
+      "hex": "81",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["14.3", "11.6"],
+      "tags": ["enumerated", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: d is not in the extension root", "clause": "14.3"},
+        {"offset": 1, "length": 7, "bits": "0000001", "path": "", "desc": "index of extension addition d = 1 as a normally small non-negative whole number", "clause": "11.6.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedExtensible.ExtBelowRoot.000",
+      "type": "ExtBelowRoot",
+      "kind": "roundtrip",
+      "note": "root index 0",
+      "value": "lo",
+      "asn1": "lo",
+      "hex": "00",
+      "bits": 2,
+      "canonical": true,
+      "clauses": ["14.3", "11.6"],
+      "tags": ["enumerated", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: lo is in the extension root", "clause": "14.3"},
+        {"offset": 1, "length": 1, "bits": "0", "path": "", "desc": "enumeration index of lo = 0 in 1 bits (2 root enumerations)", "clause": "14.2"},
+        {"offset": 2, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedExtensible.ExtBelowRoot.001",
+      "type": "ExtBelowRoot",
+      "kind": "roundtrip",
+      "note": "root index 1",
+      "value": "hi",
+      "asn1": "hi",
+      "hex": "40",
+      "bits": 2,
+      "canonical": true,
+      "clauses": ["14.3", "11.6"],
+      "tags": ["enumerated", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: hi is in the extension root", "clause": "14.3"},
+        {"offset": 1, "length": 1, "bits": "1", "path": "", "desc": "enumeration index of hi = 1 in 1 bits (2 root enumerations)", "clause": "14.2"},
+        {"offset": 2, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedExtensible.ExtBelowRoot.002",
+      "type": "ExtBelowRoot",
+      "kind": "roundtrip",
+      "note": "addition index 0",
+      "value": "x",
+      "asn1": "x",
+      "hex": "80",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["14.3", "11.6"],
+      "tags": ["enumerated", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: x is not in the extension root", "clause": "14.3"},
+        {"offset": 1, "length": 7, "bits": "0000000", "path": "", "desc": "index of extension addition x = 0 as a normally small non-negative whole number", "clause": "11.6.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedExtensible.ExtBelowRoot.003",
+      "type": "ExtBelowRoot",
+      "kind": "roundtrip",
+      "note": "addition index 1",
+      "value": "y",
+      "asn1": "y",
+      "hex": "81",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["14.3", "11.6"],
+      "tags": ["enumerated", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: y is not in the extension root", "clause": "14.3"},
+        {"offset": 1, "length": 7, "bits": "0000001", "path": "", "desc": "index of extension addition y = 1 as a normally small non-negative whole number", "clause": "11.6.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedExtensible.ManyAdditions.000",
+      "type": "ManyAdditions",
+      "kind": "roundtrip",
+      "value": "r0",
+      "asn1": "r0",
+      "hex": "00",
+      "bits": 2,
+      "canonical": true,
+      "clauses": ["14.3", "11.6", "11.6.1", "11.6.2"],
+      "tags": ["enumerated", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: r0 is in the extension root", "clause": "14.3"},
+        {"offset": 1, "length": 1, "bits": "0", "path": "", "desc": "enumeration index of r0 = 0 in 1 bits (2 root enumerations)", "clause": "14.2"},
+        {"offset": 2, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedExtensible.ManyAdditions.001",
+      "type": "ManyAdditions",
+      "kind": "roundtrip",
+      "value": "r1",
+      "asn1": "r1",
+      "hex": "40",
+      "bits": 2,
+      "canonical": true,
+      "clauses": ["14.3", "11.6", "11.6.1", "11.6.2"],
+      "tags": ["enumerated", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: r1 is in the extension root", "clause": "14.3"},
+        {"offset": 1, "length": 1, "bits": "1", "path": "", "desc": "enumeration index of r1 = 1 in 1 bits (2 root enumerations)", "clause": "14.2"},
+        {"offset": 2, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedExtensible.ManyAdditions.002",
+      "type": "ManyAdditions",
+      "kind": "roundtrip",
+      "value": "x0",
+      "asn1": "x0",
+      "hex": "80",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["14.3", "11.6", "11.6.1", "11.6.2"],
+      "tags": ["enumerated", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: x0 is not in the extension root", "clause": "14.3"},
+        {"offset": 1, "length": 7, "bits": "0000000", "path": "", "desc": "index of extension addition x0 = 0 as a normally small non-negative whole number", "clause": "11.6.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedExtensible.ManyAdditions.003",
+      "type": "ManyAdditions",
+      "kind": "roundtrip",
+      "value": "x1",
+      "asn1": "x1",
+      "hex": "81",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["14.3", "11.6", "11.6.1", "11.6.2"],
+      "tags": ["enumerated", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: x1 is not in the extension root", "clause": "14.3"},
+        {"offset": 1, "length": 7, "bits": "0000001", "path": "", "desc": "index of extension addition x1 = 1 as a normally small non-negative whole number", "clause": "11.6.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedExtensible.ManyAdditions.004",
+      "type": "ManyAdditions",
+      "kind": "roundtrip",
+      "value": "x62",
+      "asn1": "x62",
+      "hex": "BE",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["14.3", "11.6", "11.6.1", "11.6.2"],
+      "tags": ["enumerated", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: x62 is not in the extension root", "clause": "14.3"},
+        {"offset": 1, "length": 7, "bits": "0111110", "path": "", "desc": "index of extension addition x62 = 62 as a normally small non-negative whole number", "clause": "11.6.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedExtensible.ManyAdditions.005",
+      "type": "ManyAdditions",
+      "kind": "roundtrip",
+      "note": "largest index in the short form (11.6.1)",
+      "value": "x63",
+      "asn1": "x63",
+      "hex": "BF",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["14.3", "11.6", "11.6.1", "11.6.2"],
+      "tags": ["enumerated", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: x63 is not in the extension root", "clause": "14.3"},
+        {"offset": 1, "length": 7, "bits": "0111111", "path": "", "desc": "index of extension addition x63 = 63 as a normally small non-negative whole number", "clause": "11.6.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedExtensible.ManyAdditions.006",
+      "type": "ManyAdditions",
+      "kind": "roundtrip",
+      "note": "index 64: long form of the normally small number (11.6.2)",
+      "value": "x64",
+      "asn1": "x64",
+      "hex": "C05000",
+      "bits": 18,
+      "canonical": true,
+      "clauses": ["14.3", "11.6", "11.6.1", "11.6.2"],
+      "tags": ["enumerated", "extensible", "normally-small-long-form"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: x64 is not in the extension root", "clause": "14.3"},
+        {"offset": 1, "length": 1, "bits": "1", "path": "", "desc": "index of extension addition x64 = 64 >= 64: normally small number, long form", "clause": "11.6.2"},
+        {"offset": 2, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 10, "length": 8, "bits": "01000000", "path": "", "desc": "index of extension addition x64 = 64", "clause": "11.7.4"},
+        {"offset": 18, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedExtensible.ManyAdditions.007",
+      "type": "ManyAdditions",
+      "kind": "roundtrip",
+      "value": "x65",
+      "asn1": "x65",
+      "hex": "C05040",
+      "bits": 18,
+      "canonical": true,
+      "clauses": ["14.3", "11.6", "11.6.1", "11.6.2"],
+      "tags": ["enumerated", "extensible", "normally-small-long-form"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: x65 is not in the extension root", "clause": "14.3"},
+        {"offset": 1, "length": 1, "bits": "1", "path": "", "desc": "index of extension addition x65 = 65 >= 64: normally small number, long form", "clause": "11.6.2"},
+        {"offset": 2, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 10, "length": 8, "bits": "01000001", "path": "", "desc": "index of extension addition x65 = 65", "clause": "11.7.4"},
+        {"offset": 18, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedExtensible.ManyAdditions.008",
+      "type": "ManyAdditions",
+      "kind": "roundtrip",
+      "value": "x127",
+      "asn1": "x127",
+      "hex": "C05FC0",
+      "bits": 18,
+      "canonical": true,
+      "clauses": ["14.3", "11.6", "11.6.1", "11.6.2"],
+      "tags": ["enumerated", "extensible", "normally-small-long-form"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: x127 is not in the extension root", "clause": "14.3"},
+        {"offset": 1, "length": 1, "bits": "1", "path": "", "desc": "index of extension addition x127 = 127 >= 64: normally small number, long form", "clause": "11.6.2"},
+        {"offset": 2, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 10, "length": 8, "bits": "01111111", "path": "", "desc": "index of extension addition x127 = 127", "clause": "11.7.4"},
+        {"offset": 18, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedExtensible.ManyAdditions.009",
+      "type": "ManyAdditions",
+      "kind": "roundtrip",
+      "value": "x128",
+      "asn1": "x128",
+      "hex": "C06000",
+      "bits": 18,
+      "canonical": true,
+      "clauses": ["14.3", "11.6", "11.6.1", "11.6.2"],
+      "tags": ["enumerated", "extensible", "normally-small-long-form"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: x128 is not in the extension root", "clause": "14.3"},
+        {"offset": 1, "length": 1, "bits": "1", "path": "", "desc": "index of extension addition x128 = 128 >= 64: normally small number, long form", "clause": "11.6.2"},
+        {"offset": 2, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 10, "length": 8, "bits": "10000000", "path": "", "desc": "index of extension addition x128 = 128", "clause": "11.7.4"},
+        {"offset": 18, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedExtensible.ManyAdditions.010",
+      "type": "ManyAdditions",
+      "kind": "roundtrip",
+      "value": "x129",
+      "asn1": "x129",
+      "hex": "C06040",
+      "bits": 18,
+      "canonical": true,
+      "clauses": ["14.3", "11.6", "11.6.1", "11.6.2"],
+      "tags": ["enumerated", "extensible", "normally-small-long-form"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: x129 is not in the extension root", "clause": "14.3"},
+        {"offset": 1, "length": 1, "bits": "1", "path": "", "desc": "index of extension addition x129 = 129 >= 64: normally small number, long form", "clause": "11.6.2"},
+        {"offset": 2, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
+        {"offset": 10, "length": 8, "bits": "10000001", "path": "", "desc": "index of extension addition x129 = 129", "clause": "11.7.4"},
+        {"offset": 18, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedExtensible.InSequence.000",
+      "type": "InSequence",
+      "kind": "roundtrip",
+      "value": {"a": "p", "b": true},
+      "asn1": "{ a p, b TRUE }",
+      "hex": "20",
+      "bits": 3,
+      "canonical": true,
+      "clauses": ["14.3", "11.6"],
+      "tags": ["enumerated", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "a", "desc": "extension bit: p is in the extension root", "clause": "14.3"},
+        {"offset": 1, "length": 1, "bits": "0", "path": "a", "desc": "enumeration index of p = 0 in 1 bits (2 root enumerations)", "clause": "14.2"},
+        {"offset": 2, "length": 1, "bits": "1", "path": "b", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 3, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedExtensible.InSequence.001",
+      "type": "InSequence",
+      "kind": "roundtrip",
+      "value": {"a": "r", "b": true},
+      "asn1": "{ a r, b TRUE }",
+      "hex": "8080",
+      "bits": 9,
+      "canonical": true,
+      "clauses": ["14.3", "11.6"],
+      "tags": ["enumerated", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "a", "desc": "extension bit: r is not in the extension root", "clause": "14.3"},
+        {"offset": 1, "length": 7, "bits": "0000000", "path": "a", "desc": "index of extension addition r = 0 as a normally small non-negative whole number", "clause": "11.6.1"},
+        {"offset": 8, "length": 1, "bits": "1", "path": "b", "desc": "BOOLEAN TRUE", "clause": "12.2"},
+        {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "EnumeratedExtensible.InSequence.002",
+      "type": "InSequence",
+      "kind": "roundtrip",
+      "value": {"a": "q", "b": false},
+      "asn1": "{ a q, b FALSE }",
+      "hex": "40",
+      "bits": 3,
+      "canonical": true,
+      "clauses": ["14.3", "11.6"],
+      "tags": ["enumerated", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "a", "desc": "extension bit: q is in the extension root", "clause": "14.3"},
+        {"offset": 1, "length": 1, "bits": "1", "path": "a", "desc": "enumeration index of q = 1 in 1 bits (2 root enumerations)", "clause": "14.2"},
+        {"offset": 2, "length": 1, "bits": "0", "path": "b", "desc": "BOOLEAN FALSE", "clause": "12.2"},
+        {"offset": 3, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    }
+  ]
+}

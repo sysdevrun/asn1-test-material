@@ -1,0 +1,314 @@
+{
+  "format": "asn1-test-material/1",
+  "encodingRules": "BASIC-PER UNALIGNED",
+  "module": "PrintableStringBasic",
+  "schema": "schemas/07-charstring-known/PrintableStringBasic.asn",
+  "title": "PrintableString",
+  "vectors": [
+    {
+      "id": "PrintableStringBasic.Text.000",
+      "type": "Text",
+      "kind": "roundtrip",
+      "value": "",
+      "asn1": "\"\"",
+      "hex": "00",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4"],
+      "tags": ["charstring", "printablestring"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "length determinant: 0 characters", "clause": "11.9.3.6"}
+      ]
+    },
+    {
+      "id": "PrintableStringBasic.Text.001",
+      "type": "Text",
+      "kind": "roundtrip",
+      "value": "A",
+      "asn1": "\"A\"",
+      "hex": "0182",
+      "bits": 15,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4"],
+      "tags": ["charstring", "printablestring"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 7, "bits": "1000001", "path": "", "desc": "1 characters x 7 bits; N=74 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 15, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "PrintableStringBasic.Text.002",
+      "type": "Text",
+      "kind": "roundtrip",
+      "value": "Test User 1",
+      "asn1": "\"Test User 1\"",
+      "hex": "0BA9979F441579E5E48188",
+      "bits": 85,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4"],
+      "tags": ["charstring", "printablestring"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00001011", "path": "", "desc": "length determinant: 11 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 77, "path": "", "desc": "11 characters x 7 bits; N=74 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 85, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "PrintableStringBasic.Text.003",
+      "type": "Text",
+      "kind": "roundtrip",
+      "value": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 '()+,-./:=?",
+      "asn1": "\"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 '()+,-./:=?\"",
+      "hex": "4A830A1C48B1A3C8932A5CC9B3A7D0A34A9D4AB5ABD8B36B0E2C7932E6CFA34EAD7B36EEDFC38F2E7D3AF6EFE3CFA60C593368D5B3770E502750A55AC5AB97BA7AFC",
+      "bits": 526,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4"],
+      "tags": ["charstring", "printablestring"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "01001010", "path": "", "desc": "length determinant: 74 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 518, "path": "", "desc": "74 characters x 7 bits; N=74 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 526, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "PrintableStringBasic.Text.004",
+      "type": "Text",
+      "kind": "roundtrip",
+      "value": "'()+,-./:=?",
+      "asn1": "\"'()+,-./:=?\"",
+      "hex": "0B4EA14AB58B572F74F5F8",
+      "bits": 85,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4"],
+      "tags": ["charstring", "printablestring"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00001011", "path": "", "desc": "length determinant: 11 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 77, "path": "", "desc": "11 characters x 7 bits; N=74 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 85, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "PrintableStringBasic.Text.005",
+      "type": "Text",
+      "kind": "roundtrip",
+      "value": "z",
+      "asn1": "\"z\"",
+      "hex": "01F4",
+      "bits": 15,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4"],
+      "tags": ["charstring", "printablestring"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 7, "bits": "1111010", "path": "", "desc": "1 characters x 7 bits; N=74 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 15, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "PrintableStringBasic.Text.006",
+      "type": "Text",
+      "kind": "roundtrip",
+      "value": " ",
+      "asn1": "\" \"",
+      "hex": "0140",
+      "bits": 15,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4"],
+      "tags": ["charstring", "printablestring"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 7, "bits": "0100000", "path": "", "desc": "1 characters x 7 bits; N=74 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 15, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "PrintableStringBasic.Text.007",
+      "type": "Text",
+      "kind": "roundtrip",
+      "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "asn1": "\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\"",
+      "hex": "8080F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C78",
+      "bits": 912,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4"],
+      "tags": ["charstring", "printablestring"],
+      "breakdown": [
+        {"offset": 0, "length": 16, "bits": "1000000010000000", "path": "", "desc": "length determinant: 128 characters", "clause": "11.9.3.7"},
+        {"offset": 16, "length": 896, "path": "", "desc": "128 characters x 7 bits; N=74 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"}
+      ]
+    },
+    {
+      "id": "PrintableStringBasic.Fixed5.000",
+      "type": "Fixed5",
+      "kind": "roundtrip",
+      "value": "Hello",
+      "asn1": "\"Hello\"",
+      "hex": "919766CDE0",
+      "bits": 35,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4"],
+      "tags": ["charstring", "printablestring"],
+      "breakdown": [
+        {"offset": 0, "length": 35, "bits": "10010001100101110110011011001101111", "path": "", "desc": "5 characters x 7 bits; N=74 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 35, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "PrintableStringBasic.Fixed5.001",
+      "type": "Fixed5",
+      "kind": "roundtrip",
+      "value": "A-1/2",
+      "asn1": "\"A-1/2\"",
+      "hex": "82B58AF640",
+      "bits": 35,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4"],
+      "tags": ["charstring", "printablestring"],
+      "breakdown": [
+        {"offset": 0, "length": 35, "bits": "10000010101101011000101011110110010", "path": "", "desc": "5 characters x 7 bits; N=74 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 35, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "PrintableStringBasic.Max20.000",
+      "type": "Max20",
+      "kind": "roundtrip",
+      "value": "",
+      "asn1": "\"\"",
+      "hex": "00",
+      "bits": 5,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4"],
+      "tags": ["charstring", "printablestring"],
+      "breakdown": [
+        {"offset": 0, "length": 5, "bits": "00000", "path": "", "desc": "length determinant: 0 characters, as 0-0=0 in 5 bits (range 0..20)", "clause": "11.9.4.1"},
+        {"offset": 5, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "PrintableStringBasic.Max20.001",
+      "type": "Max20",
+      "kind": "roundtrip",
+      "value": "Paris",
+      "asn1": "\"Paris\"",
+      "hex": "2D0C3CB4F3",
+      "bits": 40,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4"],
+      "tags": ["charstring", "printablestring"],
+      "breakdown": [
+        {"offset": 0, "length": 5, "bits": "00101", "path": "", "desc": "length determinant: 5 characters, as 5-0=5 in 5 bits (range 0..20)", "clause": "11.9.4.1"},
+        {"offset": 5, "length": 35, "bits": "10100001100001111001011010011110011", "path": "", "desc": "5 characters x 7 bits; N=74 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"}
+      ]
+    },
+    {
+      "id": "PrintableStringBasic.Max20.002",
+      "type": "Max20",
+      "kind": "roundtrip",
+      "value": "xxxxxxxxxxxxxxxxxxxx",
+      "asn1": "\"xxxxxxxxxxxxxxxxxxxx\"",
+      "hex": "A78F1E3C78F1E3C78F1E3C78F1E3C78F1E3C00",
+      "bits": 145,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4"],
+      "tags": ["charstring", "printablestring"],
+      "breakdown": [
+        {"offset": 0, "length": 5, "bits": "10100", "path": "", "desc": "length determinant: 20 characters, as 20-0=20 in 5 bits (range 0..20)", "clause": "11.9.4.1"},
+        {"offset": 5, "length": 140, "path": "", "desc": "20 characters x 7 bits; N=74 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 145, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "PrintableStringBasic.From1To10Ext.000",
+      "type": "From1To10Ext",
+      "kind": "roundtrip",
+      "value": "a",
+      "asn1": "\"a\"",
+      "hex": "0610",
+      "bits": 12,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4", "30.4"],
+      "tags": ["charstring", "printablestring", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 1 is within the extension root", "clause": "30.4"},
+        {"offset": 1, "length": 4, "bits": "0000", "path": "", "desc": "length determinant: 1 characters, as 1-1=0 in 4 bits (range 1..10)", "clause": "11.9.4.1"},
+        {"offset": 5, "length": 7, "bits": "1100001", "path": "", "desc": "1 characters x 7 bits; N=74 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 12, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "PrintableStringBasic.From1To10Ext.001",
+      "type": "From1To10Ext",
+      "kind": "roundtrip",
+      "value": "abcdefghij",
+      "asn1": "\"abcdefghij\"",
+      "hex": "4E1C58F265CD9F469D40",
+      "bits": 75,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4", "30.4"],
+      "tags": ["charstring", "printablestring", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 10 is within the extension root", "clause": "30.4"},
+        {"offset": 1, "length": 4, "bits": "1001", "path": "", "desc": "length determinant: 10 characters, as 10-1=9 in 4 bits (range 1..10)", "clause": "11.9.4.1"},
+        {"offset": 5, "length": 70, "path": "", "desc": "10 characters x 7 bits; N=74 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 75, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "PrintableStringBasic.From1To10Ext.002",
+      "type": "From1To10Ext",
+      "kind": "roundtrip",
+      "value": "",
+      "asn1": "\"\"",
+      "hex": "8000",
+      "bits": 9,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4", "30.4"],
+      "tags": ["charstring", "printablestring", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: size 0 is outside the extension root", "clause": "30.4"},
+        {"offset": 1, "length": 8, "bits": "00000000", "path": "", "desc": "length determinant: 0 characters", "clause": "11.9.3.6"},
+        {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "PrintableStringBasic.From1To10Ext.003",
+      "type": "From1To10Ext",
+      "kind": "roundtrip",
+      "value": "abcdefghijk",
+      "asn1": "\"abcdefghijk\"",
+      "hex": "85E1C58F265CD9F469D5AC",
+      "bits": 86,
+      "canonical": true,
+      "clauses": ["30.5.2", "30.5.4", "30.4"],
+      "tags": ["charstring", "printablestring", "extensible"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: size 11 is outside the extension root", "clause": "30.4"},
+        {"offset": 1, "length": 8, "bits": "00001011", "path": "", "desc": "length determinant: 11 characters", "clause": "11.9.3.6"},
+        {"offset": 9, "length": 77, "path": "", "desc": "11 characters x 7 bits; N=74 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 86, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "PrintableStringBasic.Text.008",
+      "type": "Text",
+      "kind": "encode-reject",
+      "note": "\"@\" is not a PrintableString character",
+      "value": "a@b",
+      "asn1": "\"a@b\"",
+      "clauses": ["30.5.2", "30.5.4"],
+      "tags": ["charstring", "printablestring", "alphabet"]
+    },
+    {
+      "id": "PrintableStringBasic.Text.009",
+      "type": "Text",
+      "kind": "encode-reject",
+      "note": "\"_\" is not a PrintableString character",
+      "value": "a_b",
+      "asn1": "\"a_b\"",
+      "clauses": ["30.5.2", "30.5.4"],
+      "tags": ["charstring", "printablestring", "alphabet"]
+    }
+  ]
+}

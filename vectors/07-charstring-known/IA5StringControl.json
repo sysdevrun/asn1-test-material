@@ -1,0 +1,127 @@
+{
+  "format": "asn1-test-material/1",
+  "encodingRules": "BASIC-PER UNALIGNED",
+  "module": "IA5StringControl",
+  "schema": "schemas/07-charstring-known/IA5StringControl.asn",
+  "title": "IA5String with control characters",
+  "vectors": [
+    {
+      "id": "IA5StringControl.Text.000",
+      "type": "Text",
+      "kind": "roundtrip",
+      "value": "\u0000",
+      "asn1": "{ {0, 0} }",
+      "hex": "0100",
+      "bits": 15,
+      "canonical": true,
+      "clauses": ["30.5.3"],
+      "tags": ["charstring", "ia5string", "control-characters"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 7, "bits": "0000000", "path": "", "desc": "1 characters x 7 bits; N=128 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 15, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "IA5StringControl.Text.001",
+      "type": "Text",
+      "kind": "roundtrip",
+      "value": "a\u0000b",
+      "asn1": "{ \"a\", {0, 0}, \"b\" }",
+      "hex": "03C20310",
+      "bits": 29,
+      "canonical": true,
+      "clauses": ["30.5.3"],
+      "tags": ["charstring", "ia5string", "control-characters"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 21, "bits": "110000100000001100010", "path": "", "desc": "3 characters x 7 bits; N=128 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 29, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "IA5StringControl.Text.002",
+      "type": "Text",
+      "kind": "roundtrip",
+      "value": "\t\r\n",
+      "asn1": "{ {0, 9}, {0, 13}, {0, 10} }",
+      "hex": "03123450",
+      "bits": 29,
+      "canonical": true,
+      "clauses": ["30.5.3"],
+      "tags": ["charstring", "ia5string", "control-characters"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 21, "bits": "000100100011010001010", "path": "", "desc": "3 characters x 7 bits; N=128 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 29, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "IA5StringControl.Text.003",
+      "type": "Text",
+      "kind": "roundtrip",
+      "value": "line1\nline2",
+      "asn1": "{ \"line1\", {0, 10}, \"line2\" }",
+      "hex": "0BD9A7765622B669DD9590",
+      "bits": 85,
+      "canonical": true,
+      "clauses": ["30.5.3"],
+      "tags": ["charstring", "ia5string", "control-characters"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00001011", "path": "", "desc": "length determinant: 11 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 77, "path": "", "desc": "11 characters x 7 bits; N=128 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 85, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "IA5StringControl.Text.004",
+      "type": "Text",
+      "kind": "roundtrip",
+      "value": "\u007f",
+      "asn1": "{ {7, 15} }",
+      "hex": "01FE",
+      "bits": 15,
+      "canonical": true,
+      "clauses": ["30.5.3"],
+      "tags": ["charstring", "ia5string", "control-characters"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 7, "bits": "1111111", "path": "", "desc": "1 characters x 7 bits; N=128 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 15, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "IA5StringControl.Text.005",
+      "type": "Text",
+      "kind": "roundtrip",
+      "value": "\u0000\u0001\u0002\u0003\u0004\u0005\u0006\u0007\b\t\n\u000b\f\r\u000e\u000f\u0010\u0011\u0012\u0013\u0014\u0015\u0016\u0017\u0018\u0019\u001a\u001b\u001c\u001d\u001e\u001f",
+      "asn1": "{ {0, 0}, {0, 1}, {0, 2}, {0, 3}, {0, 4}, {0, 5}, {0, 6}, {0, 7}, {0, 8}, {0, 9}, {0, 10}, {0, 11}, {0, 12}, {0, 13}, {0, 14}, {0, 15}, {1, 0}, {1, 1}, {1, 2}, {1, 3}, {1, 4}, {1, 5}, {1, 6}, {1, 7}, {1, 8}, {1, 9}, {1, 10}, {1, 11}, {1, 12}, {1, 13}, {1, 14}, {1, 15} }",
+      "hex": "2000041030814307102450B183470F20449132854B173064D1B3874F1F",
+      "bits": 232,
+      "canonical": true,
+      "clauses": ["30.5.3"],
+      "tags": ["charstring", "ia5string", "control-characters"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00100000", "path": "", "desc": "length determinant: 32 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 224, "path": "", "desc": "32 characters x 7 bits; N=128 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"}
+      ]
+    },
+    {
+      "id": "IA5StringControl.Text.006",
+      "type": "Text",
+      "kind": "roundtrip",
+      "value": "\u001b[0m",
+      "asn1": "{ {1, 11}, \"[0m\" }",
+      "hex": "04376D86D0",
+      "bits": 36,
+      "canonical": true,
+      "clauses": ["30.5.3"],
+      "tags": ["charstring", "ia5string", "control-characters"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 characters", "clause": "11.9.3.6"},
+        {"offset": 8, "length": 28, "bits": "0011011101101101100001101101", "path": "", "desc": "4 characters x 7 bits; N=128 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
+        {"offset": 36, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    }
+  ]
+}

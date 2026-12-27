@@ -1,0 +1,1726 @@
+{
+  "format": "asn1-test-material/1",
+  "encodingRules": "BASIC-PER UNALIGNED",
+  "module": "BitStringFixed",
+  "schema": "schemas/05-bitstring/BitStringFixed.asn",
+  "title": "BIT STRING of fixed size",
+  "vectors": [
+    {
+      "id": "BitStringFixed.Bits1.000",
+      "type": "Bits1",
+      "kind": "roundtrip",
+      "value": {"value": "00", "length": 1},
+      "asn1": "'0'B",
+      "hex": "00",
+      "bits": 1,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "bit string value (1 bits)", "clause": "16"},
+        {"offset": 1, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits1.001",
+      "type": "Bits1",
+      "kind": "roundtrip",
+      "value": {"value": "80", "length": 1},
+      "asn1": "'1'B",
+      "hex": "80",
+      "bits": 1,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "bit string value (1 bits)", "clause": "16"},
+        {"offset": 1, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits2.000",
+      "type": "Bits2",
+      "kind": "roundtrip",
+      "value": {"value": "00", "length": 2},
+      "asn1": "'00'B",
+      "hex": "00",
+      "bits": 2,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "00", "path": "", "desc": "bit string value (2 bits)", "clause": "16"},
+        {"offset": 2, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits2.001",
+      "type": "Bits2",
+      "kind": "roundtrip",
+      "value": {"value": "C0", "length": 2},
+      "asn1": "'11'B",
+      "hex": "C0",
+      "bits": 2,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "11", "path": "", "desc": "bit string value (2 bits)", "clause": "16"},
+        {"offset": 2, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits2.002",
+      "type": "Bits2",
+      "kind": "roundtrip",
+      "value": {"value": "80", "length": 2},
+      "asn1": "'10'B",
+      "hex": "80",
+      "bits": 2,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "10", "path": "", "desc": "bit string value (2 bits)", "clause": "16"},
+        {"offset": 2, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits2.003",
+      "type": "Bits2",
+      "kind": "roundtrip",
+      "value": {"value": "40", "length": 2},
+      "asn1": "'01'B",
+      "hex": "40",
+      "bits": 2,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 2, "bits": "01", "path": "", "desc": "bit string value (2 bits)", "clause": "16"},
+        {"offset": 2, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits3.000",
+      "type": "Bits3",
+      "kind": "roundtrip",
+      "value": {"value": "00", "length": 3},
+      "asn1": "'000'B",
+      "hex": "00",
+      "bits": 3,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "000", "path": "", "desc": "bit string value (3 bits)", "clause": "16"},
+        {"offset": 3, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits3.001",
+      "type": "Bits3",
+      "kind": "roundtrip",
+      "value": {"value": "E0", "length": 3},
+      "asn1": "'111'B",
+      "hex": "E0",
+      "bits": 3,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "111", "path": "", "desc": "bit string value (3 bits)", "clause": "16"},
+        {"offset": 3, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits3.002",
+      "type": "Bits3",
+      "kind": "roundtrip",
+      "value": {"value": "A0", "length": 3},
+      "asn1": "'101'B",
+      "hex": "A0",
+      "bits": 3,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "101", "path": "", "desc": "bit string value (3 bits)", "clause": "16"},
+        {"offset": 3, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits3.003",
+      "type": "Bits3",
+      "kind": "roundtrip",
+      "value": {"value": "20", "length": 3},
+      "asn1": "'001'B",
+      "hex": "20",
+      "bits": 3,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "001", "path": "", "desc": "bit string value (3 bits)", "clause": "16"},
+        {"offset": 3, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits3.004",
+      "type": "Bits3",
+      "kind": "roundtrip",
+      "value": {"value": "80", "length": 3},
+      "asn1": "'100'B",
+      "hex": "80",
+      "bits": 3,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "100", "path": "", "desc": "bit string value (3 bits)", "clause": "16"},
+        {"offset": 3, "length": 5, "bits": "00000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits7.000",
+      "type": "Bits7",
+      "kind": "roundtrip",
+      "value": {"value": "00", "length": 7},
+      "asn1": "'0000000'B",
+      "hex": "00",
+      "bits": 7,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 7, "bits": "0000000", "path": "", "desc": "bit string value (7 bits)", "clause": "16"},
+        {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits7.001",
+      "type": "Bits7",
+      "kind": "roundtrip",
+      "value": {"value": "FE", "length": 7},
+      "asn1": "'1111111'B",
+      "hex": "FE",
+      "bits": 7,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 7, "bits": "1111111", "path": "", "desc": "bit string value (7 bits)", "clause": "16"},
+        {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits7.002",
+      "type": "Bits7",
+      "kind": "roundtrip",
+      "value": {"value": "AA", "length": 7},
+      "asn1": "'1010101'B",
+      "hex": "AA",
+      "bits": 7,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 7, "bits": "1010101", "path": "", "desc": "bit string value (7 bits)", "clause": "16"},
+        {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits7.003",
+      "type": "Bits7",
+      "kind": "roundtrip",
+      "value": {"value": "02", "length": 7},
+      "asn1": "'0000001'B",
+      "hex": "02",
+      "bits": 7,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 7, "bits": "0000001", "path": "", "desc": "bit string value (7 bits)", "clause": "16"},
+        {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits7.004",
+      "type": "Bits7",
+      "kind": "roundtrip",
+      "value": {"value": "80", "length": 7},
+      "asn1": "'1000000'B",
+      "hex": "80",
+      "bits": 7,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 7, "bits": "1000000", "path": "", "desc": "bit string value (7 bits)", "clause": "16"},
+        {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits8.000",
+      "type": "Bits8",
+      "kind": "roundtrip",
+      "value": {"value": "00", "length": 8},
+      "asn1": "'00000000'B",
+      "hex": "00",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "bit string value (8 bits)", "clause": "16"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits8.001",
+      "type": "Bits8",
+      "kind": "roundtrip",
+      "value": {"value": "FF", "length": 8},
+      "asn1": "'11111111'B",
+      "hex": "FF",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "11111111", "path": "", "desc": "bit string value (8 bits)", "clause": "16"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits8.002",
+      "type": "Bits8",
+      "kind": "roundtrip",
+      "value": {"value": "AA", "length": 8},
+      "asn1": "'10101010'B",
+      "hex": "AA",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "10101010", "path": "", "desc": "bit string value (8 bits)", "clause": "16"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits8.003",
+      "type": "Bits8",
+      "kind": "roundtrip",
+      "value": {"value": "01", "length": 8},
+      "asn1": "'00000001'B",
+      "hex": "01",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "bit string value (8 bits)", "clause": "16"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits8.004",
+      "type": "Bits8",
+      "kind": "roundtrip",
+      "value": {"value": "80", "length": 8},
+      "asn1": "'10000000'B",
+      "hex": "80",
+      "bits": 8,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 8, "bits": "10000000", "path": "", "desc": "bit string value (8 bits)", "clause": "16"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits9.000",
+      "type": "Bits9",
+      "kind": "roundtrip",
+      "value": {"value": "0000", "length": 9},
+      "asn1": "'000000000'B",
+      "hex": "0000",
+      "bits": 9,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 9, "bits": "000000000", "path": "", "desc": "bit string value (9 bits)", "clause": "16"},
+        {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits9.001",
+      "type": "Bits9",
+      "kind": "roundtrip",
+      "value": {"value": "FF80", "length": 9},
+      "asn1": "'111111111'B",
+      "hex": "FF80",
+      "bits": 9,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 9, "bits": "111111111", "path": "", "desc": "bit string value (9 bits)", "clause": "16"},
+        {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits9.002",
+      "type": "Bits9",
+      "kind": "roundtrip",
+      "value": {"value": "AA80", "length": 9},
+      "asn1": "'101010101'B",
+      "hex": "AA80",
+      "bits": 9,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 9, "bits": "101010101", "path": "", "desc": "bit string value (9 bits)", "clause": "16"},
+        {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits9.003",
+      "type": "Bits9",
+      "kind": "roundtrip",
+      "value": {"value": "0080", "length": 9},
+      "asn1": "'000000001'B",
+      "hex": "0080",
+      "bits": 9,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 9, "bits": "000000001", "path": "", "desc": "bit string value (9 bits)", "clause": "16"},
+        {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits9.004",
+      "type": "Bits9",
+      "kind": "roundtrip",
+      "value": {"value": "8000", "length": 9},
+      "asn1": "'100000000'B",
+      "hex": "8000",
+      "bits": 9,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 9, "bits": "100000000", "path": "", "desc": "bit string value (9 bits)", "clause": "16"},
+        {"offset": 9, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits15.000",
+      "type": "Bits15",
+      "kind": "roundtrip",
+      "value": {"value": "0000", "length": 15},
+      "asn1": "'000000000000000'B",
+      "hex": "0000",
+      "bits": 15,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 15, "bits": "000000000000000", "path": "", "desc": "bit string value (15 bits)", "clause": "16"},
+        {"offset": 15, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits15.001",
+      "type": "Bits15",
+      "kind": "roundtrip",
+      "value": {"value": "FFFE", "length": 15},
+      "asn1": "'111111111111111'B",
+      "hex": "FFFE",
+      "bits": 15,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 15, "bits": "111111111111111", "path": "", "desc": "bit string value (15 bits)", "clause": "16"},
+        {"offset": 15, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits15.002",
+      "type": "Bits15",
+      "kind": "roundtrip",
+      "value": {"value": "AAAA", "length": 15},
+      "asn1": "'101010101010101'B",
+      "hex": "AAAA",
+      "bits": 15,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 15, "bits": "101010101010101", "path": "", "desc": "bit string value (15 bits)", "clause": "16"},
+        {"offset": 15, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits15.003",
+      "type": "Bits15",
+      "kind": "roundtrip",
+      "value": {"value": "0002", "length": 15},
+      "asn1": "'000000000000001'B",
+      "hex": "0002",
+      "bits": 15,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 15, "bits": "000000000000001", "path": "", "desc": "bit string value (15 bits)", "clause": "16"},
+        {"offset": 15, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits15.004",
+      "type": "Bits15",
+      "kind": "roundtrip",
+      "value": {"value": "8000", "length": 15},
+      "asn1": "'100000000000000'B",
+      "hex": "8000",
+      "bits": 15,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 15, "bits": "100000000000000", "path": "", "desc": "bit string value (15 bits)", "clause": "16"},
+        {"offset": 15, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits16.000",
+      "type": "Bits16",
+      "kind": "roundtrip",
+      "value": {"value": "0000", "length": 16},
+      "asn1": "'0000000000000000'B",
+      "hex": "0000",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 16, "bits": "0000000000000000", "path": "", "desc": "bit string value (16 bits)", "clause": "16"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits16.001",
+      "type": "Bits16",
+      "kind": "roundtrip",
+      "value": {"value": "FFFF", "length": 16},
+      "asn1": "'1111111111111111'B",
+      "hex": "FFFF",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 16, "bits": "1111111111111111", "path": "", "desc": "bit string value (16 bits)", "clause": "16"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits16.002",
+      "type": "Bits16",
+      "kind": "roundtrip",
+      "value": {"value": "AAAA", "length": 16},
+      "asn1": "'1010101010101010'B",
+      "hex": "AAAA",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 16, "bits": "1010101010101010", "path": "", "desc": "bit string value (16 bits)", "clause": "16"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits16.003",
+      "type": "Bits16",
+      "kind": "roundtrip",
+      "value": {"value": "0001", "length": 16},
+      "asn1": "'0000000000000001'B",
+      "hex": "0001",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 16, "bits": "0000000000000001", "path": "", "desc": "bit string value (16 bits)", "clause": "16"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits16.004",
+      "type": "Bits16",
+      "kind": "roundtrip",
+      "value": {"value": "8000", "length": 16},
+      "asn1": "'1000000000000000'B",
+      "hex": "8000",
+      "bits": 16,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 16, "bits": "1000000000000000", "path": "", "desc": "bit string value (16 bits)", "clause": "16"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits17.000",
+      "type": "Bits17",
+      "kind": "roundtrip",
+      "value": {"value": "000000", "length": 17},
+      "asn1": "'00000000000000000'B",
+      "hex": "000000",
+      "bits": 17,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 17, "bits": "00000000000000000", "path": "", "desc": "bit string value (17 bits)", "clause": "16"},
+        {"offset": 17, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits17.001",
+      "type": "Bits17",
+      "kind": "roundtrip",
+      "value": {"value": "FFFF80", "length": 17},
+      "asn1": "'11111111111111111'B",
+      "hex": "FFFF80",
+      "bits": 17,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 17, "bits": "11111111111111111", "path": "", "desc": "bit string value (17 bits)", "clause": "16"},
+        {"offset": 17, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits17.002",
+      "type": "Bits17",
+      "kind": "roundtrip",
+      "value": {"value": "AAAA80", "length": 17},
+      "asn1": "'10101010101010101'B",
+      "hex": "AAAA80",
+      "bits": 17,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 17, "bits": "10101010101010101", "path": "", "desc": "bit string value (17 bits)", "clause": "16"},
+        {"offset": 17, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits17.003",
+      "type": "Bits17",
+      "kind": "roundtrip",
+      "value": {"value": "000080", "length": 17},
+      "asn1": "'00000000000000001'B",
+      "hex": "000080",
+      "bits": 17,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 17, "bits": "00000000000000001", "path": "", "desc": "bit string value (17 bits)", "clause": "16"},
+        {"offset": 17, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits17.004",
+      "type": "Bits17",
+      "kind": "roundtrip",
+      "value": {"value": "800000", "length": 17},
+      "asn1": "'10000000000000000'B",
+      "hex": "800000",
+      "bits": 17,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 17, "bits": "10000000000000000", "path": "", "desc": "bit string value (17 bits)", "clause": "16"},
+        {"offset": 17, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits23.000",
+      "type": "Bits23",
+      "kind": "roundtrip",
+      "value": {"value": "000000", "length": 23},
+      "asn1": "'00000000000000000000000'B",
+      "hex": "000000",
+      "bits": 23,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 23, "bits": "00000000000000000000000", "path": "", "desc": "bit string value (23 bits)", "clause": "16"},
+        {"offset": 23, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits23.001",
+      "type": "Bits23",
+      "kind": "roundtrip",
+      "value": {"value": "FFFFFE", "length": 23},
+      "asn1": "'11111111111111111111111'B",
+      "hex": "FFFFFE",
+      "bits": 23,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 23, "bits": "11111111111111111111111", "path": "", "desc": "bit string value (23 bits)", "clause": "16"},
+        {"offset": 23, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits23.002",
+      "type": "Bits23",
+      "kind": "roundtrip",
+      "value": {"value": "AAAAAA", "length": 23},
+      "asn1": "'10101010101010101010101'B",
+      "hex": "AAAAAA",
+      "bits": 23,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 23, "bits": "10101010101010101010101", "path": "", "desc": "bit string value (23 bits)", "clause": "16"},
+        {"offset": 23, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits23.003",
+      "type": "Bits23",
+      "kind": "roundtrip",
+      "value": {"value": "000002", "length": 23},
+      "asn1": "'00000000000000000000001'B",
+      "hex": "000002",
+      "bits": 23,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 23, "bits": "00000000000000000000001", "path": "", "desc": "bit string value (23 bits)", "clause": "16"},
+        {"offset": 23, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits23.004",
+      "type": "Bits23",
+      "kind": "roundtrip",
+      "value": {"value": "800000", "length": 23},
+      "asn1": "'10000000000000000000000'B",
+      "hex": "800000",
+      "bits": 23,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 23, "bits": "10000000000000000000000", "path": "", "desc": "bit string value (23 bits)", "clause": "16"},
+        {"offset": 23, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits24.000",
+      "type": "Bits24",
+      "kind": "roundtrip",
+      "value": {"value": "000000", "length": 24},
+      "asn1": "'000000000000000000000000'B",
+      "hex": "000000",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 24, "bits": "000000000000000000000000", "path": "", "desc": "bit string value (24 bits)", "clause": "16"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits24.001",
+      "type": "Bits24",
+      "kind": "roundtrip",
+      "value": {"value": "FFFFFF", "length": 24},
+      "asn1": "'111111111111111111111111'B",
+      "hex": "FFFFFF",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 24, "bits": "111111111111111111111111", "path": "", "desc": "bit string value (24 bits)", "clause": "16"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits24.002",
+      "type": "Bits24",
+      "kind": "roundtrip",
+      "value": {"value": "AAAAAA", "length": 24},
+      "asn1": "'101010101010101010101010'B",
+      "hex": "AAAAAA",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 24, "bits": "101010101010101010101010", "path": "", "desc": "bit string value (24 bits)", "clause": "16"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits24.003",
+      "type": "Bits24",
+      "kind": "roundtrip",
+      "value": {"value": "000001", "length": 24},
+      "asn1": "'000000000000000000000001'B",
+      "hex": "000001",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 24, "bits": "000000000000000000000001", "path": "", "desc": "bit string value (24 bits)", "clause": "16"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits24.004",
+      "type": "Bits24",
+      "kind": "roundtrip",
+      "value": {"value": "800000", "length": 24},
+      "asn1": "'100000000000000000000000'B",
+      "hex": "800000",
+      "bits": 24,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 24, "bits": "100000000000000000000000", "path": "", "desc": "bit string value (24 bits)", "clause": "16"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits25.000",
+      "type": "Bits25",
+      "kind": "roundtrip",
+      "value": {"value": "00000000", "length": 25},
+      "asn1": "'0000000000000000000000000'B",
+      "hex": "00000000",
+      "bits": 25,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 25, "bits": "0000000000000000000000000", "path": "", "desc": "bit string value (25 bits)", "clause": "16"},
+        {"offset": 25, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits25.001",
+      "type": "Bits25",
+      "kind": "roundtrip",
+      "value": {"value": "FFFFFF80", "length": 25},
+      "asn1": "'1111111111111111111111111'B",
+      "hex": "FFFFFF80",
+      "bits": 25,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 25, "bits": "1111111111111111111111111", "path": "", "desc": "bit string value (25 bits)", "clause": "16"},
+        {"offset": 25, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits25.002",
+      "type": "Bits25",
+      "kind": "roundtrip",
+      "value": {"value": "AAAAAA80", "length": 25},
+      "asn1": "'1010101010101010101010101'B",
+      "hex": "AAAAAA80",
+      "bits": 25,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 25, "bits": "1010101010101010101010101", "path": "", "desc": "bit string value (25 bits)", "clause": "16"},
+        {"offset": 25, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits25.003",
+      "type": "Bits25",
+      "kind": "roundtrip",
+      "value": {"value": "00000080", "length": 25},
+      "asn1": "'0000000000000000000000001'B",
+      "hex": "00000080",
+      "bits": 25,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 25, "bits": "0000000000000000000000001", "path": "", "desc": "bit string value (25 bits)", "clause": "16"},
+        {"offset": 25, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits25.004",
+      "type": "Bits25",
+      "kind": "roundtrip",
+      "value": {"value": "80000000", "length": 25},
+      "asn1": "'1000000000000000000000000'B",
+      "hex": "80000000",
+      "bits": 25,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 25, "bits": "1000000000000000000000000", "path": "", "desc": "bit string value (25 bits)", "clause": "16"},
+        {"offset": 25, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits31.000",
+      "type": "Bits31",
+      "kind": "roundtrip",
+      "value": {"value": "00000000", "length": 31},
+      "asn1": "'0000000000000000000000000000000'B",
+      "hex": "00000000",
+      "bits": 31,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 31, "bits": "0000000000000000000000000000000", "path": "", "desc": "bit string value (31 bits)", "clause": "16"},
+        {"offset": 31, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits31.001",
+      "type": "Bits31",
+      "kind": "roundtrip",
+      "value": {"value": "FFFFFFFE", "length": 31},
+      "asn1": "'1111111111111111111111111111111'B",
+      "hex": "FFFFFFFE",
+      "bits": 31,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 31, "bits": "1111111111111111111111111111111", "path": "", "desc": "bit string value (31 bits)", "clause": "16"},
+        {"offset": 31, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits31.002",
+      "type": "Bits31",
+      "kind": "roundtrip",
+      "value": {"value": "AAAAAAAA", "length": 31},
+      "asn1": "'1010101010101010101010101010101'B",
+      "hex": "AAAAAAAA",
+      "bits": 31,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 31, "bits": "1010101010101010101010101010101", "path": "", "desc": "bit string value (31 bits)", "clause": "16"},
+        {"offset": 31, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits31.003",
+      "type": "Bits31",
+      "kind": "roundtrip",
+      "value": {"value": "00000002", "length": 31},
+      "asn1": "'0000000000000000000000000000001'B",
+      "hex": "00000002",
+      "bits": 31,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 31, "bits": "0000000000000000000000000000001", "path": "", "desc": "bit string value (31 bits)", "clause": "16"},
+        {"offset": 31, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits31.004",
+      "type": "Bits31",
+      "kind": "roundtrip",
+      "value": {"value": "80000000", "length": 31},
+      "asn1": "'1000000000000000000000000000000'B",
+      "hex": "80000000",
+      "bits": 31,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 31, "bits": "1000000000000000000000000000000", "path": "", "desc": "bit string value (31 bits)", "clause": "16"},
+        {"offset": 31, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits32.000",
+      "type": "Bits32",
+      "kind": "roundtrip",
+      "value": {"value": "00000000", "length": 32},
+      "asn1": "'00000000000000000000000000000000'B",
+      "hex": "00000000",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 32, "bits": "00000000000000000000000000000000", "path": "", "desc": "bit string value (32 bits)", "clause": "16"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits32.001",
+      "type": "Bits32",
+      "kind": "roundtrip",
+      "value": {"value": "FFFFFFFF", "length": 32},
+      "asn1": "'11111111111111111111111111111111'B",
+      "hex": "FFFFFFFF",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 32, "bits": "11111111111111111111111111111111", "path": "", "desc": "bit string value (32 bits)", "clause": "16"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits32.002",
+      "type": "Bits32",
+      "kind": "roundtrip",
+      "value": {"value": "AAAAAAAA", "length": 32},
+      "asn1": "'10101010101010101010101010101010'B",
+      "hex": "AAAAAAAA",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 32, "bits": "10101010101010101010101010101010", "path": "", "desc": "bit string value (32 bits)", "clause": "16"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits32.003",
+      "type": "Bits32",
+      "kind": "roundtrip",
+      "value": {"value": "00000001", "length": 32},
+      "asn1": "'00000000000000000000000000000001'B",
+      "hex": "00000001",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 32, "bits": "00000000000000000000000000000001", "path": "", "desc": "bit string value (32 bits)", "clause": "16"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits32.004",
+      "type": "Bits32",
+      "kind": "roundtrip",
+      "value": {"value": "80000000", "length": 32},
+      "asn1": "'10000000000000000000000000000000'B",
+      "hex": "80000000",
+      "bits": 32,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 32, "bits": "10000000000000000000000000000000", "path": "", "desc": "bit string value (32 bits)", "clause": "16"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits33.000",
+      "type": "Bits33",
+      "kind": "roundtrip",
+      "value": {"value": "0000000000", "length": 33},
+      "asn1": "'000000000000000000000000000000000'B",
+      "hex": "0000000000",
+      "bits": 33,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 33, "bits": "000000000000000000000000000000000", "path": "", "desc": "bit string value (33 bits)", "clause": "16"},
+        {"offset": 33, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits33.001",
+      "type": "Bits33",
+      "kind": "roundtrip",
+      "value": {"value": "FFFFFFFF80", "length": 33},
+      "asn1": "'111111111111111111111111111111111'B",
+      "hex": "FFFFFFFF80",
+      "bits": 33,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 33, "bits": "111111111111111111111111111111111", "path": "", "desc": "bit string value (33 bits)", "clause": "16"},
+        {"offset": 33, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits33.002",
+      "type": "Bits33",
+      "kind": "roundtrip",
+      "value": {"value": "AAAAAAAA80", "length": 33},
+      "asn1": "'101010101010101010101010101010101'B",
+      "hex": "AAAAAAAA80",
+      "bits": 33,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 33, "bits": "101010101010101010101010101010101", "path": "", "desc": "bit string value (33 bits)", "clause": "16"},
+        {"offset": 33, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits33.003",
+      "type": "Bits33",
+      "kind": "roundtrip",
+      "value": {"value": "0000000080", "length": 33},
+      "asn1": "'000000000000000000000000000000001'B",
+      "hex": "0000000080",
+      "bits": 33,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 33, "bits": "000000000000000000000000000000001", "path": "", "desc": "bit string value (33 bits)", "clause": "16"},
+        {"offset": 33, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits33.004",
+      "type": "Bits33",
+      "kind": "roundtrip",
+      "value": {"value": "8000000000", "length": 33},
+      "asn1": "'100000000000000000000000000000000'B",
+      "hex": "8000000000",
+      "bits": 33,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 33, "bits": "100000000000000000000000000000000", "path": "", "desc": "bit string value (33 bits)", "clause": "16"},
+        {"offset": 33, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits63.000",
+      "type": "Bits63",
+      "kind": "roundtrip",
+      "value": {"value": "0000000000000000", "length": 63},
+      "asn1": "'000000000000000000000000000000000000000000000000000000000000000'B",
+      "hex": "0000000000000000",
+      "bits": 63,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 63, "bits": "000000000000000000000000000000000000000000000000000000000000000", "path": "", "desc": "bit string value (63 bits)", "clause": "16"},
+        {"offset": 63, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits63.001",
+      "type": "Bits63",
+      "kind": "roundtrip",
+      "value": {"value": "FFFFFFFFFFFFFFFE", "length": 63},
+      "asn1": "'111111111111111111111111111111111111111111111111111111111111111'B",
+      "hex": "FFFFFFFFFFFFFFFE",
+      "bits": 63,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 63, "bits": "111111111111111111111111111111111111111111111111111111111111111", "path": "", "desc": "bit string value (63 bits)", "clause": "16"},
+        {"offset": 63, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits63.002",
+      "type": "Bits63",
+      "kind": "roundtrip",
+      "value": {"value": "AAAAAAAAAAAAAAAA", "length": 63},
+      "asn1": "'101010101010101010101010101010101010101010101010101010101010101'B",
+      "hex": "AAAAAAAAAAAAAAAA",
+      "bits": 63,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 63, "bits": "101010101010101010101010101010101010101010101010101010101010101", "path": "", "desc": "bit string value (63 bits)", "clause": "16"},
+        {"offset": 63, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits63.003",
+      "type": "Bits63",
+      "kind": "roundtrip",
+      "value": {"value": "0000000000000002", "length": 63},
+      "asn1": "'000000000000000000000000000000000000000000000000000000000000001'B",
+      "hex": "0000000000000002",
+      "bits": 63,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 63, "bits": "000000000000000000000000000000000000000000000000000000000000001", "path": "", "desc": "bit string value (63 bits)", "clause": "16"},
+        {"offset": 63, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits63.004",
+      "type": "Bits63",
+      "kind": "roundtrip",
+      "value": {"value": "8000000000000000", "length": 63},
+      "asn1": "'100000000000000000000000000000000000000000000000000000000000000'B",
+      "hex": "8000000000000000",
+      "bits": 63,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 63, "bits": "100000000000000000000000000000000000000000000000000000000000000", "path": "", "desc": "bit string value (63 bits)", "clause": "16"},
+        {"offset": 63, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits64.000",
+      "type": "Bits64",
+      "kind": "roundtrip",
+      "value": {"value": "0000000000000000", "length": 64},
+      "asn1": "'0000000000000000'H",
+      "hex": "0000000000000000",
+      "bits": 64,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 64, "bits": "0000000000000000000000000000000000000000000000000000000000000000", "path": "", "desc": "bit string value (64 bits)", "clause": "16"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits64.001",
+      "type": "Bits64",
+      "kind": "roundtrip",
+      "value": {"value": "FFFFFFFFFFFFFFFF", "length": 64},
+      "asn1": "'FFFFFFFFFFFFFFFF'H",
+      "hex": "FFFFFFFFFFFFFFFF",
+      "bits": 64,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 64, "bits": "1111111111111111111111111111111111111111111111111111111111111111", "path": "", "desc": "bit string value (64 bits)", "clause": "16"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits64.002",
+      "type": "Bits64",
+      "kind": "roundtrip",
+      "value": {"value": "AAAAAAAAAAAAAAAA", "length": 64},
+      "asn1": "'AAAAAAAAAAAAAAAA'H",
+      "hex": "AAAAAAAAAAAAAAAA",
+      "bits": 64,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 64, "bits": "1010101010101010101010101010101010101010101010101010101010101010", "path": "", "desc": "bit string value (64 bits)", "clause": "16"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits64.003",
+      "type": "Bits64",
+      "kind": "roundtrip",
+      "value": {"value": "0000000000000001", "length": 64},
+      "asn1": "'0000000000000001'H",
+      "hex": "0000000000000001",
+      "bits": 64,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 64, "bits": "0000000000000000000000000000000000000000000000000000000000000001", "path": "", "desc": "bit string value (64 bits)", "clause": "16"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits64.004",
+      "type": "Bits64",
+      "kind": "roundtrip",
+      "value": {"value": "8000000000000000", "length": 64},
+      "asn1": "'8000000000000000'H",
+      "hex": "8000000000000000",
+      "bits": 64,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 64, "bits": "1000000000000000000000000000000000000000000000000000000000000000", "path": "", "desc": "bit string value (64 bits)", "clause": "16"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits65.000",
+      "type": "Bits65",
+      "kind": "roundtrip",
+      "value": {"value": "000000000000000000", "length": 65},
+      "asn1": "'00000000000000000000000000000000000000000000000000000000000000000'B",
+      "hex": "000000000000000000",
+      "bits": 65,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 65, "path": "", "desc": "bit string value (65 bits)", "clause": "16"},
+        {"offset": 65, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits65.001",
+      "type": "Bits65",
+      "kind": "roundtrip",
+      "value": {"value": "FFFFFFFFFFFFFFFF80", "length": 65},
+      "asn1": "'11111111111111111111111111111111111111111111111111111111111111111'B",
+      "hex": "FFFFFFFFFFFFFFFF80",
+      "bits": 65,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 65, "path": "", "desc": "bit string value (65 bits)", "clause": "16"},
+        {"offset": 65, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits65.002",
+      "type": "Bits65",
+      "kind": "roundtrip",
+      "value": {"value": "AAAAAAAAAAAAAAAA80", "length": 65},
+      "asn1": "'10101010101010101010101010101010101010101010101010101010101010101'B",
+      "hex": "AAAAAAAAAAAAAAAA80",
+      "bits": 65,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 65, "path": "", "desc": "bit string value (65 bits)", "clause": "16"},
+        {"offset": 65, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits65.003",
+      "type": "Bits65",
+      "kind": "roundtrip",
+      "value": {"value": "000000000000000080", "length": 65},
+      "asn1": "'00000000000000000000000000000000000000000000000000000000000000001'B",
+      "hex": "000000000000000080",
+      "bits": 65,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 65, "path": "", "desc": "bit string value (65 bits)", "clause": "16"},
+        {"offset": 65, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits65.004",
+      "type": "Bits65",
+      "kind": "roundtrip",
+      "value": {"value": "800000000000000000", "length": 65},
+      "asn1": "'10000000000000000000000000000000000000000000000000000000000000000'B",
+      "hex": "800000000000000000",
+      "bits": 65,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 65, "path": "", "desc": "bit string value (65 bits)", "clause": "16"},
+        {"offset": 65, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits100.000",
+      "type": "Bits100",
+      "kind": "roundtrip",
+      "value": {"value": "00000000000000000000000000", "length": 100},
+      "asn1": "'0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000'B",
+      "hex": "00000000000000000000000000",
+      "bits": 100,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 100, "path": "", "desc": "bit string value (100 bits)", "clause": "16"},
+        {"offset": 100, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits100.001",
+      "type": "Bits100",
+      "kind": "roundtrip",
+      "value": {"value": "FFFFFFFFFFFFFFFFFFFFFFFFF0", "length": 100},
+      "asn1": "'1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111'B",
+      "hex": "FFFFFFFFFFFFFFFFFFFFFFFFF0",
+      "bits": 100,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 100, "path": "", "desc": "bit string value (100 bits)", "clause": "16"},
+        {"offset": 100, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits100.002",
+      "type": "Bits100",
+      "kind": "roundtrip",
+      "value": {"value": "AAAAAAAAAAAAAAAAAAAAAAAAA0", "length": 100},
+      "asn1": "'1010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010'B",
+      "hex": "AAAAAAAAAAAAAAAAAAAAAAAAA0",
+      "bits": 100,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 100, "path": "", "desc": "bit string value (100 bits)", "clause": "16"},
+        {"offset": 100, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits100.003",
+      "type": "Bits100",
+      "kind": "roundtrip",
+      "value": {"value": "00000000000000000000000010", "length": 100},
+      "asn1": "'0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001'B",
+      "hex": "00000000000000000000000010",
+      "bits": 100,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 100, "path": "", "desc": "bit string value (100 bits)", "clause": "16"},
+        {"offset": 100, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits100.004",
+      "type": "Bits100",
+      "kind": "roundtrip",
+      "value": {"value": "80000000000000000000000000", "length": 100},
+      "asn1": "'1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000'B",
+      "hex": "80000000000000000000000000",
+      "bits": 100,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 100, "path": "", "desc": "bit string value (100 bits)", "clause": "16"},
+        {"offset": 100, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits128.000",
+      "type": "Bits128",
+      "kind": "roundtrip",
+      "value": {"value": "00000000000000000000000000000000", "length": 128},
+      "asn1": "'00000000000000000000000000000000'H",
+      "hex": "00000000000000000000000000000000",
+      "bits": 128,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 128, "path": "", "desc": "bit string value (128 bits)", "clause": "16"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits128.001",
+      "type": "Bits128",
+      "kind": "roundtrip",
+      "value": {"value": "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF", "length": 128},
+      "asn1": "'FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF'H",
+      "hex": "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF",
+      "bits": 128,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 128, "path": "", "desc": "bit string value (128 bits)", "clause": "16"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits128.002",
+      "type": "Bits128",
+      "kind": "roundtrip",
+      "value": {"value": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA", "length": 128},
+      "asn1": "'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'H",
+      "hex": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "bits": 128,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 128, "path": "", "desc": "bit string value (128 bits)", "clause": "16"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits128.003",
+      "type": "Bits128",
+      "kind": "roundtrip",
+      "value": {"value": "00000000000000000000000000000001", "length": 128},
+      "asn1": "'00000000000000000000000000000001'H",
+      "hex": "00000000000000000000000000000001",
+      "bits": 128,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 128, "path": "", "desc": "bit string value (128 bits)", "clause": "16"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits128.004",
+      "type": "Bits128",
+      "kind": "roundtrip",
+      "value": {"value": "80000000000000000000000000000000", "length": 128},
+      "asn1": "'80000000000000000000000000000000'H",
+      "hex": "80000000000000000000000000000000",
+      "bits": 128,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 128, "path": "", "desc": "bit string value (128 bits)", "clause": "16"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits129.000",
+      "type": "Bits129",
+      "kind": "roundtrip",
+      "value": {"value": "0000000000000000000000000000000000", "length": 129},
+      "asn1": "'000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000'B",
+      "hex": "0000000000000000000000000000000000",
+      "bits": 129,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 129, "path": "", "desc": "bit string value (129 bits)", "clause": "16"},
+        {"offset": 129, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits129.001",
+      "type": "Bits129",
+      "kind": "roundtrip",
+      "value": {"value": "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF80", "length": 129},
+      "asn1": "'111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111'B",
+      "hex": "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF80",
+      "bits": 129,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 129, "path": "", "desc": "bit string value (129 bits)", "clause": "16"},
+        {"offset": 129, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits129.002",
+      "type": "Bits129",
+      "kind": "roundtrip",
+      "value": {"value": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA80", "length": 129},
+      "asn1": "'101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101'B",
+      "hex": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA80",
+      "bits": 129,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 129, "path": "", "desc": "bit string value (129 bits)", "clause": "16"},
+        {"offset": 129, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits129.003",
+      "type": "Bits129",
+      "kind": "roundtrip",
+      "value": {"value": "0000000000000000000000000000000080", "length": 129},
+      "asn1": "'000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001'B",
+      "hex": "0000000000000000000000000000000080",
+      "bits": 129,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 129, "path": "", "desc": "bit string value (129 bits)", "clause": "16"},
+        {"offset": 129, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits129.004",
+      "type": "Bits129",
+      "kind": "roundtrip",
+      "value": {"value": "8000000000000000000000000000000000", "length": 129},
+      "asn1": "'100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000'B",
+      "hex": "8000000000000000000000000000000000",
+      "bits": 129,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 129, "path": "", "desc": "bit string value (129 bits)", "clause": "16"},
+        {"offset": 129, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits256.000",
+      "type": "Bits256",
+      "kind": "roundtrip",
+      "value": {"value": "0000000000000000000000000000000000000000000000000000000000000000", "length": 256},
+      "asn1": "'0000000000000000000000000000000000000000000000000000000000000000'H",
+      "hex": "0000000000000000000000000000000000000000000000000000000000000000",
+      "bits": 256,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 256, "path": "", "desc": "bit string value (256 bits)", "clause": "16"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits256.001",
+      "type": "Bits256",
+      "kind": "roundtrip",
+      "value": {"value": "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF", "length": 256},
+      "asn1": "'FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF'H",
+      "hex": "FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF",
+      "bits": 256,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 256, "path": "", "desc": "bit string value (256 bits)", "clause": "16"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits256.002",
+      "type": "Bits256",
+      "kind": "roundtrip",
+      "value": {"value": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA", "length": 256},
+      "asn1": "'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'H",
+      "hex": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "bits": 256,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 256, "path": "", "desc": "bit string value (256 bits)", "clause": "16"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits256.003",
+      "type": "Bits256",
+      "kind": "roundtrip",
+      "value": {"value": "0000000000000000000000000000000000000000000000000000000000000001", "length": 256},
+      "asn1": "'0000000000000000000000000000000000000000000000000000000000000001'H",
+      "hex": "0000000000000000000000000000000000000000000000000000000000000001",
+      "bits": 256,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 256, "path": "", "desc": "bit string value (256 bits)", "clause": "16"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits256.004",
+      "type": "Bits256",
+      "kind": "roundtrip",
+      "value": {"value": "8000000000000000000000000000000000000000000000000000000000000000", "length": 256},
+      "asn1": "'8000000000000000000000000000000000000000000000000000000000000000'H",
+      "hex": "8000000000000000000000000000000000000000000000000000000000000000",
+      "bits": 256,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 256, "path": "", "desc": "bit string value (256 bits)", "clause": "16"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.InSequence.000",
+      "type": "InSequence",
+      "kind": "roundtrip",
+      "value": {"a": {"value": "A0", "length": 3}, "b": {"value": "F8", "length": 5}, "c": {"value": "800080", "length": 17}},
+      "asn1": "{ a '101'B, b '11111'B, c '10000000000000001'B }",
+      "hex": "BF800080",
+      "bits": 25,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "101", "path": "a", "desc": "bit string value (3 bits)", "clause": "16"},
+        {"offset": 3, "length": 5, "bits": "11111", "path": "b", "desc": "bit string value (5 bits)", "clause": "16"},
+        {"offset": 8, "length": 17, "bits": "10000000000000001", "path": "c", "desc": "bit string value (17 bits)", "clause": "16"},
+        {"offset": 25, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.InSequence.001",
+      "type": "InSequence",
+      "kind": "roundtrip",
+      "value": {"a": {"value": "00", "length": 3}, "b": {"value": "00", "length": 5}, "c": {"value": "000000", "length": 17}},
+      "asn1": "{ a '000'B, b '00000'B, c '00000000000000000'B }",
+      "hex": "00000000",
+      "bits": 25,
+      "canonical": true,
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"],
+      "breakdown": [
+        {"offset": 0, "length": 3, "bits": "000", "path": "a", "desc": "bit string value (3 bits)", "clause": "16"},
+        {"offset": 3, "length": 5, "bits": "00000", "path": "b", "desc": "bit string value (5 bits)", "clause": "16"},
+        {"offset": 8, "length": 17, "bits": "00000000000000000", "path": "c", "desc": "bit string value (17 bits)", "clause": "16"},
+        {"offset": 25, "length": 7, "bits": "0000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
+      ]
+    },
+    {
+      "id": "BitStringFixed.Bits8.005",
+      "type": "Bits8",
+      "kind": "encode-reject",
+      "note": "seven bits for SIZE (8)",
+      "value": {"value": "AA", "length": 7},
+      "asn1": "'1010101'B",
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"]
+    },
+    {
+      "id": "BitStringFixed.Bits8.006",
+      "type": "Bits8",
+      "kind": "encode-reject",
+      "note": "nine bits for SIZE (8)",
+      "value": {"value": "AA80", "length": 9},
+      "asn1": "'101010101'B",
+      "clauses": ["16.9", "16.10"],
+      "tags": ["bitstring", "fixed-size"]
+    }
+  ]
+}
