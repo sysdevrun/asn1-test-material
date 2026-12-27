@@ -199,9 +199,11 @@ def complete(bits):
 
 
 class Encoder:
-    def __init__(self, module, encode_defaults=False):
+    def __init__(self, module, encode_defaults=False, composite_defaults=False, sort_set_of=False):
         self.m = module
-        self.encode_defaults = encode_defaults
+        self.encode_defaults = encode_defaults          # encode every DEFAULT value given
+        self.composite_defaults = composite_defaults    # encode those of composite type (19.5: sender's option)
+        self.sort_set_of = sort_set_of                  # SET OF components in the order of 22.1
         self.canonical = not encode_defaults     # is the result also CANONICAL-PER?
 
     # ----- public -----------------------------------------------------------
@@ -437,6 +439,10 @@ class Encoder:
         if f.name not in v:
             return False
         if f.has_default and not self.encode_defaults and v[f.name] == f.default:
+            # 19.5: absent for a simple type; for a composite type (3.7.5) it is the sender's option
+            if self.composite_defaults and isinstance(self.m.resolve(f.type), (Sequence, Choice, SequenceOf)):
+                self.canonical = False
+                return True
             return False
         return True
 
@@ -553,5 +559,9 @@ class Encoder:
             width = max([len(k) for k in keys] or [0])
             keys = [k.ljust(width, '0') for k in keys]
             if keys != sorted(keys):
-                self.canonical = False
+                if self.sort_set_of:
+                    order = sorted(range(len(v)), key=lambda i: keys[i])
+                    v = [v[i] for i in order]
+                else:
+                    self.canonical = False
         self.enc_SequenceOf(t, v, w, path)

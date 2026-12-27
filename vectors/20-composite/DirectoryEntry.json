@@ -17,7 +17,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "set", "tag-order", "charstring", "non-ascii"],
-      "verification": {"agree": ["erlang", "pycrate"], "level": "confirmed", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate"], "level": "confirmed", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "0000", "path": "", "desc": "preamble: presence of photo, quotaMb, initials, score", "clause": "19.2"},
@@ -48,9 +48,10 @@
       "hex": "F824AC180410062CEA0960A00004080C1014181C2024282C3034383C4044484C5054585C6064686C7074787C8084888C9094989CF96FDFD0000003D8B96EC183160C583060C1830B40222208E4DEDEE914010002901C07F0180879BCB7EFE9032F8C3B786CCABB7F2CE0",
       "bits": 845,
       "canonical": false,
+      "alternatives": ["F824AC180410062CEA0960A00004080C1014181C2024282C3034383C4044484C5054585C6064686C7074787C8084888C9094989CF96FDFD0000003D8B96EC183160C583060C1830B40222208E4DEDEE901500002901C07F0180879BCB7EFE9032F8C3B786CCABB7F2CE0"],
       "clauses": [],
       "tags": ["composite", "set", "tag-order", "charstring"],
-      "verification": {"agree": ["erlang", "pycrate"], "level": "confirmed", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate"], "level": "confirmed", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1111", "path": "", "desc": "preamble: presence of photo, quotaMb, initials, score", "clause": "19.2"},
@@ -102,7 +103,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "set", "tag-order", "charstring"],
-      "verification": {"agree": [], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "single", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "0100", "path": "", "desc": "preamble: presence of photo, quotaMb, initials, score", "clause": "19.2"},
@@ -133,7 +134,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "set", "tag-order", "charstring", "random"],
-      "verification": {"agree": [], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "single", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "0001", "path": "", "desc": "preamble: presence of photo, quotaMb, initials, score", "clause": "19.2"},
@@ -173,7 +174,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "set", "tag-order", "charstring", "random"],
-      "verification": {"agree": [], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "single", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "0010", "path": "", "desc": "preamble: presence of photo, quotaMb, initials, score", "clause": "19.2"},
@@ -217,7 +218,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "set", "tag-order", "charstring", "random"],
-      "verification": {"agree": [], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "single", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1101", "path": "", "desc": "preamble: presence of photo, quotaMb, initials, score", "clause": "19.2"},
@@ -259,7 +260,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "set", "tag-order", "charstring", "random"],
-      "verification": {"agree": [], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "single", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1110", "path": "", "desc": "preamble: presence of photo, quotaMb, initials, score", "clause": "19.2"},
@@ -304,7 +305,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "set", "tag-order", "charstring", "random"],
-      "verification": {"agree": [], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "single", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "0111", "path": "", "desc": "preamble: presence of photo, quotaMb, initials, score", "clause": "19.2"},
@@ -340,7 +341,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "set", "tag-order", "charstring", "random"],
-      "verification": {"agree": [], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "single", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "0111", "path": "", "desc": "preamble: presence of photo, quotaMb, initials, score", "clause": "19.2"},
@@ -388,7 +389,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "set", "tag-order", "charstring", "random"],
-      "verification": {"agree": [], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": [], "disagree": ["asn1c", "erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1100", "path": "", "desc": "preamble: presence of photo, quotaMb, initials, score", "clause": "19.2"},
@@ -429,7 +430,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "set", "tag-order", "charstring", "random"],
-      "verification": {"agree": [], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "single", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "0011", "path": "", "desc": "preamble: presence of photo, quotaMb, initials, score", "clause": "19.2"},
@@ -462,7 +463,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "set", "tag-order", "charstring", "random"],
-      "verification": {"agree": ["erlang", "pycrate"], "level": "confirmed", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate"], "level": "confirmed", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1111", "path": "", "desc": "preamble: presence of photo, quotaMb, initials, score", "clause": "19.2"},
@@ -508,7 +509,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "set", "tag-order", "charstring", "random"],
-      "verification": {"agree": [], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": [], "disagree": ["asn1c", "erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1011", "path": "", "desc": "preamble: presence of photo, quotaMb, initials, score", "clause": "19.2"},
@@ -552,7 +553,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "set", "tag-order", "charstring", "random"],
-      "verification": {"agree": [], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "single", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1110", "path": "", "desc": "preamble: presence of photo, quotaMb, initials, score", "clause": "19.2"},
@@ -588,7 +589,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "set", "tag-order", "charstring", "random"],
-      "verification": {"agree": [], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "single", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1001", "path": "", "desc": "preamble: presence of photo, quotaMb, initials, score", "clause": "19.2"},
@@ -625,7 +626,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "set", "tag-order", "charstring", "random"],
-      "verification": {"agree": [], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": [], "disagree": ["asn1c", "erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1000", "path": "", "desc": "preamble: presence of photo, quotaMb, initials, score", "clause": "19.2"},
@@ -651,13 +652,13 @@
       "kind": "roundtrip",
       "note": "pseudo-random value",
       "value": {"commonName": "\u00e9", "uid": "IMy1uBs)I", "telephone": "225 88 04284333", "objectClass": "2.5.4.3", "active": true, "score": 0.0, "created": "20460705000613Z", "quotaMb": 1024, "roles": ["admin", "admin", "admin", "auditor"], "photo": "CD5B", "mail": ">rza5#y6X"},
-      "asn1": "{ commonName { {0, 0, 0, 233} }, uid \"IMy1uBs)I\", telephone \"225 88 04284333\", objectClass { 2 5 4 3 }, active TRUE, score 0, created \"20460705000613Z\", quotaMb 1024, roles { admin, admin, admin, auditor }, photo 'CD5B'H, mail \">rza5#y6X\" }",
+      "asn1": "{ commonName {0, 0, 0, 233}, uid \"IMy1uBs)I\", telephone \"225 88 04284333\", objectClass { 2 5 4 3 }, active TRUE, score 0, created \"20460705000613Z\", quotaMb 1024, roles { admin, admin, admin, auditor }, photo 'CD5B'H, mail \">rza5#y6X\" }",
       "hex": "CC0D54100C0B356E24CDF2C7AC2E6A6487B260D1B306EC1AB060C1B31676ACCD8264054E551100B0EA624A0000042467DCBD616A8FCB6B00",
       "bits": 446,
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "set", "tag-order", "charstring", "random"],
-      "verification": {"agree": [], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "single", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1001", "path": "", "desc": "preamble: presence of photo, quotaMb, initials, score", "clause": "19.2"},
@@ -705,7 +706,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "set", "tag-order", "charstring", "random"],
-      "verification": {"agree": [], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": [], "disagree": ["asn1c", "erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1110", "path": "", "desc": "preamble: presence of photo, quotaMb, initials, score", "clause": "19.2"},
@@ -749,7 +750,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "set", "tag-order", "charstring", "random"],
-      "verification": {"agree": [], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "single", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "0001", "path": "", "desc": "preamble: presence of photo, quotaMb, initials, score", "clause": "19.2"},
@@ -793,7 +794,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "set", "tag-order", "charstring", "random"],
-      "verification": {"agree": [], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "single", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1111", "path": "", "desc": "preamble: presence of photo, quotaMb, initials, score", "clause": "19.2"},
@@ -836,7 +837,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "set", "tag-order", "charstring", "random"],
-      "verification": {"agree": [], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "single", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1100", "path": "", "desc": "preamble: presence of photo, quotaMb, initials, score", "clause": "19.2"},
@@ -881,7 +882,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "set", "tag-order", "charstring", "random"],
-      "verification": {"agree": [], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "single", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "0011", "path": "", "desc": "preamble: presence of photo, quotaMb, initials, score", "clause": "19.2"},
@@ -921,7 +922,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "set", "tag-order", "charstring", "random"],
-      "verification": {"agree": [], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": [], "disagree": ["asn1c", "erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "0101", "path": "", "desc": "preamble: presence of photo, quotaMb, initials, score", "clause": "19.2"},
@@ -968,7 +969,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "set", "tag-order", "charstring", "random"],
-      "verification": {"agree": [], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "single", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1101", "path": "", "desc": "preamble: presence of photo, quotaMb, initials, score", "clause": "19.2"},
@@ -1004,7 +1005,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "set", "tag-order", "charstring", "random"],
-      "verification": {"agree": [], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "single", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "0111", "path": "", "desc": "preamble: presence of photo, quotaMb, initials, score", "clause": "19.2"},
@@ -1051,7 +1052,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "set", "tag-order", "charstring", "random"],
-      "verification": {"agree": ["erlang", "pycrate"], "level": "confirmed", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate"], "level": "confirmed", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1111", "path": "", "desc": "preamble: presence of photo, quotaMb, initials, score", "clause": "19.2"},
@@ -1093,7 +1094,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "set", "tag-order", "charstring", "random"],
-      "verification": {"agree": [], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "single", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1100", "path": "", "desc": "preamble: presence of photo, quotaMb, initials, score", "clause": "19.2"},
@@ -1138,7 +1139,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "set", "tag-order", "charstring", "random"],
-      "verification": {"agree": [], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "single", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1111", "path": "", "desc": "preamble: presence of photo, quotaMb, initials, score", "clause": "19.2"},
@@ -1176,7 +1177,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "set", "tag-order", "charstring", "random"],
-      "verification": {"agree": [], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "single", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1100", "path": "", "desc": "preamble: presence of photo, quotaMb, initials, score", "clause": "19.2"},
@@ -1217,7 +1218,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "set", "tag-order", "charstring", "random"],
-      "verification": {"agree": [], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "single", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1001", "path": "", "desc": "preamble: presence of photo, quotaMb, initials, score", "clause": "19.2"},
@@ -1260,7 +1261,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "set", "tag-order", "charstring", "random"],
-      "verification": {"agree": [], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "single", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1001", "path": "", "desc": "preamble: presence of photo, quotaMb, initials, score", "clause": "19.2"},
@@ -1309,7 +1310,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "set", "tag-order", "charstring", "random"],
-      "verification": {"agree": [], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "single", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "0110", "path": "", "desc": "preamble: presence of photo, quotaMb, initials, score", "clause": "19.2"},
@@ -1344,7 +1345,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "set", "tag-order", "charstring", "random"],
-      "verification": {"agree": [], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "single", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "0101", "path": "", "desc": "preamble: presence of photo, quotaMb, initials, score", "clause": "19.2"},
@@ -1377,7 +1378,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "set", "tag-order", "charstring", "random"],
-      "verification": {"agree": [], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "single", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "0010", "path": "", "desc": "preamble: presence of photo, quotaMb, initials, score", "clause": "19.2"},
@@ -1411,13 +1412,13 @@
       "kind": "roundtrip",
       "note": "pseudo-random value",
       "value": {"commonName": "\u00e8", "uid": "W517+xrZ", "telephone": "95711613", "initials": "tlew", "objectClass": "1.3.6.1.4.1.311.21.20", "active": false, "score": "INF", "created": "20390424005651Z", "quotaMb": 1024, "roles": ["admin", "auditor", "auditor"], "photo": ""},
-      "asn1": "{ commonName { {0, 0, 0, 232} }, uid \"W517+xrZ\", telephone \"95711613\", initials \"tlew\", objectClass { 1 3 6 1 4 1 311 21 20 }, active FALSE, score PLUS-INFINITY, created \"20390424005651Z\", quotaMb 1024, roles { admin, auditor, auditor }, photo ''H }",
+      "asn1": "{ commonName {0, 0, 0, 232}, uid \"W517+xrZ\", telephone \"95711613\", initials \"tlew\", objectClass { 1 3 6 1 4 1 311 21 20 }, active FALSE, score PLUS-INFINITY, created \"20390424005651Z\", quotaMb 1024, roles { admin, auditor, auditor }, photo ''H }",
       "hex": "5824AC1804100608DC545001EBB562DD5F8E5683D93066E583464D18306AD9AB1B494D044E48058750D4040600E800D800CA00EE0280",
       "bits": 431,
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "set", "tag-order", "charstring", "random"],
-      "verification": {"agree": [], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "single", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1011", "path": "", "desc": "preamble: presence of photo, quotaMb, initials, score", "clause": "19.2"},
@@ -1459,7 +1460,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "set", "tag-order", "charstring", "random"],
-      "verification": {"agree": [], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "single", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "0010", "path": "", "desc": "preamble: presence of photo, quotaMb, initials, score", "clause": "19.2"},
@@ -1496,7 +1497,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "set", "tag-order", "charstring", "random"],
-      "verification": {"agree": [], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "single", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1110", "path": "", "desc": "preamble: presence of photo, quotaMb, initials, score", "clause": "19.2"},
@@ -1532,7 +1533,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "set", "tag-order", "charstring", "random"],
-      "verification": {"agree": [], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "single", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1101", "path": "", "desc": "preamble: presence of photo, quotaMb, initials, score", "clause": "19.2"},
@@ -1581,7 +1582,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "set", "tag-order", "charstring", "random"],
-      "verification": {"agree": [], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "single", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1101", "path": "", "desc": "preamble: presence of photo, quotaMb, initials, score", "clause": "19.2"},
@@ -1616,13 +1617,13 @@
       "kind": "roundtrip",
       "note": "pseudo-random value",
       "value": {"commonName": "\u03b3", "uid": ":wMrbl", "telephone": "6806", "initials": "d", "objectClass": "1.2.3", "active": false, "score": 0.0, "created": "19700821111625Z", "quotaMb": 1024, "roles": [], "mail": "#i)"},
-      "asn1": "{ commonName { {0, 0, 3, 179} }, uid \":wMrbl\", telephone \"6806\", initials \"d\", objectClass { 1 2 3 }, active FALSE, score 0, created \"19700821111625Z\", quotaMb 1024, roles { }, mail \"#i)\" }",
+      "asn1": "{ commonName {0, 0, 3, 179}, uid \":wMrbl\", telephone \"6806\", initials \"d\", objectClass { 1 2 3 }, active FALSE, score 0, created \"19700821111625Z\", quotaMb 1024, roles { }, mail \"#i)\" }",
       "hex": "9808A80D5D779BCB16C0F62E5BB060E193162C58B664D6D03C8B816759800190000410047A5480",
       "bits": 310,
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "set", "tag-order", "charstring", "random"],
-      "verification": {"agree": [], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "single", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "0011", "path": "", "desc": "preamble: presence of photo, quotaMb, initials, score", "clause": "19.2"},
@@ -1662,7 +1663,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "set", "tag-order", "charstring", "random"],
-      "verification": {"agree": [], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "single", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1001", "path": "", "desc": "preamble: presence of photo, quotaMb, initials, score", "clause": "19.2"},
@@ -1705,7 +1706,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "set", "tag-order", "charstring", "random"],
-      "verification": {"agree": [], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "single", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "0110", "path": "", "desc": "preamble: presence of photo, quotaMb, initials, score", "clause": "19.2"},
@@ -1752,7 +1753,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "set", "tag-order", "charstring", "random"],
-      "verification": {"agree": [], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "single", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1111", "path": "", "desc": "preamble: presence of photo, quotaMb, initials, score", "clause": "19.2"},
@@ -1796,7 +1797,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "set", "tag-order", "charstring", "random"],
-      "verification": {"agree": [], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "single", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1110", "path": "", "desc": "preamble: presence of photo, quotaMb, initials, score", "clause": "19.2"},
@@ -1831,7 +1832,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "set", "tag-order", "charstring", "random"],
-      "verification": {"agree": [], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "single", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1000", "path": "", "desc": "preamble: presence of photo, quotaMb, initials, score", "clause": "19.2"},
@@ -1869,7 +1870,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "set", "tag-order", "charstring", "random"],
-      "verification": {"agree": ["erlang", "pycrate"], "level": "confirmed", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate"], "level": "confirmed", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1111", "path": "", "desc": "preamble: presence of photo, quotaMb, initials, score", "clause": "19.2"},
@@ -1913,7 +1914,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "set", "tag-order", "charstring", "random"],
-      "verification": {"agree": [], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": [], "disagree": ["asn1c", "erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "0101", "path": "", "desc": "preamble: presence of photo, quotaMb, initials, score", "clause": "19.2"},
@@ -1955,7 +1956,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "set", "tag-order", "charstring", "random"],
-      "verification": {"agree": ["erlang", "pycrate"], "level": "confirmed", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate"], "level": "confirmed", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1111", "path": "", "desc": "preamble: presence of photo, quotaMb, initials, score", "clause": "19.2"},
@@ -1994,7 +1995,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "set", "tag-order", "charstring", "random"],
-      "verification": {"agree": [], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "single", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "0001", "path": "", "desc": "preamble: presence of photo, quotaMb, initials, score", "clause": "19.2"},
@@ -2038,7 +2039,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "set", "tag-order", "charstring", "random"],
-      "verification": {"agree": [], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": [], "disagree": ["asn1c", "erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1001", "path": "", "desc": "preamble: presence of photo, quotaMb, initials, score", "clause": "19.2"},
@@ -2082,7 +2083,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "set", "tag-order", "charstring", "random"],
-      "verification": {"agree": [], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "single", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1101", "path": "", "desc": "preamble: presence of photo, quotaMb, initials, score", "clause": "19.2"},
@@ -2120,7 +2121,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "set", "tag-order", "charstring", "random"],
-      "verification": {"agree": [], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "single", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1110", "path": "", "desc": "preamble: presence of photo, quotaMb, initials, score", "clause": "19.2"},
@@ -2163,7 +2164,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "set", "tag-order", "charstring", "random"],
-      "verification": {"agree": [], "disagree": ["erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": [], "disagree": ["asn1c", "erlang", "pycrate"], "issues": ["DirectoryEntry"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "0100", "path": "", "desc": "preamble: presence of photo, quotaMb, initials, score", "clause": "19.2"},

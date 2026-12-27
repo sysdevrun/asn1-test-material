@@ -40,7 +40,7 @@ def cstring(s):
             cur += '""' if ch == '"' else ch
     if cur or not parts:
         parts.append('"%s"' % cur)
-    if len(parts) == 1 and parts[0].startswith('"'):
+    if len(parts) == 1:        # a cstring, or a single Tuple / Quadruple, is a value by itself
         return parts[0]
     return '{ ' + ', '.join(parts) + ' }'
 

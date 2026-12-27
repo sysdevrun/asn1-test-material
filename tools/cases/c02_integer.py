@@ -55,6 +55,10 @@ for lb, ub, name in [(0, 2 ** 32, 'U33'), (0, 2 ** 40 - 1, 'U40'), (0, 2 ** 48 -
                      (0, 2 ** 64 - 1, 'U64'), (-2 ** 63, 2 ** 63 - 1, 'S64'), (-2 ** 47, 2 ** 47 - 1, 'S48'),
                      (1, 2 ** 64, 'From1To2pow64'), (2 ** 63, 2 ** 64 - 1, 'UpperHalfU64')]:
     m.add(name, Integer(lb, ub), edges(lb, ub), tags=['big-integer'] if max(abs(lb), abs(ub)) >= 2 ** 53 else [])
+m.add('OddBounds', Integer(2 ** 53 + 1, 2 ** 53 + 16), [2 ** 53 + 1, 2 ** 53 + 2, 2 ** 53 + 15, 2 ** 53 + 16],
+      note='a small range (four bits) whose bounds are not binary64 numbers', tags=['big-integer'])
+m.add('OddNegBounds', Integer(-(2 ** 53 + 3), -(2 ** 53 + 1)), [-(2 ** 53 + 3), -(2 ** 53 + 2), -(2 ** 53 + 1)],
+      note='two bits', tags=['big-integer'])
 
 m = module('IntegerConstrainedHuge', '02-integer', 'Constrained INTEGER: ranges wider than 64 bits',
            doc='Ranges that do not fit a 64-bit machine word still encode as one fixed-width bit-field.',
@@ -84,6 +88,12 @@ m.add('Natural', Integer(0, None),
 m.add('FromBigBound', Integer(2 ** 64, None), [2 ** 64, 2 ** 64 + 1, 2 ** 64 + 255, 2 ** 64 + 256, 2 ** 65],
       tags=['beyond-64-bit'])
 m.add('FromNegBigBound', Integer(-2 ** 64, None), [-2 ** 64, -2 ** 64 + 1, 0, 1, 2 ** 64], tags=['beyond-64-bit'])
+m.add('FromOddBound', Integer(2 ** 53 + 1, None), [2 ** 53 + 1, 2 ** 53 + 2, 2 ** 53 + 257],
+      note='the lower bound 9007199254740993 is not a binary64 number: rounding it shifts every value by one',
+      tags=['bigint'])
+m.add('FromOddNegBound', Integer(-(2 ** 53 + 1), None), [-(2 ** 53 + 1), -(2 ** 53), 0, 1],
+      note='lower bound -9007199254740993: value 0 is sent as 9007199254740993 (07 20 00 00 00 00 00 01)',
+      tags=['bigint'])
 
 # -------------------------------------------------------------- unconstrained
 m = module('IntegerUnconstrained', '02-integer', 'Unconstrained INTEGER',

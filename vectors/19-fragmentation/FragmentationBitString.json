@@ -16,7 +16,7 @@
       "canonical": true,
       "clauses": ["11.9.3.8", "16.11"],
       "tags": ["fragmentation", "large", "bitstring"],
-      "verification": {"agree": ["erlang", "asn1tools", "rasn"], "disagree": ["pycrate", "asn1-per-ts"], "issues": ["FragmentationBitString"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "asn1tools", "rasn"], "disagree": ["pycrate", "asn1-per-ts"], "issues": ["FragmentationBitString"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "11000001", "path": "", "desc": "length determinant: fragment of 1 x 16K = 16384 bits", "clause": "11.9.3.8"},
         {"offset": 8, "length": 16384, "path": "", "desc": "bit string value (16384 bits)", "clause": "16"},
@@ -34,7 +34,7 @@
       "canonical": true,
       "clauses": ["11.9.3.8", "16.11"],
       "tags": ["fragmentation", "large", "bitstring"],
-      "verification": {"agree": ["erlang", "asn1tools", "rasn"], "disagree": ["pycrate", "asn1-per-ts"], "issues": ["FragmentationBitString"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "asn1tools", "rasn"], "disagree": ["pycrate", "asn1-per-ts"], "issues": ["FragmentationBitString"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "11000001", "path": "", "desc": "length determinant: fragment of 1 x 16K = 16384 bits", "clause": "11.9.3.8"},
         {"offset": 8, "length": 16384, "path": "", "desc": "bit string value (16384 bits)", "clause": "16"},
@@ -54,7 +54,7 @@
       "canonical": true,
       "clauses": ["11.9.3.8", "16.11"],
       "tags": ["fragmentation", "large", "bitstring"],
-      "verification": {"agree": ["erlang", "asn1tools", "rasn"], "disagree": ["pycrate", "asn1-per-ts"], "issues": ["FragmentationBitString"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "asn1tools", "rasn"], "disagree": ["pycrate", "asn1-per-ts"], "issues": ["FragmentationBitString"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "11000010", "path": "", "desc": "length determinant: fragment of 2 x 16K = 32768 bits", "clause": "11.9.3.8"},
         {"offset": 8, "length": 32768, "path": "", "desc": "bit string value (32768 bits)", "clause": "16"},
@@ -72,7 +72,7 @@
       "canonical": true,
       "clauses": ["11.9.3.8", "16.11"],
       "tags": ["fragmentation", "large", "bitstring"],
-      "verification": {"agree": ["erlang", "asn1tools", "rasn"], "disagree": ["pycrate", "asn1-per-ts"], "issues": ["FragmentationBitString"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "asn1tools", "rasn"], "disagree": ["pycrate", "asn1-per-ts"], "issues": ["FragmentationBitString"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "11000011", "path": "", "desc": "length determinant: fragment of 3 x 16K = 49152 bits", "clause": "11.9.3.8"},
         {"offset": 8, "length": 49152, "path": "", "desc": "bit string value (49152 bits)", "clause": "16"},
@@ -92,7 +92,7 @@
       "canonical": true,
       "clauses": ["11.9.3.8", "16.11"],
       "tags": ["fragmentation", "large", "bitstring"],
-      "verification": {"agree": ["erlang", "asn1tools", "rasn"], "disagree": ["pycrate", "asn1-per-ts"], "issues": ["FragmentationBitString"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "asn1tools", "rasn"], "disagree": ["pycrate", "asn1-per-ts"], "issues": ["FragmentationBitString"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "11000100", "path": "", "desc": "length determinant: fragment of 4 x 16K = 65536 bits", "clause": "11.9.3.8"},
         {"offset": 8, "length": 65536, "path": "", "desc": "bit string value (65536 bits)", "clause": "16"},
@@ -110,7 +110,7 @@
       "canonical": true,
       "clauses": ["11.9.3.8", "16.11"],
       "tags": ["fragmentation", "large", "bitstring"],
-      "verification": {"agree": ["erlang", "asn1tools", "rasn"], "disagree": ["pycrate", "asn1-per-ts"], "issues": ["FragmentationBitString"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "asn1tools", "rasn"], "disagree": ["pycrate", "asn1-per-ts"], "issues": ["FragmentationBitString"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "11000100", "path": "", "desc": "length determinant: fragment of 4 x 16K = 65536 bits", "clause": "11.9.3.8"},
         {"offset": 8, "length": 65536, "path": "", "desc": "bit string value (65536 bits)", "clause": "16"},
@@ -130,7 +130,7 @@
       "canonical": true,
       "clauses": ["11.9.3.8", "16.11"],
       "tags": ["fragmentation", "large", "bitstring"],
-      "verification": {"agree": ["erlang", "asn1tools", "rasn"], "disagree": ["pycrate", "asn1-per-ts"], "issues": ["FragmentationBitString"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "asn1tools", "rasn"], "disagree": ["pycrate", "asn1-per-ts"], "issues": ["FragmentationBitString"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "11000100", "path": "", "desc": "length determinant: fragment of 4 x 16K = 65536 bits", "clause": "11.9.3.8"},
         {"offset": 8, "length": 65536, "path": "", "desc": "bit string value (65536 bits)", "clause": "16"},
@@ -151,7 +151,7 @@
       "canonical": true,
       "clauses": ["11.9.3.8", "16.11"],
       "tags": ["fragmentation", "large", "bitstring"],
-      "verification": {"agree": ["erlang", "asn1tools", "rasn"], "disagree": ["pycrate", "asn1-per-ts"], "issues": ["FragmentationBitString"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "asn1tools", "rasn"], "disagree": ["pycrate", "asn1-per-ts"], "issues": ["FragmentationBitString"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "11000100", "path": "", "desc": "length determinant: fragment of 4 x 16K = 65536 bits", "clause": "11.9.3.8"},
         {"offset": 8, "length": 65536, "path": "", "desc": "bit string value (65536 bits)", "clause": "16"},

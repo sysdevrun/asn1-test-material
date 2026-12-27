@@ -16,7 +16,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 8, "bits": "00000000", "path": "", "desc": "semi-constrained whole number 0, as 0-(0)=0", "clause": "13.2.3, 11.7.4"}
@@ -33,7 +33,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 8, "bits": "00000001", "path": "", "desc": "semi-constrained whole number 1, as 1-(0)=1", "clause": "13.2.3, 11.7.4"}
@@ -50,7 +50,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 8, "bits": "01111111", "path": "", "desc": "semi-constrained whole number 127, as 127-(0)=127", "clause": "13.2.3, 11.7.4"}
@@ -67,7 +67,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 8, "bits": "10000000", "path": "", "desc": "semi-constrained whole number 128, as 128-(0)=128", "clause": "13.2.3, 11.7.4"}
@@ -84,7 +84,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 8, "bits": "11111111", "path": "", "desc": "semi-constrained whole number 255, as 255-(0)=255", "clause": "13.2.3, 11.7.4"}
@@ -101,7 +101,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 16, "bits": "0000000100000000", "path": "", "desc": "semi-constrained whole number 256, as 256-(0)=256", "clause": "13.2.3, 11.7.4"}
@@ -118,7 +118,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 16, "bits": "0111111111111111", "path": "", "desc": "semi-constrained whole number 32767, as 32767-(0)=32767", "clause": "13.2.3, 11.7.4"}
@@ -135,7 +135,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 16, "bits": "1000000000000000", "path": "", "desc": "semi-constrained whole number 32768, as 32768-(0)=32768", "clause": "13.2.3, 11.7.4"}
@@ -152,7 +152,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 16, "bits": "1111111111111111", "path": "", "desc": "semi-constrained whole number 65535, as 65535-(0)=65535", "clause": "13.2.3, 11.7.4"}
@@ -169,7 +169,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 24, "bits": "000000010000000000000000", "path": "", "desc": "semi-constrained whole number 65536, as 65536-(0)=65536", "clause": "13.2.3, 11.7.4"}
@@ -186,7 +186,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 24, "bits": "111111111111111111111111", "path": "", "desc": "semi-constrained whole number 16777215, as 16777215-(0)=16777215", "clause": "13.2.3, 11.7.4"}
@@ -203,7 +203,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 32, "bits": "00000001000000000000000000000000", "path": "", "desc": "semi-constrained whole number 16777216, as 16777216-(0)=16777216", "clause": "13.2.3, 11.7.4"}
@@ -220,7 +220,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 32, "bits": "01111111111111111111111111111111", "path": "", "desc": "semi-constrained whole number 2147483647, as 2147483647-(0)=2147483647", "clause": "13.2.3, 11.7.4"}
@@ -237,7 +237,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 32, "bits": "10000000000000000000000000000000", "path": "", "desc": "semi-constrained whole number 2147483648, as 2147483648-(0)=2147483648", "clause": "13.2.3, 11.7.4"}
@@ -254,7 +254,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 32, "bits": "11111111111111111111111111111111", "path": "", "desc": "semi-constrained whole number 4294967295, as 4294967295-(0)=4294967295", "clause": "13.2.3, 11.7.4"}
@@ -271,7 +271,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000101", "path": "", "desc": "length determinant: 5 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 40, "bits": "0000000100000000000000000000000000000000", "path": "", "desc": "semi-constrained whole number 4294967296, as 4294967296-(0)=4294967296", "clause": "13.2.3, 11.7.4"}
@@ -288,7 +288,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000110", "path": "", "desc": "length determinant: 6 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 48, "bits": "000000010000000000000000000000000000000000000000", "path": "", "desc": "semi-constrained whole number 1099511627776, as 1099511627776-(0)=1099511627776", "clause": "13.2.3, 11.7.4"}
@@ -305,7 +305,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 8, "bits": "00000000", "path": "", "desc": "semi-constrained whole number 1, as 1-(1)=0", "clause": "13.2.3, 11.7.4"}
@@ -322,7 +322,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 8, "bits": "00000001", "path": "", "desc": "semi-constrained whole number 2, as 2-(1)=1", "clause": "13.2.3, 11.7.4"}
@@ -339,7 +339,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 8, "bits": "01111111", "path": "", "desc": "semi-constrained whole number 128, as 128-(1)=127", "clause": "13.2.3, 11.7.4"}
@@ -356,7 +356,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 8, "bits": "10000000", "path": "", "desc": "semi-constrained whole number 129, as 129-(1)=128", "clause": "13.2.3, 11.7.4"}
@@ -373,7 +373,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 8, "bits": "11111111", "path": "", "desc": "semi-constrained whole number 256, as 256-(1)=255", "clause": "13.2.3, 11.7.4"}
@@ -390,7 +390,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 16, "bits": "0000000100000000", "path": "", "desc": "semi-constrained whole number 257, as 257-(1)=256", "clause": "13.2.3, 11.7.4"}
@@ -407,7 +407,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 16, "bits": "0111111111111111", "path": "", "desc": "semi-constrained whole number 32768, as 32768-(1)=32767", "clause": "13.2.3, 11.7.4"}
@@ -424,7 +424,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 16, "bits": "1000000000000000", "path": "", "desc": "semi-constrained whole number 32769, as 32769-(1)=32768", "clause": "13.2.3, 11.7.4"}
@@ -441,7 +441,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 16, "bits": "1111111111111111", "path": "", "desc": "semi-constrained whole number 65536, as 65536-(1)=65535", "clause": "13.2.3, 11.7.4"}
@@ -458,7 +458,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 24, "bits": "000000010000000000000000", "path": "", "desc": "semi-constrained whole number 65537, as 65537-(1)=65536", "clause": "13.2.3, 11.7.4"}
@@ -475,7 +475,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 24, "bits": "111111111111111111111111", "path": "", "desc": "semi-constrained whole number 16777216, as 16777216-(1)=16777215", "clause": "13.2.3, 11.7.4"}
@@ -492,7 +492,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 32, "bits": "00000001000000000000000000000000", "path": "", "desc": "semi-constrained whole number 16777217, as 16777217-(1)=16777216", "clause": "13.2.3, 11.7.4"}
@@ -509,7 +509,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 32, "bits": "01111111111111111111111111111111", "path": "", "desc": "semi-constrained whole number 2147483648, as 2147483648-(1)=2147483647", "clause": "13.2.3, 11.7.4"}
@@ -526,7 +526,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 32, "bits": "10000000000000000000000000000000", "path": "", "desc": "semi-constrained whole number 2147483649, as 2147483649-(1)=2147483648", "clause": "13.2.3, 11.7.4"}
@@ -543,7 +543,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 32, "bits": "11111111111111111111111111111111", "path": "", "desc": "semi-constrained whole number 4294967296, as 4294967296-(1)=4294967295", "clause": "13.2.3, 11.7.4"}
@@ -560,7 +560,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000101", "path": "", "desc": "length determinant: 5 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 40, "bits": "0000000100000000000000000000000000000000", "path": "", "desc": "semi-constrained whole number 4294967297, as 4294967297-(1)=4294967296", "clause": "13.2.3, 11.7.4"}
@@ -577,7 +577,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000110", "path": "", "desc": "length determinant: 6 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 48, "bits": "000000010000000000000000000000000000000000000000", "path": "", "desc": "semi-constrained whole number 1099511627777, as 1099511627777-(1)=1099511627776", "clause": "13.2.3, 11.7.4"}
@@ -594,7 +594,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 8, "bits": "00000000", "path": "", "desc": "semi-constrained whole number -1, as -1-(-1)=0", "clause": "13.2.3, 11.7.4"}
@@ -611,7 +611,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 8, "bits": "00000001", "path": "", "desc": "semi-constrained whole number 0, as 0-(-1)=1", "clause": "13.2.3, 11.7.4"}
@@ -628,7 +628,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 8, "bits": "01111111", "path": "", "desc": "semi-constrained whole number 126, as 126-(-1)=127", "clause": "13.2.3, 11.7.4"}
@@ -645,7 +645,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 8, "bits": "10000000", "path": "", "desc": "semi-constrained whole number 127, as 127-(-1)=128", "clause": "13.2.3, 11.7.4"}
@@ -662,7 +662,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 8, "bits": "11111111", "path": "", "desc": "semi-constrained whole number 254, as 254-(-1)=255", "clause": "13.2.3, 11.7.4"}
@@ -679,7 +679,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 16, "bits": "0000000100000000", "path": "", "desc": "semi-constrained whole number 255, as 255-(-1)=256", "clause": "13.2.3, 11.7.4"}
@@ -696,7 +696,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 16, "bits": "0111111111111111", "path": "", "desc": "semi-constrained whole number 32766, as 32766-(-1)=32767", "clause": "13.2.3, 11.7.4"}
@@ -713,7 +713,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 16, "bits": "1000000000000000", "path": "", "desc": "semi-constrained whole number 32767, as 32767-(-1)=32768", "clause": "13.2.3, 11.7.4"}
@@ -730,7 +730,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 16, "bits": "1111111111111111", "path": "", "desc": "semi-constrained whole number 65534, as 65534-(-1)=65535", "clause": "13.2.3, 11.7.4"}
@@ -747,7 +747,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 24, "bits": "000000010000000000000000", "path": "", "desc": "semi-constrained whole number 65535, as 65535-(-1)=65536", "clause": "13.2.3, 11.7.4"}
@@ -764,7 +764,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 24, "bits": "111111111111111111111111", "path": "", "desc": "semi-constrained whole number 16777214, as 16777214-(-1)=16777215", "clause": "13.2.3, 11.7.4"}
@@ -781,7 +781,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 32, "bits": "00000001000000000000000000000000", "path": "", "desc": "semi-constrained whole number 16777215, as 16777215-(-1)=16777216", "clause": "13.2.3, 11.7.4"}
@@ -798,7 +798,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 32, "bits": "01111111111111111111111111111111", "path": "", "desc": "semi-constrained whole number 2147483646, as 2147483646-(-1)=2147483647", "clause": "13.2.3, 11.7.4"}
@@ -815,7 +815,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 32, "bits": "10000000000000000000000000000000", "path": "", "desc": "semi-constrained whole number 2147483647, as 2147483647-(-1)=2147483648", "clause": "13.2.3, 11.7.4"}
@@ -832,7 +832,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 32, "bits": "11111111111111111111111111111111", "path": "", "desc": "semi-constrained whole number 4294967294, as 4294967294-(-1)=4294967295", "clause": "13.2.3, 11.7.4"}
@@ -849,7 +849,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000101", "path": "", "desc": "length determinant: 5 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 40, "bits": "0000000100000000000000000000000000000000", "path": "", "desc": "semi-constrained whole number 4294967295, as 4294967295-(-1)=4294967296", "clause": "13.2.3, 11.7.4"}
@@ -866,7 +866,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000110", "path": "", "desc": "length determinant: 6 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 48, "bits": "000000010000000000000000000000000000000000000000", "path": "", "desc": "semi-constrained whole number 1099511627775, as 1099511627775-(-1)=1099511627776", "clause": "13.2.3, 11.7.4"}
@@ -883,7 +883,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 8, "bits": "00000000", "path": "", "desc": "semi-constrained whole number 100, as 100-(100)=0", "clause": "13.2.3, 11.7.4"}
@@ -900,7 +900,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 8, "bits": "00000001", "path": "", "desc": "semi-constrained whole number 101, as 101-(100)=1", "clause": "13.2.3, 11.7.4"}
@@ -917,7 +917,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 8, "bits": "01111111", "path": "", "desc": "semi-constrained whole number 227, as 227-(100)=127", "clause": "13.2.3, 11.7.4"}
@@ -934,7 +934,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 8, "bits": "10000000", "path": "", "desc": "semi-constrained whole number 228, as 228-(100)=128", "clause": "13.2.3, 11.7.4"}
@@ -951,7 +951,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 8, "bits": "11111111", "path": "", "desc": "semi-constrained whole number 355, as 355-(100)=255", "clause": "13.2.3, 11.7.4"}
@@ -968,7 +968,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 16, "bits": "0000000100000000", "path": "", "desc": "semi-constrained whole number 356, as 356-(100)=256", "clause": "13.2.3, 11.7.4"}
@@ -985,7 +985,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 16, "bits": "0111111111111111", "path": "", "desc": "semi-constrained whole number 32867, as 32867-(100)=32767", "clause": "13.2.3, 11.7.4"}
@@ -1002,7 +1002,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 16, "bits": "1000000000000000", "path": "", "desc": "semi-constrained whole number 32868, as 32868-(100)=32768", "clause": "13.2.3, 11.7.4"}
@@ -1019,7 +1019,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 16, "bits": "1111111111111111", "path": "", "desc": "semi-constrained whole number 65635, as 65635-(100)=65535", "clause": "13.2.3, 11.7.4"}
@@ -1036,7 +1036,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 24, "bits": "000000010000000000000000", "path": "", "desc": "semi-constrained whole number 65636, as 65636-(100)=65536", "clause": "13.2.3, 11.7.4"}
@@ -1053,7 +1053,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 24, "bits": "111111111111111111111111", "path": "", "desc": "semi-constrained whole number 16777315, as 16777315-(100)=16777215", "clause": "13.2.3, 11.7.4"}
@@ -1070,7 +1070,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 32, "bits": "00000001000000000000000000000000", "path": "", "desc": "semi-constrained whole number 16777316, as 16777316-(100)=16777216", "clause": "13.2.3, 11.7.4"}
@@ -1087,7 +1087,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 32, "bits": "01111111111111111111111111111111", "path": "", "desc": "semi-constrained whole number 2147483747, as 2147483747-(100)=2147483647", "clause": "13.2.3, 11.7.4"}
@@ -1104,7 +1104,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 32, "bits": "10000000000000000000000000000000", "path": "", "desc": "semi-constrained whole number 2147483748, as 2147483748-(100)=2147483648", "clause": "13.2.3, 11.7.4"}
@@ -1121,7 +1121,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 32, "bits": "11111111111111111111111111111111", "path": "", "desc": "semi-constrained whole number 4294967395, as 4294967395-(100)=4294967295", "clause": "13.2.3, 11.7.4"}
@@ -1138,7 +1138,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000101", "path": "", "desc": "length determinant: 5 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 40, "bits": "0000000100000000000000000000000000000000", "path": "", "desc": "semi-constrained whole number 4294967396, as 4294967396-(100)=4294967296", "clause": "13.2.3, 11.7.4"}
@@ -1155,7 +1155,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000110", "path": "", "desc": "length determinant: 6 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 48, "bits": "000000010000000000000000000000000000000000000000", "path": "", "desc": "semi-constrained whole number 1099511627876, as 1099511627876-(100)=1099511627776", "clause": "13.2.3, 11.7.4"}
@@ -1172,7 +1172,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 8, "bits": "00000000", "path": "", "desc": "semi-constrained whole number -100, as -100-(-100)=0", "clause": "13.2.3, 11.7.4"}
@@ -1189,7 +1189,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 8, "bits": "00000001", "path": "", "desc": "semi-constrained whole number -99, as -99-(-100)=1", "clause": "13.2.3, 11.7.4"}
@@ -1206,7 +1206,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 8, "bits": "01111111", "path": "", "desc": "semi-constrained whole number 27, as 27-(-100)=127", "clause": "13.2.3, 11.7.4"}
@@ -1223,7 +1223,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 8, "bits": "10000000", "path": "", "desc": "semi-constrained whole number 28, as 28-(-100)=128", "clause": "13.2.3, 11.7.4"}
@@ -1240,7 +1240,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 8, "bits": "11111111", "path": "", "desc": "semi-constrained whole number 155, as 155-(-100)=255", "clause": "13.2.3, 11.7.4"}
@@ -1257,7 +1257,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 16, "bits": "0000000100000000", "path": "", "desc": "semi-constrained whole number 156, as 156-(-100)=256", "clause": "13.2.3, 11.7.4"}
@@ -1274,7 +1274,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 16, "bits": "0111111111111111", "path": "", "desc": "semi-constrained whole number 32667, as 32667-(-100)=32767", "clause": "13.2.3, 11.7.4"}
@@ -1291,7 +1291,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 16, "bits": "1000000000000000", "path": "", "desc": "semi-constrained whole number 32668, as 32668-(-100)=32768", "clause": "13.2.3, 11.7.4"}
@@ -1308,7 +1308,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 16, "bits": "1111111111111111", "path": "", "desc": "semi-constrained whole number 65435, as 65435-(-100)=65535", "clause": "13.2.3, 11.7.4"}
@@ -1325,7 +1325,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 24, "bits": "000000010000000000000000", "path": "", "desc": "semi-constrained whole number 65436, as 65436-(-100)=65536", "clause": "13.2.3, 11.7.4"}
@@ -1342,7 +1342,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 24, "bits": "111111111111111111111111", "path": "", "desc": "semi-constrained whole number 16777115, as 16777115-(-100)=16777215", "clause": "13.2.3, 11.7.4"}
@@ -1359,7 +1359,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 32, "bits": "00000001000000000000000000000000", "path": "", "desc": "semi-constrained whole number 16777116, as 16777116-(-100)=16777216", "clause": "13.2.3, 11.7.4"}
@@ -1376,7 +1376,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 32, "bits": "01111111111111111111111111111111", "path": "", "desc": "semi-constrained whole number 2147483547, as 2147483547-(-100)=2147483647", "clause": "13.2.3, 11.7.4"}
@@ -1393,7 +1393,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 32, "bits": "10000000000000000000000000000000", "path": "", "desc": "semi-constrained whole number 2147483548, as 2147483548-(-100)=2147483648", "clause": "13.2.3, 11.7.4"}
@@ -1410,7 +1410,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 32, "bits": "11111111111111111111111111111111", "path": "", "desc": "semi-constrained whole number 4294967195, as 4294967195-(-100)=4294967295", "clause": "13.2.3, 11.7.4"}
@@ -1427,7 +1427,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000101", "path": "", "desc": "length determinant: 5 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 40, "bits": "0000000100000000000000000000000000000000", "path": "", "desc": "semi-constrained whole number 4294967196, as 4294967196-(-100)=4294967296", "clause": "13.2.3, 11.7.4"}
@@ -1444,7 +1444,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000110", "path": "", "desc": "length determinant: 6 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 48, "bits": "000000010000000000000000000000000000000000000000", "path": "", "desc": "semi-constrained whole number 1099511627676, as 1099511627676-(-100)=1099511627776", "clause": "13.2.3, 11.7.4"}
@@ -1461,7 +1461,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 8, "bits": "00000000", "path": "", "desc": "semi-constrained whole number 256, as 256-(256)=0", "clause": "13.2.3, 11.7.4"}
@@ -1478,7 +1478,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 8, "bits": "00000001", "path": "", "desc": "semi-constrained whole number 257, as 257-(256)=1", "clause": "13.2.3, 11.7.4"}
@@ -1495,7 +1495,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 8, "bits": "01111111", "path": "", "desc": "semi-constrained whole number 383, as 383-(256)=127", "clause": "13.2.3, 11.7.4"}
@@ -1512,7 +1512,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 8, "bits": "10000000", "path": "", "desc": "semi-constrained whole number 384, as 384-(256)=128", "clause": "13.2.3, 11.7.4"}
@@ -1529,7 +1529,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 8, "bits": "11111111", "path": "", "desc": "semi-constrained whole number 511, as 511-(256)=255", "clause": "13.2.3, 11.7.4"}
@@ -1546,7 +1546,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 16, "bits": "0000000100000000", "path": "", "desc": "semi-constrained whole number 512, as 512-(256)=256", "clause": "13.2.3, 11.7.4"}
@@ -1563,7 +1563,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 16, "bits": "0111111111111111", "path": "", "desc": "semi-constrained whole number 33023, as 33023-(256)=32767", "clause": "13.2.3, 11.7.4"}
@@ -1580,7 +1580,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 16, "bits": "1000000000000000", "path": "", "desc": "semi-constrained whole number 33024, as 33024-(256)=32768", "clause": "13.2.3, 11.7.4"}
@@ -1597,7 +1597,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 16, "bits": "1111111111111111", "path": "", "desc": "semi-constrained whole number 65791, as 65791-(256)=65535", "clause": "13.2.3, 11.7.4"}
@@ -1614,7 +1614,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 24, "bits": "000000010000000000000000", "path": "", "desc": "semi-constrained whole number 65792, as 65792-(256)=65536", "clause": "13.2.3, 11.7.4"}
@@ -1631,7 +1631,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 24, "bits": "111111111111111111111111", "path": "", "desc": "semi-constrained whole number 16777471, as 16777471-(256)=16777215", "clause": "13.2.3, 11.7.4"}
@@ -1648,7 +1648,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 32, "bits": "00000001000000000000000000000000", "path": "", "desc": "semi-constrained whole number 16777472, as 16777472-(256)=16777216", "clause": "13.2.3, 11.7.4"}
@@ -1665,7 +1665,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 32, "bits": "01111111111111111111111111111111", "path": "", "desc": "semi-constrained whole number 2147483903, as 2147483903-(256)=2147483647", "clause": "13.2.3, 11.7.4"}
@@ -1682,7 +1682,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 32, "bits": "10000000000000000000000000000000", "path": "", "desc": "semi-constrained whole number 2147483904, as 2147483904-(256)=2147483648", "clause": "13.2.3, 11.7.4"}
@@ -1699,7 +1699,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 32, "bits": "11111111111111111111111111111111", "path": "", "desc": "semi-constrained whole number 4294967551, as 4294967551-(256)=4294967295", "clause": "13.2.3, 11.7.4"}
@@ -1716,7 +1716,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000101", "path": "", "desc": "length determinant: 5 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 40, "bits": "0000000100000000000000000000000000000000", "path": "", "desc": "semi-constrained whole number 4294967552, as 4294967552-(256)=4294967296", "clause": "13.2.3, 11.7.4"}
@@ -1733,7 +1733,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000110", "path": "", "desc": "length determinant: 6 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 48, "bits": "000000010000000000000000000000000000000000000000", "path": "", "desc": "semi-constrained whole number 1099511628032, as 1099511628032-(256)=1099511627776", "clause": "13.2.3, 11.7.4"}
@@ -1750,7 +1750,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 8, "bits": "00000000", "path": "", "desc": "semi-constrained whole number -256, as -256-(-256)=0", "clause": "13.2.3, 11.7.4"}
@@ -1767,7 +1767,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 8, "bits": "00000001", "path": "", "desc": "semi-constrained whole number -255, as -255-(-256)=1", "clause": "13.2.3, 11.7.4"}
@@ -1784,7 +1784,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 8, "bits": "01111111", "path": "", "desc": "semi-constrained whole number -129, as -129-(-256)=127", "clause": "13.2.3, 11.7.4"}
@@ -1801,7 +1801,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 8, "bits": "10000000", "path": "", "desc": "semi-constrained whole number -128, as -128-(-256)=128", "clause": "13.2.3, 11.7.4"}
@@ -1818,7 +1818,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 8, "bits": "11111111", "path": "", "desc": "semi-constrained whole number -1, as -1-(-256)=255", "clause": "13.2.3, 11.7.4"}
@@ -1835,7 +1835,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 16, "bits": "0000000100000000", "path": "", "desc": "semi-constrained whole number 0, as 0-(-256)=256", "clause": "13.2.3, 11.7.4"}
@@ -1852,7 +1852,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 16, "bits": "0111111111111111", "path": "", "desc": "semi-constrained whole number 32511, as 32511-(-256)=32767", "clause": "13.2.3, 11.7.4"}
@@ -1869,7 +1869,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 16, "bits": "1000000000000000", "path": "", "desc": "semi-constrained whole number 32512, as 32512-(-256)=32768", "clause": "13.2.3, 11.7.4"}
@@ -1886,7 +1886,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 16, "bits": "1111111111111111", "path": "", "desc": "semi-constrained whole number 65279, as 65279-(-256)=65535", "clause": "13.2.3, 11.7.4"}
@@ -1903,7 +1903,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 24, "bits": "000000010000000000000000", "path": "", "desc": "semi-constrained whole number 65280, as 65280-(-256)=65536", "clause": "13.2.3, 11.7.4"}
@@ -1920,7 +1920,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 24, "bits": "111111111111111111111111", "path": "", "desc": "semi-constrained whole number 16776959, as 16776959-(-256)=16777215", "clause": "13.2.3, 11.7.4"}
@@ -1937,7 +1937,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 32, "bits": "00000001000000000000000000000000", "path": "", "desc": "semi-constrained whole number 16776960, as 16776960-(-256)=16777216", "clause": "13.2.3, 11.7.4"}
@@ -1954,7 +1954,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 32, "bits": "01111111111111111111111111111111", "path": "", "desc": "semi-constrained whole number 2147483391, as 2147483391-(-256)=2147483647", "clause": "13.2.3, 11.7.4"}
@@ -1971,7 +1971,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 32, "bits": "10000000000000000000000000000000", "path": "", "desc": "semi-constrained whole number 2147483392, as 2147483392-(-256)=2147483648", "clause": "13.2.3, 11.7.4"}
@@ -1988,7 +1988,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 32, "bits": "11111111111111111111111111111111", "path": "", "desc": "semi-constrained whole number 4294967039, as 4294967039-(-256)=4294967295", "clause": "13.2.3, 11.7.4"}
@@ -2005,7 +2005,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000101", "path": "", "desc": "length determinant: 5 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 40, "bits": "0000000100000000000000000000000000000000", "path": "", "desc": "semi-constrained whole number 4294967040, as 4294967040-(-256)=4294967296", "clause": "13.2.3, 11.7.4"}
@@ -2022,7 +2022,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000110", "path": "", "desc": "length determinant: 6 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 48, "bits": "000000010000000000000000000000000000000000000000", "path": "", "desc": "semi-constrained whole number 1099511627520, as 1099511627520-(-256)=1099511627776", "clause": "13.2.3, 11.7.4"}
@@ -2039,7 +2039,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 8, "bits": "00000000", "path": "", "desc": "semi-constrained whole number 65536, as 65536-(65536)=0", "clause": "13.2.3, 11.7.4"}
@@ -2056,7 +2056,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 8, "bits": "00000001", "path": "", "desc": "semi-constrained whole number 65537, as 65537-(65536)=1", "clause": "13.2.3, 11.7.4"}
@@ -2073,7 +2073,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 8, "bits": "01111111", "path": "", "desc": "semi-constrained whole number 65663, as 65663-(65536)=127", "clause": "13.2.3, 11.7.4"}
@@ -2090,7 +2090,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 8, "bits": "10000000", "path": "", "desc": "semi-constrained whole number 65664, as 65664-(65536)=128", "clause": "13.2.3, 11.7.4"}
@@ -2107,7 +2107,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 8, "bits": "11111111", "path": "", "desc": "semi-constrained whole number 65791, as 65791-(65536)=255", "clause": "13.2.3, 11.7.4"}
@@ -2124,7 +2124,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 16, "bits": "0000000100000000", "path": "", "desc": "semi-constrained whole number 65792, as 65792-(65536)=256", "clause": "13.2.3, 11.7.4"}
@@ -2141,7 +2141,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 16, "bits": "0111111111111111", "path": "", "desc": "semi-constrained whole number 98303, as 98303-(65536)=32767", "clause": "13.2.3, 11.7.4"}
@@ -2158,7 +2158,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 16, "bits": "1000000000000000", "path": "", "desc": "semi-constrained whole number 98304, as 98304-(65536)=32768", "clause": "13.2.3, 11.7.4"}
@@ -2175,7 +2175,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 16, "bits": "1111111111111111", "path": "", "desc": "semi-constrained whole number 131071, as 131071-(65536)=65535", "clause": "13.2.3, 11.7.4"}
@@ -2192,7 +2192,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 24, "bits": "000000010000000000000000", "path": "", "desc": "semi-constrained whole number 131072, as 131072-(65536)=65536", "clause": "13.2.3, 11.7.4"}
@@ -2209,7 +2209,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 24, "bits": "111111111111111111111111", "path": "", "desc": "semi-constrained whole number 16842751, as 16842751-(65536)=16777215", "clause": "13.2.3, 11.7.4"}
@@ -2226,7 +2226,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 32, "bits": "00000001000000000000000000000000", "path": "", "desc": "semi-constrained whole number 16842752, as 16842752-(65536)=16777216", "clause": "13.2.3, 11.7.4"}
@@ -2243,7 +2243,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 32, "bits": "01111111111111111111111111111111", "path": "", "desc": "semi-constrained whole number 2147549183, as 2147549183-(65536)=2147483647", "clause": "13.2.3, 11.7.4"}
@@ -2260,7 +2260,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 32, "bits": "10000000000000000000000000000000", "path": "", "desc": "semi-constrained whole number 2147549184, as 2147549184-(65536)=2147483648", "clause": "13.2.3, 11.7.4"}
@@ -2277,7 +2277,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 32, "bits": "11111111111111111111111111111111", "path": "", "desc": "semi-constrained whole number 4295032831, as 4295032831-(65536)=4294967295", "clause": "13.2.3, 11.7.4"}
@@ -2294,7 +2294,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000101", "path": "", "desc": "length determinant: 5 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 40, "bits": "0000000100000000000000000000000000000000", "path": "", "desc": "semi-constrained whole number 4295032832, as 4295032832-(65536)=4294967296", "clause": "13.2.3, 11.7.4"}
@@ -2311,7 +2311,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000110", "path": "", "desc": "length determinant: 6 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 48, "bits": "000000010000000000000000000000000000000000000000", "path": "", "desc": "semi-constrained whole number 1099511693312, as 1099511693312-(65536)=1099511627776", "clause": "13.2.3, 11.7.4"}
@@ -2328,7 +2328,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 8, "bits": "00000000", "path": "", "desc": "semi-constrained whole number -2147483648, as -2147483648-(-2147483648)=0", "clause": "13.2.3, 11.7.4"}
@@ -2345,7 +2345,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 8, "bits": "00000001", "path": "", "desc": "semi-constrained whole number -2147483647, as -2147483647-(-2147483648)=1", "clause": "13.2.3, 11.7.4"}
@@ -2362,7 +2362,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 8, "bits": "01111111", "path": "", "desc": "semi-constrained whole number -2147483521, as -2147483521-(-2147483648)=127", "clause": "13.2.3, 11.7.4"}
@@ -2379,7 +2379,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 8, "bits": "10000000", "path": "", "desc": "semi-constrained whole number -2147483520, as -2147483520-(-2147483648)=128", "clause": "13.2.3, 11.7.4"}
@@ -2396,7 +2396,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 8, "bits": "11111111", "path": "", "desc": "semi-constrained whole number -2147483393, as -2147483393-(-2147483648)=255", "clause": "13.2.3, 11.7.4"}
@@ -2413,7 +2413,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 16, "bits": "0000000100000000", "path": "", "desc": "semi-constrained whole number -2147483392, as -2147483392-(-2147483648)=256", "clause": "13.2.3, 11.7.4"}
@@ -2430,7 +2430,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 16, "bits": "0111111111111111", "path": "", "desc": "semi-constrained whole number -2147450881, as -2147450881-(-2147483648)=32767", "clause": "13.2.3, 11.7.4"}
@@ -2447,7 +2447,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 16, "bits": "1000000000000000", "path": "", "desc": "semi-constrained whole number -2147450880, as -2147450880-(-2147483648)=32768", "clause": "13.2.3, 11.7.4"}
@@ -2464,7 +2464,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 16, "bits": "1111111111111111", "path": "", "desc": "semi-constrained whole number -2147418113, as -2147418113-(-2147483648)=65535", "clause": "13.2.3, 11.7.4"}
@@ -2481,7 +2481,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 24, "bits": "000000010000000000000000", "path": "", "desc": "semi-constrained whole number -2147418112, as -2147418112-(-2147483648)=65536", "clause": "13.2.3, 11.7.4"}
@@ -2498,7 +2498,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 24, "bits": "111111111111111111111111", "path": "", "desc": "semi-constrained whole number -2130706433, as -2130706433-(-2147483648)=16777215", "clause": "13.2.3, 11.7.4"}
@@ -2515,7 +2515,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 32, "bits": "00000001000000000000000000000000", "path": "", "desc": "semi-constrained whole number -2130706432, as -2130706432-(-2147483648)=16777216", "clause": "13.2.3, 11.7.4"}
@@ -2532,7 +2532,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 32, "bits": "01111111111111111111111111111111", "path": "", "desc": "semi-constrained whole number -1, as -1-(-2147483648)=2147483647", "clause": "13.2.3, 11.7.4"}
@@ -2549,7 +2549,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 32, "bits": "10000000000000000000000000000000", "path": "", "desc": "semi-constrained whole number 0, as 0-(-2147483648)=2147483648", "clause": "13.2.3, 11.7.4"}
@@ -2566,7 +2566,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 32, "bits": "11111111111111111111111111111111", "path": "", "desc": "semi-constrained whole number 2147483647, as 2147483647-(-2147483648)=4294967295", "clause": "13.2.3, 11.7.4"}
@@ -2583,7 +2583,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000101", "path": "", "desc": "length determinant: 5 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 40, "bits": "0000000100000000000000000000000000000000", "path": "", "desc": "semi-constrained whole number 2147483648, as 2147483648-(-2147483648)=4294967296", "clause": "13.2.3, 11.7.4"}
@@ -2600,7 +2600,7 @@
       "canonical": true,
       "clauses": ["13.2.3", "11.7.4", "11.9.3.6"],
       "tags": ["integer", "semi-constrained"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["IntegerSemiConstrained"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000110", "path": "", "desc": "length determinant: 6 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 48, "bits": "000000010000000000000000000000000000000000000000", "path": "", "desc": "semi-constrained whole number 1097364144128, as 1097364144128-(-2147483648)=1099511627776", "clause": "13.2.3, 11.7.4"}

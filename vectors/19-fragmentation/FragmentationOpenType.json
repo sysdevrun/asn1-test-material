@@ -16,7 +16,7 @@
       "canonical": true,
       "clauses": ["11.2.2", "11.9.3.8"],
       "tags": ["fragmentation", "large", "open-type", "extensible"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn"], "disagree": ["asn1tools", "asn1-per-ts"], "issues": ["FragmentationOpenType"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn"], "disagree": ["asn1tools", "asn1-per-ts"], "issues": ["FragmentationOpenType"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "1", "path": "a", "desc": "BOOLEAN TRUE", "clause": "12.2"},
@@ -40,7 +40,7 @@
       "canonical": true,
       "clauses": ["11.2.2", "11.9.3.8"],
       "tags": ["fragmentation", "large", "open-type", "extensible"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn"], "disagree": ["asn1tools", "asn1-per-ts"], "issues": ["FragmentationOpenType"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn"], "disagree": ["asn1tools", "asn1-per-ts"], "issues": ["FragmentationOpenType"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "1", "path": "a", "desc": "BOOLEAN TRUE", "clause": "12.2"},
@@ -63,7 +63,7 @@
       "canonical": true,
       "clauses": ["11.2.2", "11.9.3.8"],
       "tags": ["fragmentation", "large", "open-type", "extensible"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn"], "disagree": ["asn1tools", "asn1-per-ts"], "issues": ["FragmentationOpenType"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn"], "disagree": ["asn1tools", "asn1-per-ts"], "issues": ["FragmentationOpenType"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "0", "path": "a", "desc": "BOOLEAN FALSE", "clause": "12.2"},
@@ -87,7 +87,7 @@
       "canonical": true,
       "clauses": ["11.2.2", "11.9.3.8"],
       "tags": ["fragmentation", "large", "open-type", "extensible"],
-      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 1, "bits": "1", "path": "a", "desc": "BOOLEAN TRUE", "clause": "12.2"},
@@ -110,7 +110,7 @@
       "canonical": true,
       "clauses": ["11.2.2", "11.9.3.8"],
       "tags": ["fragmentation", "large", "open-type", "extensible", "choice"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn"], "disagree": ["asn1tools", "asn1-per-ts"], "issues": ["FragmentationOpenType"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn"], "disagree": ["asn1tools", "asn1-per-ts"], "issues": ["FragmentationOpenType"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: alternative big is not in the extension root", "clause": "23.5"},
         {"offset": 1, "length": 7, "bits": "0000000", "path": "", "desc": "index of extension alternative big = 0 as a normally small non-negative whole number", "clause": "11.6.1"},

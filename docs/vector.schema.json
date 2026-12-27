@@ -31,6 +31,8 @@
                  "description": "Number of bits before the padding of the last octet"},
         "canonical": {"type": "boolean",
                       "description": "true if hex is also the CANONICAL-PER encoding of the value"},
+        "alternatives": {"type": "array", "items": {"type": "string", "pattern": "^([0-9A-F]{2})*$"},
+                         "description": "roundtrip: other BASIC-PER encodings of the value that an encoder may produce"},
         "canonicalHex": {"type": "string", "pattern": "^([0-9A-F]{2})*$",
                          "description": "decode-only: what an encoder produces for the decoded value"},
         "reason": {"type": "string", "description": "reject: why the reference decoder refuses the encoding"},

@@ -16,7 +16,7 @@
       "canonical": true,
       "clauses": ["11.9.3.8", "30.5.7", "30.6.3"],
       "tags": ["fragmentation", "large", "charstring", "ia5string"],
-      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1-per-ts"], "issues": ["FragmentationCharString"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1-per-ts"], "issues": ["FragmentationCharString"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "11000001", "path": "", "desc": "length determinant: fragment of 1 x 16K = 16384 characters", "clause": "11.9.3.8"},
         {"offset": 8, "length": 114688, "path": "", "desc": "16384 characters x 7 bits; N=128 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
@@ -34,7 +34,7 @@
       "canonical": true,
       "clauses": ["11.9.3.8", "30.5.7", "30.6.3"],
       "tags": ["fragmentation", "large", "charstring", "ia5string"],
-      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1-per-ts"], "issues": ["FragmentationCharString"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1-per-ts"], "issues": ["FragmentationCharString"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "11000001", "path": "", "desc": "length determinant: fragment of 1 x 16K = 16384 characters", "clause": "11.9.3.8"},
         {"offset": 8, "length": 114688, "path": "", "desc": "16384 characters x 7 bits; N=128 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
@@ -54,7 +54,7 @@
       "canonical": true,
       "clauses": ["11.9.3.8", "30.5.7", "30.6.3"],
       "tags": ["fragmentation", "large", "charstring", "ia5string"],
-      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1-per-ts"], "issues": ["FragmentationCharString"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1-per-ts"], "issues": ["FragmentationCharString"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "11000100", "path": "", "desc": "length determinant: fragment of 4 x 16K = 65536 characters", "clause": "11.9.3.8"},
         {"offset": 8, "length": 458752, "path": "", "desc": "65536 characters x 7 bits; N=128 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
@@ -72,7 +72,7 @@
       "canonical": true,
       "clauses": ["11.9.3.8", "30.5.7", "30.6.3"],
       "tags": ["fragmentation", "large", "charstring", "numericstring"],
-      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "11000001", "path": "", "desc": "length determinant: fragment of 1 x 16K = 16384 characters", "clause": "11.9.3.8"},
         {"offset": 8, "length": 65536, "path": "", "desc": "16384 characters x 4 bits; N=11 characters, b=4, characters re-indexed in canonical order (30.5.4 b)", "clause": "30.5"},
@@ -92,7 +92,7 @@
       "canonical": true,
       "clauses": ["11.9.3.8", "30.5.7", "30.6.3"],
       "tags": ["fragmentation", "large", "charstring", "permitted-alphabet"],
-      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "11000010", "path": "", "desc": "length determinant: fragment of 2 x 16K = 32768 characters", "clause": "11.9.3.8"},
         {"offset": 8, "length": 65536, "path": "", "desc": "32768 characters x 2 bits; N=4 characters, b=2, characters re-indexed in canonical order (30.5.4 b)", "clause": "30.5"},
@@ -112,7 +112,7 @@
       "canonical": true,
       "clauses": ["11.9.3.8", "30.5.7", "30.6.3"],
       "tags": ["fragmentation", "large", "charstring", "permitted-alphabet", "zero-bits"],
-      "verification": {"agree": ["asn1tools", "rasn"], "disagree": ["pycrate"], "issues": ["FragmentationCharString"], "level": "confirmed", "unsupported": ["erlang", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c", "asn1tools", "rasn"], "disagree": ["pycrate"], "issues": ["FragmentationCharString"], "level": "confirmed", "unsupported": ["erlang", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "11000001", "path": "", "desc": "length determinant: fragment of 1 x 16K = 16384 characters", "clause": "11.9.3.8"},
         {"offset": 8, "length": 0, "bits": "", "path": "", "desc": "16384 characters x 0 bits; N=1 characters, b=0, characters re-indexed in canonical order (30.5.4 b)", "clause": "30.5"},
@@ -130,7 +130,7 @@
       "canonical": true,
       "clauses": ["11.9.3.8", "30.5.7", "30.6.3"],
       "tags": ["fragmentation", "large", "charstring", "permitted-alphabet", "zero-bits"],
-      "verification": {"agree": ["asn1tools", "rasn"], "disagree": ["pycrate"], "issues": ["FragmentationCharString"], "level": "confirmed", "unsupported": ["erlang", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c", "asn1tools", "rasn"], "disagree": ["pycrate"], "issues": ["FragmentationCharString"], "level": "confirmed", "unsupported": ["erlang", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "11000100", "path": "", "desc": "length determinant: fragment of 4 x 16K = 65536 characters", "clause": "11.9.3.8"},
         {"offset": 8, "length": 0, "bits": "", "path": "", "desc": "65536 characters x 0 bits; N=1 characters, b=0, characters re-indexed in canonical order (30.5.4 b)", "clause": "30.5"},
@@ -149,7 +149,7 @@
       "canonical": true,
       "clauses": ["11.9.3.8", "30.5.7", "30.6.3"],
       "tags": ["fragmentation", "large", "charstring", "bmpstring"],
-      "verification": {"agree": ["erlang", "asn1tools", "rasn"], "disagree": ["pycrate"], "issues": ["FragmentationCharString"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
+      "verification": {"agree": ["asn1c", "erlang", "asn1tools", "rasn"], "disagree": ["pycrate"], "issues": ["FragmentationCharString"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "11000001", "path": "", "desc": "length determinant: fragment of 1 x 16K = 16384 characters", "clause": "11.9.3.8"},
         {"offset": 8, "length": 262144, "path": "", "desc": "16384 characters x 16 bits; N=65536 characters, b=16, character values used directly (30.5.4 a)", "clause": "30.5"},
@@ -168,7 +168,7 @@
       "canonical": true,
       "clauses": ["11.9.3.8", "30.5.7", "30.6.3"],
       "tags": ["fragmentation", "large", "charstring", "utf8string"],
-      "verification": {"agree": ["erlang", "asn1tools", "rasn"], "disagree": ["pycrate", "asn1-per-ts"], "issues": ["FragmentationCharString"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "asn1tools", "rasn"], "disagree": ["pycrate", "asn1-per-ts"], "issues": ["FragmentationCharString"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "11000001", "path": "", "desc": "length determinant: fragment of 1 x 16K = 16384 octets", "clause": "11.9.3.8"},
         {"offset": 8, "length": 131072, "path": "", "desc": "UTF8String contents octets", "clause": "30.6"},
@@ -186,7 +186,7 @@
       "canonical": true,
       "clauses": ["11.9.3.8", "30.5.7", "30.6.3"],
       "tags": ["fragmentation", "large", "charstring", "utf8string", "non-ascii"],
-      "verification": {"agree": ["erlang", "asn1tools", "rasn"], "disagree": ["pycrate", "asn1-per-ts"], "issues": ["FragmentationCharString"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "asn1tools", "rasn"], "disagree": ["pycrate", "asn1-per-ts"], "issues": ["FragmentationCharString"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "11000001", "path": "", "desc": "length determinant: fragment of 1 x 16K = 16384 octets", "clause": "11.9.3.8"},
         {"offset": 8, "length": 131072, "path": "", "desc": "UTF8String contents octets", "clause": "30.6"},
@@ -204,7 +204,7 @@
       "canonical": true,
       "clauses": ["11.9.3.8", "30.5.7", "30.6.3"],
       "tags": ["fragmentation", "large", "charstring", "utf8string", "non-ascii"],
-      "verification": {"agree": ["asn1tools", "rasn"], "disagree": ["erlang", "pycrate", "asn1-per-ts"], "issues": ["FragmentationCharString"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "asn1tools", "rasn"], "disagree": ["erlang", "pycrate", "asn1-per-ts"], "issues": ["FragmentationCharString"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "11000001", "path": "", "desc": "length determinant: fragment of 1 x 16K = 16384 octets", "clause": "11.9.3.8"},
         {"offset": 8, "length": 131072, "path": "", "desc": "UTF8String contents octets", "clause": "30.6"},

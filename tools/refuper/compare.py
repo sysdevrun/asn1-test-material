@@ -1,7 +1,7 @@
 """Comparison of abstract values (used by the self-checks and by the oracle driver)."""
 import math
 
-from .ir import Sequence, Choice, SequenceOf, Real
+from .ir import Sequence, Choice, SequenceOf, SetOf, Real
 
 
 def norm_real(v):
@@ -29,7 +29,7 @@ def norm_real(v):
 
 
 def normalize(m, t, v):
-    """Type-directed normal form: DEFAULT components filled in, REAL values exact."""
+    """Type-directed normal form: DEFAULT components filled in, REAL values exact, SET OF sorted."""
     t = m.resolve(t)
     try:
         if isinstance(t, Real):
@@ -47,7 +47,10 @@ def normalize(m, t, v):
             f = [f for f in t.root + t.ext_fields() if f.name == name][0]
             return {name: normalize(m, f.type, val)}
         if isinstance(t, SequenceOf):
-            return [normalize(m, t.elem, x) for x in v]
+            items = [normalize(m, t.elem, x) for x in v]
+            if isinstance(t, SetOf):        # a SET OF value has no order
+                items.sort(key=repr)
+            return items
         if isinstance(v, bytearray):
             return bytes(v)
     except Exception:

@@ -6,17 +6,18 @@ Install the compiler first with ``tools/oracles/setup_asn1c.sh``.
 How a module is processed
 -------------------------
 1. The ASN.1 text of the module is compiled with ``asn1c -fcompound-names -fwide-types
-   -pdu=all`` (UPER and XER support only, see FLAVORS).  ``-fwide-types`` makes asn1c
-   use INTEGER_t / REAL_t instead of ``long`` / ``double``, which is the configuration
-   that can hold every value of the corpus.
+   -pdu=all`` (UPER, XER and BER support only, see FLAVORS).  ``-fwide-types`` makes
+   asn1c use INTEGER_t / REAL_t instead of ``long`` / ``double`` wherever the constraints
+   do not guarantee that a ``long`` is enough: the configuration that can hold every
+   value of the corpus.
 2. The generated C files are compiled and linked with ``asn1c_driver.c`` and a library
    made once from asn1c's skeleton files.
 3. All vectors of the module are run by ONE invocation of that program.  Values are
    exchanged as XER, asn1c's own textual value format:
 
-     encode:  Python value -> XER text -> xer_decode() -> asn_check_constraints()
+     encode:  Python value -> XER text -> xer_decode() -> constraint check
               -> asn_encode_to_new_buffer(ATS_UNALIGNED_BASIC_PER)
-     decode:  asn_decode(ATS_UNALIGNED_BASIC_PER) -> asn_check_constraints()
+     decode:  asn_decode(ATS_UNALIGNED_BASIC_PER) -> constraint check
               -> xer_encode() -> XER text -> Python value (DEFAULTs filled in from the IR)
 
    The driver replaces two XER details so that the exchange is exact (asn1c_driver.c):
@@ -25,20 +26,30 @@ How a module is processed
 
 What is reported as what
 ------------------------
-* ``skip``: the value could not be put into asn1c's C structures through XER (the XER
-  decoder refuses it, or the structure does not echo the same value back).  This is the
-  channel's limit, not a statement about asn1c's PER codec.
-* ``error``: asn1c refused: asn_check_constraints() failed, the UPER encoder/decoder
-  failed, the program crashed, or fewer octets were consumed than supplied.
-  asn1c's PER codec does not validate constraints by itself; an application is expected
-  to call asn_check_constraints(), so the adapter does (before encoding, after decoding).
-  When the check fails the message also tells what the codec alone produced.
+* ``skip``: the value cannot be put into asn1c's C structures: the API has no way to
+  express it (REAL in base 10 or beyond a double, OBJECT IDENTIFIER arcs above 32 bits),
+  the XER decoder refuses it (e.g. a missing mandatory component), or the structure does
+  not echo the same value back.  Not a statement about asn1c's PER codec.
+* ``error``: asn1c refused: the constraint check failed, the UPER encoder/decoder
+  failed, the decoded value cannot be read back (xer_encode fails), the program crashed,
+  or fewer octets were consumed than supplied.
+* asn1c's PER codec does not validate values by itself (it only enforces the bounds it
+  needs for encoding); the documented practice is to call the constraint checker before
+  encoding and after decoding.  The generated checks, however, do not let values outside
+  the root of an extensible constraint through, which would hide the codec's behaviour on
+  every extension value.  The adapter therefore runs the codec alone by default.  With
+  ASN1C_CHECK=1 it calls asn_check_constraints_with_syntax(..., ATS_UNALIGNED_BASIC_PER)
+  before encoding and asn_check_decoded_constraints() after decoding; when a check fails
+  the message also tells what the codec alone produced.
 
-Environment: ASN1C_FLAVOR=native|strict selects another configuration (results are then
-named asn1c-native / asn1c-strict).  Build products are cached in .build/asn1c/.
+Environment: ASN1C_FLAVOR=native|strict selects another configuration and ASN1C_CHECK=1
+adds the constraint checker; the result name then gets a suffix (asn1c-native,
+asn1c-strict, asn1c-check).  Build products are cached in .build/asn1c/ and rebuilt when
+the ASN.1 text, the flags, the driver or the compiler change.
 """
 import decimal
 import hashlib
+import math
 import os
 import re
 import shutil
@@ -47,9 +58,8 @@ import subprocess
 import sys
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
-from xml.sax.saxutils import escape
 
-from common import CompileError, ROOT, main, normalize, short
+from common import CompileError, ROOT, main, norm_real, normalize, short
 from refuper.asn1text import Renderer
 from refuper.ir import (Boolean, Null, Integer, Enumerated, Real, BitString, OctetString, CharString,
                         ObjectIdentifier, RelativeOid, Sequence, Choice, SequenceOf, OpenType)
@@ -132,6 +142,8 @@ def real_from_contents(b):
         return {0x40: 'INF', 0x41: '-INF', 0x42: 'NaN', 0x43: '-0'}.get(first, ('raw', b.hex()))
     try:
         d = decimal.Decimal(b[1:].decode('ascii').strip().replace(',', '.'))
+        if not d.is_finite():
+            return ('raw', b.hex())
         sign, digits, exp = d.as_tuple()
         mant = int(''.join(map(str, digits)) or '0')
         return ('b10', -mant if sign else mant, exp)
@@ -140,7 +152,7 @@ def real_from_contents(b):
 
 
 SINGLE_OCTET = 'latin-1'
-STRING_CODEC = {'BMPString': 'utf-16-be', 'UniversalString': 'utf-32-be', 'UTF8String': 'utf-8'}
+OID_ARC_MAX = 2 ** 32 - 1      # asn_oid_arc_t is uint32_t
 
 
 def string_octets(kind, s):
@@ -209,6 +221,13 @@ class Asn1c:
         suffix, flags, cflags = FLAVORS[flavor]
         self.flavor = flavor
         self.name = 'asn1c' + suffix
+        # Default: the PER codec alone.  ASN1C_CHECK=1 adds the generated constraint checker
+        # (results saved as asn1c-check).  The driver reads ASN1C_NO_CHECK from the environment.
+        if os.environ.get('ASN1C_CHECK'):
+            os.environ.pop('ASN1C_NO_CHECK', None)
+            self.name += '-check'
+        else:
+            os.environ['ASN1C_NO_CHECK'] = '1'
         self.flags = COMMON_FLAGS + flags
         self.cflags = COMMON_CFLAGS + cflags
         if not os.path.exists(ASN1C):
@@ -234,7 +253,9 @@ class Asn1c:
             return self.skel
         d = os.path.join(BUILD, 'skel-%s-%s' % (self.flavor, self.key[:10]))
         if not os.path.exists(os.path.join(d, 'ok')):
-            shutil.rmtree(d, ignore_errors=True)
+            for old in os.listdir(BUILD):       # libraries of earlier driver/compiler versions
+                if old.startswith('skel-%s-' % self.flavor):
+                    shutil.rmtree(os.path.join(BUILD, old), ignore_errors=True)
             os.makedirs(d)
             srcs = [os.path.join(self.skeletons, f) for f in sorted(os.listdir(self.skeletons))
                     if f.endswith('.c') and not SKIP_SKELETON.search(f)]
@@ -251,7 +272,10 @@ class Asn1c:
         return d
 
     def build(self, m):
-        text = Renderer(m).module()
+        try:
+            text = Renderer(m).module()
+        except Exception as e:      # e.g. an IR node this checkout cannot render
+            raise CompileError('adapter: cannot render the module: %s: %s' % (type(e).__name__, e))
         skel = self.skeleton_library()
         types = sorted(m.types)
         d = os.path.join(BUILD, 'mods' if self.flavor == 'wide' else 'mods-' + self.flavor,
@@ -309,8 +333,13 @@ class Asn1c:
         empty = os.path.join(d, 'empty')
         open(empty, 'w').close()
         p = run([os.path.join(d, 'driver'), empty, os.path.join(d, 'desc')], timeout=60)
+        os.remove(empty)
         if p.returncode:
             raise CompileError('driver failed to start: %s %s' % (p.returncode, p.stdout[:200]))
+        # keep the generated sources for inspection, drop the skeleton copies and objects
+        for f in os.listdir(gen):
+            if f.endswith('.o') or os.path.exists(os.path.join(self.skeletons, f)):
+                os.remove(os.path.join(gen, f))
         if warnings := [ln for ln in lines if 'WARNING' in ln or 'FATAL' in ln]:
             with open(os.path.join(d, 'warnings'), 'w') as f:
                 f.write('\n'.join(warnings) + '\n')
@@ -360,6 +389,9 @@ class Asn1c:
         if isinstance(t, (ObjectIdentifier, RelativeOid)):
             if not isinstance(v, str) or not re.fullmatch(r'[0-9]+(\.[0-9]+)*', v):
                 raise Skip('not an OBJECT IDENTIFIER value')
+            if any(int(a) > OID_ARC_MAX for a in v.split('.')):
+                raise Skip('asn1c passes OBJECT IDENTIFIER arcs as asn_oid_arc_t (32 bits): '
+                           'a larger arc cannot be given to the encoder')
             return v
         if isinstance(t, Sequence):
             return self.sequence_content(m, b, t, v, node)
@@ -404,12 +436,10 @@ class Asn1c:
                 raise Skip('asn1c builds REAL values from a C double (asn_double2REAL): '
                            'base 10 values cannot be expressed')
             try:
-                f = float(v[1]) * 2.0 ** v[2] if abs(v[2]) < 1000 else None
-                import math
                 f = math.ldexp(v[1], v[2])
-            except (OverflowError, ValueError):
+            except (OverflowError, ValueError, TypeError):
                 raise Skip('asn1c builds REAL values from a C double: value out of range')
-            if f == 0 or normalize_real(f) != normalize_real(v):
+            if f == 0 or norm_real(f) != norm_real(v):
                 raise Skip('asn1c builds REAL values from a C double: value not exactly representable')
             return repr(f)
         if isinstance(v, bool) or not isinstance(v, (int, float)):
@@ -442,9 +472,8 @@ class Asn1c:
                         done.add(mname)
                 elif child and child['members']:
                     # an extension addition group, which asn1c makes a nested structure
-                    inner = walk(child)
-                    if inner:
-                        out.append('<%s>%s</%s>' % (mname, inner, mname))
+                    # (XER shows its components directly, without an element for the group)
+                    out.append(walk(child))
             return ''.join(out)
         text = walk(node)
         missing = [k for k in v if k not in done]
@@ -473,7 +502,7 @@ class Asn1c:
             if len(e):
                 return dict(t.named)[e[0].tag]
             if ':' in text:
-                return int.from_bytes(bytes.fromhex(text.replace(':', '')), 'big', signed=True)
+                return int.from_bytes(bytes.fromhex(''.join(text.split()).replace(':', '')), 'big', signed=True)
             return int(text)
         if isinstance(t, Enumerated):
             return e[0].tag if len(e) else int(text)
@@ -484,6 +513,7 @@ class Asn1c:
                 return real_from_contents(bytes.fromhex(text[1:]))
             return float(text)
         if isinstance(t, BitString):
+            text = ''.join(text.split())        # BASIC-XER breaks long values into lines
             if text.strip('01'):
                 raise ValueError('unexpected BIT STRING text %r' % text[:40])
             return text
@@ -537,8 +567,8 @@ class Asn1c:
         """jobs: list of (op, type name, payload bytes) -> list of result field lists."""
         results = [None] * len(jobs)
         pending = list(range(len(jobs)))
-        work = os.path.join(b.dir, 'work')
-        outf = os.path.join(b.dir, 'out')
+        work = os.path.join(b.dir, 'work.%d' % os.getpid())
+        outf = os.path.join(b.dir, 'out.%d' % os.getpid())
         rounds = 0
         while pending:
             rounds += 1
@@ -577,6 +607,9 @@ class Asn1c:
             # the job after the last complete result took the program down: report it, go on
             results[pending[done]] = ['CRASH', '-', '-', 'asn1c generated code ' + (why or 'stopped')]
             pending = pending[done + 1:]
+        for f in (work, outf):
+            if os.path.exists(f):
+                os.remove(f)
         return results
 
     def process_module(self, m):
@@ -625,7 +658,9 @@ class Asn1c:
         # did the structure really hold the value we meant?
         try:
             held = self.from_xer(m, vec.type_name, unhex(echo).decode('utf-8'))
-            same = normalize(m, t, held) == normalize(m, t, vec.value)
+            # (compared as abstract values: asn1c's XER decoder may store DEFAULT values explicitly)
+            fill = Renderer(m).fill_defaults
+            same = normalize(m, t, fill(t, held)) == normalize(m, t, fill(t, vec.value))
         except Exception as e:
             return ('skip', 'cannot verify what the XER loader stored: %s: %s' % (type(e).__name__, e))
         if not same:
@@ -664,11 +699,6 @@ class Asn1c:
         except Exception:
             pass
         return ('ok', val)
-
-
-def normalize_real(v):
-    from common import norm_real
-    return norm_real(v)
 
 
 if __name__ == '__main__':

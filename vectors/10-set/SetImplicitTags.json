@@ -17,7 +17,7 @@
       "canonical": true,
       "clauses": ["21", "23.3"],
       "tags": ["set", "tag-order", "untagged-choice"],
-      "verification": {"agree": [], "disagree": ["erlang", "pycrate", "rasn"], "issues": ["SET-UNTAGGED-CHOICE"], "level": "reference-only", "unsupported": ["asn1tools", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate", "rasn"], "issues": ["SET-UNTAGGED-CHOICE"], "level": "single", "unsupported": ["asn1tools", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "e", "desc": "choice index of f = 1 in 1 bits (2 root alternatives)", "clause": "23.6"},
         {"offset": 1, "length": 1, "bits": "0", "path": "e.f", "desc": "choice index of g = 0 in 1 bits (2 root alternatives)", "clause": "23.6"},
@@ -42,7 +42,7 @@
       "canonical": true,
       "clauses": ["21", "23.3"],
       "tags": ["set", "tag-order", "untagged-choice"],
-      "verification": {"agree": [], "disagree": ["erlang", "pycrate", "rasn"], "issues": ["SET-UNTAGGED-CHOICE"], "level": "reference-only", "unsupported": ["asn1tools", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate", "rasn"], "issues": ["SET-UNTAGGED-CHOICE"], "level": "single", "unsupported": ["asn1tools", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "e", "desc": "choice index of i = 0 in 1 bits (2 root alternatives)", "clause": "23.6"},
         {"offset": 1, "length": 0, "bits": "", "path": "e.i", "desc": "single root alternative: no index", "clause": "23.4"},
@@ -67,7 +67,7 @@
       "canonical": true,
       "clauses": ["21", "23.3"],
       "tags": ["set", "tag-order", "untagged-choice"],
-      "verification": {"agree": [], "disagree": ["erlang", "pycrate", "rasn"], "issues": ["SET-UNTAGGED-CHOICE"], "level": "reference-only", "unsupported": ["asn1tools", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate", "rasn"], "issues": ["SET-UNTAGGED-CHOICE"], "level": "single", "unsupported": ["asn1tools", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "e", "desc": "choice index of f = 1 in 1 bits (2 root alternatives)", "clause": "23.6"},
         {"offset": 1, "length": 1, "bits": "1", "path": "e.f", "desc": "choice index of h = 1 in 1 bits (2 root alternatives)", "clause": "23.6"},
@@ -93,7 +93,7 @@
       "canonical": true,
       "clauses": ["21", "23.3"],
       "tags": ["set", "tag-order", "untagged-choice"],
-      "verification": {"agree": [], "disagree": ["erlang", "pycrate"], "issues": ["SET-UNTAGGED-CHOICE"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate"], "issues": ["SET-UNTAGGED-CHOICE"], "level": "single", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "pick", "desc": "choice index of x = 1 in 1 bits (2 root alternatives)", "clause": "23.6"},
         {"offset": 1, "length": 4, "bits": "0010", "path": "pick.x", "desc": "constrained whole number 2, as 2-(0)=2 in 4 bits", "clause": "13.2.2, 11.5.6"},
@@ -113,7 +113,7 @@
       "canonical": true,
       "clauses": ["21", "23.3"],
       "tags": ["set", "tag-order", "untagged-choice"],
-      "verification": {"agree": [], "disagree": ["erlang", "pycrate"], "issues": ["SET-UNTAGGED-CHOICE"], "level": "reference-only", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate"], "issues": ["SET-UNTAGGED-CHOICE"], "level": "single", "unsupported": ["asn1tools", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "pick", "desc": "choice index of y = 0 in 1 bits (2 root alternatives)", "clause": "23.6"},
         {"offset": 1, "length": 4, "bits": "0000", "path": "pick.y", "desc": "constrained whole number 0, as 0-(0)=0 in 4 bits", "clause": "13.2.2, 11.5.6"},

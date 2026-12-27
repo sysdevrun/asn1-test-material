@@ -16,7 +16,7 @@
       "canonical": true,
       "clauses": ["25"],
       "tags": ["relative-oid"],
-      "verification": {"agree": ["erlang", "pycrate"], "disagree": ["rasn"], "issues": ["RelativeOidBasic"], "level": "confirmed", "unsupported": ["asn1tools", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate"], "disagree": ["rasn"], "issues": ["RelativeOidBasic"], "level": "confirmed", "unsupported": ["asn1tools", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 8, "bits": "00000000", "path": "", "desc": "BER contents octets of 0", "clause": "25"}
@@ -33,7 +33,7 @@
       "canonical": true,
       "clauses": ["25"],
       "tags": ["relative-oid"],
-      "verification": {"agree": ["erlang", "pycrate"], "disagree": ["rasn"], "issues": ["RelativeOidBasic"], "level": "confirmed", "unsupported": ["asn1tools", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate"], "disagree": ["rasn"], "issues": ["RelativeOidBasic"], "level": "confirmed", "unsupported": ["asn1tools", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 8, "bits": "00000001", "path": "", "desc": "BER contents octets of 1", "clause": "25"}
@@ -50,7 +50,7 @@
       "canonical": true,
       "clauses": ["25"],
       "tags": ["relative-oid"],
-      "verification": {"agree": ["erlang", "pycrate"], "disagree": ["rasn"], "issues": ["RelativeOidBasic"], "level": "confirmed", "unsupported": ["asn1tools", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate"], "disagree": ["rasn"], "issues": ["RelativeOidBasic"], "level": "confirmed", "unsupported": ["asn1tools", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 8, "bits": "01111111", "path": "", "desc": "BER contents octets of 127", "clause": "25"}
@@ -68,7 +68,7 @@
       "canonical": true,
       "clauses": ["25"],
       "tags": ["relative-oid"],
-      "verification": {"agree": ["erlang", "pycrate"], "disagree": ["rasn"], "issues": ["RelativeOidBasic"], "level": "confirmed", "unsupported": ["asn1tools", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate"], "disagree": ["rasn"], "issues": ["RelativeOidBasic"], "level": "confirmed", "unsupported": ["asn1tools", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000010", "path": "", "desc": "length determinant: 2 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 16, "bits": "1000000100000000", "path": "", "desc": "BER contents octets of 128", "clause": "25"}
@@ -85,7 +85,7 @@
       "canonical": true,
       "clauses": ["25"],
       "tags": ["relative-oid"],
-      "verification": {"agree": ["erlang", "pycrate"], "disagree": ["rasn"], "issues": ["RelativeOidBasic"], "level": "confirmed", "unsupported": ["asn1tools", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate"], "disagree": ["rasn"], "issues": ["RelativeOidBasic"], "level": "confirmed", "unsupported": ["asn1tools", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 24, "bits": "000000010000001000000011", "path": "", "desc": "BER contents octets of 1.2.3", "clause": "25"}
@@ -102,7 +102,7 @@
       "canonical": true,
       "clauses": ["25"],
       "tags": ["relative-oid"],
-      "verification": {"agree": ["erlang", "pycrate"], "disagree": ["rasn"], "issues": ["RelativeOidBasic"], "level": "confirmed", "unsupported": ["asn1tools", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate"], "disagree": ["rasn"], "issues": ["RelativeOidBasic"], "level": "confirmed", "unsupported": ["asn1tools", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 32, "bits": "11000010011110110000001100000010", "path": "", "desc": "BER contents octets of 8571.3.2", "clause": "25"}
@@ -119,7 +119,7 @@
       "canonical": true,
       "clauses": ["25"],
       "tags": ["relative-oid"],
-      "verification": {"agree": ["erlang", "pycrate"], "disagree": ["rasn"], "issues": ["RelativeOidBasic"], "level": "confirmed", "unsupported": ["asn1tools", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate"], "disagree": ["rasn"], "issues": ["RelativeOidBasic"], "level": "confirmed", "unsupported": ["asn1tools", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 24, "bits": "000000000000000000000000", "path": "", "desc": "BER contents octets of 0.0.0", "clause": "25"}
@@ -136,7 +136,7 @@
       "canonical": true,
       "clauses": ["25"],
       "tags": ["relative-oid"],
-      "verification": {"agree": ["erlang", "pycrate"], "disagree": ["rasn"], "issues": ["RelativeOidBasic"], "level": "confirmed", "unsupported": ["asn1tools", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate"], "disagree": ["rasn"], "issues": ["RelativeOidBasic"], "level": "confirmed", "unsupported": ["asn1tools", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000101", "path": "", "desc": "length determinant: 5 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 40, "bits": "1111111101111111100000011000000000000000", "path": "", "desc": "BER contents octets of 16383.16384", "clause": "25"}
@@ -154,7 +154,7 @@
       "canonical": true,
       "clauses": ["25"],
       "tags": ["relative-oid"],
-      "verification": {"agree": ["erlang", "pycrate"], "disagree": ["rasn"], "issues": ["RelativeOidBasic"], "level": "confirmed", "unsupported": ["asn1tools", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate"], "disagree": ["rasn"], "issues": ["RelativeOidBasic"], "level": "confirmed", "unsupported": ["asn1tools", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000101", "path": "", "desc": "length determinant: 5 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 40, "bits": "1000111111111111111111111111111101111111", "path": "", "desc": "BER contents octets of 4294967295", "clause": "25"}
@@ -172,7 +172,7 @@
       "canonical": true,
       "clauses": ["25"],
       "tags": ["relative-oid", "big-arc"],
-      "verification": {"agree": ["erlang", "pycrate"], "disagree": ["rasn"], "issues": ["RelativeOidBasic"], "level": "confirmed", "unsupported": ["asn1tools", "asn1-per-ts"]},
+      "verification": {"agree": ["erlang", "pycrate"], "disagree": ["asn1c", "rasn"], "issues": ["RelativeOidBasic"], "level": "confirmed", "unsupported": ["asn1tools", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000101", "path": "", "desc": "length determinant: 5 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 40, "bits": "1001000010000000100000001000000000000000", "path": "", "desc": "BER contents octets of 4294967296", "clause": "25"}
@@ -189,7 +189,7 @@
       "canonical": true,
       "clauses": ["25"],
       "tags": ["relative-oid"],
-      "verification": {"agree": ["erlang", "pycrate"], "disagree": ["rasn"], "issues": ["RelativeOidBasic"], "level": "confirmed", "unsupported": ["asn1tools", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate"], "disagree": ["rasn"], "issues": ["RelativeOidBasic"], "level": "confirmed", "unsupported": ["asn1tools", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000111", "path": "", "desc": "length determinant: 7 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 56, "bits": "00101000001100100011110001000110010100000101101001100100", "path": "", "desc": "BER contents octets of 40.50.60.70.80.90.100", "clause": "25"}
@@ -206,7 +206,7 @@
       "canonical": true,
       "clauses": ["25"],
       "tags": ["relative-oid"],
-      "verification": {"agree": ["erlang", "pycrate"], "disagree": ["rasn"], "issues": ["RelativeOidBasic"], "level": "confirmed", "unsupported": ["asn1tools", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate"], "disagree": ["rasn"], "issues": ["RelativeOidBasic"], "level": "confirmed", "unsupported": ["asn1tools", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000011", "path": "base", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 24, "bits": "001010110000011000000001", "path": "base", "desc": "BER contents octets of 1.3.6.1", "clause": "24"},

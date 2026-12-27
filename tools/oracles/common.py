@@ -107,6 +107,9 @@ def classify(m, vec, out):
             res['encode'] = {'status': 'error', 'detail': short(val)}
         elif bytes(val) == vec.data:
             res['encode'] = {'status': 'ok'}
+        elif bytes(val) in vec.alternatives:
+            # another valid BASIC-PER encoding of the value (a sender's option)
+            res['encode'] = {'status': 'ok', 'detail': 'alternative %d' % (vec.alternatives.index(bytes(val)) + 1)}
         else:
             h = bytes(val).hex().upper()
             res['encode'] = {'status': 'mismatch', 'got': h if len(h) <= 400 else h[:400] + '...'}

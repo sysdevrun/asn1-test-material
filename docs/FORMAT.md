@@ -44,6 +44,7 @@ All encodings are BASIC-PER, UNALIGNED variant, of ITU-T X.691 (02/2021).
 | `hex` | all but `encode-reject` | The complete encoding, upper-case hexadecimal. |
 | `bits` | with `hex` | Number of bits of the encoding before the last octet was padded. |
 | `canonical` | `roundtrip`, `decode-only` | `true` if `hex` is also the CANONICAL-PER encoding. |
+| `alternatives` | some `roundtrip` | Other BASIC-PER encodings of the same value that an encoder may produce, see [Sender's options](#senders-options). |
 | `canonicalHex` | `decode-only` | What an encoder produces for the decoded value. |
 | `reason` | `reject` | Why the reference decoder refuses the encoding. |
 | `strictObjections` | `decode-only` | Rules that the encoding breaks although it has a value. |
@@ -75,9 +76,21 @@ in another order, and encodings that follow a different reading of an ambiguous 
   Accepting them is common and is not counted as a failure in
   [COMPATIBILITY.md](../COMPATIBILITY.md).
 
-A `roundtrip` vector with `"canonical": false` is a correct BASIC-PER encoding that differs from
-the CANONICAL-PER one (a SET OF whose components are not sorted). A decoder must accept it; an
-encoder that sorts SET OF components produces something else.
+### Sender's options
+
+BASIC-PER leaves two choices to the encoder:
+
+- the order of the components of a SET OF (clause 22.2; CANONICAL-PER sorts them, 22.1);
+- whether to encode a DEFAULT component that has its default value, when its type is a SET,
+  SEQUENCE, SET OF, SEQUENCE OF or CHOICE (clause 19.5; for all other types it must be absent).
+
+For a value where these choices matter, `hex` is the encoding with the SET OF components in the
+order of `value` and with the default values absent, and `alternatives` lists the other encodings.
+An encoder passes if it produces `hex` or one of the `alternatives`. A decoder must accept all of
+them and return the same value; since a SET OF has no order, compare its components as a multiset.
+
+`"canonical": false` on a `roundtrip` vector means that `hex` is not the CANONICAL-PER encoding
+(the SET OF components of `value` are not in canonical order); one of the `alternatives` is.
 
 ## Values
 

@@ -16,7 +16,7 @@
       "canonical": true,
       "clauses": ["23.8", "14.3"],
       "tags": ["choice", "extensible", "version-compat"],
-      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: alternative a is in the extension root", "clause": "23.5"},
         {"offset": 1, "length": 1, "bits": "0", "path": "", "desc": "choice index of a = 0 in 1 bits (2 root alternatives)", "clause": "23.6"},
@@ -35,7 +35,7 @@
       "canonical": true,
       "clauses": ["23.8", "14.3"],
       "tags": ["choice", "extensible", "version-compat"],
-      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: alternative c is not in the extension root", "clause": "23.5"},
         {"offset": 1, "length": 7, "bits": "0000000", "path": "", "desc": "index of extension alternative c = 0 as a normally small non-negative whole number", "clause": "11.6.1"},
@@ -58,7 +58,7 @@
       "canonicalHex": "0C",
       "clauses": ["23.8", "14.3"],
       "tags": ["choice", "extensible", "version-compat", "older-version"],
-      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: alternative a is in the extension root", "clause": "23.5"},
         {"offset": 1, "length": 1, "bits": "0", "path": "", "desc": "choice index of a = 0 in 1 bits (2 root alternatives)", "clause": "23.6"},
@@ -79,7 +79,7 @@
       "canonicalHex": "60",
       "clauses": ["23.8", "14.3"],
       "tags": ["choice", "extensible", "version-compat", "newer-version"],
-      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: alternative b is in the extension root", "clause": "23.5"},
         {"offset": 1, "length": 1, "bits": "1", "path": "", "desc": "choice index of b = 1 in 1 bits (2 root alternatives)", "clause": "23.6"},

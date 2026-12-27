@@ -16,7 +16,7 @@
       "canonical": true,
       "clauses": ["10.3.11", "10.3.12", "30.5.1"],
       "tags": ["constraints", "permitted-alphabet"],
-      "verification": {"agree": [], "disagree": ["erlang", "asn1tools"], "issues": ["CONSTR-ALPHA-SETS"], "level": "reference-only", "unsupported": ["pycrate", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "asn1tools"], "issues": ["CONSTR-ALPHA-SETS"], "level": "single", "unsupported": ["pycrate", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000110", "path": "", "desc": "length determinant: 6 characters", "clause": "11.9.3.6"},
         {"offset": 8, "length": 18, "bits": "000011001100010101", "path": "", "desc": "6 characters x 3 bits; N=6 characters, b=3, characters re-indexed in canonical order (30.5.4 b)", "clause": "30.5"},
@@ -34,7 +34,7 @@
       "canonical": true,
       "clauses": ["10.3.11", "10.3.12", "30.5.1"],
       "tags": ["constraints", "permitted-alphabet"],
-      "verification": {"agree": ["erlang", "asn1tools"], "level": "confirmed", "unsupported": ["pycrate", "rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c", "erlang", "asn1tools"], "level": "confirmed", "unsupported": ["pycrate", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "length determinant: 0 characters", "clause": "11.9.3.6"}
       ]
@@ -50,7 +50,7 @@
       "canonical": true,
       "clauses": ["10.3.11", "10.3.12", "30.5.1"],
       "tags": ["constraints", "permitted-alphabet"],
-      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000110", "path": "", "desc": "length determinant: 6 characters", "clause": "11.9.3.6"},
         {"offset": 8, "length": 18, "bits": "000011001100010101", "path": "", "desc": "6 characters x 3 bits; N=6 characters, b=3, characters re-indexed in canonical order (30.5.4 b)", "clause": "30.5"},
@@ -68,7 +68,7 @@
       "canonical": true,
       "clauses": ["10.3.11", "10.3.12", "30.5.1"],
       "tags": ["constraints", "permitted-alphabet"],
-      "verification": {"agree": ["pycrate"], "disagree": ["erlang", "asn1tools"], "issues": ["CONSTR-ALPHA-SETS"], "level": "single", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c", "pycrate"], "disagree": ["erlang", "asn1tools"], "issues": ["CONSTR-ALPHA-SETS"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 characters", "clause": "11.9.3.6"},
         {"offset": 8, "length": 8, "bits": "00011011", "path": "", "desc": "4 characters x 2 bits; N=4 characters, b=2, characters re-indexed in canonical order (30.5.4 b)", "clause": "30.5"}
@@ -85,7 +85,7 @@
       "canonical": true,
       "clauses": ["10.3.11", "10.3.12", "30.5.1"],
       "tags": ["constraints", "permitted-alphabet"],
-      "verification": {"agree": ["pycrate"], "disagree": ["erlang", "asn1tools"], "issues": ["CONSTR-ALPHA-SETS"], "level": "single", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c", "pycrate"], "disagree": ["erlang", "asn1tools"], "issues": ["CONSTR-ALPHA-SETS"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 characters", "clause": "11.9.3.6"},
         {"offset": 8, "length": 6, "bits": "111011", "path": "", "desc": "3 characters x 2 bits; N=4 characters, b=2, characters re-indexed in canonical order (30.5.4 b)", "clause": "30.5"},
@@ -103,7 +103,7 @@
       "canonical": true,
       "clauses": ["10.3.11", "10.3.12", "30.5.1"],
       "tags": ["constraints", "permitted-alphabet"],
-      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang", "rasn"], "issues": ["CONSTR-ALPHA-SERIAL"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
+      "verification": {"agree": ["asn1c", "pycrate", "asn1tools"], "disagree": ["erlang", "rasn"], "issues": ["CONSTR-ALPHA-SERIAL"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 characters", "clause": "11.9.3.6"},
         {"offset": 8, "length": 6, "bits": "100001", "path": "", "desc": "3 characters x 2 bits; N=3 characters, b=2, characters re-indexed in canonical order (30.5.4 b)", "clause": "30.5"},
@@ -121,7 +121,7 @@
       "canonical": true,
       "clauses": ["10.3.11", "10.3.12", "30.5.1"],
       "tags": ["constraints", "permitted-alphabet"],
-      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 2, "bits": "00", "path": "", "desc": "length determinant: 2 characters, as 2-2=0 in 2 bits (range 2..4)", "clause": "11.9.4.1"},
         {"offset": 2, "length": 2, "bits": "01", "path": "", "desc": "2 characters x 1 bits; N=2 characters, b=1, characters re-indexed in canonical order (30.5.4 b)", "clause": "30.5"},
@@ -139,7 +139,7 @@
       "canonical": true,
       "clauses": ["10.3.11", "10.3.12", "30.5.1"],
       "tags": ["constraints", "permitted-alphabet"],
-      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 2, "bits": "10", "path": "", "desc": "length determinant: 4 characters, as 4-2=2 in 2 bits (range 2..4)", "clause": "11.9.4.1"},
         {"offset": 2, "length": 4, "bits": "0110", "path": "", "desc": "4 characters x 1 bits; N=2 characters, b=1, characters re-indexed in canonical order (30.5.4 b)", "clause": "30.5"},
@@ -157,7 +157,7 @@
       "canonical": true,
       "clauses": ["10.3.11", "10.3.12", "30.5.1"],
       "tags": ["constraints", "permitted-alphabet"],
-      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 2, "bits": "00", "path": "", "desc": "length determinant: 2 characters, as 2-2=0 in 2 bits (range 2..4)", "clause": "11.9.4.1"},
         {"offset": 2, "length": 2, "bits": "01", "path": "", "desc": "2 characters x 1 bits; N=2 characters, b=1, characters re-indexed in canonical order (30.5.4 b)", "clause": "30.5"},
@@ -175,7 +175,7 @@
       "canonical": true,
       "clauses": ["10.3.11", "10.3.12", "30.5.1"],
       "tags": ["constraints", "permitted-alphabet"],
-      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 2, "bits": "10", "path": "", "desc": "length determinant: 4 characters, as 4-2=2 in 2 bits (range 2..4)", "clause": "11.9.4.1"},
         {"offset": 2, "length": 4, "bits": "0110", "path": "", "desc": "4 characters x 1 bits; N=2 characters, b=1, characters re-indexed in canonical order (30.5.4 b)", "clause": "30.5"},
@@ -193,7 +193,7 @@
       "canonical": true,
       "clauses": ["10.3.11", "10.3.12", "30.5.1"],
       "tags": ["constraints", "permitted-alphabet"],
-      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 2, "bits": "00", "path": "", "desc": "length determinant: 2 characters, as 2-2=0 in 2 bits (range 2..4)", "clause": "11.9.4.1"},
         {"offset": 2, "length": 2, "bits": "01", "path": "", "desc": "2 characters x 1 bits; N=2 characters, b=1, characters re-indexed in canonical order (30.5.4 b)", "clause": "30.5"},
@@ -211,7 +211,7 @@
       "canonical": true,
       "clauses": ["10.3.11", "10.3.12", "30.5.1"],
       "tags": ["constraints", "permitted-alphabet"],
-      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 2, "bits": "10", "path": "", "desc": "length determinant: 4 characters, as 4-2=2 in 2 bits (range 2..4)", "clause": "11.9.4.1"},
         {"offset": 2, "length": 4, "bits": "0110", "path": "", "desc": "4 characters x 1 bits; N=2 characters, b=1, characters re-indexed in canonical order (30.5.4 b)", "clause": "30.5"},
@@ -229,7 +229,7 @@
       "canonical": true,
       "clauses": ["10.3.11", "10.3.12", "30.5.1"],
       "tags": ["constraints", "permitted-alphabet"],
-      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 characters", "clause": "11.9.3.6"},
         {"offset": 8, "length": 15, "bits": "000000000100010", "path": "", "desc": "3 characters x 5 bits; N=26 characters, b=5, characters re-indexed in canonical order (30.5.4 b)", "clause": "30.5"},
@@ -247,7 +247,7 @@
       "canonical": true,
       "clauses": ["10.3.11", "10.3.12", "30.5.1"],
       "tags": ["constraints", "permitted-alphabet"],
-      "verification": {"agree": ["erlang", "pycrate"], "disagree": ["asn1tools", "rasn"], "issues": ["CONSTR-ALPHA-SERIAL"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate"], "disagree": ["asn1tools", "rasn"], "issues": ["CONSTR-ALPHA-SERIAL"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 characters", "clause": "11.9.3.6"},
         {"offset": 8, "length": 12, "bits": "101000010100", "path": "", "desc": "4 characters x 3 bits; N=6 characters, b=3, characters re-indexed in canonical order (30.5.4 b)", "clause": "30.5"},
@@ -265,7 +265,7 @@
       "canonical": true,
       "clauses": ["10.3.11", "10.3.12", "30.5.1"],
       "tags": ["constraints", "permitted-alphabet"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn"], "disagree": ["asn1tools"], "issues": ["CONSTR-ALPHA-SERIAL"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn"], "disagree": ["asn1tools"], "issues": ["CONSTR-ALPHA-SERIAL"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 2, "bits": "00", "path": "", "desc": "length determinant: 1 characters, as 1-1=0 in 2 bits (range 1..4)", "clause": "11.9.4.1"},
         {"offset": 2, "length": 5, "bits": "00000", "path": "", "desc": "1 characters x 5 bits; N=26 characters, b=5, characters re-indexed in canonical order (30.5.4 b)", "clause": "30.5"},
@@ -283,7 +283,7 @@
       "canonical": true,
       "clauses": ["10.3.11", "10.3.12", "30.5.1"],
       "tags": ["constraints", "permitted-alphabet"],
-      "verification": {"agree": ["erlang", "pycrate", "rasn"], "disagree": ["asn1tools"], "issues": ["CONSTR-ALPHA-SERIAL"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "rasn"], "disagree": ["asn1tools"], "issues": ["CONSTR-ALPHA-SERIAL"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 2, "bits": "11", "path": "", "desc": "length determinant: 4 characters, as 4-1=3 in 2 bits (range 1..4)", "clause": "11.9.4.1"},
         {"offset": 2, "length": 20, "bits": "00000000010001000011", "path": "", "desc": "4 characters x 5 bits; N=26 characters, b=5, characters re-indexed in canonical order (30.5.4 b)", "clause": "30.5"},
@@ -301,7 +301,7 @@
       "canonical": true,
       "clauses": ["10.3.11", "10.3.12", "30.5.1", "B.2.1.10", "B.2.1.11"],
       "tags": ["constraints", "permitted-alphabet", "annex-b"],
-      "verification": {"agree": [], "disagree": ["erlang", "asn1tools", "rasn"], "issues": ["CONSTR-ALPHA-SETS"], "level": "reference-only", "unsupported": ["pycrate", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "asn1tools", "rasn"], "issues": ["CONSTR-ALPHA-SETS"], "level": "single", "unsupported": ["pycrate", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 5, "bits": "00000", "path": "", "desc": "length determinant: 3 characters, as 3-3=0 in 5 bits (range 3..20)", "clause": "11.9.4.1"},
         {"offset": 5, "length": 12, "bits": "010101101010", "path": "", "desc": "3 characters x 4 bits; N=11 characters, b=4, characters re-indexed in canonical order (30.5.4 b)", "clause": "30.5"},
@@ -319,7 +319,7 @@
       "canonical": true,
       "clauses": ["10.3.11", "10.3.12", "30.5.1", "B.2.1.10", "B.2.1.11"],
       "tags": ["constraints", "permitted-alphabet", "annex-b"],
-      "verification": {"agree": [], "disagree": ["erlang", "asn1tools", "rasn"], "issues": ["CONSTR-ALPHA-SETS"], "level": "reference-only", "unsupported": ["pycrate", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "asn1tools", "rasn"], "issues": ["CONSTR-ALPHA-SETS"], "level": "single", "unsupported": ["pycrate", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 5, "bits": "10001", "path": "", "desc": "length determinant: 20 characters, as 20-3=17 in 5 bits (range 3..20)", "clause": "11.9.4.1"},
         {"offset": 5, "length": 80, "path": "", "desc": "20 characters x 4 bits; N=11 characters, b=4, characters re-indexed in canonical order (30.5.4 b)", "clause": "30.5"},
@@ -337,7 +337,7 @@
       "canonical": true,
       "clauses": ["10.3.11", "10.3.12", "30.5.1", "B.2.3.5"],
       "tags": ["constraints", "permitted-alphabet", "annex-b"],
-      "verification": {"agree": ["rasn"], "disagree": ["erlang", "asn1tools"], "issues": ["CONSTR-ALPHA-SETS"], "level": "single", "unsupported": ["pycrate", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c", "rasn"], "disagree": ["erlang", "asn1tools"], "issues": ["CONSTR-ALPHA-SETS"], "level": "confirmed", "unsupported": ["pycrate", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 4, "bits": "0000", "path": "", "desc": "length determinant: 10 characters, as 10-10=0 in 4 bits (range 10..20)", "clause": "11.9.4.1"},
         {"offset": 4, "length": 10, "bits": "0000000000", "path": "", "desc": "10 characters x 1 bits; N=2 characters, b=1, characters re-indexed in canonical order (30.5.4 b)", "clause": "30.5"},
@@ -355,7 +355,7 @@
       "canonical": true,
       "clauses": ["10.3.11", "10.3.12", "30.5.1", "B.2.3.5"],
       "tags": ["constraints", "permitted-alphabet", "annex-b"],
-      "verification": {"agree": [], "disagree": ["erlang", "asn1tools", "rasn"], "issues": ["CONSTR-ALPHA-SETS"], "level": "reference-only", "unsupported": ["pycrate", "asn1-per-ts"]},
+      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "asn1tools", "rasn"], "issues": ["CONSTR-ALPHA-SETS"], "level": "single", "unsupported": ["pycrate", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 4, "bits": "1010", "path": "", "desc": "length determinant: 20 characters, as 20-10=10 in 4 bits (range 10..20)", "clause": "11.9.4.1"},
         {"offset": 4, "length": 20, "bits": "11111111111111111111", "path": "", "desc": "20 characters x 1 bits; N=2 characters, b=1, characters re-indexed in canonical order (30.5.4 b)", "clause": "30.5"}

@@ -9,13 +9,16 @@
  *   - character strings and time types travel as the hexadecimal dump of the octets
  *     held in their OCTET_STRING_t, instead of XML text;
  *   - a REAL_t is written as '#' followed by the hexadecimal dump of the X.690 contents
- *     octets it holds, instead of going through asn_REAL2double() and "%.17E".
+ *     octets it holds, instead of the "%.17E" rendering of asn_REAL2double(); as with
+ *     the stock encoder, a REAL_t that asn_REAL2double() refuses cannot be written.
  *
  * usage: driver WORKFILE OUTFILE
  *
  * WORKFILE has one job per line, fields separated by one space:
  *     E <TypeName> <hex of XER text>      XER -> structure -> constraint check -> UPER
  *     D <TypeName> <hex of UPER octets>   UPER -> structure -> constraint check -> XER
+ *
+ * With ASN1C_NO_CHECK=1 in the environment the constraint checker is not called.
  *
  * OUTFILE starts with a description of the type descriptors ('T' and 'M' lines) and
  * then has one tab-separated line per job, flushed as soon as the job is done:
@@ -55,6 +58,9 @@
 #include <GeneralizedTime.h>
 
 extern asn_TYPE_descriptor_t *asn_pdu_collection[];
+
+/* Set by ASN1C_NO_CHECK=1: do not run the constraint checker (codec behaviour alone). */
+static int no_check;
 
 /* ------------------------------------------------------------------ buffers */
 typedef struct {
@@ -133,9 +139,11 @@ REAL_encode_xer_raw(const asn_TYPE_descriptor_t *td, const void *sptr, int ileve
     const REAL_t *st = (const REAL_t *)sptr;
     asn_enc_rval_t er = {0, 0, 0};
     size_t i;
+    double d;
     (void)ilevel;
     (void)flags;
-    if(!st || (!st->buf && st->size)) ASN__ENCODE_FAILED;
+    /* Like the stock encoder, fail if the library itself cannot make sense of the value. */
+    if(!st || !st->buf || asn_REAL2double(st, &d)) ASN__ENCODE_FAILED;
     if(cb("#", 1, app_key) < 0) ASN__ENCODE_FAILED;
     for(i = 0; i < (size_t)st->size; i++) {
         char two[2];
@@ -230,17 +238,22 @@ job_encode(FILE *out, asn_TYPE_descriptor_t *td, const char *xer, size_t size) {
     }
     /* What the structure holds, so that the adapter can verify the value arrived intact. */
     {
-        asn_enc_rval_t er = xer_encode(td, sptr, XER_F_CANONICAL, buf_add, &echo);
+        asn_enc_rval_t er = xer_encode(td, sptr, XER_F_BASIC, buf_add, &echo);
         if(er.encoded == -1) echo.len = 0;
     }
     /*
-     * asn1c's encoders do not validate subtype constraints; an application is expected
-     * to call asn_check_constraints() before encoding, so that is what is done here.
-     * The encoder is run even if the check fails, and its output is reported in the
-     * message, so that both facts are visible.
+     * asn1c's encoders only enforce what they need in order to encode (PER-visible
+     * bounds of non-extensible constraints); an application is expected to validate the
+     * structure with the constraint checker before encoding, so that is what is done
+     * here.  asn_check_constraints_with_syntax() is asn_check_constraints() with the
+     * transfer syntax made known, which the checker needs for CONTAINING constraints
+     * (plain asn_check_constraints() assumes BER contents).
+     * The encoder is run even if the check fails, and its output is reported next to
+     * the message, so that both facts are visible.
      */
     errbuf[0] = 0;
-    bad = asn_check_constraints(td, sptr, errbuf, &errlen);
+    bad = no_check ? 0 : asn_check_constraints_with_syntax(td, sptr, ATS_UNALIGNED_BASIC_PER,
+                                                           errbuf, &errlen);
     errno = 0;
     res = asn_encode_to_new_buffer(0, ATS_UNALIGNED_BASIC_PER, td, sptr);
     if(bad) {
@@ -251,7 +264,7 @@ job_encode(FILE *out, asn_TYPE_descriptor_t *td, const char *xer, size_t size) {
             fputc('-', out);
         fputc('\t', out);
         put_hex(out, echo.p, echo.len);
-        fputs("\tasn_check_constraints: ", out);
+        fputs("\tconstraint check: ", out);
         put_msg(out, errbuf);
     } else if(!res.buffer || res.result.encoded < 0) {
         fputs("ENCFAIL\t-\t", out);
@@ -291,18 +304,32 @@ job_decode(FILE *out, asn_TYPE_descriptor_t *td, const char *data, size_t size) 
         if(sptr) ASN_STRUCT_FREE(*td, sptr);
         return;
     }
-    er = xer_encode(td, sptr, XER_F_CANONICAL, buf_add, &xer);
-    /* As for encoding: validating the decoded value is left to the application. */
+    /* BASIC-XER: CANONICAL-XER would sort the elements of a SET OF. */
+    er = xer_encode(td, sptr, XER_F_BASIC, buf_add, &xer);
+    /*
+     * As for encoding, validating the decoded value is left to the application.
+     * asn_check_decoded_constraints() is the checker entry point meant for decoder
+     * output; it reports no text, so the message is fetched by a second call.
+     */
     errbuf[0] = 0;
-    bad = asn_check_constraints(td, sptr, errbuf, &errlen);
+    bad = 0;
+    if(!no_check) {
+        asn_dec_rval_t checked = asn_check_decoded_constraints(td, &sptr, ATS_UNALIGNED_BASIC_PER, rv);
+        if(checked.code != RC_OK) {
+            bad = 1;
+            if(asn_check_constraints_with_syntax(td, sptr, ATS_UNALIGNED_BASIC_PER, errbuf, &errlen) == 0)
+                strcpy(errbuf, "refused (no message)");
+        }
+    }
     if(er.encoded == -1) {
-        fprintf(out, "XERFAIL\t%ld\t-\tdecoded, but xer_encode failed", (long)rv.consumed);
+        fprintf(out, "XERFAIL\t%ld\t-\tdecoded, but the value cannot be read back: xer_encode failed",
+                (long)rv.consumed);
         if(er.failed_type && er.failed_type->name) {
             fputs(" at type ", out);
             put_msg(out, er.failed_type->name);
         }
         if(bad) {
-            fputs("; asn_check_constraints: ", out);
+            fputs("; constraint check: ", out);
             put_msg(out, errbuf);
         }
     } else {
@@ -310,7 +337,7 @@ job_decode(FILE *out, asn_TYPE_descriptor_t *td, const char *data, size_t size) 
         put_hex(out, xer.p, xer.len);
         fputc('\t', out);
         if(bad) {
-            fputs("asn_check_constraints: ", out);
+            fputs("constraint check: ", out);
             put_msg(out, errbuf);
         }
     }
@@ -338,6 +365,7 @@ main(int argc, char **argv) {
         return 2;
     }
     install_hooks();
+    no_check = getenv("ASN1C_NO_CHECK") != 0;
     for(i = 0; asn_pdu_collection[i]; i++) describe(out, asn_pdu_collection[i]);
     for(i = 0; asn_pdu_collection[i]; i++)
         fprintf(out, "P\t%p\t%s\n", (void *)asn_pdu_collection[i], asn_pdu_collection[i]->name);

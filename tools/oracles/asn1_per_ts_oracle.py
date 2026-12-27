@@ -43,9 +43,24 @@ Decisions worth knowing when reading the results:
 * Nothing is repaired: the bytes of encodeToHex are reported as they are (the complete
   encoding rule of X.691 11.1.3 is the library's business), and a decoded value that
   does not have the shape expected for the type is reported in its raw form.
+* Some modules carry extra ASN.1 text (value assignments, information object classes)
+  that the parser of the library does not accept, which makes it refuse every type of
+  the module, including those that have nothing to do with that text.  When a module
+  (in practice: one type, during the type-by-type retry) is refused, the adapter tries
+  once more without the extra text, provided that no name defined there is used by
+  the types at hand.  If that works the vectors are run, and the fact is recorded in
+  .build/asn1-per-ts/work/without-extra.json; if not, the first refusal is reported.
+* The driver compares decoded values after filling in DEFAULT components on both
+  sides, so a decoder that leaves them out passes.  The README of the library says
+  "DEFAULT fields are always present after decoding"; where a decoded value lacks one,
+  the adapter notes it in .build/asn1-per-ts/work/observations.json (the outcome that
+  goes to the driver is not changed).
 """
+import copy
 import json
 import os
+import re
+import shutil
 import subprocess
 import sys
 
@@ -73,6 +88,8 @@ class Skip(Exception):
 
 
 def installed_version():
+    if not shutil.which(NODE):
+        sys.exit('node is not available (set NODE to its path); asn1-per-ts needs Node >= 18')
     try:
         with open(PACKAGE_JSON) as f:
             return json.load(f)['version']
@@ -184,8 +201,11 @@ class Shape(Exception):
     """The decoded value does not have the shape the library documents for the type."""
 
 
-def typed(m, t, v):
-    """Library value (already through plain()) -> Python form of ir.py."""
+def typed(m, t, v, notes=None, path=''):
+    """Library value (already through plain()) -> Python form of ir.py.
+
+    `notes` collects observations that the comparison of the driver does not show: it
+    treats an absent DEFAULT component as equal to its default value."""
     t = m.resolve(t)
     if isinstance(t, BitString):
         # {data: Uint8Array, bitLength: number}
@@ -198,7 +218,14 @@ def typed(m, t, v):
         if not isinstance(v, dict):
             raise Shape()
         types = {f.name: f.type for f in t.all_fields()}
-        return {k: (typed(m, types[k], x) if k in types else x) for k, x in v.items()}
+        if notes is not None:
+            root = {f.name for f in list(t.root) + list(t.root2)}
+            for f in t.all_fields():
+                if f.has_default and f.name not in v:
+                    notes.append('%s%s: DEFAULT component (%s) absent from the decoded value'
+                                 % (path, f.name, 'root' if f.name in root else 'extension addition'))
+        return {k: (typed(m, types[k], x, notes, '%s%s.' % (path, k)) if k in types else x)
+                for k, x in v.items()}
     if isinstance(t, Choice):
         # {key: string, value: unknown}
         if not (isinstance(v, dict) and set(v) == {'key', 'value'} and isinstance(v['key'], str)):
@@ -206,22 +233,55 @@ def typed(m, t, v):
         types = {f.name: f.type for f in t.root + t.ext_fields()}
         if v['key'] not in types:
             raise Shape()
-        return {v['key']: typed(m, types[v['key']], v['value'])}
+        return {v['key']: typed(m, types[v['key']], v['value'], notes, '%s%s.' % (path, v['key']))}
     if isinstance(t, SequenceOf):
         if not isinstance(v, list):
             raise Shape()
-        return [typed(m, t.elem, x) for x in v]
+        return [typed(m, t.elem, x, notes, '%s%d.' % (path, i)) for i, x in enumerate(v)]
     # BOOLEAN, INTEGER, NULL, ENUMERATED, strings, OID, OCTET STRING, open type and any
     # kind this adapter does not know: the plain value is already the Python form
     return v
 
 
-def from_native(m, t, v):
+def from_native(m, t, v, notes=None):
     v = plain(v)
+    found = []
     try:
-        return typed(m, t, v)
+        out = typed(m, t, v, found)
     except Exception:
         return v            # unexpected shape: report what the library returned
+    if notes is not None:
+        notes.extend(found)
+    return out
+
+
+# ------------------------------------------------- modules with extra text
+def without_extra(m):
+    """A copy of module m without its extra ASN.1 text, or None when that text matters.
+
+    The extra text is a list of assignments ("name Type ::= value", "NAME ::= CLASS ...").
+    It can be left out when none of the names it defines occurs in the types of m."""
+    if not m.extra or any(name in m.hidden for name in m.types):
+        return None
+    defined = set()
+    for line in m.extra.split('\n'):
+        if '::=' not in line:
+            continue
+        head = re.match(r'\s*([A-Za-z][A-Za-z0-9-]*)(?![A-Za-z0-9-])', line)
+        if not head or '::=' in line[:head.end()]:
+            return None             # an assignment this simple scan does not understand
+        defined.add(head.group(1))
+    reduced = copy.copy(m)
+    reduced.extra = ''
+    try:
+        text = Renderer(reduced).module()
+    except Exception:
+        return None
+    body = text.split('BEGIN', 1)[1]
+    for name in defined:
+        if re.search(r'(?<![A-Za-z0-9-])%s(?![A-Za-z0-9-])' % re.escape(name), body):
+            return None
+    return reduced
 
 
 # ------------------------------------------------------------------ adapter
@@ -231,6 +291,8 @@ class Asn1PerTs:
     def __init__(self):
         self.version = installed_version()
         self.seen = set()
+        self.without_extra = {}     # file stem -> the refusal that the extra text caused
+        self.observations = {}      # vector id -> notes on the decoded value (see typed())
         os.makedirs(WORK, exist_ok=True)
 
     def _stem(self, m):
@@ -249,8 +311,9 @@ class Asn1PerTs:
                 'schema': os.path.join(WORK, stem + '.schema.json'), 'items': items}
         with open(work_path, 'w') as f:
             json.dump(work, f)
-        if os.path.exists(res_path):
-            os.remove(res_path)
+        for stale in (res_path, work['schema']):
+            if os.path.exists(stale):
+                os.remove(stale)
         timeout = TIMEOUT_BASE + TIMEOUT_PER_ITEM * len(items)
         try:
             p = subprocess.run([NODE, DRIVER, work_path, res_path], capture_output=True, text=True,
@@ -286,6 +349,8 @@ class Asn1PerTs:
             compile_rec, got, failure = self._node(stem, pending)
             if compile_rec is None:
                 raise RuntimeError('asn1-per-ts driver did not start: %s' % failure)
+            if compile_rec.get('stage') == 'load':      # the library itself could not be imported
+                raise RuntimeError('asn1-per-ts cannot be loaded: %s' % compile_rec.get('message'))
             if compile_rec['compile'] != 'ok':
                 raise CompileError('%s: %s' % (compile_rec.get('stage'), compile_rec.get('message')))
             results.update(got)
@@ -293,13 +358,37 @@ class Asn1PerTs:
             if failure is None or not pending:
                 break
             culprit = pending.pop(0)
-            results[culprit['i']] = {'i': culprit['i'], 'ok': False, 'error': 'driver process died: ' + failure}
+            results[culprit['i']] = {'i': culprit['i'], 'ok': False,
+                                     'error': 'adapter: the node process died or hung on this item: ' + failure}
         return results
 
     def process_module(self, m):
+        try:
+            text = Renderer(m).module()
+        except Exception as e:      # e.g. an IR node kind the renderer does not know yet
+            reason = 'adapter: the module cannot be written as ASN.1 text (%s: %s)' % (type(e).__name__, e)
+            phases = {'roundtrip': ('encode', 'decode'), 'encode-reject': ('encode',)}
+            return {vec.id: {ph: ('skip', reason) for ph in phases.get(vec.kind, ('decode',))}
+                    for vec in m.vectors}
         stem = self._stem(m)
+        try:
+            return self._process(m, stem, text)
+        except CompileError as first:
+            reduced = without_extra(m)
+            if reduced is None:
+                raise
+            try:
+                out = self._process(m, stem + '.without-extra', Renderer(reduced).module())
+            except CompileError:
+                raise first
+            self.without_extra[stem] = str(first)
+            with open(os.path.join(WORK, 'without-extra.json'), 'w') as f:
+                json.dump(self.without_extra, f, indent=1, sort_keys=True)
+            return out
+
+    def _process(self, m, stem, text):
         with open(os.path.join(WORK, stem + '.asn'), 'w') as f:
-            f.write(Renderer(m).module())
+            f.write(text)
         out, items, slots = {}, [], []
         for vec in m.vectors:
             t = m.types[vec.type_name]
@@ -330,8 +419,14 @@ class Asn1PerTs:
                 except ValueError:
                     outcome = ('error', 'encodeToHex returned something that is not hex: %r' % rec['hex'][:60])
             else:
-                outcome = ('ok', from_native(m, m.types[vec.type_name], rec['value']))
+                notes = []
+                outcome = ('ok', from_native(m, m.types[vec.type_name], rec['value'], notes))
+                if notes and vec.kind != 'reject':
+                    self.observations[vec.id] = notes
             out[vec.id][phase] = outcome
+        if self.observations:
+            with open(os.path.join(WORK, 'observations.json'), 'w') as f:
+                json.dump(self.observations, f, indent=1, sort_keys=True)
         return out
 
 

@@ -26,6 +26,7 @@ class Vector:
         self.tags = []
         self.canonical_data = None   # for decode-only vectors: what an encoder produces
         self.canonical = False       # is `data` also the CANONICAL-PER encoding?
+        self.alternatives = []       # other BASIC-PER encodings an encoder may produce (sender's options)
         self.reject_reason = None    # for reject vectors: why the reference decoder refuses
         self.lenient_reasons = None  # for decode-only vectors: what a strict decoder objects to
         self.__dict__.update(kw)
@@ -78,6 +79,15 @@ class CaseModule(Module):
         vec.data, vec.bits, vec.notes = enc.encode(type_name, value)
         vec.canonical = enc.canonical
         self._check_decode(vec, strict=True)
+        # Where BASIC-PER leaves a choice to the sender (order of SET OF components, 22.2; DEFAULT
+        # values of composite types, 19.5), list the other encodings an encoder may produce.
+        t = self.types[type_name]
+        for sort, comp in ((True, False), (False, True), (True, True)):
+            alt = Encoder(self, sort_set_of=sort, composite_defaults=comp).encode(type_name, vec.expected)[0]
+            if alt != vec.data and alt not in vec.alternatives:
+                got = Decoder(self, strict=False).decode(type_name, alt)
+                assert same(self, t, got, vec.expected), '%s: alternative encoding' % vec.id
+                vec.alternatives.append(alt)
         return vec
 
     def _check_decode(self, vec, strict):

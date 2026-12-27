@@ -17,7 +17,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet"],
-      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "level": "confirmed", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "0000", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -51,7 +51,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "non-ascii"],
-      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "level": "confirmed", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1101", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -102,7 +102,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "non-ascii"],
-      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1010", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -163,7 +163,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet"],
-      "verification": {"agree": ["pycrate"], "disagree": ["erlang", "asn1tools"], "issues": ["TransitTicket"], "level": "single", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["pycrate"], "disagree": ["erlang", "asn1tools"], "issues": ["TransitTicket"], "level": "single", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "0100", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -239,7 +239,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet"],
-      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "0000", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -281,7 +281,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "level": "confirmed", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1101", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -335,7 +335,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "0100", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -383,7 +383,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "level": "confirmed", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "0101", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -434,7 +434,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1010", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -489,7 +489,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1101", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -553,7 +553,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1111", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -624,7 +624,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1000", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -680,7 +680,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["pycrate"], "disagree": ["erlang", "asn1tools"], "issues": ["TransitTicket"], "level": "single", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["pycrate"], "disagree": ["erlang", "asn1tools"], "issues": ["TransitTicket"], "level": "single", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "0011", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -750,7 +750,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "0111", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -817,7 +817,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "0111", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -885,7 +885,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1110", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -937,7 +937,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1101", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -996,13 +996,13 @@
       "kind": "roundtrip",
       "note": "pseudo-random value",
       "value": {"version": 4, "issuer": "FDUB", "serial": 128, "issuedOn": 29527, "validFrom": 100, "validMinutes": 527040, "product": {"carnet": 2}, "travellers": [{"category": "senior", "birthYear": 2087, "count": 1}, {"category": "child", "name": "gZXo\u00e8", "count": 64}, {"category": "companion", "birthYear": 2155, "count": 9}, {"category": "companion", "name": "\u00fc", "birthYear": 2155, "count": 17}, {"category": "student", "name": "a\u4e2d", "birthYear": 2092, "count": 1}], "currency": "EUR", "conditions": {"value": "A0", "length": 4}, "loyaltyCard": "112642886213 372", "carbonGrams": 0},
-      "asn1": "{ version 4, issuer \"FDUB\", serial 128, issuedOn 29527, validFrom 100, validMinutes 527040, product carnet : 2, travellers { { category senior, birthYear 2087, count 1 }, { category child, name { \"gZXo\", {0, 0, 0, 232} }, count 64 }, { category companion, birthYear 2155, count 9 }, { category companion, name { {0, 0, 0, 252} }, birthYear 2155, count 17 }, { category student, name { \"a\", {0, 0, 78, 45} }, birthYear 2092, count 1 } }, currency \"EUR\", conditions '1010'B, loyaltyCard \"112642886213 372\", carbonGrams 0 }",
+      "asn1": "{ version 4, issuer \"FDUB\", serial 128, issuedOn 29527, validFrom 100, validMinutes 527040, product carnet : 2, travellers { { category senior, birthYear 2087, count 1 }, { category child, name { \"gZXo\", {0, 0, 0, 232} }, count 64 }, { category companion, birthYear 2155, count 9 }, { category companion, name {0, 0, 0, 252}, birthYear 2155, count 17 }, { category student, name { \"a\", {0, 0, 78, 45} }, birthYear 2092, count 1 } }, currency \"EUR\", conditions '1010'B, loyaltyCard \"112642886213 372\", carbonGrams 0 }",
       "hex": "C1C79AF160300E6AE19202AFD0222BBA20CCEB4B0DF8751FB4FF23A0161DE7FA18C118792E2B70280E12C111BA9CCB9920241806000000",
       "bits": 439,
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["pycrate"], "disagree": ["erlang", "asn1tools"], "issues": ["TransitTicket"], "level": "single", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["pycrate"], "disagree": ["erlang", "asn1tools"], "issues": ["TransitTicket"], "level": "single", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1000", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -1072,7 +1072,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1000", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -1141,7 +1141,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1110", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -1215,13 +1215,13 @@
       "kind": "roundtrip",
       "note": "pseudo-random value",
       "value": {"version": 5, "issuer": "EPFM", "serial": 1, "issuedOn": 0, "validFrom": 1439, "validMinutes": 413228, "product": {"voucher": "697E574DD1"}, "travellers": [{"category": "senior", "name": "\u00fc", "birthYear": 1900, "count": 1}], "priceCents": 0, "currency": "EUR", "conditions": {"value": "F0", "length": 4}, "note": "gq"},
-      "asn1": "{ version 5, issuer \"EPFM\", serial 1, issuedOn 0, validFrom 1439, validMinutes 413228, product voucher : '697E574DD1'H, travellers { { category senior, name { {0, 0, 0, 252} }, birthYear 1900, count 1 } }, priceCents 0, currency \"EUR\", conditions '1111'B, note \"gq\" }",
+      "asn1": "{ version 5, issuer \"EPFM\", serial 1, issuedOn 0, validFrom 1439, validMinutes 413228, product voucher : '697E574DD1'H, travellers { { category senior, name {0, 0, 0, 252}, birthYear 1900, count 1 } }, priceCents 0, currency \"EUR\", conditions '1111'B, note \"gq\" }",
       "hex": "E247327AC0202000167D938AE04185A5F95D374406202C3BC00000000F0302404CEE2000",
       "bits": 281,
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "level": "confirmed", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1100", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -1270,7 +1270,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["pycrate"], "disagree": ["erlang", "asn1tools"], "issues": ["TransitTicket"], "level": "single", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["pycrate"], "disagree": ["erlang", "asn1tools"], "issues": ["TransitTicket"], "level": "single", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "0010", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -1350,7 +1350,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "0111", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -1410,7 +1410,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["pycrate"], "disagree": ["erlang", "asn1tools"], "issues": ["TransitTicket"], "level": "single", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["pycrate"], "disagree": ["erlang", "asn1tools"], "issues": ["TransitTicket"], "level": "single", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "0000", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -1459,7 +1459,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "0010", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -1507,7 +1507,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1011", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -1578,7 +1578,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "0001", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -1628,7 +1628,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "0110", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -1695,13 +1695,13 @@
       "kind": "roundtrip",
       "note": "pseudo-random value",
       "value": {"version": 1, "issuer": "3IUW", "serial": 939466, "issuedOn": 13770, "validFrom": 67, "validMinutes": 527040, "product": {"carnet": 12}, "travellers": [{"category": "dog", "count": 1}, {"category": "dog", "count": 1}, {"category": "adult", "name": "\u00e9", "birthYear": 2073, "count": 61}, {"category": "dog", "birthYear": 2151, "count": 1}], "priceCents": 7364047, "currency": "EUR", "conditions": {"value": "E0", "length": 4}, "signature": "1EA232B87BF20C7F5BAA23E8DE62D3F097B5D9C57C6E5F6969869981F13438FB28E47114", "loyaltyCard": "56312605237", "carbonGrams": 389314},
-      "asn1": "{ version 1, issuer \"3IUW\", serial 939466, issuedOn 13770, validFrom 67, validMinutes 527040, product carnet : 12, travellers { { category dog, count 1 }, { category dog, count 1 }, { category adult, name { {0, 0, 0, 233} }, birthYear 2073, count 61 }, { category dog, birthYear 2151, count 1 } }, priceCents 7364047, currency \"EUR\", conditions '1110'B, signature '1EA232B87BF20C7F5BAA23E8DE62D3F097B5D9C57C6E5F6969869981F13438FB28E47114'H, loyaltyCard \"56312605237\", carbonGrams 389314 }",
+      "asn1": "{ version 1, issuer \"3IUW\", serial 939466, issuedOn 13770, validFrom 67, validMinutes 527040, product carnet : 12, travellers { { category dog, count 1 }, { category dog, count 1 }, { category adult, name {0, 0, 0, 233}, birthYear 2073, count 61 }, { category dog, birthYear 2151, count 1 } }, priceCents 7364047, currency \"EUR\", conditions '1110'B, signature '1EA232B87BF20C7F5BAA23E8DE62D3F097B5D9C57C6E5F6969869981F13438FB28E47114'H, loyaltyCard \"56312605237\", carbonGrams 389314 }",
       "hex": "E841A4F40061CAB946B9410E02AFD29880101C00B0EA6B7C501F6E0BB9FC20F51195C3DF9063FADD511F46F3169F84BDAECE2BE372FB4B4C34CC0F89A1C7D9472388A01C1D367423716348000D7C3080",
       "bits": 638,
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1101", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -1763,7 +1763,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1111", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -1853,7 +1853,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "0111", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -1909,7 +1909,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "level": "confirmed", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "0110", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -1987,7 +1987,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1001", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -2059,7 +2059,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "level": "confirmed", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1010", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -2103,7 +2103,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1001", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -2173,7 +2173,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1100", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -2232,7 +2232,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "0011", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -2282,7 +2282,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "0101", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -2341,7 +2341,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "level": "confirmed", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1111", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -2404,7 +2404,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "level": "confirmed", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "0110", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -2454,7 +2454,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["pycrate"], "disagree": ["erlang", "asn1tools"], "issues": ["TransitTicket"], "level": "single", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["pycrate"], "disagree": ["erlang", "asn1tools"], "issues": ["TransitTicket"], "level": "single", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1100", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -2523,7 +2523,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["pycrate"], "disagree": ["erlang", "asn1tools"], "issues": ["TransitTicket"], "level": "single", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["pycrate"], "disagree": ["erlang", "asn1tools"], "issues": ["TransitTicket"], "level": "single", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "0001", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -2583,7 +2583,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "level": "confirmed", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "0111", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -2649,7 +2649,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1110", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -2712,7 +2712,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1001", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -2777,7 +2777,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["pycrate"], "disagree": ["erlang", "asn1tools"], "issues": ["TransitTicket"], "level": "single", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["pycrate"], "disagree": ["erlang", "asn1tools"], "issues": ["TransitTicket"], "level": "single", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1100", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -2822,7 +2822,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["pycrate"], "disagree": ["erlang", "asn1tools"], "issues": ["TransitTicket"], "level": "single", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["pycrate"], "disagree": ["erlang", "asn1tools"], "issues": ["TransitTicket"], "level": "single", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "0110", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -2913,7 +2913,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["erlang", "pycrate"], "disagree": ["asn1tools"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["erlang", "pycrate"], "disagree": ["asn1tools"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "0001", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -2963,7 +2963,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["erlang", "pycrate"], "disagree": ["asn1tools"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["erlang", "pycrate"], "disagree": ["asn1tools"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1011", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -3009,7 +3009,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["erlang", "pycrate"], "disagree": ["asn1tools"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["erlang", "pycrate"], "disagree": ["asn1tools"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "0101", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -3074,7 +3074,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1000", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -3126,7 +3126,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1001", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -3209,7 +3209,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["pycrate"], "disagree": ["erlang", "asn1tools"], "issues": ["TransitTicket"], "level": "single", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["pycrate"], "disagree": ["erlang", "asn1tools"], "issues": ["TransitTicket"], "level": "single", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "0100", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -3277,7 +3277,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools"], "level": "confirmed", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "0010", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -3329,7 +3329,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1001", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -3391,7 +3391,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1011", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -3457,7 +3457,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["pycrate"], "disagree": ["erlang", "asn1tools"], "issues": ["TransitTicket"], "level": "single", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["pycrate"], "disagree": ["erlang", "asn1tools"], "issues": ["TransitTicket"], "level": "single", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1111", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -3540,7 +3540,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["pycrate"], "disagree": ["erlang", "asn1tools"], "issues": ["TransitTicket"], "level": "single", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["pycrate"], "disagree": ["erlang", "asn1tools"], "issues": ["TransitTicket"], "level": "single", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "0010", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -3591,7 +3591,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["pycrate"], "disagree": ["erlang", "asn1tools"], "issues": ["TransitTicket"], "level": "single", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["pycrate"], "disagree": ["erlang", "asn1tools"], "issues": ["TransitTicket"], "level": "single", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "0011", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -3657,7 +3657,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "0001", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -3728,7 +3728,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1111", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -3782,7 +3782,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1110", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -3849,7 +3849,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "0101", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -3904,7 +3904,7 @@
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "0101", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},
@@ -3961,13 +3961,13 @@
       "kind": "roundtrip",
       "note": "pseudo-random value",
       "value": {"version": 1, "issuer": "RSM", "serial": 256, "issuedOn": 0, "validFrom": 0, "validMinutes": 274676, "product": {"pass": {"zones": [145, 174, 2, 255, 255, 108, 4, 35], "period": "day", "activations": 29}}, "travellers": [{"category": "senior", "name": "\u00e8\ud83d\ude00", "count": 1}, {"category": "senior", "count": 1}], "priceCents": 0, "currency": "HGS", "conditions": {"value": "C0", "length": 4}, "note": "\u03b1", "carbonGrams": 1000000},
-      "asn1": "{ version 1, issuer \"RSM\", serial 256, issuedOn 0, validFrom 0, validMinutes 274676, product pass : { zones { 145, 174, 2, 255, 255, 108, 4, 35 }, period day, activations 29 }, travellers { { category senior, name { {0, 0, 0, 232}, {0, 1, 246, 0} }, count 1 }, { category senior, count 1 } }, priceCents 0, currency \"HGS\", conditions '1100'B, note { {0, 0, 3, 177} }, carbonGrams 1000000 }",
+      "asn1": "{ version 1, issuer \"RSM\", serial 256, issuedOn 0, validFrom 0, validMinutes 274676, product pass : { zones { 145, 174, 2, 255, 255, 108, 4, 35 }, period day, activations 29 }, travellers { { category senior, name { {0, 0, 0, 232}, {0, 1, 246, 0} }, count 1 }, { category senior, count 1 } }, priceCents 0, currency \"HGS\", conditions '1100'B, note {0, 0, 3, 177}, carbonGrams 1000000 }",
       "hex": "F02DB8B0100800000000430F32F90AD01FEFE6B03221D3081B0EA3C27E620010000001CD2C03824059D62001FA120000",
       "bits": 377,
       "canonical": true,
       "clauses": [],
       "tags": ["composite", "sequence", "choice", "extensible", "permitted-alphabet", "random"],
-      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["rasn", "asn1-per-ts"]},
+      "verification": {"agree": ["pycrate", "asn1tools"], "disagree": ["erlang"], "issues": ["TransitTicket"], "level": "confirmed", "unsupported": ["asn1c", "rasn", "asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
         {"offset": 1, "length": 4, "bits": "1110", "path": "", "desc": "preamble: presence of validMinutes, priceCents, currency, signature", "clause": "19.2"},

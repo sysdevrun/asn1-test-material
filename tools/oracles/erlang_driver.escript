@@ -6,8 +6,10 @@
 %%   erlang_driver.escript version
 %%       prints "<OTP release> <erts version> <asn1 version>"
 %%
-%%   erlang_driver.escript process <Asn1File> <OutDir> <Module> <compile|nocompile>
-%%                                 <WorkFile> <ResultFile>
+%%   erlang_driver.escript process <Asn1File> <OutDir> <Module> <records|maps>
+%%                                 <compile|nocompile> <WorkFile> <ResultFile>
+%%       records|maps  selects the options given to asn1ct:compile/2: [uper] or
+%%                     [uper, maps] (see erlang_oracle.py for the reasons)
 %%       WorkFile    term_to_binary of  [{Id, Type, Encode, Decode}]
 %%                       Id      binary()
 %%                       Type    atom()                       type name
@@ -23,9 +25,6 @@
 %% Python side captures.
 -mode(compile).
 
-%% Options given to asn1ct:compile/2 (documented in erlang_oracle.py).
--define(ASN1_OPTIONS, [uper, maps]).
-
 %% One encode or decode call may not take longer than this, nor use more heap.
 -define(CALL_TIMEOUT, 120000).
 -define(MAX_HEAP_WORDS, 268435456).            % 2 GB on a 64 bit VM
@@ -37,10 +36,10 @@ main(["version"]) ->
               _ -> "unknown"
           end,
     io:format("~s ~s ~s~n", [erlang:system_info(otp_release), erlang:system_info(version), Vsn]);
-main(["process", Asn1File, OutDir, ModStr, CompileFlag, WorkFile, ResultFile]) ->
+main(["process", Asn1File, OutDir, ModStr, Mode, CompileFlag, WorkFile, ResultFile]) ->
     Mod = list_to_atom(ModStr),
     Result =
-        case compile(CompileFlag, Asn1File, OutDir) of
+        case compile(CompileFlag, Asn1File, OutDir, options(Mode)) of
             ok ->
                 true = code:add_patha(OutDir),
                 case code:load_file(Mod) of
@@ -59,10 +58,14 @@ main(_) ->
     io:format(standard_error, "usage: see the comment at the top of this file~n", []),
     halt(2).
 
-compile("nocompile", _Asn1File, _OutDir) ->
+%% Options given to asn1ct:compile/2 (documented in erlang_oracle.py).
+options("records") -> [uper];
+options("maps") -> [uper, maps].
+
+compile("nocompile", _Asn1File, _OutDir, _Options) ->
     ok;
-compile("compile", Asn1File, OutDir) ->
-    try asn1ct:compile(Asn1File, ?ASN1_OPTIONS ++ [{outdir, OutDir}]) of
+compile("compile", Asn1File, OutDir, Options) ->
+    try asn1ct:compile(Asn1File, Options ++ [{outdir, OutDir}]) of
         ok -> ok;
         Other -> {error, fmt("~0P", [Other, 40])}
     catch

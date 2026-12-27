@@ -4,14 +4,15 @@
 Install Erlang with tools/oracles/setup_erlang.sh, then
 
     python tools/oracles/erlang_oracle.py
+    ERLANG_ASN1_MODE=maps python tools/oracles/erlang_oracle.py --only Sequence --show
 
 How it works
 ------------
 For each module the ASN.1 text is written to
 
-    .build/erlang/<Module>/<hash of the text>/<Module>.asn1
+    .build/erlang/<Module>/<hash of the text and of the options>/<Module>.asn1
 
-and compiled there by erlang_driver.escript with ``asn1ct:compile(File, [uper, maps])``.
+and compiled there by erlang_driver.escript with ``asn1ct:compile(File, [uper])``.
 The hash makes the build directory specific to the (module, set of types) pair, because
 the driver may ask for sub-modules that keep the module name; a directory that carries a
 ``compile.ok`` / ``compile.error`` stamp is reused, so unchanged modules are not
@@ -21,12 +22,21 @@ files in the Erlang external term format (erlang_etf.py), never through the comm
 asn1ct options
 --------------
 uper   PER unaligned.
-maps   SEQUENCE and SET values are maps; an absent OPTIONAL component is a missing key
-       and DEFAULT components are filled in by the decoder.  No records, hence no .hrl.
-Nothing else: in particular no ``legacy_erlang_types`` / ``compact_bit_string`` /
-``legacy_bit_string`` (BIT STRING is the native Erlang bitstring, OCTET STRING a binary),
-no ``undec_rest`` (decode/2 ignores octets that follow the encoding, which is what a
-plain caller of the generated code gets) and no ``no_ok_wrapper``.
+Nothing else by default:
+
+* SEQUENCE and SET values are records, i.e. tuples {RecordName, Component1, ...} in
+  textual order with asn1_NOVALUE for an absent OPTIONAL component and asn1_DEFAULT for
+  an absent DEFAULT component.  This is the default and oldest API of asn1ct.  The
+  ``maps`` option (values are maps, absent components are missing keys) is available
+  with ERLANG_ASN1_MODE=maps, but is not the default because in OTP 25 it makes asn1ct
+  crash or generate wrong code for some types that work with records (a SEQUENCE whose
+  components are all NULL, extension addition groups).  results/erlang.json is meant to
+  be produced in record mode; a maps run says so in its version string.
+* no ``legacy_erlang_types`` / ``compact_bit_string`` / ``legacy_bit_string``: BIT
+  STRING is the native Erlang bitstring, OCTET STRING and open types are binaries.
+* no ``undec_rest``: decode/2 ignores octets that follow the encoding, which is what a
+  plain caller of the generated code gets.
+* no ``no_ok_wrapper``, no ``der``/``jer``.
 
 Value mapping (Python form of ir.py  <->  Erlang term)
 -----------------------------------------------------
@@ -41,13 +51,26 @@ BIT STRING         '0101'               bitstring.  For a type with a NamedBitLi
                                         decoder returns a list of names and {bit, N}
                                         instead, see bits_from_erl for the convention
 OCTET STRING       bytes                binary
-open type          bytes                binary
+open type          bytes                binary, except with a component relation
+                                        constraint ({Set}{@field}): asn1ct then encodes
+                                        and decodes the actual type itself and its API
+                                        only takes the inner value, which the corpus
+                                        does not have -> such vectors are skipped
 UTF8String         str                  binary (UTF-8)
 BMPString,         str                  list whose items are integers below 256 or
 UniversalString                         {A, B, C, D} tuples (the four octets of UCS-4)
 other strings      str                  list of character codes (Erlang string)
 OBJECT IDENTIFIER  '1.2.840'            {1, 2, 840}   (RELATIVE-OID alike)
-SEQUENCE / SET     dict                 map with atom keys
+SEQUENCE / SET     dict                 record tuple (or map with atom keys in maps mode);
+                                        an absent extension addition is asn1_NOVALUE (all
+                                        members of an absent extension addition group,
+                                        DEFAULT ones included: that is how asn1ct tells
+                                        that a group is absent), a mandatory root
+                                        component missing from the value is passed as
+                                        'undefined', as record syntax would.
+                                        An absent DEFAULT component of a decoded value is
+                                        given its default value (asn1ct does that itself
+                                        for root components)
 CHOICE             {alt: value}         {alt, Value}; {asn1_ExtAlt, Bin} (unknown extension
                                         alternative) is reported as
                                         {'$unknown-extension-alternative': bytes}
@@ -63,7 +86,7 @@ import subprocess
 from common import CompileError, ROOT, main, short
 from refuper.asn1text import Renderer
 from refuper.ir import (Boolean, Null, Integer, Enumerated, Real, BitString, OctetString, CharString,
-                        ObjectIdentifier, RelativeOid, Sequence, Choice, SequenceOf, OpenType)
+                        ObjectIdentifier, RelativeOid, Sequence, Choice, SequenceOf, SetOf, OpenType, Ref, Group)
 
 import erlang_etf
 from erlang_etf import Atom, Bits
@@ -72,8 +95,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 DRIVER = os.path.join(HERE, 'erlang_driver.escript')
 BUILD = os.path.join(ROOT, '.build', 'erlang')
 
-#: must describe ASN1_OPTIONS of erlang_driver.escript (part of the cache key)
-ASN1_OPTIONS = '[uper, maps]'
+#: 'records' (default) or 'maps', see the module documentation
+MODE = 'maps' if os.environ.get('ERLANG_ASN1_MODE', 'records').strip().lower() == 'maps' else 'records'
 
 #: seconds one Erlang VM may run (compilation of a module plus all its vectors)
 VM_TIMEOUT = 3600
@@ -263,15 +286,83 @@ def raw(x):
     return x
 
 
+RECORD = re.compile(r"-record\(\s*('(?:[^'\\]|\\.)*'|[a-z]\w*)\s*,\s*\{(.*?)\}\s*\)\s*\.", re.S)
+
+
+def parse_hrl(path):
+    """Record definitions of a generated .hrl file: {record name: [field names]}."""
+    try:
+        with open(path, encoding='latin-1') as f:
+            text = re.sub(r'%.*', '', f.read())
+    except OSError:
+        return {}
+    out = {}
+    for name, body in RECORD.findall(text):
+        fields = []
+        for item in body.split(','):
+            item = item.split('=')[0].strip()
+            if item:
+                fields.append(item.strip("'"))
+        out[name.strip("'")] = fields
+    return out
+
+
+def textual_fields(t):
+    """Components of a SEQUENCE/SET in textual order, which is the order of record fields."""
+    out = list(t.root)
+    for a in t.ext or []:
+        out.extend(a.fields if isinstance(a, Group) else [a])
+    out.extend(t.root2)
+    return out
+
+
+def table_constrained(t):
+    """Open type with a component relation constraint: asn1ct handles the actual type."""
+    return '@' in (t.asn1 or '')
+
+
+TABLE_MSG = ('open type with a component relation constraint: the asn1ct API exchanges the value of the '
+             'actual type, not its encoding')
+
+
 class Erlang:
     name = 'erlang'
 
     def __init__(self):
         self.version = erlang_version()
+        self.maps = MODE == 'maps'
+        if self.maps:
+            self.version += ', maps'
+        self.records = {}
+        self.vm_failure = ''
+
+    def layout(self, t, path, exc):
+        """Components of SEQUENCE/SET t in the order of the fields of its record."""
+        fields = textual_fields(t)
+        rec = self.records.get('_'.join(path))
+        names = [f.name for f in fields]
+        if rec is not None and rec != names:
+            if sorted(rec) != sorted(names):
+                raise exc('record %s has fields %s, the type has %s' % ('_'.join(path), rec, names))
+            by_name = {f.name: f for f in fields}
+            fields = [by_name[n] for n in rec]
+        return fields
+
+    @staticmethod
+    def follow(m, t, path):
+        """Resolve references; a referenced type starts a new record name."""
+        seen = 0
+        while isinstance(t, Ref):
+            path = [t.name]
+            t = m.types[t.name]
+            seen += 1
+            if seen > 50:
+                raise Skip('circular type reference')
+        return t, path
 
     # ------------------------------------------------------ Python -> Erlang
-    def to_erl(self, m, t, v):
-        t = m.resolve(t)
+    def to_erl(self, m, t, v, path):
+        t, path = self.follow(m, t, path)
         if isinstance(t, Boolean):
             if not isinstance(v, bool):
                 raise Skip('BOOLEAN value of Python type %s' % type(v).__name__)
@@ -292,6 +383,8 @@ class Erlang:
             if not isinstance(v, str) or v.strip('01'):
                 raise Skip('BIT STRING value %r' % (v,))
             return Bits(v)
+        if isinstance(t, OpenType) and table_constrained(t):
+            raise Skip(TABLE_MSG)
         if isinstance(t, (OctetString, OpenType)):
             if not isinstance(v, (bytes, bytearray)):
                 raise Skip('%s value of Python type %s' % (t.kind, type(v).__name__))
@@ -306,13 +399,38 @@ class Erlang:
         if isinstance(t, Sequence):
             if not isinstance(v, dict):
                 raise Skip('%s value of Python type %s' % (t.kind, type(v).__name__))
-            fields = {f.name: f for f in t.all_fields()}
-            out = {}
-            for name, val in v.items():
-                if name not in fields:
-                    raise Skip('component %r is not part of the type' % (name,))
-                out[Atom(name)] = self.to_erl(m, fields[name].type, val)
-            return out
+            fields = self.layout(t, path, Skip)
+            unknown = set(v) - {f.name for f in fields}
+            if unknown:
+                raise Skip('component %s is not part of the type' % ', '.join(sorted(map(str, unknown))))
+            if self.maps:
+                return {Atom(f.name): self.to_erl(m, f.type, v[f.name], path + [f.name])
+                        for f in fields if f.name in v}
+            root = {f.name for f in list(t.root) + list(t.root2)}
+            # members of extension addition groups that are absent as a whole
+            no_group = set()
+            for a in t.ext or []:
+                if isinstance(a, Group) and not any(f.name in v for f in a.fields):
+                    no_group.update(f.name for f in a.fields)
+            out = [Atom('_'.join(path))]
+            for f in fields:
+                if f.name in v:
+                    out.append(self.to_erl(m, f.type, v[f.name], path + [f.name]))
+                elif f.name in no_group:
+                    # asn1ct takes a group as present as soon as one member is not
+                    # asn1_NOVALUE, asn1_DEFAULT included
+                    out.append(Atom('asn1_NOVALUE'))
+                elif f.has_default:
+                    out.append(Atom('asn1_DEFAULT'))
+                elif f.optional or f.name not in root:
+                    # absent OPTIONAL component or absent extension addition (the decoder
+                    # returns asn1_NOVALUE for both)
+                    out.append(Atom('asn1_NOVALUE'))
+                else:
+                    # a mandatory record field that was not set; the encoder is expected to
+                    # refuse it
+                    out.append(Atom('undefined'))
+            return tuple(out)
         if isinstance(t, Choice):
             if not isinstance(v, dict) or len(v) != 1:
                 raise Skip('CHOICE value %r' % (v,))
@@ -320,16 +438,20 @@ class Erlang:
             fields = {f.name: f for f in t.root + t.ext_fields()}
             if name not in fields:
                 raise Skip('alternative %r is not part of the type' % (name,))
-            return (Atom(name), self.to_erl(m, fields[name].type, val))
+            return (Atom(name), self.to_erl(m, fields[name].type, val, path + [name]))
         if isinstance(t, SequenceOf):
             if not isinstance(v, (list, tuple)):
                 raise Skip('%s value of Python type %s' % (t.kind, type(v).__name__))
-            return [self.to_erl(m, t.elem, x) for x in v]
+            sub = path + ['SETOF' if isinstance(t, SetOf) else 'SEQOF']
+            return [self.to_erl(m, t.elem, x, sub) for x in v]
         raise Skip('IR node %s is not supported by the Erlang adapter' % type(t).__name__)
 
     # ------------------------------------------------------ Erlang -> Python
-    def from_erl(self, m, t, x):
-        t = m.resolve(t)
+    def from_erl(self, m, t, x, path):
+        try:
+            t, path = self.follow(m, t, path)
+        except Skip as e:
+            raise ConvError(str(e))
         if isinstance(t, Boolean):
             if x == 'true' or x == 'false':
                 return x == 'true'
@@ -357,6 +479,8 @@ class Erlang:
             return real_from_erl(x)
         if isinstance(t, BitString):
             return bits_from_erl(t, x)
+        if isinstance(t, OpenType) and table_constrained(t):
+            raise ConvError(TABLE_MSG)
         if isinstance(t, (OctetString, OpenType)):
             if isinstance(x, bytes):
                 return x
@@ -368,20 +492,33 @@ class Erlang:
                 return '.'.join(str(i) for i in x)
             raise ConvError('%s: %r' % (t.kind, x))
         if isinstance(t, Sequence):
-            if not isinstance(x, dict):
-                raise ConvError('%s: %r' % (t.kind, x))
-            fields = {f.name: f for f in t.all_fields()}
+            fields = self.layout(t, path, ConvError)
             out = {}
-            for key, val in x.items():
-                f = fields.get(key)
-                if val == 'asn1_NOVALUE' and isinstance(val, Atom):
-                    continue                                   # absent OPTIONAL component
+            if self.maps:
+                if not isinstance(x, dict):
+                    raise ConvError('%s: %r' % (t.kind, x))
+                by_name = {f.name: f for f in fields}
+                items = [(by_name.get(key), key, val) for key, val in x.items()]
+            else:
+                if not (isinstance(x, tuple) and x and isinstance(x[0], Atom)):
+                    raise ConvError('%s: %r' % (t.kind, x))
+                if len(x) != len(fields) + 1:
+                    raise ConvError('%s: record %s with %d fields for %d components'
+                                    % (t.kind, x[0], len(x) - 1, len(fields)))
+                items = [(f, f.name, val) for f, val in zip(fields, x[1:])]
+            for f, key, val in items:
+                if isinstance(val, Atom) and val == 'asn1_NOVALUE':
+                    continue                                   # absent component
                 if f is None:
                     out[str(key)] = raw(val)                   # not hidden: shows as a mismatch
-                elif val == 'asn1_DEFAULT' and isinstance(val, Atom) and f.has_default:
-                    out[f.name] = Renderer(m).fill_defaults(f.type, f.default)
+                elif isinstance(val, Atom) and val == 'asn1_DEFAULT' and f.has_default:
+                    continue                                   # filled in below
                 else:
-                    out[f.name] = self.from_erl(m, f.type, val)
+                    out[f.name] = self.from_erl(m, f.type, val, path + [f.name])
+            for f in fields:
+                # The abstract value of an absent DEFAULT component is its default value.
+                if f.has_default and f.name not in out:
+                    out[f.name] = Renderer(m).fill_defaults(f.type, f.default)
             return out
         if isinstance(t, Choice):
             if not (isinstance(x, tuple) and len(x) == 2 and isinstance(x[0], Atom)):
@@ -392,11 +529,12 @@ class Erlang:
             fields = {f.name: f for f in t.root + t.ext_fields()}
             if name not in fields:
                 raise ConvError('CHOICE: alternative %s' % name)
-            return {str(name): self.from_erl(m, fields[name].type, val)}
+            return {str(name): self.from_erl(m, fields[name].type, val, path + [str(name)])}
         if isinstance(t, SequenceOf):
             if not isinstance(x, list):
                 raise ConvError('%s: %r' % (t.kind, x))
-            return [self.from_erl(m, t.elem, i) for i in x]
+            sub = path + ['SETOF' if isinstance(t, SetOf) else 'SEQOF']
+            return [self.from_erl(m, t.elem, i, sub) for i in x]
         raise ConvError('IR node %s is not supported by the Erlang adapter' % type(t).__name__)
 
     # ----------------------------------------------------------------- build
@@ -408,7 +546,7 @@ class Erlang:
             raise CompileError('adapter: cannot render the module: %s: %s' % (type(e).__name__, e))
         if not re.match(r'^[A-Za-z][A-Za-z0-9-]*$', m.name):
             raise CompileError('adapter: module name %r' % (m.name,))
-        key = hashlib.sha1(('%s\n%s\n%s' % (self.version, ASN1_OPTIONS, text)).encode('utf-8')).hexdigest()[:16]
+        key = hashlib.sha1(('%s\n%s\n%s' % (self.version, MODE, text)).encode('utf-8')).hexdigest()[:16]
         d = os.path.join(BUILD, m.name, key)
         if os.path.exists(os.path.join(d, 'compile.error')):
             with open(os.path.join(d, 'compile.error'), encoding='utf-8') as f:
@@ -423,7 +561,7 @@ class Erlang:
         return d, True
 
     def run_vm(self, m, d, compile_needed, jobs):
-        """One Erlang VM: compile if needed, then run the jobs.  Returns the result list,
+        """One Erlang VM: compile if asked to, then run the jobs.  Returns the result list,
         raises CompileError, or returns None when the VM did not deliver a result."""
         tag = '%d' % os.getpid()
         work = os.path.join(d, 'work-%s.etf' % tag)
@@ -433,8 +571,9 @@ class Erlang:
         if os.path.exists(result):
             os.remove(result)
         cmd = ['escript', DRIVER, 'process', os.path.join(d, m.name + '.asn1'), d, m.name,
-               'compile' if compile_needed else 'nocompile', work, result]
+               'maps' if self.maps else 'records', 'compile' if compile_needed else 'nocompile', work, result]
         failure = None
+        output = ''
         try:
             proc = subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, timeout=VM_TIMEOUT,
                                   cwd=d)
@@ -442,7 +581,7 @@ class Erlang:
             if proc.returncode != 0:
                 failure = 'exit status %d: %s' % (proc.returncode, short(output, 200))
         except subprocess.TimeoutExpired:
-            failure, output = 'no result after %d s' % VM_TIMEOUT, ''
+            failure = 'no result after %d s' % VM_TIMEOUT
         except OSError as e:
             raise CompileError('cannot run escript (is Erlang installed? see setup_erlang.sh): %s' % e)
         res = None
@@ -451,14 +590,14 @@ class Erlang:
                 with open(result, 'rb') as f:
                     res = erlang_etf.loads(f.read())
         except Exception as e:
-            failure = failure or 'unreadable result file: %s' % e
+            failure = failure or 'unreadable result file: %s: %s' % (type(e).__name__, e)
         finally:
             for p in (work, result):
                 if os.path.exists(p):
                     os.remove(p)
         if isinstance(res, tuple) and len(res) == 2 and res[0] == 'compile_error':
             # what asn1ct printed is the readable part; the returned term follows
-            msg = ' '.join(output.split())
+            msg = ' '.join(output.replace(d + os.sep, '').split())
             term = res[1].decode('utf-8', 'replace')
             msg = short('%s | %s' % (msg, term) if msg else term, 1500)
             with open(os.path.join(d, 'compile.error'), 'w', encoding='utf-8') as f:
@@ -470,31 +609,28 @@ class Erlang:
                     f.write(output)
             return res[1]
         self.vm_failure = failure or 'no result file; output: %s' % short(output, 200)
-        if compile_needed and os.path.exists(os.path.join(d, m.name + '.beam')):
-            # compilation went through, the failure happened while running vectors
-            with open(os.path.join(d, 'compile.ok'), 'w', encoding='utf-8') as f:
-                f.write(output)
         return None
 
-    def run_jobs(self, m, d, compile_needed, jobs):
+    def run_jobs(self, m, d, jobs):
         """Run jobs in one VM; if the VM dies, bisect to isolate the vectors at fault."""
-        res = self.run_vm(m, d, compile_needed, jobs)
+        res = self.run_vm(m, d, False, jobs)
         if res is not None:
             return {r[0]: r for r in res}
-        if compile_needed and not os.path.exists(os.path.join(d, 'compile.ok')):
-            raise CompileError('asn1ct did not finish: %s' % self.vm_failure)
         if len(jobs) <= 1:
-            msg = 'Erlang VM failed: %s' % self.vm_failure
-            return {j[0]: (j[0], 'none' if j[2] == 'none' else (Atom('error'), msg.encode()),
-                           'none' if j[3] == 'none' else (Atom('error'), msg.encode())) for j in jobs}
+            msg = ('Erlang VM failed: %s' % self.vm_failure).encode('utf-8')
+            return {j[0]: (j[0], j[2] if j[2] == 'none' else (Atom('error'), msg),
+                           j[3] if j[3] == 'none' else (Atom('error'), msg)) for j in jobs}
         half = len(jobs) // 2
-        out = self.run_jobs(m, d, False, jobs[:half])
-        out.update(self.run_jobs(m, d, False, jobs[half:]))
+        out = self.run_jobs(m, d, jobs[:half])
+        out.update(self.run_jobs(m, d, jobs[half:]))
         return out
 
     # ------------------------------------------------------------- interface
     def process_module(self, m):
         d, compile_needed = self.prepare(m)
+        if compile_needed and self.run_vm(m, d, True, []) is None:
+            raise CompileError('asn1ct did not finish: %s' % self.vm_failure)
+        self.records = {} if self.maps else parse_hrl(os.path.join(d, m.name + '.hrl'))
         out = {}
         jobs = []
         for vec in m.vectors:
@@ -503,7 +639,7 @@ class Erlang:
             enc = dec = Atom('none')
             if vec.kind in ('roundtrip', 'encode-reject'):
                 try:
-                    enc = (Atom('value'), self.to_erl(m, t, vec.value))
+                    enc = (Atom('value'), self.to_erl(m, t, vec.value, [vec.type_name]))
                     erlang_etf.dumps(enc)
                 except Skip as e:
                     enc = Atom('none')
@@ -514,7 +650,7 @@ class Erlang:
             if vec.kind in ('roundtrip', 'decode-only', 'reject'):
                 dec = (Atom('bytes'), bytes(vec.data))
             jobs.append((vec.id.encode('utf-8'), Atom(vec.type_name), enc, dec))
-        results = self.run_jobs(m, d, compile_needed, jobs)
+        results = self.run_jobs(m, d, jobs)
         for vec in m.vectors:
             t = m.types[vec.type_name]
             r = out[vec.id]
@@ -530,14 +666,14 @@ class Erlang:
             if isinstance(dec, tuple):
                 if dec[0] == 'ok':
                     try:
-                        r['decode'] = ('ok', self.from_erl(m, t, dec[1]))
+                        r['decode'] = ('ok', self.from_erl(m, t, dec[1], [vec.type_name]))
                     except Exception as e:
                         if vec.kind == 'reject':
                             # the decoder accepted the data, whatever the shape of the term
                             r['decode'] = ('ok', raw(dec[1]))
                         else:
-                            r['decode'] = ('skip', 'adapter: cannot map the decoded term: %s: %s; term %s'
-                                           % (type(e).__name__, e, short(repr(raw(dec[1])), 150)))
+                            r['decode'] = ('skip', 'adapter: cannot map the decoded term: %s; term %s'
+                                           % (e, short(repr(raw(dec[1])), 150)))
                 else:
                     r['decode'] = ('error', dec[1].decode('utf-8', 'replace'))
         return out

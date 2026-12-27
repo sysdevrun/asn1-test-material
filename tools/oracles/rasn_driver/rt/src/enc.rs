@@ -20,7 +20,7 @@ use serde_json::{Map, Value};
 
 use rasn::{
     error::EncodeError,
-    types::{self, variants, Constraints, Identifier, IntegerType, RealType, Tag},
+    types::{self, Constraints, Identifier, IntegerType, RealType, Tag},
     Codec,
 };
 
@@ -46,6 +46,8 @@ pub struct Encoder {
     stack: Vec<&'static str>,
     constructed_stack: Vec<ValueMap>,
     root_value: Option<Value>,
+    // tag of the alternative selected by the last CHOICE encoded with this encoder
+    choice_tag: Option<Tag>,
 }
 
 impl Default for Encoder {
@@ -56,7 +58,7 @@ impl Default for Encoder {
 
 impl Encoder {
     pub fn new() -> Self {
-        Self { stack: vec![], constructed_stack: vec![], root_value: None }
+        Self { stack: vec![], constructed_stack: vec![], root_value: None, choice_tag: None }
     }
 
     pub fn to_json(self) -> Result<Value, EncodeError> {
@@ -458,16 +460,22 @@ impl rasn::Encoder<'_> for Encoder {
         encode_fn: impl FnOnce(&mut Self) -> Result<Tag, EncodeError>,
         _: Identifier,
     ) -> Result<(), EncodeError> {
-        let variants = variants::Variants::from_slice(&[E::VARIANTS, E::EXTENDED_VARIANTS.unwrap_or(&[])].concat());
-        let identifier = variants
-            .iter()
-            .enumerate()
-            .find_map(|(i, &variant_tag)| (tag == variant_tag).then_some(E::IDENTIFIERS.get(i)).flatten())
-            .ok_or_else(|| err("variant not in CHOICE"))?;
         // The alternative is encoded with a private encoder so that the name stack of the
         // enclosing SEQUENCE is left alone.
         let mut inner = Self::new();
-        (encode_fn)(&mut inner)?;
+        let inner_tag = (encode_fn)(&mut inner)?;
+        // IDENTIFIERS and VARIANTS + EXTENDED_VARIANTS are both in declaration order.  An
+        // alternative that is itself an untagged CHOICE is a subtree of tags, and the derive
+        // macro passes Tag::EOC for it: the tag selected inside the nested CHOICE finds it.
+        let all = [E::VARIANTS, E::EXTENDED_VARIANTS.unwrap_or(&[])].concat();
+        let find = |t: &Tag| all.iter().position(|tree| types::TagTree::tag_contains(t, core::slice::from_ref(tree)));
+        let (index, selected) = [Some(tag), Some(inner_tag), inner.choice_tag]
+            .into_iter()
+            .flatten()
+            .find_map(|t| find(&t).map(|i| (i, t)))
+            .ok_or_else(|| err(format!("alternative with tag {tag:?} not found in the CHOICE")))?;
+        self.choice_tag = Some(selected);
+        let identifier = E::IDENTIFIERS.get(index).ok_or_else(|| err("CHOICE alternative without identifier"))?;
         let mut value_map = ValueMap::new();
         value_map.insert(identifier.to_string(), inner.to_json()?);
         self.put(Value::Object(value_map))

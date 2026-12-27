@@ -35,7 +35,7 @@ m = module('LegacyStrings', '08-charstring-other',
            Only values made of ISO 646 graphic characters are used, so that the octets are unambiguous.''',
            clauses=['30.6', '10.6.5'], tags=['charstring', 'legacy-string'])
 for kind in ['TeletexString', 'T61String', 'VideotexString', 'GraphicString', 'GeneralString', 'ObjectDescriptor']:
-    m.add(kind.replace('String', 'Str'), CharString(kind), ['', 'A', 'Hello World', 'x' * 128], tags=[kind.lower()])
+    m.add(kind.replace('String', 'Str').replace('ObjectDescriptor', 'ObjectDesc'), CharString(kind), ['', 'A', 'Hello World', 'x' * 128], tags=[kind.lower()])
 m.add('GeneralSized', CharString('GeneralString', asn1='GeneralString (SIZE (1..10))'), ['a', 'abcdefghij'],
       tags=['per-invisible', 'generalstring'], clauses=['10.3.7'])
 m.add('GraphicSized', CharString('GraphicString', asn1='GraphicString (SIZE (4))'), ['abcd'],

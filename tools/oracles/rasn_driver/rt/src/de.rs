@@ -10,15 +10,23 @@ use rasn::{
     de::Error,
     error::DecodeError,
     types::{
-        variants, Any, BitString, BmpString, Constraints, Constructed, Date, DecodeChoice, Enumerated,
+        Any, BitString, BmpString, Constraints, Constructed, Date, DecodeChoice, Enumerated,
         GeneralString, GeneralizedTime, GraphicString, Ia5String, IntegerType, NumericString, ObjectIdentifier,
         Oid, PrintableString, RealType, SequenceOf, SetOf, Tag, TeletexString, UtcTime, Utf8String, VisibleString,
     },
     Codec, Decode,
 };
 
+/// The value is refused by one of rasn's types (or by the generated type).
 fn err(msg: impl Display) -> DecodeError {
     DecodeError::custom(msg, Codec::Jer)
+}
+
+/// The JSON text does not have the form the generated type asks for: an adapter problem
+/// or bindings whose structure differs from the ASN.1 type; rasn_oracle.py reports it as
+/// a skip.
+fn shape(msg: impl Display) -> DecodeError {
+    DecodeError::custom(format!("JSON shape: {msg}"), Codec::Jer)
 }
 
 fn mismatch(needed: &str, found: &Value) -> DecodeError {
@@ -27,7 +35,7 @@ fn mismatch(needed: &str, found: &Value) -> DecodeError {
         f.truncate(80);
         f.push_str("...");
     }
-    err(format!("expected {needed}, found {f}"))
+    shape(format!("expected {needed}, found {f}"))
 }
 
 pub struct Decoder {
@@ -64,10 +72,10 @@ impl Decoder {
     fn hex(&mut self) -> Result<Vec<u8>, DecodeError> {
         let s = self.string()?;
         if s.len() % 2 != 0 || !s.is_ascii() {
-            return Err(err("invalid hex string"));
+            return Err(shape("invalid hex string"));
         }
         (0..s.len() / 2)
-            .map(|i| u8::from_str_radix(&s[2 * i..2 * i + 2], 16).map_err(|_| err("invalid hex string")))
+            .map(|i| u8::from_str_radix(&s[2 * i..2 * i + 2], 16).map_err(|_| shape("invalid hex string")))
             .collect()
     }
 
@@ -103,7 +111,7 @@ impl rasn::Decoder for Decoder {
             match c {
                 '0' => bits.push(false),
                 '1' => bits.push(true),
-                _ => return Err(err("bit string is not made of 0 and 1")),
+                _ => return Err(shape("bit string is not made of 0 and 1")),
             }
         }
         Ok(bits)
@@ -145,7 +153,7 @@ impl rasn::Decoder for Decoder {
         let bits = s
             .strip_prefix("f64:")
             .and_then(|h| u64::from_str_radix(h, 16).ok())
-            .ok_or_else(|| err("expected f64:<hex>"))?;
+            .ok_or_else(|| shape("expected f64:<hex>"))?;
         R::try_from_float(f64::from_bits(bits)).ok_or_else(|| err("REAL value does not fit the Rust type"))
     }
 
@@ -188,7 +196,7 @@ impl rasn::Decoder for Decoder {
         let result = result?;
         self.stack.truncate(depth);
         if let Some(name) = rest.and_then(|m| m.keys().next().cloned()) {
-            return Err(err(format!("component {name} is not known to the generated type")));
+            return Err(shape(format!("component {name} is not known to the generated type")));
         }
         Ok(result)
     }
@@ -262,7 +270,15 @@ impl rasn::Decoder for Decoder {
     }
 
     fn decode_bmp_string(&mut self, _t: Tag, _c: &Constraints) -> Result<BmpString, DecodeError> {
-        self.string()?.try_into().map_err(|e| err(format!("BMPString: {e:?}")))
+        // BmpString is built from UTF-16BE octets (TryFrom<String> also takes the octets
+        // of the string as UTF-16BE, which is not what JER means).
+        let mut octets = vec![];
+        for c in self.string()?.chars() {
+            let unit = u16::try_from(c as u32)
+                .map_err(|_| err(format!("BMPString: character U+{:04X} is outside the BMP", c as u32)))?;
+            octets.extend_from_slice(&unit.to_be_bytes());
+        }
+        BmpString::try_from(octets).map_err(|e| err(format!("BMPString: {e:?}")))
     }
 
     fn decode_optional_with_explicit_prefix<D: Decode>(&mut self, _: Tag) -> Result<Option<D>, DecodeError> {
@@ -313,7 +329,7 @@ impl rasn::Decoder for Decoder {
             }
         }
         if let Some(name) = value_map.keys().next() {
-            return Err(err(format!("component {name} is not known to the generated type")));
+            return Err(shape(format!("component {name} is not known to the generated type")));
         }
         for (index, tag, v) in present {
             self.stack.push(Some(v));
@@ -328,15 +344,18 @@ impl rasn::Decoder for Decoder {
     {
         let map = self.object()?;
         if map.len() != 1 {
-            return Err(err("a CHOICE value is an object with one member"));
+            return Err(shape("a CHOICE value is an object with one member"));
         }
         let (name, value) = map.into_iter().next().unwrap();
         let index = D::IDENTIFIERS
             .iter()
             .position(|id| *id == name)
-            .ok_or_else(|| err(format!("no alternative named {name}")))?;
-        let all = variants::Variants::from_slice(&[D::VARIANTS, D::EXTENDED_VARIANTS.unwrap_or(&[])].concat());
-        let tag = *all.get(index).ok_or_else(|| err(format!("no tag for alternative {name}")))?;
+            .ok_or_else(|| shape(format!("no alternative named {name}")))?;
+        // IDENTIFIERS and VARIANTS + EXTENDED_VARIANTS are both in declaration order.  An
+        // alternative that is itself an untagged CHOICE has several tags: any of them
+        // selects it, the nested decode_choice then goes by name again.
+        let all = [D::VARIANTS, D::EXTENDED_VARIANTS.unwrap_or(&[])].concat();
+        let tag = all.get(index).ok_or_else(|| shape(format!("no tag for alternative {name}")))?.smallest_tag();
         self.stack.push(Some(value));
         D::from_tag(self, tag)
     }

@@ -5,7 +5,7 @@ Test material for implementations of the ASN.1 **Packed Encoding Rules, unaligne
 ready to be fed to an encoder or a decoder.
 
 <!-- counts:begin -->
-- **4550 test vectors** for **937 types** in **97 ASN.1 modules**
+- **4564 test vectors** for **941 types** in **97 ASN.1 modules**
 <!-- counts:end -->
 - every vector gives the value twice (JSON and ASN.1 value notation), the encoding in
   hexadecimal, and a field-by-field explanation of the bits with the clause of X.691 behind each
@@ -27,7 +27,7 @@ ready to be fed to an encoder or a decoder.
   "canonical": true,
   "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
   "tags": ["sequence", "extensible"],
-  "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
+  "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
   "breakdown": [
     {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "extension bit: extension additions present", "clause": "19.1"},
     {"offset": 1, "length": 3, "bits": "101", "path": "a", "desc": "constrained whole number 5, as 5-(0)=5 in 3 bits", "clause": "13.2.2, 11.5.6"},
@@ -60,7 +60,7 @@ ready to be fed to an encoder or a decoder.
 | Area | Modules | Vectors | Covers |
 |---|---:|---:|---|
 | [`01-boolean-null`](schemas/01-boolean-null) | 1 | 22 | BOOLEAN, NULL |
-| [`02-integer`](schemas/02-integer) | 13 | 1841 | constrained, semi-constrained, unconstrained and extensible INTEGER; every field width; big integers |
+| [`02-integer`](schemas/02-integer) | 13 | 1855 | constrained, semi-constrained, unconstrained and extensible INTEGER; every field width; big integers |
 | [`03-enumerated`](schemas/03-enumerated) | 3 | 130 | ENUMERATED: numbering, extension additions, up to 257 enumerations |
 | [`05-bitstring`](schemas/05-bitstring) | 5 | 194 | BIT STRING: fixed, variable and extensible sizes, named bits, CONTAINING |
 | [`06-octetstring`](schemas/06-octetstring) | 5 | 118 | OCTET STRING: fixed, variable and extensible sizes, CONTAINING |
@@ -81,7 +81,7 @@ ready to be fed to an encoder or a decoder.
 | [`21-complete-encoding`](schemas/21-complete-encoding) | 1 | 36 | padding of the last octet, values without bits |
 | [`22-invalid`](schemas/22-invalid) | 4 | 160 | encodings to refuse: truncated, out of range, impossible lengths, non-minimal forms |
 
-Vectors by kind: 4406 round trips, 14 decode-only (valid, not canonical), 102 encodings to refuse, 28 values to refuse.
+Vectors by kind: 4420 round trips, 14 decode-only (valid, not canonical), 102 encodings to refuse, 28 values to refuse.
 <!-- areas:end -->
 
 Not covered: the ALIGNED variant, and the types TIME, DATE, TIME-OF-DAY, DATE-TIME, DURATION,
@@ -109,7 +109,7 @@ No single implementation was trusted to define the expected results.
    tools share the same deviation from the standard on the order of CHOICE alternatives.
 
 <!-- levels:begin -->
-Each vector states how well it is confirmed (`verification.level`): 4 encodings are printed in the standard (`spec`), 4388 are confirmed by two or more tools (`confirmed`), 68 by one tool (`single`), and 90 rest on the reference implementation alone (`reference-only`).
+Each vector states how well it is confirmed (`verification.level`): 4 encodings are printed in the standard (`spec`), 4454 are confirmed by two or more tools (`confirmed`), 95 by one tool (`single`), and 11 rest on the reference implementation alone (`reference-only`).
 <!-- levels:end -->
 Vectors whose expected result rests on a reading of the standard that tools do not share are
 tagged `interpretation`.
@@ -120,8 +120,9 @@ A vector is never removed because a tool fails on it.
 
 Read [`vectors/index.json`](vectors/index.json), compile each `schema` with the library under
 test, and for each vector of each file compare `encode(value)` with `hex` and `decode(hex)` with
-`value`. [docs/FORMAT.md](docs/FORMAT.md) has the details, the JSON conventions for values, and
-the meaning of the four kinds of vector. The adapters in [`tools/oracles`](tools/oracles) are
+`value`. [docs/FORMAT.md](docs/FORMAT.md) has the details, the JSON conventions for values, the
+meaning of the four kinds of vector, and the few cases where an encoder may produce another
+encoding (`alternatives`). The adapters in [`tools/oracles`](tools/oracles) are
 working examples for six libraries in five languages.
 
 Large vectors (fragmentation, up to 150 kB) are tagged `large` and can be skipped by tag.

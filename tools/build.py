@@ -50,6 +50,8 @@ def vector_entry(m, r, v, verification=None):
         e['bits'] = v.bits
         if v.kind in ('roundtrip', 'decode-only'):
             e['canonical'] = v.canonical
+    if v.alternatives:
+        e['alternatives'] = [a.hex().upper() for a in v.alternatives]
     if v.kind == 'decode-only' and v.canonical_data is not None:
         e['canonicalHex'] = v.canonical_data.hex().upper()
     if v.reject_reason:

@@ -17,7 +17,7 @@ GraphicStr ::= GraphicString
 
 GeneralStr ::= GeneralString
 
-ObjectDescriptor ::= ObjectDescriptor
+ObjectDesc ::= ObjectDescriptor
 
 GeneralSized ::= GeneralString (SIZE (1..10))
 
