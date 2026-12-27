@@ -228,8 +228,8 @@ in OTP 25 (`ERLANG_ASN1_MODE=maps` selects it).
   addition. Decoding is right.
 - An extension addition with its DEFAULT value is encoded.
 - A constraint applied to a type reference is ignored: with `Byte ::= INTEGER (0..255)`,
-  `Byte (0..15)` still takes 8 bits. With MIN or MAX the parent's bounds are lost too: `Byte (MIN..15)`
-  becomes unconstrained. The same for SIZE on a referenced SEQUENCE OF.
+  `Byte (0..15)` still takes 8 bits. The same for SIZE on a referenced SEQUENCE OF. With MIN the
+  parent's bounds are lost too: with `Base ::= INTEGER (10..100)`, `Base (MIN..50)` is unconstrained.
 - A constraint applied after an extensible one keeps the extension bit (10.3.20). EXCEPT and
   INCLUDES make the type unconstrained; an intersection keeps its first operand; a union of sizes
   becomes unconstrained.
@@ -245,8 +245,8 @@ in OTP 25 (`ERLANG_ASN1_MODE=maps` selects it).
 - The decoder does not validate: ranges, sizes, alphabets, UTF-8, minimal forms and padding are
   not checked. All 58 invalid encodings that are not truncated are accepted. The encoder accepts
   characters outside IA5String, PrintableString and VisibleString.
-- Internal compiler errors on `(0..10 | 100..MAX)`, a second constraint with MIN or MAX on a type that
-  already has an open end (`Positive (MIN..10)` with `Positive ::= INTEGER (1..MAX)`), `SIZE (MIN..5)`, `SIZE (1..8 EXCEPT 3)`,
+- Internal compiler errors on `(0..10 | 100..MAX)`, a range that is open at
+  one end applied to a type whose range is open at the other end (`Positive (MIN..10)` with `Positive ::= INTEGER (1..MAX)`), `SIZE (MIN..5)`, `SIZE (1..8 EXCEPT 3)`,
   `FROM ("ABCD", ...)`, quadruples, and a `''B` default in an object class. ISO646String is unknown.
 - Not tested: open types with a component relation constraint (`{Operations}{@code}`). Erlang
   takes the value of the actual type there, the corpus has its encoding.
@@ -282,8 +282,9 @@ in OTP 25 (`ERLANG_ASN1_MODE=maps` selects it).
 - CHOICE index in text order.
 - An extensible SIZE on BIT STRING, OCTET STRING and character strings is "not yet implemented"
   for sizes outside the root; this is why 15 of the X.691 A.3 vectors fail. An extensible INTEGER
-  with one bound is treated as not extensible. `INTEGER (MIN..MAX, ...)` and `SIZE (0..MAX, ...)` are
-  decoded correctly, but encoding them raises a TypeError (except on character strings).
+  or SIZE with an open end (MIN or MAX) is decoded with its extension bit, but encoding it raises a
+  TypeError (except on character strings). With only a lower bound, the offset from that bound is
+  missing in an extensible INTEGER too.
 - Unions, intersections and serial constraints: only part of the constraint is used.
 - Permitted alphabet on NumericString and PrintableString: the 30.5.4 rule that decides whether
   characters are re-indexed is not applied. FROM on BMPString and UniversalString is ignored, and

@@ -81,7 +81,7 @@ ready to be fed to an encoder or a decoder.
 | [`21-complete-encoding`](schemas/21-complete-encoding) | 1 | 36 | padding of the last octet, values without bits |
 | [`22-invalid`](schemas/22-invalid) | 4 | 162 | encodings to refuse: truncated, out of range, impossible lengths, non-minimal forms |
 
-Vectors by kind: 4556 round trips, 17 decode-only (valid, not canonical), 103 encodings to refuse, 35 values to refuse.
+Vectors by kind: 4556 round trips, 17 decode-only (valid, from another version or sender), 103 encodings to refuse, 35 values to refuse.
 <!-- areas:end -->
 
 Not covered: the ALIGNED variant, and the types TIME, DATE, TIME-OF-DAY, DATE-TIME, DURATION,
