@@ -409,7 +409,7 @@ construct is dropped.
 The codec itself passes almost everything it can be given. The schema parser is the limit: 1334
 vectors are in types it does not parse.
 
-Errors:
+Errors (reported as [issues 52 to 58](https://github.com/sysdevrun/asn1-per-ts/issues) of asn1-per-ts):
 
 - CHOICE index in text order when the module does not use AUTOMATIC TAGS.
 - A constraint on a type reference replaces the constraint of the referenced type instead of
@@ -418,7 +418,7 @@ Errors:
   `0720000000000000` instead of `0720000000000001`.
 - An extension addition with a DEFAULT is encoded when it has the default value, and is not filled
   in on decode when absent.
-- Invalid UTF-8 is replaced by U+FFFD without an error.
+- Invalid UTF-8 is replaced by U+FFFD without an error, and a leading U+FEFF is dropped.
 - The decoder does not check that the input is used up. It accepts 31 invalid or non-minimal
   encodings, among them a zero-octet INTEGER and a zero-octet open type.
 
@@ -428,8 +428,7 @@ Limits:
 - Lengths of 16384 and more (fragmentation, 11.9.3.8) are not supported.
 - Not parsed: named numbers and named bits, `SET { }`, `[[ ]]`, FROM, REAL, tags, `|` `^` EXCEPT,
   additions after `...` in a constraint, a DEFAULT of SEQUENCE type, NumericString, PrintableString,
-  BMPString, SET OF, value assignments, a type name that begins with a keyword
-  (`ObjectDescriptor`), a module identifier with an OID, `/* */` comments.
+  BMPString, SET OF, value assignments, a module identifier with an OID, `/* */` comments.
 - `T ::= SEQUENCE OF T` overflows the stack.
 
 ## Details of the failures
