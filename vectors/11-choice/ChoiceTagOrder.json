@@ -74,7 +74,7 @@
       "canonical": true,
       "clauses": ["23.2", "10.2"],
       "tags": ["choice", "tag-order"],
-      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "issues": ["ChoiceTagOrder"], "level": "single"},
+      "verification": {"agree": ["asn1c", "asn1-per-ts"], "disagree": ["erlang", "pycrate", "asn1tools", "rasn"], "issues": ["ChoiceTagOrder"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 2, "bits": "00", "path": "", "desc": "choice index of b = 0 in 2 bits (4 root alternatives)", "clause": "23.6"},
         {"offset": 2, "length": 1, "bits": "1", "path": "b", "desc": "BOOLEAN TRUE", "clause": "12.2"},
@@ -93,7 +93,7 @@
       "canonical": true,
       "clauses": ["23.2", "10.2"],
       "tags": ["choice", "tag-order"],
-      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "issues": ["ChoiceTagOrder"], "level": "single"},
+      "verification": {"agree": ["asn1c", "asn1-per-ts"], "disagree": ["erlang", "pycrate", "asn1tools", "rasn"], "issues": ["ChoiceTagOrder"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 2, "bits": "01", "path": "", "desc": "choice index of i = 1 in 2 bits (4 root alternatives)", "clause": "23.6"},
         {"offset": 2, "length": 8, "bits": "00000111", "path": "i", "desc": "constrained whole number 7, as 7-(0)=7 in 8 bits", "clause": "13.2.2, 11.5.6"},
@@ -112,7 +112,7 @@
       "canonical": true,
       "clauses": ["23.2", "10.2"],
       "tags": ["choice", "tag-order"],
-      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "issues": ["ChoiceTagOrder"], "level": "single"},
+      "verification": {"agree": ["asn1c", "asn1-per-ts"], "disagree": ["erlang", "pycrate", "asn1tools", "rasn"], "issues": ["ChoiceTagOrder"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 2, "bits": "10", "path": "", "desc": "choice index of o = 2 in 2 bits (4 root alternatives)", "clause": "23.6"},
         {"offset": 2, "length": 8, "bits": "01010101", "path": "o", "desc": "octet string value (1 octets)", "clause": "17"},
@@ -131,7 +131,7 @@
       "canonical": true,
       "clauses": ["23.2", "10.2"],
       "tags": ["choice", "tag-order"],
-      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "issues": ["ChoiceTagOrder"], "level": "single"},
+      "verification": {"agree": ["asn1c", "asn1-per-ts"], "disagree": ["erlang", "pycrate", "asn1tools", "rasn"], "issues": ["ChoiceTagOrder"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 2, "bits": "11", "path": "", "desc": "choice index of s = 3 in 2 bits (4 root alternatives)", "clause": "23.6"},
         {"offset": 2, "length": 2, "bits": "01", "path": "s", "desc": "length determinant: 2 characters, as 2-1=1 in 2 bits (range 1..4)", "clause": "11.9.4.1"},
@@ -343,7 +343,7 @@
       "canonical": true,
       "clauses": ["23.2", "10.2", "23.3"],
       "tags": ["choice", "tag-order", "untagged-choice"],
-      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "issues": ["ChoiceTagOrder"], "level": "single"},
+      "verification": {"agree": ["asn1c", "asn1-per-ts"], "disagree": ["erlang", "pycrate", "asn1tools", "rasn"], "issues": ["ChoiceTagOrder"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 2, "bits": "00", "path": "", "desc": "choice index of sub = 0 in 2 bits (3 root alternatives)", "clause": "23.6"},
         {"offset": 2, "length": 1, "bits": "0", "path": "sub", "desc": "choice index of b = 0 in 1 bits (2 root alternatives)", "clause": "23.6"},
@@ -363,7 +363,7 @@
       "canonical": true,
       "clauses": ["23.2", "10.2", "23.3"],
       "tags": ["choice", "tag-order", "untagged-choice"],
-      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "issues": ["ChoiceTagOrder"], "level": "single"},
+      "verification": {"agree": ["asn1c", "asn1-per-ts"], "disagree": ["erlang", "pycrate", "asn1tools", "rasn"], "issues": ["ChoiceTagOrder"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 2, "bits": "00", "path": "", "desc": "choice index of sub = 0 in 2 bits (3 root alternatives)", "clause": "23.6"},
         {"offset": 2, "length": 1, "bits": "1", "path": "sub", "desc": "choice index of o = 1 in 1 bits (2 root alternatives)", "clause": "23.6"},
@@ -383,7 +383,7 @@
       "canonical": true,
       "clauses": ["23.2", "10.2", "23.3"],
       "tags": ["choice", "tag-order", "untagged-choice"],
-      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "issues": ["ChoiceTagOrder"], "level": "single"},
+      "verification": {"agree": ["asn1c", "asn1-per-ts"], "disagree": ["erlang", "pycrate", "asn1tools", "rasn"], "issues": ["ChoiceTagOrder"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 2, "bits": "01", "path": "", "desc": "choice index of num = 1 in 2 bits (3 root alternatives)", "clause": "23.6"},
         {"offset": 2, "length": 8, "bits": "00000111", "path": "num", "desc": "constrained whole number 7, as 7-(0)=7 in 8 bits", "clause": "13.2.2, 11.5.6"},
@@ -402,7 +402,7 @@
       "canonical": true,
       "clauses": ["23.2", "10.2", "23.3"],
       "tags": ["choice", "tag-order", "untagged-choice"],
-      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "issues": ["ChoiceTagOrder"], "level": "single"},
+      "verification": {"agree": ["asn1c", "asn1-per-ts"], "disagree": ["erlang", "pycrate", "asn1tools", "rasn"], "issues": ["ChoiceTagOrder"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 2, "bits": "10", "path": "", "desc": "choice index of text = 2 in 2 bits (3 root alternatives)", "clause": "23.6"},
         {"offset": 2, "length": 2, "bits": "01", "path": "text", "desc": "length determinant: 2 characters, as 2-1=1 in 2 bits (range 1..4)", "clause": "11.9.4.1"},

@@ -408,7 +408,7 @@
       "canonical": true,
       "clauses": ["19.1", "19.7", "19.8", "19.9", "11.2"],
       "tags": ["sequence", "extensible", "default"],
-      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate", "asn1tools", "asn1-per-ts"], "issues": ["DEFAULT-IN-EXTENSION"], "level": "single", "unsupported": ["rasn"]},
+      "verification": {"agree": ["asn1c", "asn1-per-ts"], "disagree": ["erlang", "pycrate", "asn1tools"], "issues": ["DEFAULT-IN-EXTENSION"], "level": "confirmed", "unsupported": ["rasn"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: extension additions absent", "clause": "19.1"},
         {"offset": 1, "length": 3, "bits": "001", "path": "a", "desc": "constrained whole number 1, as 1-(0)=1 in 3 bits", "clause": "13.2.2, 11.5.6"},

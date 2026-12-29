@@ -367,7 +367,7 @@
       "canonical": true,
       "clauses": ["14.1", "14.2"],
       "tags": ["enumerated", "enumerated-numbered", "big-integer"],
-      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools"], "disagree": ["rasn", "asn1-per-ts"], "issues": ["EnumeratedNumbered"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools"], "disagree": ["rasn"], "issues": ["EnumeratedNumbered"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 2, "bits": "00", "path": "", "desc": "enumeration index of a = 0 in 2 bits (3 root enumerations)", "clause": "14.2"},
         {"offset": 2, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -385,7 +385,7 @@
       "canonical": true,
       "clauses": ["14.1", "14.2"],
       "tags": ["enumerated", "enumerated-numbered", "big-integer"],
-      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1-per-ts"], "issues": ["EnumeratedNumbered"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 2, "bits": "01", "path": "", "desc": "enumeration index of b = 1 in 2 bits (3 root enumerations)", "clause": "14.2"},
         {"offset": 2, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -403,7 +403,7 @@
       "canonical": true,
       "clauses": ["14.1", "14.2"],
       "tags": ["enumerated", "enumerated-numbered", "big-integer"],
-      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "asn1-per-ts"], "disagree": ["rasn"], "issues": ["EnumeratedNumbered"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools"], "disagree": ["rasn"], "issues": ["EnumeratedNumbered"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 2, "bits": "10", "path": "", "desc": "enumeration index of c = 2 in 2 bits (3 root enumerations)", "clause": "14.2"},
         {"offset": 2, "length": 6, "bits": "000000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
