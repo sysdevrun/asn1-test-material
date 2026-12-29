@@ -32,7 +32,7 @@
       "reason": "INTEGER with zero contents octets",
       "clauses": ["11.4", "13.2.6"],
       "tags": ["negative", "length-determinant", "invalid"],
-      "verification": {"agree": ["asn1c", "erlang", "asn1tools", "rasn"], "disagree": ["pycrate", "asn1-per-ts"], "issues": ["InvalidLengths"], "level": "confirmed"}
+      "verification": {"agree": ["asn1c", "erlang", "asn1tools", "rasn", "asn1-per-ts"], "disagree": ["pycrate"], "issues": ["InvalidLengths"], "level": "confirmed"}
     },
     {
       "id": "InvalidLengths.Natural.000",
@@ -61,7 +61,7 @@
       "reason": "INTEGER with zero contents octets",
       "clauses": [],
       "tags": ["negative", "length-determinant", "invalid"],
-      "verification": {"agree": ["asn1c", "erlang", "asn1tools", "rasn"], "disagree": ["pycrate", "asn1-per-ts"], "issues": ["InvalidLengths"], "level": "confirmed"}
+      "verification": {"agree": ["asn1c", "erlang", "asn1tools", "rasn", "asn1-per-ts"], "disagree": ["pycrate"], "issues": ["InvalidLengths"], "level": "confirmed"}
     },
     {
       "id": "InvalidLengths.Octets.000",
@@ -230,7 +230,7 @@
       "reason": "open type of zero octets: a complete encoding has at least one octet",
       "clauses": ["11.2", "19.9"],
       "tags": ["negative", "length-determinant", "open-type", "extensible", "invalid"],
-      "verification": {"agree": ["pycrate", "rasn"], "disagree": ["asn1c", "erlang", "asn1tools", "asn1-per-ts"], "issues": ["InvalidLengths"], "level": "confirmed"}
+      "verification": {"agree": ["pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1c", "erlang", "asn1tools"], "issues": ["InvalidLengths"], "level": "confirmed"}
     },
     {
       "id": "InvalidLengths.PickExt.000",
@@ -262,7 +262,7 @@
       "reason": "open type of zero octets: a complete encoding has at least one octet",
       "clauses": ["11.2", "23.8"],
       "tags": ["negative", "length-determinant", "open-type", "extensible", "invalid"],
-      "verification": {"agree": ["pycrate", "rasn"], "disagree": ["asn1c", "erlang", "asn1tools", "asn1-per-ts"], "issues": ["InvalidLengths"], "level": "confirmed"}
+      "verification": {"agree": ["pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1c", "erlang", "asn1tools"], "issues": ["InvalidLengths"], "level": "confirmed"}
     },
     {
       "id": "InvalidLengths.ExtInt.000",
@@ -293,7 +293,7 @@
       "reason": "INTEGER with zero contents octets",
       "clauses": ["13.1", "13.2.4"],
       "tags": ["negative", "length-determinant", "extensible", "invalid"],
-      "verification": {"agree": ["asn1c", "erlang", "asn1tools", "rasn"], "disagree": ["pycrate", "asn1-per-ts"], "issues": ["InvalidLengths"], "level": "confirmed"}
+      "verification": {"agree": ["asn1c", "erlang", "asn1tools", "rasn", "asn1-per-ts"], "disagree": ["pycrate"], "issues": ["InvalidLengths"], "level": "confirmed"}
     },
     {
       "id": "InvalidLengths.Utf8.000",
@@ -322,7 +322,7 @@
       "reason": "invalid UTF-8: 'utf-8' codec can't decode byte 0xc3 in position 0: invalid continuation byte",
       "clauses": ["30.6"],
       "tags": ["negative", "length-determinant", "utf8string", "invalid"],
-      "verification": {"agree": ["pycrate", "asn1tools", "rasn"], "disagree": ["asn1c", "erlang", "asn1-per-ts"], "issues": ["InvalidLengths"], "level": "confirmed"}
+      "verification": {"agree": ["pycrate", "asn1tools", "rasn", "asn1-per-ts"], "disagree": ["asn1c", "erlang"], "issues": ["InvalidLengths"], "level": "confirmed"}
     },
     {
       "id": "InvalidLengths.Utf8.002",
@@ -334,7 +334,7 @@
       "reason": "invalid UTF-8: 'utf-8' codec can't decode byte 0xff in position 0: invalid start byte",
       "clauses": ["30.6"],
       "tags": ["negative", "length-determinant", "utf8string", "invalid"],
-      "verification": {"agree": ["pycrate", "asn1tools", "rasn"], "disagree": ["asn1c", "erlang", "asn1-per-ts"], "issues": ["InvalidLengths"], "level": "confirmed"}
+      "verification": {"agree": ["pycrate", "asn1tools", "rasn", "asn1-per-ts"], "disagree": ["asn1c", "erlang"], "issues": ["InvalidLengths"], "level": "confirmed"}
     },
     {
       "id": "InvalidLengths.Utf8.003",
@@ -346,7 +346,7 @@
       "reason": "invalid UTF-8: 'utf-8' codec can't decode byte 0xc3 in position 0: unexpected end of data",
       "clauses": ["30.6"],
       "tags": ["negative", "length-determinant", "utf8string", "invalid"],
-      "verification": {"agree": ["pycrate", "asn1tools", "rasn"], "disagree": ["asn1c", "erlang", "asn1-per-ts"], "issues": ["InvalidLengths"], "level": "confirmed"}
+      "verification": {"agree": ["pycrate", "asn1tools", "rasn", "asn1-per-ts"], "disagree": ["asn1c", "erlang"], "issues": ["InvalidLengths"], "level": "confirmed"}
     },
     {
       "id": "InvalidLengths.Utf8.004",
@@ -358,7 +358,7 @@
       "reason": "invalid UTF-8: 'utf-8' codec can't decode byte 0xc0 in position 0: invalid start byte",
       "clauses": ["30.6"],
       "tags": ["negative", "length-determinant", "utf8string", "invalid"],
-      "verification": {"agree": ["pycrate", "asn1tools", "rasn"], "disagree": ["asn1c", "erlang", "asn1-per-ts"], "issues": ["InvalidLengths"], "level": "confirmed"}
+      "verification": {"agree": ["pycrate", "asn1tools", "rasn", "asn1-per-ts"], "disagree": ["asn1c", "erlang"], "issues": ["InvalidLengths"], "level": "confirmed"}
     },
     {
       "id": "InvalidLengths.Utf8.005",
@@ -370,7 +370,7 @@
       "reason": "invalid UTF-8: 'utf-8' codec can't decode byte 0xed in position 0: invalid continuation byte",
       "clauses": ["30.6"],
       "tags": ["negative", "length-determinant", "utf8string", "invalid"],
-      "verification": {"agree": ["pycrate", "asn1tools", "rasn"], "disagree": ["asn1c", "erlang", "asn1-per-ts"], "issues": ["InvalidLengths"], "level": "confirmed"}
+      "verification": {"agree": ["pycrate", "asn1tools", "rasn", "asn1-per-ts"], "disagree": ["asn1c", "erlang"], "issues": ["InvalidLengths"], "level": "confirmed"}
     },
     {
       "id": "InvalidLengths.Utf8.006",
@@ -382,7 +382,7 @@
       "reason": "invalid UTF-8: 'utf-8' codec can't decode byte 0xf4 in position 0: invalid continuation byte",
       "clauses": ["30.6"],
       "tags": ["negative", "length-determinant", "utf8string", "invalid"],
-      "verification": {"agree": ["pycrate", "asn1tools", "rasn"], "disagree": ["asn1c", "erlang", "asn1-per-ts"], "issues": ["InvalidLengths"], "level": "confirmed"}
+      "verification": {"agree": ["pycrate", "asn1tools", "rasn", "asn1-per-ts"], "disagree": ["asn1c", "erlang"], "issues": ["InvalidLengths"], "level": "confirmed"}
     },
     {
       "id": "InvalidLengths.Num.000",

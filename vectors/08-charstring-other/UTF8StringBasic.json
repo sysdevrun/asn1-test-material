@@ -301,7 +301,7 @@
       "canonical": true,
       "clauses": ["30.6"],
       "tags": ["charstring", "utf8string", "non-ascii", "byte-order-mark"],
-      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1-per-ts"], "issues": ["UTF8StringBasic"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000100", "path": "", "desc": "length determinant: 4 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 32, "bits": "11101111101110111011111101000001", "path": "", "desc": "UTF8String contents octets", "clause": "30.6"}
@@ -319,7 +319,7 @@
       "canonical": true,
       "clauses": ["30.6"],
       "tags": ["charstring", "utf8string", "non-ascii", "byte-order-mark"],
-      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1-per-ts"], "issues": ["UTF8StringBasic"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 8, "bits": "00000011", "path": "", "desc": "length determinant: 3 octets", "clause": "11.9.3.6"},
         {"offset": 8, "length": 24, "bits": "111011111011101110111111", "path": "", "desc": "UTF8String contents octets", "clause": "30.6"}

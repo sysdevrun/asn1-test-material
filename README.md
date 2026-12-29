@@ -109,7 +109,7 @@ No single implementation was trusted to define the expected results.
    tools share the same deviation from the standard on the order of CHOICE alternatives.
 
 <!-- levels:begin -->
-Each vector states how well it is confirmed (`verification.level`): 4 encodings are printed in the standard (`spec`), 4569 are confirmed by two or more tools (`confirmed`), 123 by one tool (`single`), and 15 rest on the reference implementation alone (`reference-only`).
+Each vector states how well it is confirmed (`verification.level`): 4 encodings are printed in the standard (`spec`), 4592 are confirmed by two or more tools (`confirmed`), 100 by one tool (`single`), and 15 rest on the reference implementation alone (`reference-only`).
 <!-- levels:end -->
 Vectors whose expected result rests on a reading of the standard that tools do not share are
 tagged `interpretation`.

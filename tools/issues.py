@@ -179,13 +179,13 @@ the compiler does not accept makes every vector of that type untestable.
 
 | Rule | X.691 | Tools that break it | Tools that follow it |
 |---|---|---|---|
-| The index of a CHOICE alternative follows the canonical order of the tags, not the order of the text. The two differ as soon as tags are not automatic. | 23.2, X.680 8.6 | Erlang/OTP, pycrate, asn1tools, rasn, asn1-per-ts | asn1c |
+| The index of a CHOICE alternative follows the canonical order of the tags, not the order of the text. The two differ as soon as tags are not automatic. | 23.2, X.680 8.6 | Erlang/OTP, pycrate, asn1tools, rasn | asn1c, asn1-per-ts (where it parses the tags) |
 | The components of a SET are sorted by tag, then encoded as a SEQUENCE; the bits for OPTIONAL and DEFAULT components are in sorted order too. | 21 | Erlang/OTP and pycrate (sorted components, bits in text order) | asn1c, asn1tools |
-| An extension addition with a DEFAULT, set to its default value, is not encoded. | 19.5 | Erlang/OTP, pycrate, asn1tools, asn1-per-ts | asn1c |
+| An extension addition with a DEFAULT, set to its default value, is not encoded. | 19.5 | Erlang/OTP, pycrate, asn1tools | asn1c, asn1-per-ts |
 | Components after the second `...` belong to the root. | 19.9 NOTE 2 | asn1c, pycrate (both treat them as additions) | Erlang/OTP, asn1tools, asn1-per-ts |
 | A value of zero bits is sent as one zero octet. | 11.1.3.1 | asn1tools (sends nothing) | the other five |
 | The number of extension additions is a normally small length: above 64 it takes the general form. | 11.9.3.4 | pycrate, asn1tools | asn1c, Erlang/OTP, rasn, asn1-per-ts |
-| An extensible constraint without any bound, `INTEGER (MIN..MAX, ...)`, still gives an extension bit. | 13.1, B.3 | asn1c, Erlang/OTP, rasn, asn1-per-ts | pycrate; asn1tools decodes it but cannot encode it |
+| An extensible constraint without any bound, `INTEGER (MIN..MAX, ...)`, still gives an extension bit. | 13.1, B.3 | asn1c, Erlang/OTP, rasn | pycrate, asn1-per-ts; asn1tools decodes it but cannot encode it |
 | A constraint applied after an extensible one removes the extensibility; an extensible permitted alphabet is ignored. | 10.3.20, 10.3.11 | each tool on some combination, see area 14 | asn1c passes all but two rows of area 14 |
 | A decoder refuses encodings that no encoder can produce (wrong padding, non-minimal lengths, values outside the type). | 11.1.2, 11.9.3 | all six accept some of them | |
 
@@ -325,28 +325,23 @@ construct is dropped.
 
 ### asn1-per-ts
 
-The codec itself passes almost everything it can be given. The schema parser is the limit: 1363
-vectors are in types it does not parse.
+Version 2.3.0 produces no wrong encoding and no wrong value on this corpus, and accepts no invalid
+encoding except non-minimal ones. The errors found in version 2.2.0
+([issues 52 to 57](https://github.com/sysdevrun/asn1-per-ts/issues?q=is%3Aissue)) are fixed. The schema
+parser is the main limit: 1384 vectors are in types it does not accept.
 
-Errors of version 2.2.0 (most of them reported as [issues 52 to 58](https://github.com/sysdevrun/asn1-per-ts/issues)
-of asn1-per-ts):
+The 367 failures are all valid input that the library refuses with an error: 320 for INTEGER values
+or bounds beyond 2^53, 47 for fragmentation.
 
-- CHOICE index in text order when the module does not use AUTOMATIC TAGS.
-- A constraint on a type reference replaces the constraint of the referenced type instead of
-  intersecting with it: with `Base ::= INTEGER (0..100)`, `Base (MIN..50)` loses its lower bound.
-- A bound beyond 2^53 is rounded while parsing: `INTEGER (-9007199254740993..MAX)` encodes 0 as
-  `0720000000000000` instead of `0720000000000001`.
-- Numbers beyond 2^53 are rounded in ENUMERATED too, so two enumerations can get the same index.
-- A constraint that is extensible but has no bound, `INTEGER (MIN..MAX, ...)`, gets no extension bit.
-- An extension addition with a DEFAULT is encoded when it has the default value, and is not filled
-  in on decode when absent.
-- Invalid UTF-8 is replaced by U+FFFD without an error, and a leading U+FEFF is dropped.
-- The decoder does not check that the input is used up. It accepts 32 invalid or non-minimal
-  encodings, among them a zero-octet INTEGER and a zero-octet open type.
+The decoder accepts 21 encodings that only the strict rules forbid, such as trailing octets,
+non-zero padding and non-minimal lengths
+([issue 58](https://github.com/sysdevrun/asn1-per-ts/issues/58)).
 
 Limits:
 
-- INTEGER values and bounds beyond 2^53 are refused (also a bound of exactly 2^53).
+- INTEGER values and bounds beyond 2^53 are refused (also a bound of exactly 2^53). So are DEFAULT
+  values and enumeration numbers that a JavaScript number would round; these are refused by the
+  parser, so their vectors count as not testable.
 - Lengths of 16384 and more (fragmentation, 11.9.3.8) are not supported.
 - Not parsed: named numbers and named bits, `SET { }`, `[[ ]]`, FROM, REAL, tags, `|` `^` EXCEPT,
   additions after `...` in a constraint, a DEFAULT of SEQUENCE type, NumericString, PrintableString,

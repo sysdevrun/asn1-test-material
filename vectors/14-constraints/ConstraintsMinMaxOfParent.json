@@ -50,7 +50,7 @@
       "canonical": true,
       "clauses": ["10.3.20", "B.3"],
       "tags": ["constraints", "serial-constraints", "min-max-of-parent"],
-      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 7, "bits": "0000000", "path": "", "desc": "constrained whole number 10, as 10-(10)=0 in 7 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -67,7 +67,7 @@
       "canonical": true,
       "clauses": ["10.3.20", "B.3"],
       "tags": ["constraints", "serial-constraints", "min-max-of-parent"],
-      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 7, "bits": "0101101", "path": "", "desc": "constrained whole number 55, as 55-(10)=45 in 7 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -84,7 +84,7 @@
       "canonical": true,
       "clauses": ["10.3.20", "B.3"],
       "tags": ["constraints", "serial-constraints", "min-max-of-parent"],
-      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 7, "bits": "1011010", "path": "", "desc": "constrained whole number 100, as 100-(10)=90 in 7 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 7, "length": 1, "bits": "0", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -101,7 +101,7 @@
       "canonical": true,
       "clauses": ["10.3.20", "B.3"],
       "tags": ["constraints", "serial-constraints", "min-max-of-parent"],
-      "verification": {"agree": ["asn1c", "pycrate", "asn1tools", "rasn"], "disagree": ["erlang", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "disagree": ["erlang"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 6, "bits": "000000", "path": "", "desc": "constrained whole number 10, as 10-(10)=0 in 6 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 6, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -118,7 +118,7 @@
       "canonical": true,
       "clauses": ["10.3.20", "B.3"],
       "tags": ["constraints", "serial-constraints", "min-max-of-parent"],
-      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["erlang", "asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["erlang", "asn1tools"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 6, "bits": "101000", "path": "", "desc": "constrained whole number 50, as 50-(10)=40 in 6 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 6, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -135,7 +135,7 @@
       "canonical": true,
       "clauses": ["10.3.20", "B.3"],
       "tags": ["constraints", "serial-constraints", "min-max-of-parent"],
-      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed", "unsupported": ["erlang"]},
+      "verification": {"agree": ["asn1c", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed", "unsupported": ["erlang"]},
       "breakdown": [
         {"offset": 0, "length": 5, "bits": "00000", "path": "", "desc": "constrained whole number 20, as 20-(20)=0 in 5 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 5, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -152,7 +152,7 @@
       "canonical": true,
       "clauses": ["10.3.20", "B.3"],
       "tags": ["constraints", "serial-constraints", "min-max-of-parent"],
-      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed", "unsupported": ["erlang"]},
+      "verification": {"agree": ["asn1c", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed", "unsupported": ["erlang"]},
       "breakdown": [
         {"offset": 0, "length": 5, "bits": "11110", "path": "", "desc": "constrained whole number 50, as 50-(20)=30 in 5 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 5, "length": 3, "bits": "000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -169,7 +169,7 @@
       "canonical": true,
       "clauses": ["10.3.20", "B.3"],
       "tags": ["constraints", "serial-constraints", "min-max-of-parent", "extensible"],
-      "verification": {"agree": ["asn1c", "pycrate", "asn1tools", "rasn"], "disagree": ["erlang", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "disagree": ["erlang"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: 10 is within the extension root", "clause": "13.1"},
         {"offset": 1, "length": 6, "bits": "000000", "path": "", "desc": "constrained whole number 10, as 10-(10)=0 in 6 bits", "clause": "13.2.2, 11.5.6"},
@@ -187,7 +187,7 @@
       "canonical": true,
       "clauses": ["10.3.20", "B.3"],
       "tags": ["constraints", "serial-constraints", "min-max-of-parent", "extensible"],
-      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "single"},
+      "verification": {"agree": ["asn1c", "asn1-per-ts"], "disagree": ["erlang", "pycrate", "asn1tools", "rasn"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: 50 is within the extension root", "clause": "13.1"},
         {"offset": 1, "length": 6, "bits": "101000", "path": "", "desc": "constrained whole number 50, as 50-(10)=40 in 6 bits", "clause": "13.2.2, 11.5.6"},
@@ -273,7 +273,7 @@
       "canonical": true,
       "clauses": ["10.3.20", "B.3"],
       "tags": ["constraints", "serial-constraints", "min-max-of-parent"],
-      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed", "unsupported": ["erlang"]},
+      "verification": {"agree": ["asn1c", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed", "unsupported": ["erlang"]},
       "breakdown": [
         {"offset": 0, "length": 4, "bits": "0000", "path": "", "desc": "constrained whole number 1, as 1-(1)=0 in 4 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -290,7 +290,7 @@
       "canonical": true,
       "clauses": ["10.3.20", "B.3"],
       "tags": ["constraints", "serial-constraints", "min-max-of-parent"],
-      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed", "unsupported": ["erlang"]},
+      "verification": {"agree": ["asn1c", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed", "unsupported": ["erlang"]},
       "breakdown": [
         {"offset": 0, "length": 4, "bits": "1001", "path": "", "desc": "constrained whole number 10, as 10-(1)=9 in 4 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 4, "length": 4, "bits": "0000", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -394,7 +394,7 @@
       "canonical": true,
       "clauses": ["10.3.20", "B.3"],
       "tags": ["constraints", "serial-constraints", "min-max-of-parent"],
-      "verification": {"agree": ["asn1c", "pycrate", "asn1tools", "rasn"], "disagree": ["erlang", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "disagree": ["erlang"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 6, "bits": "000000", "path": "", "desc": "constrained whole number 10, as 10-(10)=0 in 6 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 6, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -411,7 +411,7 @@
       "canonical": true,
       "clauses": ["10.3.20", "B.3"],
       "tags": ["constraints", "serial-constraints", "min-max-of-parent"],
-      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["erlang", "asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["erlang", "asn1tools"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 6, "bits": "101000", "path": "", "desc": "constrained whole number 50, as 50-(10)=40 in 6 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 6, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -428,7 +428,7 @@
       "canonical": true,
       "clauses": ["10.3.20", "B.3"],
       "tags": ["constraints", "serial-constraints", "min-max-of-parent"],
-      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["erlang", "asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["erlang", "asn1tools"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 6, "bits": "000000", "path": "", "desc": "constrained whole number 50, as 50-(50)=0 in 6 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 6, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -445,7 +445,7 @@
       "canonical": true,
       "clauses": ["10.3.20", "B.3"],
       "tags": ["constraints", "serial-constraints", "min-max-of-parent"],
-      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["erlang", "asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["erlang", "asn1tools"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 6, "bits": "110010", "path": "", "desc": "constrained whole number 100, as 100-(50)=50 in 6 bits", "clause": "13.2.2, 11.5.6"},
         {"offset": 6, "length": 2, "bits": "00", "path": "", "desc": "padding to an octet boundary", "clause": "11.1.3.1"}
@@ -498,7 +498,7 @@
       "canonical": true,
       "clauses": ["10.3.20", "B.3", "10.3.10"],
       "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size", "interpretation"],
-      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["erlang", "asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["erlang", "asn1tools"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 3, "bits": "000", "path": "", "desc": "length determinant: 4 octets, as 4-4=0 in 3 bits (range 4..8)", "clause": "11.9.4.1"},
         {"offset": 3, "length": 32, "bits": "00000000000000000000000000000000", "path": "", "desc": "octet string value (4 octets)", "clause": "17"},
@@ -516,7 +516,7 @@
       "canonical": true,
       "clauses": ["10.3.20", "B.3", "10.3.10"],
       "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size", "interpretation"],
-      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["erlang", "asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["erlang", "asn1tools"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 3, "bits": "100", "path": "", "desc": "length determinant: 8 octets, as 8-4=4 in 3 bits (range 4..8)", "clause": "11.9.4.1"},
         {"offset": 3, "length": 64, "bits": "0000000000000000000000000000000000000000000000000000000000000000", "path": "", "desc": "octet string value (8 octets)", "clause": "17"},
@@ -534,7 +534,7 @@
       "canonical": true,
       "clauses": ["10.3.20", "B.3", "10.3.10"],
       "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size", "interpretation"],
-      "verification": {"agree": ["asn1c", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed", "unsupported": ["erlang"]},
+      "verification": {"agree": ["asn1c", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed", "unsupported": ["erlang"]},
       "breakdown": [
         {"offset": 0, "length": 2, "bits": "00", "path": "", "desc": "length determinant: 2 octets, as 2-2=0 in 2 bits (range 2..5)", "clause": "11.9.4.1"},
         {"offset": 2, "length": 16, "bits": "0000000000000000", "path": "", "desc": "octet string value (2 octets)", "clause": "17"},
@@ -552,7 +552,7 @@
       "canonical": true,
       "clauses": ["10.3.20", "B.3", "10.3.10"],
       "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size", "interpretation"],
-      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed", "unsupported": ["erlang"]},
+      "verification": {"agree": ["asn1c", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed", "unsupported": ["erlang"]},
       "breakdown": [
         {"offset": 0, "length": 2, "bits": "11", "path": "", "desc": "length determinant: 5 octets, as 5-2=3 in 2 bits (range 2..5)", "clause": "11.9.4.1"},
         {"offset": 2, "length": 40, "bits": "0000000000000000000000000000000000000000", "path": "", "desc": "octet string value (5 octets)", "clause": "17"},
@@ -644,7 +644,7 @@
       "canonical": true,
       "clauses": ["10.3.20", "B.3", "10.3.10"],
       "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size", "interpretation"],
-      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["erlang", "asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["erlang", "asn1tools"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 3, "bits": "000", "path": "", "desc": "length determinant: 4 octets, as 4-4=0 in 3 bits (range 4..8)", "clause": "11.9.4.1"},
         {"offset": 3, "length": 32, "bits": "00000000000000000000000000000000", "path": "", "desc": "octet string value (4 octets)", "clause": "17"},
@@ -662,7 +662,7 @@
       "canonical": true,
       "clauses": ["10.3.20", "B.3", "10.3.10"],
       "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size", "interpretation"],
-      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["erlang", "asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["erlang", "asn1tools"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 3, "bits": "100", "path": "", "desc": "length determinant: 8 octets, as 8-4=4 in 3 bits (range 4..8)", "clause": "11.9.4.1"},
         {"offset": 3, "length": 64, "bits": "0000000000000000000000000000000000000000000000000000000000000000", "path": "", "desc": "octet string value (8 octets)", "clause": "17"},
@@ -716,7 +716,7 @@
       "canonical": true,
       "clauses": ["10.3.20", "B.3", "10.3.10"],
       "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size", "interpretation"],
-      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["erlang", "asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["erlang", "asn1tools"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 3, "bits": "000", "path": "", "desc": "length determinant: 4 bits, as 4-4=0 in 3 bits (range 4..8)", "clause": "11.9.4.1"},
         {"offset": 3, "length": 4, "bits": "1010", "path": "", "desc": "bit string value (4 bits)", "clause": "16"},
@@ -734,7 +734,7 @@
       "canonical": true,
       "clauses": ["10.3.20", "B.3", "10.3.10"],
       "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size", "interpretation"],
-      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["erlang", "asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["erlang", "asn1tools"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 3, "bits": "100", "path": "", "desc": "length determinant: 8 bits, as 8-4=4 in 3 bits (range 4..8)", "clause": "11.9.4.1"},
         {"offset": 3, "length": 8, "bits": "10101010", "path": "", "desc": "bit string value (8 bits)", "clause": "16"},
@@ -788,7 +788,7 @@
       "canonical": true,
       "clauses": ["10.3.20", "B.3", "10.3.10"],
       "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size", "interpretation"],
-      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["erlang", "asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["erlang", "asn1tools"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 3, "bits": "000", "path": "", "desc": "length determinant: 4 characters, as 4-4=0 in 3 bits (range 4..8)", "clause": "11.9.4.1"},
         {"offset": 3, "length": 28, "bits": "1100001110001011000111100100", "path": "", "desc": "4 characters x 7 bits; N=128 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
@@ -806,7 +806,7 @@
       "canonical": true,
       "clauses": ["10.3.20", "B.3", "10.3.10"],
       "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size", "interpretation"],
-      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["erlang", "asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["erlang", "asn1tools"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 3, "bits": "100", "path": "", "desc": "length determinant: 8 characters, as 8-4=4 in 3 bits (range 4..8)", "clause": "11.9.4.1"},
         {"offset": 3, "length": 56, "bits": "11000011100010110001111001001100101110011011001111101000", "path": "", "desc": "8 characters x 7 bits; N=128 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
@@ -824,7 +824,7 @@
       "canonical": true,
       "clauses": ["10.3.20", "B.3", "10.3.10"],
       "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size", "interpretation"],
-      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed", "unsupported": ["erlang"]},
+      "verification": {"agree": ["asn1c", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed", "unsupported": ["erlang"]},
       "breakdown": [
         {"offset": 0, "length": 2, "bits": "00", "path": "", "desc": "length determinant: 2 characters, as 2-2=0 in 2 bits (range 2..5)", "clause": "11.9.4.1"},
         {"offset": 2, "length": 14, "bits": "11000011100010", "path": "", "desc": "2 characters x 7 bits; N=128 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"}
@@ -841,7 +841,7 @@
       "canonical": true,
       "clauses": ["10.3.20", "B.3", "10.3.10"],
       "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size", "interpretation"],
-      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed", "unsupported": ["erlang"]},
+      "verification": {"agree": ["asn1c", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed", "unsupported": ["erlang"]},
       "breakdown": [
         {"offset": 0, "length": 2, "bits": "11", "path": "", "desc": "length determinant: 5 characters, as 5-2=3 in 2 bits (range 2..5)", "clause": "11.9.4.1"},
         {"offset": 2, "length": 35, "bits": "11000011100010110001111001001100101", "path": "", "desc": "5 characters x 7 bits; N=128 characters, b=7, character values used directly (30.5.4 a)", "clause": "30.5"},
@@ -903,7 +903,7 @@
       "canonical": true,
       "clauses": ["10.3.20", "B.3", "10.3.10"],
       "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size", "interpretation"],
-      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["erlang", "asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["erlang", "asn1tools"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 3, "bits": "000", "path": "", "desc": "length determinant: 4 components, as 4-4=0 in 3 bits (range 4..8)", "clause": "11.9.4.1"},
         {"offset": 3, "length": 3, "bits": "001", "path": "[0]", "desc": "constrained whole number 1, as 1-(0)=1 in 3 bits", "clause": "13.2.2, 11.5.6"},
@@ -924,7 +924,7 @@
       "canonical": true,
       "clauses": ["10.3.20", "B.3", "10.3.10"],
       "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size", "interpretation"],
-      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["erlang", "asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["erlang", "asn1tools"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 3, "bits": "100", "path": "", "desc": "length determinant: 8 components, as 8-4=4 in 3 bits (range 4..8)", "clause": "11.9.4.1"},
         {"offset": 3, "length": 3, "bits": "000", "path": "[0]", "desc": "constrained whole number 0, as 0-(0)=0 in 3 bits", "clause": "13.2.2, 11.5.6"},
@@ -949,7 +949,7 @@
       "canonical": true,
       "clauses": ["10.3.20", "B.3", "10.3.10"],
       "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size", "interpretation"],
-      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed", "unsupported": ["erlang"]},
+      "verification": {"agree": ["asn1c", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed", "unsupported": ["erlang"]},
       "breakdown": [
         {"offset": 0, "length": 2, "bits": "00", "path": "", "desc": "length determinant: 2 components, as 2-2=0 in 2 bits (range 2..5)", "clause": "11.9.4.1"},
         {"offset": 2, "length": 3, "bits": "001", "path": "[0]", "desc": "constrained whole number 1, as 1-(0)=1 in 3 bits", "clause": "13.2.2, 11.5.6"},
@@ -967,7 +967,7 @@
       "canonical": true,
       "clauses": ["10.3.20", "B.3", "10.3.10"],
       "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size", "interpretation"],
-      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed", "unsupported": ["erlang"]},
+      "verification": {"agree": ["asn1c", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed", "unsupported": ["erlang"]},
       "breakdown": [
         {"offset": 0, "length": 2, "bits": "11", "path": "", "desc": "length determinant: 5 components, as 5-2=3 in 2 bits (range 2..5)", "clause": "11.9.4.1"},
         {"offset": 2, "length": 3, "bits": "001", "path": "[0]", "desc": "constrained whole number 1, as 1-(0)=1 in 3 bits", "clause": "13.2.2, 11.5.6"},
@@ -987,7 +987,7 @@
       "asn1": "9",
       "clauses": ["10.3.20", "B.3"],
       "tags": ["constraints", "serial-constraints", "min-max-of-parent"],
-      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["erlang", "asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"}
+      "verification": {"agree": ["asn1c", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["erlang", "asn1tools"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"}
     },
     {
       "id": "ConstraintsMinMaxOfParent.BaseTwice.002",
@@ -998,7 +998,7 @@
       "asn1": "51",
       "clauses": ["10.3.20", "B.3"],
       "tags": ["constraints", "serial-constraints", "min-max-of-parent"],
-      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed", "unsupported": ["erlang"]}
+      "verification": {"agree": ["asn1c", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["asn1tools"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed", "unsupported": ["erlang"]}
     },
     {
       "id": "ConstraintsMinMaxOfParent.OctetsFrom4.002",
@@ -1009,7 +1009,7 @@
       "asn1": "'000000000000000000'H",
       "clauses": ["10.3.20", "B.3", "10.3.10"],
       "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size", "interpretation"],
-      "verification": {"agree": ["asn1c", "pycrate", "asn1tools", "rasn"], "disagree": ["erlang", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"}
+      "verification": {"agree": ["asn1c", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "disagree": ["erlang"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"}
     },
     {
       "id": "ConstraintsMinMaxOfParent.OctetsTo5.002",
@@ -1020,7 +1020,7 @@
       "asn1": "'00'H",
       "clauses": ["10.3.20", "B.3", "10.3.10"],
       "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size", "interpretation"],
-      "verification": {"agree": ["asn1c", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed", "unsupported": ["erlang"]}
+      "verification": {"agree": ["asn1c", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "level": "confirmed", "unsupported": ["erlang"]}
     },
     {
       "id": "ConstraintsMinMaxOfParent.BaseLast.000",
@@ -1033,7 +1033,7 @@
       "canonical": true,
       "clauses": ["10.3.20", "B.3"],
       "tags": ["constraints", "serial-constraints", "min-max-of-parent", "zero-bits"],
-      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["erlang", "asn1tools", "asn1-per-ts"], "issues": ["EMPTY-ENCODING"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["erlang", "asn1tools"], "issues": ["EMPTY-ENCODING"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 0, "bits": "", "path": "", "desc": "single value 100: no bits", "clause": "13.2.1"},
         {"offset": 0, "length": 8, "bits": "00000000", "path": "", "desc": "empty encoding replaced by a single zero octet", "clause": "11.1.3.1"}
@@ -1050,7 +1050,7 @@
       "canonical": true,
       "clauses": ["10.3.20", "B.3", "10.3.10"],
       "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size", "interpretation"],
-      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["erlang", "asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["erlang", "asn1tools"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 64, "bits": "0000000000000001000000100000001100000100000001010000011000000111", "path": "", "desc": "octet string value (8 octets)", "clause": "17"}
       ]
@@ -1066,7 +1066,7 @@
       "canonical": true,
       "clauses": ["10.3.20", "B.3", "10.3.10"],
       "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size", "interpretation", "extensible"],
-      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["erlang", "asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["erlang", "asn1tools"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 4 is within the extension root", "clause": "17.3"},
         {"offset": 1, "length": 3, "bits": "000", "path": "", "desc": "length determinant: 4 octets, as 4-4=0 in 3 bits (range 4..8)", "clause": "11.9.4.1"},
@@ -1085,7 +1085,7 @@
       "canonical": true,
       "clauses": ["10.3.20", "B.3", "10.3.10"],
       "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size", "interpretation", "extensible"],
-      "verification": {"agree": ["asn1c"], "disagree": ["erlang", "pycrate", "asn1tools", "rasn", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "single"},
+      "verification": {"agree": ["asn1c", "asn1-per-ts"], "disagree": ["erlang", "pycrate", "asn1tools", "rasn"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 8 is within the extension root", "clause": "17.3"},
         {"offset": 1, "length": 3, "bits": "100", "path": "", "desc": "length determinant: 8 octets, as 8-4=4 in 3 bits (range 4..8)", "clause": "11.9.4.1"},
@@ -1113,7 +1113,7 @@
       "asn1": "101",
       "clauses": ["10.3.20", "B.3"],
       "tags": ["constraints", "serial-constraints", "min-max-of-parent"],
-      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["erlang", "asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"}
+      "verification": {"agree": ["asn1c", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["erlang", "asn1tools"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"}
     },
     {
       "id": "ConstraintsMinMaxOfParent.ExtOctetsFrom4.002",
@@ -1124,7 +1124,7 @@
       "asn1": "'000000000000000000'H",
       "clauses": ["10.3.20", "B.3", "10.3.10"],
       "tags": ["constraints", "serial-constraints", "min-max-of-parent", "size", "interpretation"],
-      "verification": {"agree": ["asn1c", "pycrate", "rasn"], "disagree": ["erlang", "asn1tools", "asn1-per-ts"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"}
+      "verification": {"agree": ["asn1c", "pycrate", "rasn", "asn1-per-ts"], "disagree": ["erlang", "asn1tools"], "issues": ["ConstraintsMinMaxOfParent"], "level": "confirmed"}
     }
   ]
 }

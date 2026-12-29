@@ -6583,67 +6583,67 @@
 },
 "ChoiceTagOrder.NestedUniversal.000": {
 "agree": [
-"asn1c"
+"asn1c",
+"asn1-per-ts"
 ],
 "disagree": [
 "erlang",
 "pycrate",
 "asn1tools",
-"rasn",
-"asn1-per-ts"
+"rasn"
 ],
 "issues": [
 "ChoiceTagOrder"
 ],
-"level": "single"
+"level": "confirmed"
 },
 "ChoiceTagOrder.NestedUniversal.001": {
 "agree": [
-"asn1c"
+"asn1c",
+"asn1-per-ts"
 ],
 "disagree": [
 "erlang",
 "pycrate",
 "asn1tools",
-"rasn",
-"asn1-per-ts"
+"rasn"
 ],
 "issues": [
 "ChoiceTagOrder"
 ],
-"level": "single"
+"level": "confirmed"
 },
 "ChoiceTagOrder.NestedUniversal.002": {
 "agree": [
-"asn1c"
+"asn1c",
+"asn1-per-ts"
 ],
 "disagree": [
 "erlang",
 "pycrate",
 "asn1tools",
-"rasn",
-"asn1-per-ts"
+"rasn"
 ],
 "issues": [
 "ChoiceTagOrder"
 ],
-"level": "single"
+"level": "confirmed"
 },
 "ChoiceTagOrder.NestedUniversal.003": {
 "agree": [
-"asn1c"
+"asn1c",
+"asn1-per-ts"
 ],
 "disagree": [
 "erlang",
 "pycrate",
 "asn1tools",
-"rasn",
-"asn1-per-ts"
+"rasn"
 ],
 "issues": [
 "ChoiceTagOrder"
 ],
-"level": "single"
+"level": "confirmed"
 },
 "ChoiceTagOrder.NestedUntagged.000": {
 "agree": [
@@ -6791,67 +6791,67 @@
 },
 "ChoiceTagOrder.UniversalOrder.000": {
 "agree": [
-"asn1c"
+"asn1c",
+"asn1-per-ts"
 ],
 "disagree": [
 "erlang",
 "pycrate",
 "asn1tools",
-"rasn",
-"asn1-per-ts"
+"rasn"
 ],
 "issues": [
 "ChoiceTagOrder"
 ],
-"level": "single"
+"level": "confirmed"
 },
 "ChoiceTagOrder.UniversalOrder.001": {
 "agree": [
-"asn1c"
+"asn1c",
+"asn1-per-ts"
 ],
 "disagree": [
 "erlang",
 "pycrate",
 "asn1tools",
-"rasn",
-"asn1-per-ts"
+"rasn"
 ],
 "issues": [
 "ChoiceTagOrder"
 ],
-"level": "single"
+"level": "confirmed"
 },
 "ChoiceTagOrder.UniversalOrder.002": {
 "agree": [
-"asn1c"
+"asn1c",
+"asn1-per-ts"
 ],
 "disagree": [
 "erlang",
 "pycrate",
 "asn1tools",
-"rasn",
-"asn1-per-ts"
+"rasn"
 ],
 "issues": [
 "ChoiceTagOrder"
 ],
-"level": "single"
+"level": "confirmed"
 },
 "ChoiceTagOrder.UniversalOrder.003": {
 "agree": [
-"asn1c"
+"asn1c",
+"asn1-per-ts"
 ],
 "disagree": [
 "erlang",
 "pycrate",
 "asn1tools",
-"rasn",
-"asn1-per-ts"
+"rasn"
 ],
 "issues": [
 "ChoiceTagOrder"
 ],
-"level": "single"
+"level": "confirmed"
 },
 "ChoiceVersions.C1.000": {
 "agree": [
@@ -8156,12 +8156,12 @@
 "agree": [
 "asn1c",
 "pycrate",
-"rasn"
+"rasn",
+"asn1-per-ts"
 ],
 "disagree": [
 "erlang",
-"asn1tools",
-"asn1-per-ts"
+"asn1tools"
 ],
 "issues": [
 "ConstraintsIntegerBounds"
@@ -8173,11 +8173,11 @@
 "asn1c",
 "pycrate",
 "asn1tools",
-"rasn"
+"rasn",
+"asn1-per-ts"
 ],
 "disagree": [
-"erlang",
-"asn1-per-ts"
+"erlang"
 ],
 "issues": [
 "ConstraintsIntegerBounds"
@@ -8189,11 +8189,11 @@
 "asn1c",
 "pycrate",
 "asn1tools",
-"rasn"
+"rasn",
+"asn1-per-ts"
 ],
 "disagree": [
-"erlang",
-"asn1-per-ts"
+"erlang"
 ],
 "issues": [
 "ConstraintsIntegerBounds"
@@ -8204,12 +8204,12 @@
 "agree": [
 "asn1c",
 "pycrate",
-"rasn"
+"rasn",
+"asn1-per-ts"
 ],
 "disagree": [
 "erlang",
-"asn1tools",
-"asn1-per-ts"
+"asn1tools"
 ],
 "issues": [
 "ConstraintsIntegerBounds"
@@ -9736,12 +9736,12 @@
 "agree": [
 "asn1c",
 "pycrate",
-"rasn"
+"rasn",
+"asn1-per-ts"
 ],
 "disagree": [
 "erlang",
-"asn1tools",
-"asn1-per-ts"
+"asn1tools"
 ],
 "issues": [
 "EMPTY-ENCODING"
@@ -9753,11 +9753,11 @@
 "asn1c",
 "pycrate",
 "asn1tools",
-"rasn"
+"rasn",
+"asn1-per-ts"
 ],
 "disagree": [
-"erlang",
-"asn1-per-ts"
+"erlang"
 ],
 "issues": [
 "ConstraintsMinMaxOfParent"
@@ -9768,12 +9768,12 @@
 "agree": [
 "asn1c",
 "pycrate",
-"rasn"
+"rasn",
+"asn1-per-ts"
 ],
 "disagree": [
 "erlang",
-"asn1tools",
-"asn1-per-ts"
+"asn1tools"
 ],
 "issues": [
 "ConstraintsMinMaxOfParent"
@@ -9784,12 +9784,12 @@
 "agree": [
 "asn1c",
 "pycrate",
-"rasn"
+"rasn",
+"asn1-per-ts"
 ],
 "disagree": [
 "erlang",
-"asn1tools",
-"asn1-per-ts"
+"asn1tools"
 ],
 "issues": [
 "ConstraintsMinMaxOfParent"
@@ -9801,11 +9801,11 @@
 "asn1c",
 "pycrate",
 "asn1tools",
-"rasn"
+"rasn",
+"asn1-per-ts"
 ],
 "disagree": [
-"erlang",
-"asn1-per-ts"
+"erlang"
 ],
 "issues": [
 "ConstraintsMinMaxOfParent"
@@ -9814,19 +9814,19 @@
 },
 "ConstraintsMinMaxOfParent.BaseMinTo50Ext.001": {
 "agree": [
-"asn1c"
+"asn1c",
+"asn1-per-ts"
 ],
 "disagree": [
 "erlang",
 "pycrate",
 "asn1tools",
-"rasn",
-"asn1-per-ts"
+"rasn"
 ],
 "issues": [
 "ConstraintsMinMaxOfParent"
 ],
-"level": "single"
+"level": "confirmed"
 },
 "ConstraintsMinMaxOfParent.BaseMinToMax.000": {
 "agree": [
@@ -9834,13 +9834,8 @@
 "erlang",
 "pycrate",
 "asn1tools",
-"rasn"
-],
-"disagree": [
+"rasn",
 "asn1-per-ts"
-],
-"issues": [
-"ConstraintsMinMaxOfParent"
 ],
 "level": "confirmed"
 },
@@ -9850,13 +9845,8 @@
 "erlang",
 "pycrate",
 "asn1tools",
-"rasn"
-],
-"disagree": [
+"rasn",
 "asn1-per-ts"
-],
-"issues": [
-"ConstraintsMinMaxOfParent"
 ],
 "level": "confirmed"
 },
@@ -9866,13 +9856,8 @@
 "erlang",
 "pycrate",
 "asn1tools",
-"rasn"
-],
-"disagree": [
+"rasn",
 "asn1-per-ts"
-],
-"issues": [
-"ConstraintsMinMaxOfParent"
 ],
 "level": "confirmed"
 },
@@ -9880,11 +9865,11 @@
 "agree": [
 "asn1c",
 "pycrate",
-"rasn"
+"rasn",
+"asn1-per-ts"
 ],
 "disagree": [
-"asn1tools",
-"asn1-per-ts"
+"asn1tools"
 ],
 "issues": [
 "ConstraintsMinMaxOfParent"
@@ -9898,11 +9883,11 @@
 "agree": [
 "asn1c",
 "pycrate",
-"rasn"
+"rasn",
+"asn1-per-ts"
 ],
 "disagree": [
-"asn1tools",
-"asn1-per-ts"
+"asn1tools"
 ],
 "issues": [
 "ConstraintsMinMaxOfParent"
@@ -9916,11 +9901,11 @@
 "agree": [
 "asn1c",
 "pycrate",
-"rasn"
+"rasn",
+"asn1-per-ts"
 ],
 "disagree": [
-"asn1tools",
-"asn1-per-ts"
+"asn1tools"
 ],
 "issues": [
 "ConstraintsMinMaxOfParent"
@@ -9956,12 +9941,12 @@
 "agree": [
 "asn1c",
 "pycrate",
-"rasn"
+"rasn",
+"asn1-per-ts"
 ],
 "disagree": [
 "erlang",
-"asn1tools",
-"asn1-per-ts"
+"asn1tools"
 ],
 "issues": [
 "ConstraintsMinMaxOfParent"
@@ -9972,12 +9957,12 @@
 "agree": [
 "asn1c",
 "pycrate",
-"rasn"
+"rasn",
+"asn1-per-ts"
 ],
 "disagree": [
 "erlang",
-"asn1tools",
-"asn1-per-ts"
+"asn1tools"
 ],
 "issues": [
 "ConstraintsMinMaxOfParent"
@@ -10021,12 +10006,12 @@
 "agree": [
 "asn1c",
 "pycrate",
-"rasn"
+"rasn",
+"asn1-per-ts"
 ],
 "disagree": [
 "erlang",
-"asn1tools",
-"asn1-per-ts"
+"asn1tools"
 ],
 "issues": [
 "ConstraintsMinMaxOfParent"
@@ -10037,12 +10022,12 @@
 "agree": [
 "asn1c",
 "pycrate",
-"rasn"
+"rasn",
+"asn1-per-ts"
 ],
 "disagree": [
 "erlang",
-"asn1tools",
-"asn1-per-ts"
+"asn1tools"
 ],
 "issues": [
 "ConstraintsMinMaxOfParent"
@@ -10053,12 +10038,12 @@
 "agree": [
 "asn1c",
 "pycrate",
-"rasn"
+"rasn",
+"asn1-per-ts"
 ],
 "disagree": [
 "erlang",
-"asn1tools",
-"asn1-per-ts"
+"asn1tools"
 ],
 "issues": [
 "ConstraintsMinMaxOfParent"
@@ -10070,11 +10055,11 @@
 "asn1c",
 "pycrate",
 "asn1tools",
-"rasn"
+"rasn",
+"asn1-per-ts"
 ],
 "disagree": [
-"erlang",
-"asn1-per-ts"
+"erlang"
 ],
 "issues": [
 "ConstraintsMinMaxOfParent"
@@ -10085,12 +10070,12 @@
 "agree": [
 "asn1c",
 "pycrate",
-"rasn"
+"rasn",
+"asn1-per-ts"
 ],
 "disagree": [
 "erlang",
-"asn1tools",
-"asn1-per-ts"
+"asn1tools"
 ],
 "issues": [
 "ConstraintsMinMaxOfParent"
@@ -10134,12 +10119,12 @@
 "agree": [
 "asn1c",
 "pycrate",
-"rasn"
+"rasn",
+"asn1-per-ts"
 ],
 "disagree": [
 "erlang",
-"asn1tools",
-"asn1-per-ts"
+"asn1tools"
 ],
 "issues": [
 "ConstraintsMinMaxOfParent"
@@ -10150,12 +10135,12 @@
 "agree": [
 "asn1c",
 "pycrate",
-"rasn"
+"rasn",
+"asn1-per-ts"
 ],
 "disagree": [
 "erlang",
-"asn1tools",
-"asn1-per-ts"
+"asn1tools"
 ],
 "issues": [
 "ConstraintsMinMaxOfParent"
@@ -10166,12 +10151,12 @@
 "agree": [
 "asn1c",
 "pycrate",
-"rasn"
+"rasn",
+"asn1-per-ts"
 ],
 "disagree": [
 "erlang",
-"asn1tools",
-"asn1-per-ts"
+"asn1tools"
 ],
 "issues": [
 "ConstraintsMinMaxOfParent"
@@ -10230,12 +10215,12 @@
 "agree": [
 "asn1c",
 "pycrate",
-"rasn"
+"rasn",
+"asn1-per-ts"
 ],
 "disagree": [
 "erlang",
-"asn1tools",
-"asn1-per-ts"
+"asn1tools"
 ],
 "issues": [
 "ConstraintsMinMaxOfParent"
@@ -10246,12 +10231,12 @@
 "agree": [
 "asn1c",
 "pycrate",
-"rasn"
+"rasn",
+"asn1-per-ts"
 ],
 "disagree": [
 "erlang",
-"asn1tools",
-"asn1-per-ts"
+"asn1tools"
 ],
 "issues": [
 "ConstraintsMinMaxOfParent"
@@ -10262,11 +10247,11 @@
 "agree": [
 "asn1c",
 "pycrate",
-"rasn"
+"rasn",
+"asn1-per-ts"
 ],
 "disagree": [
-"asn1tools",
-"asn1-per-ts"
+"asn1tools"
 ],
 "issues": [
 "ConstraintsMinMaxOfParent"
@@ -10280,11 +10265,11 @@
 "agree": [
 "asn1c",
 "pycrate",
-"rasn"
+"rasn",
+"asn1-per-ts"
 ],
 "disagree": [
-"asn1tools",
-"asn1-per-ts"
+"asn1tools"
 ],
 "issues": [
 "ConstraintsMinMaxOfParent"
@@ -10320,12 +10305,12 @@
 "agree": [
 "asn1c",
 "pycrate",
-"rasn"
+"rasn",
+"asn1-per-ts"
 ],
 "disagree": [
 "erlang",
-"asn1tools",
-"asn1-per-ts"
+"asn1tools"
 ],
 "issues": [
 "ConstraintsMinMaxOfParent"
@@ -10336,12 +10321,12 @@
 "agree": [
 "asn1c",
 "pycrate",
-"rasn"
+"rasn",
+"asn1-per-ts"
 ],
 "disagree": [
 "erlang",
-"asn1tools",
-"asn1-per-ts"
+"asn1tools"
 ],
 "issues": [
 "ConstraintsMinMaxOfParent"
@@ -10353,11 +10338,11 @@
 "asn1c",
 "pycrate",
 "asn1tools",
-"rasn"
+"rasn",
+"asn1-per-ts"
 ],
 "disagree": [
-"erlang",
-"asn1-per-ts"
+"erlang"
 ],
 "issues": [
 "ConstraintsMinMaxOfParent"
@@ -10368,12 +10353,12 @@
 "agree": [
 "asn1c",
 "pycrate",
-"rasn"
+"rasn",
+"asn1-per-ts"
 ],
 "disagree": [
 "erlang",
-"asn1tools",
-"asn1-per-ts"
+"asn1tools"
 ],
 "issues": [
 "ConstraintsMinMaxOfParent"
@@ -10382,19 +10367,19 @@
 },
 "ConstraintsMinMaxOfParent.OctetsFrom4Ext.001": {
 "agree": [
-"asn1c"
+"asn1c",
+"asn1-per-ts"
 ],
 "disagree": [
 "erlang",
 "pycrate",
 "asn1tools",
-"rasn",
-"asn1-per-ts"
+"rasn"
 ],
 "issues": [
 "ConstraintsMinMaxOfParent"
 ],
-"level": "single"
+"level": "confirmed"
 },
 "ConstraintsMinMaxOfParent.OctetsInline.000": {
 "agree": [
@@ -10436,12 +10421,12 @@
 "agree": [
 "asn1c",
 "pycrate",
-"rasn"
+"rasn",
+"asn1-per-ts"
 ],
 "disagree": [
 "erlang",
-"asn1tools",
-"asn1-per-ts"
+"asn1tools"
 ],
 "issues": [
 "ConstraintsMinMaxOfParent"
@@ -10453,13 +10438,8 @@
 "asn1c",
 "pycrate",
 "asn1tools",
-"rasn"
-],
-"disagree": [
+"rasn",
 "asn1-per-ts"
-],
-"issues": [
-"ConstraintsMinMaxOfParent"
 ],
 "level": "confirmed",
 "unsupported": [
@@ -10470,11 +10450,11 @@
 "agree": [
 "asn1c",
 "pycrate",
-"rasn"
+"rasn",
+"asn1-per-ts"
 ],
 "disagree": [
-"asn1tools",
-"asn1-per-ts"
+"asn1tools"
 ],
 "issues": [
 "ConstraintsMinMaxOfParent"
@@ -10489,13 +10469,8 @@
 "asn1c",
 "pycrate",
 "asn1tools",
-"rasn"
-],
-"disagree": [
+"rasn",
 "asn1-per-ts"
-],
-"issues": [
-"ConstraintsMinMaxOfParent"
 ],
 "level": "confirmed",
 "unsupported": [
@@ -10570,11 +10545,11 @@
 "agree": [
 "asn1c",
 "pycrate",
-"rasn"
+"rasn",
+"asn1-per-ts"
 ],
 "disagree": [
-"asn1tools",
-"asn1-per-ts"
+"asn1tools"
 ],
 "issues": [
 "ConstraintsMinMaxOfParent"
@@ -10588,11 +10563,11 @@
 "agree": [
 "asn1c",
 "pycrate",
-"rasn"
+"rasn",
+"asn1-per-ts"
 ],
 "disagree": [
-"asn1tools",
-"asn1-per-ts"
+"asn1tools"
 ],
 "issues": [
 "ConstraintsMinMaxOfParent"
@@ -10628,12 +10603,12 @@
 "agree": [
 "asn1c",
 "pycrate",
-"rasn"
+"rasn",
+"asn1-per-ts"
 ],
 "disagree": [
 "erlang",
-"asn1tools",
-"asn1-per-ts"
+"asn1tools"
 ],
 "issues": [
 "ConstraintsMinMaxOfParent"
@@ -10644,12 +10619,12 @@
 "agree": [
 "asn1c",
 "pycrate",
-"rasn"
+"rasn",
+"asn1-per-ts"
 ],
 "disagree": [
 "erlang",
-"asn1tools",
-"asn1-per-ts"
+"asn1tools"
 ],
 "issues": [
 "ConstraintsMinMaxOfParent"
@@ -10660,11 +10635,11 @@
 "agree": [
 "asn1c",
 "pycrate",
-"rasn"
+"rasn",
+"asn1-per-ts"
 ],
 "disagree": [
-"asn1tools",
-"asn1-per-ts"
+"asn1tools"
 ],
 "issues": [
 "ConstraintsMinMaxOfParent"
@@ -10678,11 +10653,11 @@
 "agree": [
 "asn1c",
 "pycrate",
-"rasn"
+"rasn",
+"asn1-per-ts"
 ],
 "disagree": [
-"asn1tools",
-"asn1-per-ts"
+"asn1tools"
 ],
 "issues": [
 "ConstraintsMinMaxOfParent"
@@ -11881,13 +11856,13 @@
 "ConstraintsSizeExtensibleUnbounded.OctetsMin.000": {
 "agree": [
 "asn1c",
-"pycrate"
+"pycrate",
+"asn1-per-ts"
 ],
 "disagree": [
 "erlang",
 "asn1tools",
-"rasn",
-"asn1-per-ts"
+"rasn"
 ],
 "issues": [
 "ConstraintsSizeExtensibleUnbounded"
@@ -11897,13 +11872,13 @@
 "ConstraintsSizeExtensibleUnbounded.OctetsMin.001": {
 "agree": [
 "asn1c",
-"pycrate"
+"pycrate",
+"asn1-per-ts"
 ],
 "disagree": [
 "erlang",
 "asn1tools",
-"rasn",
-"asn1-per-ts"
+"rasn"
 ],
 "issues": [
 "ConstraintsSizeExtensibleUnbounded"
@@ -14117,13 +14092,15 @@
 "asn1tools"
 ],
 "disagree": [
-"rasn",
-"asn1-per-ts"
+"rasn"
 ],
 "issues": [
 "EnumeratedNumbered"
 ],
-"level": "confirmed"
+"level": "confirmed",
+"unsupported": [
+"asn1-per-ts"
+]
 },
 "EnumeratedNumbered.AboveBinary64.001": {
 "agree": [
@@ -14133,21 +14110,17 @@
 "asn1tools",
 "rasn"
 ],
-"disagree": [
+"level": "confirmed",
+"unsupported": [
 "asn1-per-ts"
-],
-"issues": [
-"EnumeratedNumbered"
-],
-"level": "confirmed"
+]
 },
 "EnumeratedNumbered.AboveBinary64.002": {
 "agree": [
 "asn1c",
 "erlang",
 "pycrate",
-"asn1tools",
-"asn1-per-ts"
+"asn1tools"
 ],
 "disagree": [
 "rasn"
@@ -14155,7 +14128,10 @@
 "issues": [
 "EnumeratedNumbered"
 ],
-"level": "confirmed"
+"level": "confirmed",
+"unsupported": [
+"asn1-per-ts"
+]
 },
 "EnumeratedNumbered.BigGaps.000": {
 "agree": [
@@ -29338,195 +29314,195 @@
 },
 "IntegerExtensibleUnbounded.InSequence.000": {
 "agree": [
-"pycrate"
+"pycrate",
+"asn1-per-ts"
 ],
 "disagree": [
 "asn1c",
 "erlang",
 "asn1tools",
-"rasn",
-"asn1-per-ts"
+"rasn"
 ],
 "issues": [
 "IntegerExtensibleUnbounded"
 ],
-"level": "single"
+"level": "confirmed"
 },
 "IntegerExtensibleUnbounded.InSequence.001": {
 "agree": [
-"pycrate"
+"pycrate",
+"asn1-per-ts"
 ],
 "disagree": [
 "asn1c",
 "erlang",
 "asn1tools",
-"rasn",
-"asn1-per-ts"
+"rasn"
 ],
 "issues": [
 "IntegerExtensibleUnbounded"
 ],
-"level": "single"
+"level": "confirmed"
 },
 "IntegerExtensibleUnbounded.MinMaxExt.000": {
 "agree": [
-"pycrate"
+"pycrate",
+"asn1-per-ts"
 ],
 "disagree": [
 "asn1c",
 "erlang",
 "asn1tools",
-"rasn",
-"asn1-per-ts"
+"rasn"
 ],
 "issues": [
 "IntegerExtensibleUnbounded"
 ],
-"level": "single"
+"level": "confirmed"
 },
 "IntegerExtensibleUnbounded.MinMaxExt.001": {
 "agree": [
-"pycrate"
+"pycrate",
+"asn1-per-ts"
 ],
 "disagree": [
 "asn1c",
 "erlang",
 "asn1tools",
-"rasn",
-"asn1-per-ts"
+"rasn"
 ],
 "issues": [
 "IntegerExtensibleUnbounded"
 ],
-"level": "single"
+"level": "confirmed"
 },
 "IntegerExtensibleUnbounded.MinMaxExt.002": {
 "agree": [
-"pycrate"
+"pycrate",
+"asn1-per-ts"
 ],
 "disagree": [
 "asn1c",
 "erlang",
 "asn1tools",
-"rasn",
-"asn1-per-ts"
+"rasn"
 ],
 "issues": [
 "IntegerExtensibleUnbounded"
 ],
-"level": "single"
+"level": "confirmed"
 },
 "IntegerExtensibleUnbounded.MinMaxExt.003": {
 "agree": [
-"pycrate"
+"pycrate",
+"asn1-per-ts"
 ],
 "disagree": [
 "asn1c",
 "erlang",
 "asn1tools",
-"rasn",
-"asn1-per-ts"
+"rasn"
 ],
 "issues": [
 "IntegerExtensibleUnbounded"
 ],
-"level": "single"
+"level": "confirmed"
 },
 "IntegerExtensibleUnbounded.MinMaxExt.004": {
 "agree": [
-"pycrate"
+"pycrate",
+"asn1-per-ts"
 ],
 "disagree": [
 "asn1c",
 "erlang",
 "asn1tools",
-"rasn",
-"asn1-per-ts"
+"rasn"
 ],
 "issues": [
 "IntegerExtensibleUnbounded"
 ],
-"level": "single"
+"level": "confirmed"
 },
 "IntegerExtensibleUnbounded.MinMaxExt.005": {
 "agree": [
-"pycrate"
+"pycrate",
+"asn1-per-ts"
 ],
 "disagree": [
 "asn1c",
 "erlang",
 "asn1tools",
-"rasn",
-"asn1-per-ts"
+"rasn"
 ],
 "issues": [
 "IntegerExtensibleUnbounded"
 ],
-"level": "single"
+"level": "confirmed"
 },
 "IntegerExtensibleUnbounded.MinMaxExt.006": {
 "agree": [
-"pycrate"
+"pycrate",
+"asn1-per-ts"
 ],
 "disagree": [
 "asn1c",
 "erlang",
 "asn1tools",
-"rasn",
-"asn1-per-ts"
+"rasn"
 ],
 "issues": [
 "IntegerExtensibleUnbounded"
 ],
-"level": "single"
+"level": "confirmed"
 },
 "IntegerExtensibleUnbounded.MinMaxExt.007": {
 "agree": [
-"pycrate"
+"pycrate",
+"asn1-per-ts"
 ],
 "disagree": [
 "asn1c",
 "erlang",
 "asn1tools",
-"rasn",
-"asn1-per-ts"
+"rasn"
 ],
 "issues": [
 "IntegerExtensibleUnbounded"
 ],
-"level": "single"
+"level": "confirmed"
 },
 "IntegerExtensibleUnbounded.MinMaxExt.008": {
 "agree": [
-"pycrate"
+"pycrate",
+"asn1-per-ts"
 ],
 "disagree": [
 "asn1c",
 "erlang",
 "asn1tools",
-"rasn",
-"asn1-per-ts"
+"rasn"
 ],
 "issues": [
 "IntegerExtensibleUnbounded"
 ],
-"level": "single"
+"level": "confirmed"
 },
 "IntegerExtensibleUnbounded.MinMaxExt.009": {
 "agree": [
-"pycrate"
+"pycrate",
+"asn1-per-ts"
 ],
 "disagree": [
 "asn1c",
 "erlang",
 "asn1tools",
-"rasn",
-"asn1-per-ts"
+"rasn"
 ],
 "issues": [
 "IntegerExtensibleUnbounded"
 ],
-"level": "single"
+"level": "confirmed"
 },
 "IntegerNamedNumbers.Level.000": {
 "agree": [
@@ -32292,13 +32268,15 @@
 "rasn"
 ],
 "disagree": [
-"asn1tools",
-"asn1-per-ts"
+"asn1tools"
 ],
 "issues": [
 "IntegerSemiConstrainedBig"
 ],
-"level": "confirmed"
+"level": "confirmed",
+"unsupported": [
+"asn1-per-ts"
+]
 },
 "IntegerSemiConstrainedBig.FromOddBound.001": {
 "agree": [
@@ -32308,13 +32286,15 @@
 "rasn"
 ],
 "disagree": [
-"asn1tools",
-"asn1-per-ts"
+"asn1tools"
 ],
 "issues": [
 "IntegerSemiConstrainedBig"
 ],
-"level": "confirmed"
+"level": "confirmed",
+"unsupported": [
+"asn1-per-ts"
+]
 },
 "IntegerSemiConstrainedBig.FromOddBound.002": {
 "agree": [
@@ -32324,13 +32304,15 @@
 "rasn"
 ],
 "disagree": [
-"asn1tools",
-"asn1-per-ts"
+"asn1tools"
 ],
 "issues": [
 "IntegerSemiConstrainedBig"
 ],
-"level": "confirmed"
+"level": "confirmed",
+"unsupported": [
+"asn1-per-ts"
+]
 },
 "IntegerSemiConstrainedBig.FromOddNegBound.000": {
 "agree": [
@@ -32340,13 +32322,15 @@
 "rasn"
 ],
 "disagree": [
-"asn1tools",
-"asn1-per-ts"
+"asn1tools"
 ],
 "issues": [
 "IntegerSemiConstrainedBig"
 ],
-"level": "confirmed"
+"level": "confirmed",
+"unsupported": [
+"asn1-per-ts"
+]
 },
 "IntegerSemiConstrainedBig.FromOddNegBound.001": {
 "agree": [
@@ -32356,13 +32340,15 @@
 "rasn"
 ],
 "disagree": [
-"asn1tools",
-"asn1-per-ts"
+"asn1tools"
 ],
 "issues": [
 "IntegerSemiConstrainedBig"
 ],
-"level": "confirmed"
+"level": "confirmed",
+"unsupported": [
+"asn1-per-ts"
+]
 },
 "IntegerSemiConstrainedBig.FromOddNegBound.002": {
 "agree": [
@@ -32372,13 +32358,15 @@
 "rasn"
 ],
 "disagree": [
-"asn1tools",
-"asn1-per-ts"
+"asn1tools"
 ],
 "issues": [
 "IntegerSemiConstrainedBig"
 ],
-"level": "confirmed"
+"level": "confirmed",
+"unsupported": [
+"asn1-per-ts"
+]
 },
 "IntegerSemiConstrainedBig.FromOddNegBound.003": {
 "agree": [
@@ -32388,13 +32376,15 @@
 "rasn"
 ],
 "disagree": [
-"asn1tools",
-"asn1-per-ts"
+"asn1tools"
 ],
 "issues": [
 "IntegerSemiConstrainedBig"
 ],
-"level": "confirmed"
+"level": "confirmed",
+"unsupported": [
+"asn1-per-ts"
+]
 },
 "IntegerSemiConstrainedBig.Natural.000": {
 "agree": [
@@ -38910,11 +38900,11 @@
 "asn1c",
 "erlang",
 "asn1tools",
-"rasn"
+"rasn",
+"asn1-per-ts"
 ],
 "disagree": [
-"pycrate",
-"asn1-per-ts"
+"pycrate"
 ],
 "issues": [
 "InvalidLengths"
@@ -38940,13 +38930,13 @@
 "InvalidLengths.Ext.001": {
 "agree": [
 "pycrate",
-"rasn"
+"rasn",
+"asn1-per-ts"
 ],
 "disagree": [
 "asn1c",
 "erlang",
-"asn1tools",
-"asn1-per-ts"
+"asn1tools"
 ],
 "issues": [
 "InvalidLengths"
@@ -38969,11 +38959,11 @@
 "asn1c",
 "erlang",
 "asn1tools",
-"rasn"
+"rasn",
+"asn1-per-ts"
 ],
 "disagree": [
-"pycrate",
-"asn1-per-ts"
+"pycrate"
 ],
 "issues": [
 "InvalidLengths"
@@ -39039,11 +39029,11 @@
 "asn1c",
 "erlang",
 "asn1tools",
-"rasn"
+"rasn",
+"asn1-per-ts"
 ],
 "disagree": [
-"pycrate",
-"asn1-per-ts"
+"pycrate"
 ],
 "issues": [
 "InvalidLengths"
@@ -39229,13 +39219,13 @@
 "InvalidLengths.PickExt.001": {
 "agree": [
 "pycrate",
-"rasn"
+"rasn",
+"asn1-per-ts"
 ],
 "disagree": [
 "asn1c",
 "erlang",
-"asn1tools",
-"asn1-per-ts"
+"asn1tools"
 ],
 "issues": [
 "InvalidLengths"
@@ -39311,12 +39301,12 @@
 "agree": [
 "pycrate",
 "asn1tools",
-"rasn"
+"rasn",
+"asn1-per-ts"
 ],
 "disagree": [
 "asn1c",
-"erlang",
-"asn1-per-ts"
+"erlang"
 ],
 "issues": [
 "InvalidLengths"
@@ -39327,12 +39317,12 @@
 "agree": [
 "pycrate",
 "asn1tools",
-"rasn"
+"rasn",
+"asn1-per-ts"
 ],
 "disagree": [
 "asn1c",
-"erlang",
-"asn1-per-ts"
+"erlang"
 ],
 "issues": [
 "InvalidLengths"
@@ -39343,12 +39333,12 @@
 "agree": [
 "pycrate",
 "asn1tools",
-"rasn"
+"rasn",
+"asn1-per-ts"
 ],
 "disagree": [
 "asn1c",
-"erlang",
-"asn1-per-ts"
+"erlang"
 ],
 "issues": [
 "InvalidLengths"
@@ -39359,12 +39349,12 @@
 "agree": [
 "pycrate",
 "asn1tools",
-"rasn"
+"rasn",
+"asn1-per-ts"
 ],
 "disagree": [
 "asn1c",
-"erlang",
-"asn1-per-ts"
+"erlang"
 ],
 "issues": [
 "InvalidLengths"
@@ -39375,12 +39365,12 @@
 "agree": [
 "pycrate",
 "asn1tools",
-"rasn"
+"rasn",
+"asn1-per-ts"
 ],
 "disagree": [
 "asn1c",
-"erlang",
-"asn1-per-ts"
+"erlang"
 ],
 "issues": [
 "InvalidLengths"
@@ -39391,12 +39381,12 @@
 "agree": [
 "pycrate",
 "asn1tools",
-"rasn"
+"rasn",
+"asn1-per-ts"
 ],
 "disagree": [
 "asn1c",
-"erlang",
-"asn1-per-ts"
+"erlang"
 ],
 "issues": [
 "InvalidLengths"
@@ -50439,13 +50429,10 @@
 "asn1tools",
 "rasn"
 ],
-"disagree": [
+"level": "confirmed",
+"unsupported": [
 "asn1-per-ts"
-],
-"issues": [
-"SequenceDefault"
-],
-"level": "confirmed"
+]
 },
 "SequenceDefault.DefaultAboveBinary64.001": {
 "agree": [
@@ -50455,13 +50442,10 @@
 "asn1tools",
 "rasn"
 ],
-"disagree": [
+"level": "confirmed",
+"unsupported": [
 "asn1-per-ts"
-],
-"issues": [
-"SequenceDefault"
-],
-"level": "confirmed"
+]
 },
 "SequenceDefault.DefaultAboveBinary64.002": {
 "agree": [
@@ -50471,13 +50455,15 @@
 "rasn"
 ],
 "disagree": [
-"asn1c",
-"asn1-per-ts"
+"asn1c"
 ],
 "issues": [
 "SequenceDefault"
 ],
-"level": "confirmed"
+"level": "confirmed",
+"unsupported": [
+"asn1-per-ts"
+]
 },
 "SequenceDefault.DefaultAboveBinary64.003": {
 "agree": [
@@ -50487,13 +50473,10 @@
 "asn1tools",
 "rasn"
 ],
-"disagree": [
+"level": "confirmed",
+"unsupported": [
 "asn1-per-ts"
-],
-"issues": [
-"SequenceDefault"
-],
-"level": "confirmed"
+]
 },
 "SequenceDefault.DefaultAboveBinary64.004": {
 "agree": [
@@ -50503,13 +50486,15 @@
 "rasn"
 ],
 "disagree": [
-"asn1c",
-"asn1-per-ts"
+"asn1c"
 ],
 "issues": [
 "SequenceDefault"
 ],
-"level": "confirmed"
+"level": "confirmed",
+"unsupported": [
+"asn1-per-ts"
+]
 },
 "SequenceDefault.DefaultAboveBinary64.005": {
 "agree": [
@@ -50519,13 +50504,15 @@
 "rasn"
 ],
 "disagree": [
-"asn1c",
-"asn1-per-ts"
+"asn1c"
 ],
 "issues": [
 "SequenceDefault"
 ],
-"level": "confirmed"
+"level": "confirmed",
+"unsupported": [
+"asn1-per-ts"
+]
 },
 "SequenceDefault.DefaultAboveBinary64.006": {
 "agree": [
@@ -50535,13 +50522,15 @@
 "rasn"
 ],
 "disagree": [
-"asn1c",
-"asn1-per-ts"
+"asn1c"
 ],
 "issues": [
 "SequenceDefault"
 ],
-"level": "confirmed"
+"level": "confirmed",
+"unsupported": [
+"asn1-per-ts"
+]
 },
 "SequenceDefault.DefaultAboveBinary64.007": {
 "agree": [
@@ -50551,13 +50540,15 @@
 "rasn"
 ],
 "disagree": [
-"asn1c",
-"asn1-per-ts"
+"asn1c"
 ],
 "issues": [
 "SequenceDefault"
 ],
-"level": "confirmed"
+"level": "confirmed",
+"unsupported": [
+"asn1-per-ts"
+]
 },
 "SequenceDefault.DefaultAboveBinary64.008": {
 "agree": [
@@ -50567,13 +50558,15 @@
 "rasn"
 ],
 "disagree": [
-"asn1c",
-"asn1-per-ts"
+"asn1c"
 ],
 "issues": [
 "SequenceDefault"
 ],
-"level": "confirmed"
+"level": "confirmed",
+"unsupported": [
+"asn1-per-ts"
+]
 },
 "SequenceDefault.DefaultAboveBinary64.009": {
 "agree": [
@@ -50583,13 +50576,15 @@
 "rasn"
 ],
 "disagree": [
-"asn1c",
-"asn1-per-ts"
+"asn1c"
 ],
 "issues": [
 "SequenceDefault"
 ],
-"level": "confirmed"
+"level": "confirmed",
+"unsupported": [
+"asn1-per-ts"
+]
 },
 "SequenceDefault.DefaultAboveBinary64.010": {
 "agree": [
@@ -50599,13 +50594,15 @@
 "rasn"
 ],
 "disagree": [
-"asn1c",
-"asn1-per-ts"
+"asn1c"
 ],
 "issues": [
 "SequenceDefault"
 ],
-"level": "confirmed"
+"level": "confirmed",
+"unsupported": [
+"asn1-per-ts"
+]
 },
 "SequenceDefault.Defaults.000": {
 "agree": [
@@ -51839,18 +51836,18 @@
 },
 "SequenceExtensible.DefaultAddition.001": {
 "agree": [
-"asn1c"
+"asn1c",
+"asn1-per-ts"
 ],
 "disagree": [
 "erlang",
 "pycrate",
-"asn1tools",
-"asn1-per-ts"
+"asn1tools"
 ],
 "issues": [
 "DEFAULT-IN-EXTENSION"
 ],
-"level": "single",
+"level": "confirmed",
 "unsupported": [
 "rasn"
 ]
@@ -60538,13 +60535,8 @@
 "erlang",
 "pycrate",
 "asn1tools",
-"rasn"
-],
-"disagree": [
+"rasn",
 "asn1-per-ts"
-],
-"issues": [
-"UTF8StringBasic"
 ],
 "level": "confirmed"
 },
@@ -60554,13 +60546,8 @@
 "erlang",
 "pycrate",
 "asn1tools",
-"rasn"
-],
-"disagree": [
+"rasn",
 "asn1-per-ts"
-],
-"issues": [
-"UTF8StringBasic"
 ],
 "level": "confirmed"
 },

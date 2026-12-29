@@ -72,7 +72,7 @@
       "canonical": true,
       "clauses": ["B.3", "11.9.4.2", "17.3"],
       "tags": ["constraints", "size", "extensible"],
-      "verification": {"agree": ["asn1c", "pycrate"], "disagree": ["erlang", "asn1tools", "rasn", "asn1-per-ts"], "issues": ["ConstraintsSizeExtensibleUnbounded"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "pycrate", "asn1-per-ts"], "disagree": ["erlang", "asn1tools", "rasn"], "issues": ["ConstraintsSizeExtensibleUnbounded"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 0 is within the extension root", "clause": "17.3"},
         {"offset": 1, "length": 8, "bits": "00000000", "path": "", "desc": "length determinant: 0 octets", "clause": "11.9.3.6"},
@@ -90,7 +90,7 @@
       "canonical": true,
       "clauses": ["B.3", "11.9.4.2", "17.3"],
       "tags": ["constraints", "size", "extensible"],
-      "verification": {"agree": ["asn1c", "pycrate"], "disagree": ["erlang", "asn1tools", "rasn", "asn1-per-ts"], "issues": ["ConstraintsSizeExtensibleUnbounded"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "pycrate", "asn1-per-ts"], "disagree": ["erlang", "asn1tools", "rasn"], "issues": ["ConstraintsSizeExtensibleUnbounded"], "level": "confirmed"},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "extension bit: size 1 is within the extension root", "clause": "17.3"},
         {"offset": 1, "length": 8, "bits": "00000001", "path": "", "desc": "length determinant: 1 octets", "clause": "11.9.3.6"},

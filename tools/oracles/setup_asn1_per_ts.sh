@@ -3,10 +3,10 @@
 # into .build/asn1-per-ts/ (ignored by git).  Needs Node >= 18 and npm.
 #
 #     sh tools/oracles/setup_asn1_per_ts.sh            # pinned version
-#     ASN1_PER_TS_VERSION=2.3.0 sh tools/oracles/setup_asn1_per_ts.sh
+#     ASN1_PER_TS_VERSION=2.2.0 sh tools/oracles/setup_asn1_per_ts.sh
 set -eu
 
-VERSION="${ASN1_PER_TS_VERSION:-2.2.0}"
+VERSION="${ASN1_PER_TS_VERSION:-2.3.0}"
 ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
 DEST="$ROOT/.build/asn1-per-ts"
 

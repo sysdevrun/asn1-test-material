@@ -640,7 +640,7 @@
       "canonical": true,
       "clauses": ["19.2", "19.5"],
       "tags": ["sequence", "default", "big-integer"],
-      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1-per-ts"], "issues": ["SequenceDefault"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "preamble: presence of a", "clause": "19.2"},
         {"offset": 1, "length": 1, "bits": "1", "path": "b", "desc": "BOOLEAN TRUE", "clause": "12.2"},
@@ -659,7 +659,7 @@
       "canonical": true,
       "clauses": ["19.2", "19.5"],
       "tags": ["sequence", "default", "big-integer"],
-      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1-per-ts"], "issues": ["SequenceDefault"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "preamble: presence of a", "clause": "19.2"},
         {"offset": 1, "length": 1, "bits": "1", "path": "b", "desc": "BOOLEAN TRUE", "clause": "12.2"},
@@ -678,7 +678,7 @@
       "canonical": true,
       "clauses": ["19.2", "19.5"],
       "tags": ["sequence", "default", "big-integer"],
-      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1c", "asn1-per-ts"], "issues": ["SequenceDefault"], "level": "confirmed"},
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1c"], "issues": ["SequenceDefault"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "preamble: presence of a", "clause": "19.2"},
         {"offset": 1, "length": 64, "bits": "0000000000100000000000000000000000000000000000000000000000000000", "path": "a", "desc": "constrained whole number 9007199254740992, as 9007199254740992-(0)=9007199254740992 in 64 bits", "clause": "13.2.2, 11.5.6"},
@@ -1520,7 +1520,7 @@
       "canonical": true,
       "clauses": ["19.2", "19.5"],
       "tags": ["sequence", "default", "big-integer", "random"],
-      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1-per-ts"], "issues": ["SequenceDefault"], "level": "confirmed"},
+      "verification": {"agree": ["asn1c", "erlang", "pycrate", "asn1tools", "rasn"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "0", "path": "", "desc": "preamble: presence of a", "clause": "19.2"},
         {"offset": 1, "length": 1, "bits": "0", "path": "b", "desc": "BOOLEAN FALSE", "clause": "12.2"},
@@ -1539,7 +1539,7 @@
       "canonical": true,
       "clauses": ["19.2", "19.5"],
       "tags": ["sequence", "default", "big-integer", "random"],
-      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1c", "asn1-per-ts"], "issues": ["SequenceDefault"], "level": "confirmed"},
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1c"], "issues": ["SequenceDefault"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "preamble: presence of a", "clause": "19.2"},
         {"offset": 1, "length": 64, "bits": "1101001110000000011000001111010000001010010001000011011011001111", "path": "a", "desc": "constrained whole number 15240287740282287823, as 15240287740282287823-(0)=15240287740282287823 in 64 bits", "clause": "13.2.2, 11.5.6"},
@@ -1559,7 +1559,7 @@
       "canonical": true,
       "clauses": ["19.2", "19.5"],
       "tags": ["sequence", "default", "big-integer", "random"],
-      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1c", "asn1-per-ts"], "issues": ["SequenceDefault"], "level": "confirmed"},
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1c"], "issues": ["SequenceDefault"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "preamble: presence of a", "clause": "19.2"},
         {"offset": 1, "length": 64, "bits": "0001100110011010111011000110011010010011001001010110000011010111", "path": "a", "desc": "constrained whole number 1845046922661159127, as 1845046922661159127-(0)=1845046922661159127 in 64 bits", "clause": "13.2.2, 11.5.6"},
@@ -1579,7 +1579,7 @@
       "canonical": true,
       "clauses": ["19.2", "19.5"],
       "tags": ["sequence", "default", "big-integer", "random"],
-      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1c", "asn1-per-ts"], "issues": ["SequenceDefault"], "level": "confirmed"},
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1c"], "issues": ["SequenceDefault"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "preamble: presence of a", "clause": "19.2"},
         {"offset": 1, "length": 64, "bits": "1100011001100010110011000101110111010011010101101111111111100001", "path": "a", "desc": "constrained whole number 14295212870577094625, as 14295212870577094625-(0)=14295212870577094625 in 64 bits", "clause": "13.2.2, 11.5.6"},
@@ -1599,7 +1599,7 @@
       "canonical": true,
       "clauses": ["19.2", "19.5"],
       "tags": ["sequence", "default", "big-integer", "random"],
-      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1c", "asn1-per-ts"], "issues": ["SequenceDefault"], "level": "confirmed"},
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1c"], "issues": ["SequenceDefault"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "preamble: presence of a", "clause": "19.2"},
         {"offset": 1, "length": 64, "bits": "1111111111111111111111111111111111111111111111111111111111111111", "path": "a", "desc": "constrained whole number 18446744073709551615, as 18446744073709551615-(0)=18446744073709551615 in 64 bits", "clause": "13.2.2, 11.5.6"},
@@ -1619,7 +1619,7 @@
       "canonical": true,
       "clauses": ["19.2", "19.5"],
       "tags": ["sequence", "default", "big-integer", "random"],
-      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1c", "asn1-per-ts"], "issues": ["SequenceDefault"], "level": "confirmed"},
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1c"], "issues": ["SequenceDefault"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "preamble: presence of a", "clause": "19.2"},
         {"offset": 1, "length": 64, "bits": "0010100011100000000111110010100111110001011101111011111010111100", "path": "a", "desc": "constrained whole number 2945388421305581244, as 2945388421305581244-(0)=2945388421305581244 in 64 bits", "clause": "13.2.2, 11.5.6"},
@@ -1639,7 +1639,7 @@
       "canonical": true,
       "clauses": ["19.2", "19.5"],
       "tags": ["sequence", "default", "big-integer", "random"],
-      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1c", "asn1-per-ts"], "issues": ["SequenceDefault"], "level": "confirmed"},
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1c"], "issues": ["SequenceDefault"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "preamble: presence of a", "clause": "19.2"},
         {"offset": 1, "length": 64, "bits": "0100110010000110111011010100000101101011001111010100010001110011", "path": "a", "desc": "constrained whole number 5514355658989585523, as 5514355658989585523-(0)=5514355658989585523 in 64 bits", "clause": "13.2.2, 11.5.6"},
@@ -1659,7 +1659,7 @@
       "canonical": true,
       "clauses": ["19.2", "19.5"],
       "tags": ["sequence", "default", "big-integer", "random"],
-      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1c", "asn1-per-ts"], "issues": ["SequenceDefault"], "level": "confirmed"},
+      "verification": {"agree": ["erlang", "pycrate", "asn1tools", "rasn"], "disagree": ["asn1c"], "issues": ["SequenceDefault"], "level": "confirmed", "unsupported": ["asn1-per-ts"]},
       "breakdown": [
         {"offset": 0, "length": 1, "bits": "1", "path": "", "desc": "preamble: presence of a", "clause": "19.2"},
         {"offset": 1, "length": 64, "bits": "0000000000000000000000000000000000000000000000000000000000000000", "path": "a", "desc": "constrained whole number 0, as 0-(0)=0 in 64 bits", "clause": "13.2.2, 11.5.6"},
